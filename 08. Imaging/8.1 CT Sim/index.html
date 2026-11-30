@@ -3298,29 +3298,86 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
+
+
+
+
+
+
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
+
         <li class="md-nav__item">
-  <a href="#ct-sim" class="md-nav__link">
+  <a href="#1-topic" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        CT Sim
-      
+
+        1. Topic
+
     </span>
   </a>
-  
+
 </li>
-      
+
+        <li class="md-nav__item">
+  <a href="#2-essential-readings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        2. Essential Readings
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#3-additional-readings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        3. Additional Readings
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#4-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4. Practice
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#5-study-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        5. Study Resources
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#6-questions-for-understanding" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        6. Questions for Understanding
+
+    </span>
+  </a>
+
+</li>
+
     </ul>
-  
+
 </nav>
                   </div>
                 </div>
@@ -3331,19 +3388,42 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-                
-                  
-
-
-
-  <h1>8.1 CT Sim</h1>
-
-<h2 id="ct-sim">CT Sim</h2>
 
 
 
 
 
+<h1 id="81-computed-tomography-simulation">8.1 Computed Tomography Simulation</h1>
+<h2 id="1-topic">1. Topic</h2>
+<ul>
+<li><strong>Image formation.</strong> CT reconstructs spatial attenuation from many projections. Filtered back projection applies a frequency filter to compensate for blurring. Iterative reconstruction updates an image estimate using the measured data and a model.</li>
+<li><strong>Simulation QA.</strong> Evaluate geometric accuracy, lasers and couch, CT-number accuracy, uniformity, noise, and resolution. Validate the full chain through image export and the treatment planning system.</li>
+<li><strong>Phantoms and motion.</strong> Use tissue-equivalent inserts to support density calibration and a moving phantom to test 4D sorting and motion characterization. Review individual phases for duplication or gaps before relying on a projection image.</li>
+</ul>
+<h2 id="2-essential-readings">2. Essential Readings</h2>
+<ul>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=83">AAPM TG-66 — CT simulation QA</a></li>
+</ul>
+<h2 id="3-additional-readings">3. Additional Readings</h2>
+<ul>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=186">AAPM TG-233 — CT performance evaluation</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=92">AAPM TG-76 — Respiratory motion management</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=233">AAPM TG-324 — Management of respiratory motion</a></li>
+</ul>
+<h2 id="4-practice">4. Practice</h2>
+<ul>
+<li>Generate a DRR from a teaching CT and compare it with a portal image. On a phantom scan, measure uniformity and CT numbers and report the difference from baseline.</li>
+</ul>
+<h2 id="5-study-resources">5. Study Resources</h2>
+<ul>
+<li><a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a></li>
+<li><a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a></li>
+</ul>
+<h2 id="6-questions-for-understanding">6. Questions for Understanding</h2>
+<details>
+<summary>Why do you need both image-quality and geometric checks for a CT simulator?</summary>
+<p>A sharp, low-noise image can still locate anatomy incorrectly or transfer an incorrect patient origin.</p>
+</details>
 
 
 
@@ -3351,7 +3431,12 @@
 
 
 
-                
+
+
+
+
+
+
               </article>
             </div>
           
