@@ -27,7 +27,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>What does a CT number describe?</summary>
@@ -54,7 +54,7 @@
 <p>It can lead to phase-sorting artifacts such as duplicated or missing anatomy. Inspect individual phases as well as derived images.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why do you need both image-quality and geometric checks for a CT simulator?</summary>

@@ -23,7 +23,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>What does detection of a coincidence localize?</summary>
@@ -50,7 +50,7 @@
 <p>Changes in uptake time, scanner calibration, reconstruction, attenuation correction, or lesion size can change the measurement.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>How can respiratory mismatch affect both localization and PET uptake estimates?</summary>

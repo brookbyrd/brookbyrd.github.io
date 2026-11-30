@@ -26,7 +26,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>How do planar kV imaging and CBCT differ for localization?</summary>
@@ -53,7 +53,7 @@
 <p>Modality, protocol, scan region, acquisition frequency, and how the exposure relates to the clinical imaging task.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why can an alignment that looks good in one plane still be unreliable?</summary>

@@ -24,7 +24,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>What is the difference between registration and fusion?</summary>
@@ -51,7 +51,7 @@
 <p>A global similarity score can look good even when the clinically relevant local anatomy is misaligned.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why can a high similarity score fail to detect a clinically meaningful mismatch?</summary>

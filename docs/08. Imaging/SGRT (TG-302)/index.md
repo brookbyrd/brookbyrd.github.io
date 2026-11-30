@@ -23,7 +23,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>What does the region of interest control?</summary>
@@ -50,7 +50,7 @@
 <p>The external surface is a surrogate. Its relationship to internal anatomy depends on the site and workflow.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why might the surface remain within tolerance while an internal target shifts?</summary>

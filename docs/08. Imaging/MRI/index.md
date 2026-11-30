@@ -23,7 +23,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>What do T1 and T2 describe?</summary>
@@ -50,7 +50,7 @@
 <p>Immobilization and coil choices affect image quality and geometry. Differences in position can also complicate CT–MR registration.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why does a high-contrast MR image still require geometric QA for planning?</summary>

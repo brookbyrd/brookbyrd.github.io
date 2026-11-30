@@ -23,7 +23,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>Why acquire two energy spectra?</summary>
@@ -50,7 +50,7 @@
 <p>The accuracy of decomposition can vary with composition, object size, beam hardening, and the scanner protocol.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why can equal CT numbers in one spectrum correspond to different stopping powers?</summary>

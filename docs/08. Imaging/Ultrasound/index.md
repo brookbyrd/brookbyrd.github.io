@@ -23,7 +23,7 @@
 
 ## 5. Study Resources
 
-### Flashcards { #flashcards }
+### 🧠 Flashcards { #flashcards }
 
 <details>
 <summary>How does a pulse–echo system estimate distance?</summary>
@@ -50,7 +50,7 @@
 <p>Distance accuracy, depth of penetration, uniformity, resolution, and other system-specific properties.</p>
 </details>
 
-## 6. Questions for Understanding
+## 6. ❓ Questions for Understanding { #6-questions-for-understanding }
 
 <details>
 <summary>Why might greater probe pressure bias localization even when scanner calibration passes?</summary>

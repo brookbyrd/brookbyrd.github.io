@@ -28,14 +28,14 @@
 
 ## Study Resources
 
-- [8.1 CT Sim Flashcards](/08.%20Imaging/8.1%20CT%20Sim/#flashcards)
-- [8.2 DECT Flashcards](/08.%20Imaging/8.2%20DECT/#flashcards)
-- [8.3 PET Flashcards](/08.%20Imaging/8.3%20PET/#flashcards)
-- [8.4 MRI Flashcards](/08.%20Imaging/8.4%20MRI/#flashcards)
-- [8.5 Ultrasound Flashcards](/08.%20Imaging/8.5%20Ultrasound/#flashcards)
-- [8.6 IGRT Flashcards](/08.%20Imaging/8.6%20IGRT/#flashcards)
-- [8.7 SGRT (TG-302) Flashcards](/08.%20Imaging/8.7%20SGRT%20%28TG-302%29/#flashcards)
-- [8.8 Image Registration Flashcards](/08.%20Imaging/8.8%20Image%20Registration/#flashcards)
+- [🧠 8.1 CT Sim Flashcards](/08.%20Imaging/8.1%20CT%20Sim/#flashcards)
+- [🧠 8.2 DECT Flashcards](/08.%20Imaging/8.2%20DECT/#flashcards)
+- [🧠 8.3 PET Flashcards](/08.%20Imaging/8.3%20PET/#flashcards)
+- [🧠 8.4 MRI Flashcards](/08.%20Imaging/8.4%20MRI/#flashcards)
+- [🧠 8.5 Ultrasound Flashcards](/08.%20Imaging/8.5%20Ultrasound/#flashcards)
+- [🧠 8.6 IGRT Flashcards](/08.%20Imaging/8.6%20IGRT/#flashcards)
+- [🧠 8.7 SGRT (TG-302) Flashcards](/08.%20Imaging/8.7%20SGRT%20%28TG-302%29/#flashcards)
+- [🧠 8.8 Image Registration Flashcards](/08.%20Imaging/8.8%20Image%20Registration/#flashcards)
 
 ## Related Topics
 
