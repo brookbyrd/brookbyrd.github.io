@@ -4,36 +4,45 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-## Topic
+## 1. Topic { #topic }
 
 Connect interstitial geometry and MRI reconstruction to dose reporting, then use EQD2 to compare fractionation schedules.
 
-## Readings
+## 2. Readings { #readings }
 
 - [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 - [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 - [AAPM TG-186, Model-Based Dose Calculation in Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
 - [AAPM/ESTRO/ABG/ABS Report 372, MBDCA Commissioning](https://aapm.org/pubs/reports/detail.asp?docid=272)
 
-### Additional reading
+### 2.1 Additional linked reports
+
+1. [ICRU publications, including Report 89](https://www.icru.org/)
+1. [ABS cervical consensus Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
+1. [ABS cervical consensus Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
+1. [ABS cervical consensus Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
+1. [ABS hybrid intracavitary/interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
+1. [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
+1. [GEC-ESTRO applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
+
+### 2.2 Additional reading
 
 - ABS Consensus Guidelines for Interstitial Vaginal Cancer Brachytherapy.
 - AAPM TG-303, MRI Implementation in HDR Brachytherapy: Considerations from Simulation to Treatment; AAPM TG-284 for MRI simulation QA context.
 - ICRU Report 89; GEC-ESTRO/EMBRACE target and OAR contouring/reporting resources.
 
-## Practice
+## 3. Practicum { #practice }
 
-- Sketch an interstitial or hybrid applicator and identify how each channel would be reconstructed and verified.
-- Calculate BED and EQD2 for two example fractionation schedules using stated α/β assumptions.
-- Explain how MRI distortion or an incorrect needle tip would propagate into the dose calculation.
+1. Plan two Syed or Kelowna interstitial training cases, or analogous template cases available to you.
+1. For each, record image modality, reconstruction and channel map. Compare target and OAR DVH values and complete an EQD2 worksheet using stated assumptions.
 
-## Study Summary
+## 4. Study Summary { #study-summary }
 
 ![MRI localization feeds source-path reconstruction and physical dose reporting. EQD2 compares fractionation schedules.](../../assets/brachy-study/week-05.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### When interstitial geometry is useful
+### 4.1 When interstitial geometry is useful
 
 - Interstitial brachytherapy places source channels or needles within tissue rather than relying only on a cavity applicator.
 - It can be useful for vaginal tumors, recurrent disease, bulky or asymmetric targets, and anatomy that cannot be adequately covered with a cylinder or intracavitary applicator.
@@ -46,7 +55,7 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-### MRI implementation and geometric accuracy
+### 4.2 MRI implementation and geometric accuracy
 
 - MRI offers strong soft-tissue contrast for GYN target and OAR delineation.
 - A safe MRI workflow includes an MR safety screen, confirmation that applicators and accessories are MR Safe or MR Conditional under the stated conditions, selection of appropriate coils and sequences, geometric-accuracy QA, distortion review, and a validated reconstruction method.
@@ -59,7 +68,7 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 **Read alongside** [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### EQD2 and cumulative dose
+### 4.3 EQD2 and cumulative dose
 
 - The linear-quadratic model expresses biologically effective dose as BED = n × d × [1 + d/(α/β)], where n is the number of fractions and d is dose per fraction.
 - Equivalent dose in 2-Gy fractions is EQD2 = D × (d + α/β)/(2 + α/β), where D = n × d.
@@ -73,3 +82,23 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
 [← Source Exchange, QA, Risk Analysis, and Shielding](week-04.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Breast APBI, IORT, and Surface Brachytherapy →](week-06.md)
+
+## 5. Detailed references and practicum { #detailed-references }
+
+- [5.5 Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
+
+## 6. Concept Check { #concept-check }
+
+<details markdown="1">
+<summary>1. Why does changing α/β change EQD2 without changing the treatment delivery?</summary>
+
+- **Answer** α/β is a model input for sensitivity to fraction size. It changes the biological comparison while the delivered physical dose remains the same.
+
+</details>
+
+<details markdown="1">
+<summary>2. How does an MRI distortion near an applicator affect a treatment plan?</summary>
+
+- **Answer** Distortion can shift the reconstructed source path relative to anatomy. The calculation then evaluates dwell contributions at the wrong geometric relationship to the target or organs at risk.
+
+</details>

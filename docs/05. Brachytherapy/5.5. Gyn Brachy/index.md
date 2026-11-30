@@ -1,30 +1,40 @@
 # 5.5 Gynecologic Brachytherapy
 
+<link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study>
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-## Topic
+## 1. Topic { #topic }
 
-Compare intracavitary, hybrid, and interstitial geometry and interpret image-guided dose reporting.
+- Compare intracavitary, hybrid, and interstitial geometry and interpret image-guided dose reporting.
 
-## Readings
+## 2. Readings { #readings }
 
-- [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
-- [AAPM TG-303 MRI in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
-- [ICRU publications, including Report 89](https://www.icru.org/)
+1. [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+1. [AAPM TG-303 MRI in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+1. [ICRU publications, including Report 89](https://www.icru.org/)
+1. [ABS cervical consensus Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
+1. [ABS cervical consensus Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
+1. [ABS cervical consensus Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
+1. [ABS hybrid intracavitary/interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
+1. [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
+1. [GEC-ESTRO applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
 
-## Practice
+## 3. Practicum { #practice }
 
-- Sketch tandem-and-ring and tandem-and-ovoid geometry and explain what needles add in a hybrid implant.
-- Compare HR-CTV D90 with bladder D2cc in a training DVH.
-- Explain what MRI distortion or a misplaced reconstructed needle would change in the plan.
+1. Plan one tandem-and-ring, one tandem-and-ovoid, and one Vienna-style hybrid intracavitary/interstitial training case.
+1. Plan two Syed or Kelowna interstitial training cases, or analogous template cases available to you.
+1. For each, record image modality, reconstruction and channel map. Compare target and OAR DVH values and complete an EQD2 worksheet using stated assumptions.
 
-## Study Summary
+## 4. Study Summary { #study-summary }
 
 ![Intracavitary tandem-and-ring and hybrid geometry with needles.](../../assets/brachy-study/week-02.png)
 
-### Applicators and geometry
+- **Figure source** Original applicator diagram. Compare the published applicator examples in [ABS cervical HDR guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC3489267/) and the MRI reconstruction discussion in [TG-303](https://www.aapm.org/pubs/reports/detail.asp?docid=226).
+
+### 4.1 Applicators and geometry { #applicators-and-geometry }
 - Tandem-and-ring (T&R) and tandem-and-ovoid (T&O) applicators provide an intracavitary source geometry.
 - Selection depends on anatomy, vaginal fornices, uterine axis, tumor extent, and the ability to seat the applicator safely and reproducibly.
 - A Vienna-style hybrid applicator adds interstitial needle channels to an intracavitary applicator.
@@ -33,9 +43,9 @@ Compare intracavitary, hybrid, and interstitial geometry and interpret image-gui
 - Review the post-insertion image set to confirm position and anatomy.
 - When the patient is moved or imaging is repeated, reassess applicator stability and reconstruction rather than assuming that the prior geometry persists.
 
-**Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### From Manchester points to modern image-guided reporting
+### 4.2 From Manchester points to modern image-guided reporting { #from-manchester-points-to-modern-image-guided-reporting }
 - The Manchester system and ICRU 38 provide a historical two-dimensional framework.
 - Point A, Point B, and bladder/rectal reference points remain useful for communication and comparison with older records, but they do not describe an irregular residual tumor or the full volume of an organ at risk.
 - Modern image-guided planning uses target volumes such as GTVres, HR-CTV, and IR-CTV and reports dose-volume metrics.
@@ -44,17 +54,17 @@ Compare intracavitary, hybrid, and interstitial geometry and interpret image-gui
 - MRI is often favored for soft-tissue delineation; CT may be used with careful interpretation of tissue boundaries and applicator geometry.
 - ICRU 89 provides a modern reporting framework while Point A may still be reported for continuity.
 
-**Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [ICRU online publications](https://www.icru.org/)
+- **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [ICRU online publications](https://www.icru.org/)
 
-### Advanced GYN case reasoning
+### 4.3 Advanced GYN case reasoning { #advanced-gyn-case-reasoning }
 - Consider hybrid or interstitial geometry when the target is bulky, asymmetric, lateral, parametrial, or otherwise inadequately covered by standard intracavitary loading.
 - Needles can improve conformality, but they add risks: incorrect channel mapping, needle displacement, reconstruction error, and sharp dose gradients near OARs.
 - Optimization should follow verified reconstruction and should maintain a clinically sensible dwell pattern.
 - Review the dose to the target, OARs, and surrounding tissues, and inspect the 3D isodose distribution rather than relying on a single DVH number.
 
-**Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### When interstitial geometry is useful
+### 4.4 When interstitial geometry is useful { #when-interstitial-geometry-is-useful }
 - Interstitial brachytherapy places source channels or needles within tissue rather than relying only on a cavity applicator.
 - It can be useful for vaginal tumors, recurrent disease, bulky or asymmetric targets, and anatomy that cannot be adequately covered with a cylinder or intracavitary applicator.
 - Template-based systems such as Syed or Kelowna help organize needle spacing and orientation; hybrid devices combine intracavitary and interstitial channels.
@@ -64,9 +74,9 @@ Compare intracavitary, hybrid, and interstitial geometry and interpret image-gui
 - Confirm applicator model, template orientation, needle labels, channel mapping, proximal/distal positions, dwell step size, and any displacement between imaging and treatment.
 - Check plan geometry against the operative or simulation record and review the 3D dose distribution.
 
-**Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+- **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-### MRI implementation and geometric accuracy
+### 4.5 MRI implementation and geometric accuracy { #mri-implementation-and-geometric-accuracy }
 - MRI offers strong soft-tissue contrast for GYN target and OAR delineation.
 - A safe MRI workflow includes an MR safety screen, confirmation that applicators and accessories are MR Safe or MR Conditional under the stated conditions, selection of appropriate coils and sequences, geometric-accuracy QA, distortion review, and a validated reconstruction method.
 - T2-weighted sequences are commonly used for target definition.
@@ -76,9 +86,9 @@ Compare intracavitary, hybrid, and interstitial geometry and interpret image-gui
 - Check that the distortion QA volume covers the relevant anatomy and that the planning geometry stays within a commissioned range.
 - Record the sequence, coil, applicator, reconstruction method, and any limitations.
 
-**Read alongside** [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- **Read alongside** [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### EQD2 and cumulative dose
+### 4.6 EQD2 and cumulative dose { #eqd2-and-cumulative-dose }
 - The linear-quadratic model expresses biologically effective dose as BED = n × d × [1 + d/(α/β)], where n is the number of fractions and d is dose per fraction.
 - Equivalent dose in 2-Gy fractions is EQD2 = D × (d + α/β)/(2 + α/β), where D = n × d.
 - For a mixed course, calculate each component with the stated α/β assumption and sum the component EQD2 values for the same tissue or target.
@@ -88,8 +98,22 @@ Compare intracavitary, hybrid, and interstitial geometry and interpret image-gui
 - The LQ model has limits at very large dose per fraction, and simple summation may not represent organ motion, dose heterogeneity, repair, or spatial overlap perfectly.
 - Document the data source, formula, assumptions, and uncertainty.
 
-**Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+- **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-## Related study pages
+### 4.7 Reports and interpretation { #reports-and-interpretation }
+
+| Metric | Physics interpretation |
+| --- | --- |
+| Point A | Geometric reference used in historical reporting |
+| HR-CTV D90 | Dose received by 90% of the high-risk clinical target volume |
+| OAR D2cc | Dose to the most exposed 2 cm³ of a specified organ at risk |
+| EQD2 | Model-based conversion used for schedules with different fraction sizes |
+
+- **Reconstruction chain:** Track modality, applicator model, channel labeling, first dwell position, and verified offsets from image acquisition to console connection.
+- **Hybrid:** Interstitial needles add degrees of freedom for shaping lateral or asymmetric coverage. Review the 2025 ABS guidance alongside the earlier cervical consensus papers.
+- **EQD2 worksheet:** Keep the target and OAR assumptions separate. Label the α/β value, dose quantity, fraction count and treatment component before summing like quantities.
+- **Study distinction:** Historical Manchester points, modern volume metrics and tissue-specific EQD2 each describe different features of a plan.
+
+## 5. Related study pages { #related-study-pages }
 
 - <a href="EMBRACE%20Clinical%20Trials/">EMBRACE clinical trials</a>

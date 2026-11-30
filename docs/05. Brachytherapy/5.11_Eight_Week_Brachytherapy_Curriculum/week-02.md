@@ -4,35 +4,43 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-## Topic
+## 1. Topic { #topic }
 
 Connect cervical applicator geometry to target coverage, organ-at-risk sparing, and image-guided dose reporting.
 
-## Readings
+## 2. Readings { #readings }
 
 - [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 - [ICRU online publications](https://www.icru.org/)
 - [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### Additional reading
+### 2.1 Additional linked reports
+
+1. [ABS cervical consensus Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
+1. [ABS cervical consensus Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
+1. [ABS cervical consensus Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
+1. [ABS hybrid intracavitary/interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
+1. [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
+1. [GEC-ESTRO applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
+
+### 2.2 Additional reading
 
 - ABS consensus guidelines for locally advanced cervical carcinoma, Parts I–III; ABS 2025 consensus guidance for hybrid intracavitary/interstitial brachytherapy.
 - ICRU Report 38, Dose and Volume Specification for Reporting Intracavitary Therapy in Gynecology; ICRU Report 89, Prescribing, Recording, and Reporting Brachytherapy for Cancer of the Cervix.
 - Khan, 5th ed., §§15.6–15.7; Perez & Brady, 6th ed., Ch. 22, intracavitary brachytherapy section.
 
-## Practice
+## 3. Practicum { #practice }
 
-- Sketch tandem-and-ring and tandem-and-ovoid geometry. Explain what adding needles can change in a hybrid plan.
-- In a training DVH, interpret HR-CTV D90 and bladder or rectum D2cc.
-- Explain why Point A and a volume-based coverage metric answer different questions.
+1. Plan one tandem-and-ring, one tandem-and-ovoid, and one Vienna-style hybrid intracavitary/interstitial training case.
+1. Compare target and OAR DVHs and verify the channel map.
 
-## Study Summary
+## 4. Study Summary { #study-summary }
 
 ![A tandem and ring have intracavitary paths, while a hybrid configuration adds interstitial needles.](../../assets/brachy-study/week-02.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### Why brachytherapy is central to definitive cervical treatment
+### 4.1 Why brachytherapy is central to definitive cervical treatment
 
 - For locally advanced cervical cancer treated with curative intent, brachytherapy is an essential component of the external-beam and concurrent-chemotherapy course.
 - Its steep dose gradient allows high dose to the residual primary target while limiting dose to bladder, rectum, sigmoid, bowel, and other tissues.
@@ -41,7 +49,7 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-### Applicators and geometry
+### 4.2 Applicators and geometry
 
 - Tandem-and-ring (T&R) and tandem-and-ovoid (T&O) applicators provide an intracavitary source geometry.
 - Selection depends on anatomy, vaginal fornices, uterine axis, tumor extent, and the ability to seat the applicator safely and reproducibly.
@@ -53,7 +61,7 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### From Manchester points to modern image-guided reporting
+### 4.3 From Manchester points to modern image-guided reporting
 
 - The Manchester system and ICRU 38 provide a historical two-dimensional framework.
 - Point A, Point B, and bladder/rectal reference points remain useful for communication and comparison with older records, but they do not describe an irregular residual tumor or the full volume of an organ at risk.
@@ -65,7 +73,7 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [ICRU online publications](https://www.icru.org/)
 
-### Advanced GYN case reasoning
+### 4.4 Advanced GYN case reasoning
 
 - Consider hybrid or interstitial geometry when the target is bulky, asymmetric, lateral, parametrial, or otherwise inadequately covered by standard intracavitary loading.
 - Needles can improve conformality, but they add risks: incorrect channel mapping, needle displacement, reconstruction error, and sharp dose gradients near OARs.
@@ -75,3 +83,23 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
 [← HDR Foundations and Vaginal Cylinders](week-01.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Prostate HDR and LDR and Ultrasound QA →](week-03.md)
+
+## 5. Detailed references and practicum { #detailed-references }
+
+- [5.5 Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
+
+## 6. Concept Check { #concept-check }
+
+<details markdown="1">
+<summary>1. What geometric limitation can a hybrid applicator address?</summary>
+
+- **Answer** An intracavitary source arrangement has limited lateral reach. Added interstitial channels change the positions from which dose is delivered, making it possible to shape coverage around an asymmetric target.
+
+</details>
+
+<details markdown="1">
+<summary>2. Can two plans with the same Point A dose have different HR-CTV D90 values? Why?</summary>
+
+- **Answer** Yes. Point A reports dose at a geometric reference point. D90 depends on a contoured volume and its spatial relationship to the dose distribution.
+
+</details>

@@ -1,29 +1,36 @@
 # 5.4 Vaginal Cylinder
 
+<link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study>
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-## Topic
+## 1. Topic { #topic }
 
-Use cylinder geometry to explain the relationship between treatment length, dwell positions, and prescription depth.
+- Use cylinder geometry to explain the relationship between treatment length, dwell positions, and prescription depth.
 
-## Readings
+## 2. Readings { #readings }
 
-- [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
-- [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+1. [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+1. [ABS vaginal cuff guideline — Applicator selection and dose reporting](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
+1. [ABS HDR fractionation compendium — Vaginal cuff examples](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
+1. [MPPG 13.a Part B, Figure 1 — Multichannel cylinder documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001)
+1. [MPPG 13.a Part B, Figure 2 — Cylinder setup documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002)
 
-## Practice
+## 3. Practicum { #practice }
 
-- On a training plan, label cylinder diameter, treatment length, active length, and prescription depth.
-- Explain why a gap near the cylinder can change tissue dose.
-- Identify which comparisons would detect a mismatch between the applicator and plan.
+1. Plan one or two vaginal-cylinder library cases using de-identified training data.
+1. For each, document cylinder diameter, treatment length, active length, prescription depth and channel orientation. Compare a template-based setup with a manually adjusted training plan.
 
-## Study Summary
+## 4. Study Summary { #study-summary }
 
 ![The cylinder applicator and dwell positions along its central channel.](../../assets/brachy-study/week-01.png)
 
-### Vaginal cylinder anatomy and planning
+- **Figure source** Original cylinder diagram. Open the published [multichannel cylinder documentation, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001) and [setup photograph, Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002).
+
+### 4.1 Vaginal cylinder anatomy and planning { #vaginal-cylinder-anatomy-and-planning }
 - A vaginal cylinder is most often used to treat the vaginal cuff or a superficial vaginal target.
 - Cylinder diameter and seating are chosen to obtain stable, close contact without unacceptable discomfort or trauma.
 - The treatment length, active length, prescription depth, and source path must be distinguished: the active source positions are the dwell region, while the clinical treatment length describes the intended treated segment.
@@ -32,8 +39,22 @@ Use cylinder geometry to explain the relationship between treatment length, dwel
 - Compare the written directive, image set, applicator record, plan, and treatment console before delivery.
 - Template plans are useful starting points; they must be checked against the actual applicator and patient anatomy.
 
-**Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 
-## Related study pages
+### 4.2 Geometry and prescription reporting { #geometry-and-prescription-reporting }
+
+| Term | What to record |
+| --- | --- |
+| Cylinder diameter | Applicator model, selected diameter and relationship to tissue contact |
+| Treatment length | Intended anatomical extent along the vaginal cuff or wall |
+| Active length | Extent of programmed dwell positions along the channel |
+| Prescription depth | Named reference surface or distance from the applicator surface |
+| Multichannel orientation | Indexed applicator orientation and one-to-one channel mapping |
+
+- **Template use:** Confirm geometry and orientation before applying a template. A match in nominal length alone leaves source-path and depth errors undetected.
+- **Air gaps:** A gap changes the separation between the source and tissue and may also violate assumptions of the dose calculation. Verify contact and geometry on the study image.
+- **Reading the fractionation compendium:** Compare schedules only with their stated prescription depths, indications and whether external beam treatment is part of the course.
+
+## 5. Related study pages { #related-study-pages }
 
 - <a href="PORTEC/">PORTEC</a>

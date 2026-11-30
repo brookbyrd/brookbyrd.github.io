@@ -11,6 +11,9 @@ theme:
     - navigation.indexes
     - navigation.footer
 
+extra_javascript:
+  - javascripts/theme-switch.js
+
 markdown_extensions:
   - attr_list
   - md_in_html

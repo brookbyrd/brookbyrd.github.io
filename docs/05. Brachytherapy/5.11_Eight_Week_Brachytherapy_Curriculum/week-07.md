@@ -4,11 +4,11 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-## Topic
+## 1. Topic { #topic }
 
 Explain IVBT source geometry and distinguish dose calculation, source accountability, and regulatory requirements.
 
-## Readings
+## 2. Readings { #readings }
 
 - [AAPM TG-149, Intravascular Brachytherapy Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=129)
 - [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
@@ -17,25 +17,39 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 - [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35)
 - [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
-### Additional reading
+### 2.1 Additional linked reports
+
+1. [10 CFR Part 20 radiation protection](https://www.ecfr.gov/current/title-10/chapter-I/part-20)
+1. [10 CFR §35.40 — Written directives](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.40)
+1. [10 CFR §35.41 — Procedures for written directives](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.41)
+1. [10 CFR §35.75 — Patient release](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75)
+1. [10 CFR §35.3045 — Medical events](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-M/section-35.3045)
+1. [10 CFR Part 19 — Notices and worker instructions](https://www.ecfr.gov/current/title-10/chapter-I/part-19)
+1. [10 CFR Part 71 — Packaging and transportation](https://www.ecfr.gov/current/title-10/chapter-I/part-71)
+1. [49 CFR Part 173, Subpart I — Radioactive materials transport](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
+1. [AAPM TG-100 — FMEA and risk analysis](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
+1. [AAPM TG-160 — RSO qualifications](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
+1. [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
+
+### 2.2 Additional reading
 
 - AAPM TG-60, Intravascular Brachytherapy Physics; TG-149, Dose Calculation Formalisms and Consensus Dosimetry Parameters for Intravascular Brachytherapy.
 - NRC 10 CFR Parts 20 and 35, especially §§35.40, 35.41, 35.3045, and 35.75 as applicable; 49 CFR Part 173 Subpart I; current NRC NUREG-1556 Volume 9.
 - AAPM TG-129, Ocular Plaque Brachytherapy Dosimetry; TG-221, Dosimetry and Quality Assurance of Eye Plaque Brachytherapy; ABS consensus guidelines for plaque brachytherapy.
 
-## Practice
+## 3. Practicum { #practice }
 
-- Use the vessel diagram to explain how poor centering changes near-wall and far-wall dose.
-- Find the relevant written-directive and medical-event sections in 10 CFR Part 35 for a hypothetical documentation discrepancy.
-- Compare the source-accountability and independent dose checks for a plaque and an IVBT application.
+1. Complete the shielding problem set using a hypothetical HDR room. State workload, distance, occupancy, design goal and material assumptions before estimating transmission.
+1. Compare the shielding questions for permanent seeds, historical LDR implants, and reusing CT or PET/CT space.
+1. Classify a hypothetical written-directive or delivery discrepancy using the federal rule and identify where local or Agreement State requirements would apply.
 
-## Study Summary
+## 4. Study Summary { #study-summary }
 
 ![A centered source train and the space between the catheter and vessel wall illustrate the geometry of intravascular brachytherapy.](../../assets/brachy-study/week-07.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### Intravascular brachytherapy physics
+### 4.1 Intravascular brachytherapy physics
 
 - Intravascular brachytherapy (IVBT) places a sealed source within a vessel, historically to reduce restenosis after coronary intervention.
 - Source trains or catheter systems may use beta or photon emitters, and the specific geometry determines the dose formalism.
@@ -47,7 +61,7 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 **Read alongside** [AAPM TG-149, Intravascular Brachytherapy Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=129)
 
-### Written directives and operating procedures
+### 4.2 Written directives and operating procedures
 
 - 10 CFR Part 35 establishes requirements for medical use of byproduct material.
 - For HDR remote afterloading, the written directive includes the radionuclide, treatment site, dose per fraction, number of fractions, and total dose.
@@ -60,7 +74,7 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 **Read alongside** [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
-### Source security, survey, and transport
+### 4.3 Source security, survey, and transport
 
 - Radiation safety controls include inventory and accountability, access control, leak testing where required, trained personnel, calibrated survey instruments, contamination controls, and written emergency response.
 - Shipping and transport requirements apply to radioactive material packages and are governed by the relevant DOT and NRC rules.
@@ -71,7 +85,7 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 **Read alongside** [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
-### Carry-forward: interstitial systems and eye plaques
+### 4.4 Carry-forward: interstitial systems and eye plaques
 
 - The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
 - Manchester emphasizes dose at a defined basal point, Quimby uses a more uniform source distribution with a central hot region, and Paris system implants rely on linear, parallel, equidistant sources with a reference isodose prescription.
@@ -84,3 +98,23 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 **Read alongside** [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118) · [AAPM TG-221, Ocular Plaque Brachytherapy Practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196) · [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
 
 [← Breast APBI, IORT, and Surface Brachytherapy](week-06.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Radiopharmaceuticals and PET →](week-08.md)
+
+## 5. Detailed references and practicum { #detailed-references }
+
+- [5.10 Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
+
+## 6. Concept Check { #concept-check }
+
+<details markdown="1">
+<summary>1. What happens to the vessel-wall dose distribution if the source is off center?</summary>
+
+- **Answer** The wall is closer on one side and farther away on the other. The near-wall and far-wall doses can differ substantially because dose changes steeply with distance.
+
+</details>
+
+<details markdown="1">
+<summary>2. Why does a percentage deviation alone fail to establish whether a medical event is reportable?</summary>
+
+- **Answer** The relevant rule depends on the administration and the criteria in its subsection. Permanent implant brachytherapy uses criteria that differ from other administrations, and some conditions involve quantities beyond a percentage.
+
+</details>
