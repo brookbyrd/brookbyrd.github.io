@@ -23,3 +23,6 @@
   header.append(button);
   render();
 })();
+
+import("/assets/member/member.js").then(({installHeader}) =>
+  installHeader(document.querySelector(".md-header__inner")));
