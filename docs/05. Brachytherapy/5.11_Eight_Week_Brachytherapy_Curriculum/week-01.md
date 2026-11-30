@@ -8,47 +8,49 @@
 
 Trace the HDR source from the afterloader to the applicator and explain how the plan, QA checks, and physical setup agree.
 
-## 2. Readings { #readings }
+## 2. Essential Readings { #readings }
+
+- [AAPM MPPG 13.a Part A — HDR program, afterloader QA and calibration](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
+- [AAPM MPPG 13.a Part B — HDR clinical workflow](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+- [ABS adjuvant vaginal cuff brachytherapy guideline](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
+
+## 3. Additional Readings { #additional-readings }
+
+- [ABS HDR gynecologic fractionation compendium — Vaginal cuff schedules](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
+- Khan, 5th ed., §15.8 and §§23.1–23.2A/B — textbook reading
+- General HDR library cases and sample brachytherapy case log — local practicum files
+
+### 3.1 Further reading from the study notes
 
 - [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829)
 - [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118)
 - [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 - [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 - [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
-
-### 2.1 Additional linked reports
-
-1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
-1. [ABS vaginal cuff guideline — Applicator selection and dose reporting](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
-1. [ABS HDR fractionation compendium — Vaginal cuff examples](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
-1. [MPPG 13.a Part B, Figure 1 — Multichannel cylinder documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001)
-1. [MPPG 13.a Part B, Figure 2 — Cylinder setup documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002)
-1. [AAPM MPPG 13.a Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
-1. [AAPM TG-56 — Brachytherapy physics code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
-1. [AAPM TG-40 — Historical comprehensive QA framework](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
-1. [AAPM TG-100 — Failure modes and risk analysis](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
-1. [AAPM MPPG 11.a — Plan and chart review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/)
-1. [10 CFR §35.643 — Periodic spot-checks](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643)
-
-### 2.2 Additional reading
-
+- [MPPG 13.a Part B, Figure 1 — Multichannel cylinder documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001)
+- [MPPG 13.a Part B, Figure 2 — Cylinder setup documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002)
+- [AAPM TG-56 — Brachytherapy physics code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
+- [AAPM TG-40 — Historical comprehensive QA framework](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
+- [AAPM TG-100 — Failure modes and risk analysis](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
+- [AAPM MPPG 11.a — Plan and chart review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/)
+- [10 CFR §35.643 — Periodic spot-checks](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643)
 - AAPM MPPG 13.a, HDR brachytherapy, Part A (2023) and Part B (2025); AAPM TG-59.
 - ABS guideline: Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy; ABS Compendium of Fractionation Choices for Gynecologic HDR Brachytherapy.
 - Khan, The Physics of Radiation Therapy, 5th ed., §§15.2, 15.8, and 23.1–23.2.
 - AAPM TG-43U1 is the dose-calculation foundation used in conventional clinical planning; see also TG-186 and TG-372 for model-based dose calculation context.
 
-## 3. Practicum { #practice }
+## 4. Practice { #practice }
 
 1. Plan one or two vaginal-cylinder library cases using de-identified training data.
 1. For each, document cylinder diameter, treatment length, active length, prescription depth and channel orientation. Compare a template-based setup with a manually adjusted training plan.
 
-## 4. Study Summary { #study-summary }
+## 5. Study Summary { #study-summary }
 
 ![An HDR source travels from a shielded afterloader through a transfer tube to dwell positions inside a vaginal cylinder.](../../assets/brachy-study/week-01.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### 4.1 HDR treatment pathway and remote afterloader
+### 5.1 HDR treatment pathway and remote afterloader
 
 - HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.
 - In a remote afterloader, the source remains shielded in the unit until a treatment command sends it through a transfer tube into a planned channel.
@@ -62,7 +64,7 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 **Read alongside** [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 
-### 4.2 Daily QA and emergency readiness
+### 5.2 Daily QA and emergency readiness
 
 - Daily QA is a risk-control layer before the first treatment.
 - The local checklist should verify the correct source and source date, displayed activity or decay information, timer performance, source-position accuracy, channel identification, transfer-tube integrity, applicator compatibility, door and console interlocks, emergency stop/retract functions, audiovisual communication, and radiation monitor operation.
@@ -76,7 +78,7 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 **Read alongside** [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
-### 4.3 Vaginal cylinder anatomy and planning
+### 5.3 Vaginal cylinder anatomy and planning
 
 - A vaginal cylinder is most often used to treat the vaginal cuff or a superficial vaginal target.
 - Cylinder diameter and seating are chosen to obtain stable, close contact without unacceptable discomfort or trauma.
@@ -90,13 +92,24 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Cervical and Advanced GYN Brachytherapy →](week-02.md)
 
-## 5. Detailed references and practicum { #detailed-references }
+### Detailed references and practicum { #detailed-references }
 
 - [5.0 Radiation Units](../5.0.%20Radiation%20Units/index.md)
 - [5.2 Brachy QA](../5.2.%20Brachy%20QA/index.md)
 - [5.4 Vaginal Cylinder](../5.4.%20Vaginal%20Cylinder/index.md)
 
-## 6. Concept Check { #concept-check }
+## 6. Radiation Safety Summary { #radiation-safety-summary }
+
+- **Afterloader:** Separate the treatment-day machine QA, patient-plan review and room setup checks.
+- **Channel integrity:** Verify the planned channel, device orientation and transfer path. Confirm source retraction and the appropriate post-treatment survey.
+- **Further reading:** [MPPG 13.a Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/) and [§35.643](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643).
+
+## 7. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+
+## 8. Questions for Understanding { #concept-check }
 
 <details markdown="1">
 <summary>1. What can make the active dwell length differ from the intended treatment length?</summary>

@@ -8,41 +8,43 @@
 
 Connect interstitial geometry and MRI reconstruction to dose reporting, then use EQD2 to compare fractionation schedules.
 
-## 2. Readings { #readings }
+## 2. Essential Readings { #readings }
 
-- [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
-- [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- [AAPM TG-303 — MRI implementation in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
+- [GEC-ESTRO considerations and pitfalls in applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
+
+## 3. Additional Readings { #additional-readings }
+
+- [Nag and Gupta — Equivalent doses for HDR brachytherapy](https://doi.org/10.1016/S0360-3016%2899%2900330-2)
+- GYN HDR documentation worksheet and radiobiology worksheet instructions — local training files
+- [ABS gynecologic guidelines including medically inoperable endometrial cancer](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+
+### 3.1 Further reading from the study notes
+
 - [AAPM TG-186, Model-Based Dose Calculation in Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
 - [AAPM/ESTRO/ABG/ABS Report 372, MBDCA Commissioning](https://aapm.org/pubs/reports/detail.asp?docid=272)
-
-### 2.1 Additional linked reports
-
-1. [ICRU publications, including Report 89](https://www.icru.org/)
-1. [ABS cervical consensus Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
-1. [ABS cervical consensus Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
-1. [ABS cervical consensus Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
-1. [ABS hybrid intracavitary/interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
-1. [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
-1. [GEC-ESTRO applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
-
-### 2.2 Additional reading
-
+- [ICRU publications, including Report 89](https://www.icru.org/)
+- [ABS cervical consensus Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
+- [ABS cervical consensus Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
+- [ABS cervical consensus Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
+- [ABS hybrid intracavitary/interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
 - ABS Consensus Guidelines for Interstitial Vaginal Cancer Brachytherapy.
 - AAPM TG-303, MRI Implementation in HDR Brachytherapy: Considerations from Simulation to Treatment; AAPM TG-284 for MRI simulation QA context.
 - ICRU Report 89; GEC-ESTRO/EMBRACE target and OAR contouring/reporting resources.
 
-## 3. Practicum { #practice }
+## 4. Practice { #practice }
 
 1. Plan two Syed or Kelowna interstitial training cases, or analogous template cases available to you.
 1. For each, record image modality, reconstruction and channel map. Compare target and OAR DVH values and complete an EQD2 worksheet using stated assumptions.
 
-## 4. Study Summary { #study-summary }
+## 5. Study Summary { #study-summary }
 
 ![MRI localization feeds source-path reconstruction and physical dose reporting. EQD2 compares fractionation schedules.](../../assets/brachy-study/week-05.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### 4.1 When interstitial geometry is useful
+### 5.1 When interstitial geometry is useful
 
 - Interstitial brachytherapy places source channels or needles within tissue rather than relying only on a cavity applicator.
 - It can be useful for vaginal tumors, recurrent disease, bulky or asymmetric targets, and anatomy that cannot be adequately covered with a cylinder or intracavitary applicator.
@@ -55,7 +57,7 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-### 4.2 MRI implementation and geometric accuracy
+### 5.2 MRI implementation and geometric accuracy
 
 - MRI offers strong soft-tissue contrast for GYN target and OAR delineation.
 - A safe MRI workflow includes an MR safety screen, confirmation that applicators and accessories are MR Safe or MR Conditional under the stated conditions, selection of appropriate coils and sequences, geometric-accuracy QA, distortion review, and a validated reconstruction method.
@@ -68,7 +70,7 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 **Read alongside** [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### 4.3 EQD2 and cumulative dose
+### 5.3 EQD2 and cumulative dose
 
 - The linear-quadratic model expresses biologically effective dose as BED = n × d × [1 + d/(α/β)], where n is the number of fractions and d is dose per fraction.
 - Equivalent dose in 2-Gy fractions is EQD2 = D × (d + α/β)/(2 + α/β), where D = n × d.
@@ -83,11 +85,22 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 [← Source Exchange, QA, Risk Analysis, and Shielding](week-04.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Breast APBI, IORT, and Surface Brachytherapy →](week-06.md)
 
-## 5. Detailed references and practicum { #detailed-references }
+### Detailed references and practicum { #detailed-references }
 
 - [5.5 Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
 
-## 6. Concept Check { #concept-check }
+## 6. Radiation Safety Summary { #radiation-safety-summary }
+
+- **MRI:** Confirm the conditions of use for the applicator, needles and accessories. Check the relevant imaging geometry before reconstructing source channels.
+- **Transfer check:** Record orientation, indexing, channel IDs and reconstruction assumptions for independent verification.
+- **Further reading:** [TG-303](https://www.aapm.org/pubs/reports/detail.asp?docid=226).
+
+## 7. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+
+## 8. Questions for Understanding { #concept-check }
 
 <details markdown="1">
 <summary>1. Why does changing α/β change EQD2 without changing the treatment delivery?</summary>

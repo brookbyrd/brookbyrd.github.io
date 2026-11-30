@@ -8,60 +8,72 @@
 
 Explain how source-strength measurement, workflow failure analysis, and shielding address different safety questions.
 
-## 2. Readings { #readings }
+## 2. Essential Readings { #readings }
 
-- [AAPM TG-40, Comprehensive QA for Radiation Oncology](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
-- [AAPM TG-56, Code of Practice for Brachytherapy Physics](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
-- [AAPM TG-100, Risk Analysis Methods for Radiation Therapy Quality Management](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
-- [NCRP Report 151](https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_151_Press_Release.pdf)
+- [AAPM MPPG 13.a Part A — Current HDR afterloader QA, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
+- [AAPM TG-56 — Brachytherapy physics code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
+- [AAPM TG-59 — HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- [AAPM TG-100 — Risk analysis and FMEA](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
+- McGill HDR shielding lecture — supplied teaching deck
+
+## 3. Additional Readings { #additional-readings }
+
+- [AAPM TG-40 — Historical QA framework](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
+- [AAPM TG-181 — Nuclear medicine radionuclide calibrators](https://www.aapm.org/pubs/reports/detail.asp?docid=137)
+- [AAPM Report 98 — Third-party brachytherapy source calibrations](https://doi.org/10.1118/1.2959723)
+- [AAPM TG-43 (1995) — Original formalism](https://www.aapm.org/pubs/reports/detail.asp?docid=50)
+- [AAPM TG-43U1 (2004) — Revised formalism](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- [TG-43U1 update (2005) — Pd-103 and I-125 dose specification](https://doi.org/10.1118/1.1884925)
+- [TG-43U1 Supplement 1 (2007)](https://doi.org/10.1118/1.2736790)
+- [TG-43U1 Supplement 2 (2017)](https://doi.org/10.1002/mp.12430)
+- [AAPM TG-138 — Source dosimetry uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
+- [AAPM TG-186 — Model-based dose calculation](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
+- [AAPM Report 372 — Commissioning model-based dose algorithms](https://www.aapm.org/pubs/reports/detail.asp?docid=272)
+- [AAPM Report 229 — High-energy photon source dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=148)
+- Brachy dose calculation assignment — local 1D and 2D exercise
+- Brachytherapy events and shielding problems — local teaching decks
+- [NCRP Report 155 — HDR shielding in Appendix D](https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_155_Press_Release.pdf)
+- [NCRP Report 151 — Structural shielding](https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_151_Press_Release.pdf)
+- Khan, Chapter 15.2 — HDR afterloading
+
+### 3.1 Further reading from the study notes
+
 - [10 CFR Part 20](https://www.ecfr.gov/current/title-10/chapter-I/part-20)
-
-### 2.1 Additional linked reports
-
-1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
-1. [AAPM TG-138 source strength uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
-1. [AAPM MPPG 13.a Part A — Afterloader QA, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
-1. [AAPM Report 229 — High-energy source data](https://www.aapm.org/pubs/reports/detail.asp?docid=148)
-1. [AAPM Report 98 — Third-party source calibration and physicist responsibilities](https://doi.org/10.1118/1.2959723)
-1. [10 CFR §35.633 — Full calibration measurements](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.633)
-1. [AAPM TG-59](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
-1. [AAPM MPPG 11.a — Plan and chart review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/)
-1. [10 CFR §35.643 — Periodic spot-checks](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643)
-1. [10 CFR Part 35 medical use](https://www.ecfr.gov/current/title-10/chapter-I/part-35)
-1. [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
-1. [10 CFR §35.40 — Written directives](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.40)
-1. [10 CFR §35.41 — Procedures for written directives](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.41)
-1. [10 CFR §35.75 — Patient release](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75)
-1. [10 CFR §35.3045 — Medical events](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-M/section-35.3045)
-1. [10 CFR Part 19 — Notices and worker instructions](https://www.ecfr.gov/current/title-10/chapter-I/part-19)
-1. [10 CFR Part 71 — Packaging and transportation](https://www.ecfr.gov/current/title-10/chapter-I/part-71)
-1. [49 CFR Part 173, Subpart I — Radioactive materials transport](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
-1. [AAPM TG-160 — RSO qualifications](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
-1. [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
-1. [NCRP Report 155 — Published summary and HDR shielding scope in Appendix D](https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_155_Press_Release.pdf)
-1. [AAPM teaching lecture — HDR shielding workload and room example](https://www.aapm.org/meetings/amos2/pdf/35-9856-61449-259.pdf)
-
-### 2.2 Additional reading
-
+- [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+- [10 CFR §35.633 — Full calibration measurements](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.633)
+- [AAPM MPPG 11.a — Plan and chart review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/)
+- [10 CFR §35.643 — Periodic spot-checks](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643)
+- [10 CFR Part 35 medical use](https://www.ecfr.gov/current/title-10/chapter-I/part-35)
+- [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+- [10 CFR §35.40 — Written directives](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.40)
+- [10 CFR §35.41 — Procedures for written directives](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.41)
+- [10 CFR §35.75 — Patient release](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75)
+- [10 CFR §35.3045 — Medical events](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-M/section-35.3045)
+- [10 CFR Part 19 — Notices and worker instructions](https://www.ecfr.gov/current/title-10/chapter-I/part-19)
+- [10 CFR Part 71 — Packaging and transportation](https://www.ecfr.gov/current/title-10/chapter-I/part-71)
+- [49 CFR Part 173, Subpart I — Radioactive materials transport](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
+- [AAPM TG-160 — RSO qualifications](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
+- [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
+- [AAPM teaching lecture — HDR shielding workload and room example](https://www.aapm.org/meetings/amos2/pdf/35-9856-61449-259.pdf)
 - AAPM TG-40, Comprehensive QA for Radiation Oncology; TG-56, Code of Practice for Brachytherapy Physics; TG-59, HDR Brachytherapy Treatment Delivery; MPPG 13.a Parts A and B; TG-100, Application of Risk Analysis Methods to Radiation Therapy Quality Management.
 - AAPM TG-138, AAPM/GEC-ESTRO Report on the Uncertainty in Brachytherapy Source Strength Specification; AAPM Report 98 for its specific low-energy third-party calibration scope.
 - NCRP Reports 49 and 151; McGinley, Shielding Techniques for Radiation Oncology Facilities.
 - 10 CFR Parts 20 and 35; current state license and local procedures.
 
-## 3. Practicum { #practice }
+## 4. Practice { #practice }
 
 1. Work through one source exchange with a qualified supervisor or use a complete simulation.
 1. Reconcile the certificate and independent well-chamber result at the same time point. Record the insert, source position, calibration coefficient, corrections, and result.
 1. Review the planning and console records plus the post-exchange QA checks before the simulated release to clinical use.
 1. Analyze two HDR failure modes and propose controls, then work through the illustrative HDR shielding example.
 
-## 4. Study Summary { #study-summary }
+## 5. Study Summary { #study-summary }
 
 ![Source-exchange verification compares the certificate, independent assay, treatment planning and console records, and QA documentation.](../../assets/brachy-study/week-04.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### 4.1 Source exchange and independent verification
+### 5.1 Source exchange and independent verification
 
 - A source exchange changes the physical source and the source data used by the planning and delivery systems.
 - The source certificate, radionuclide, source model, serial or lot identifier, calibration date, reference date/time, and stated strength must be reconciled with the unit configuration and written records.
@@ -74,7 +86,7 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 **Read alongside** [AAPM TG-40, Comprehensive QA for Radiation Oncology](https://www.aapm.org/pubs/reports/detail.asp?docid=45) · [AAPM TG-56, Code of Practice for Brachytherapy Physics](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
 
-### 4.2 FMEA and event learning
+### 5.2 FMEA and event learning
 
 - AAPM TG-100 frames quality management around the actual clinical process.
 - Start with a process map; list failure modes at each step; identify causes and effects; review existing controls; and prioritize additional actions by risk.
@@ -87,7 +99,7 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 **Read alongside** [AAPM TG-100, Risk Analysis Methods for Radiation Therapy Quality Management](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
 
-### 4.3 HDR shielding principles
+### 5.3 HDR shielding principles
 
 - Shielding design starts with the room layout, source travel range, workload, treatment time, occupancy, distance to occupied locations, neighboring area classification, and the applicable dose-design goals.
 - Unlike a fixed radiotherapy beam, an HDR source may travel through a variety of dwell positions, so the design must evaluate the credible positions and directions that could send radiation toward each barrier.
@@ -102,13 +114,24 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 [← Prostate HDR and LDR and Ultrasound QA](week-03.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Interstitial GYN, MRI, and EQD2 →](week-05.md)
 
-## 5. Detailed references and practicum { #detailed-references }
+### Detailed references and practicum { #detailed-references }
 
 - [5.2 Brachy QA](../5.2.%20Brachy%20QA/index.md)
 - [5.3 Source Exchange](../5.3.%20Source%20Exchange/index.md)
 - [5.10 HDR Shielding](../5.10.%20Radiation%20Safety/index.md#hdr-shielding)
 
-## 6. Concept Check { #concept-check }
+## 6. Radiation Safety Summary { #radiation-safety-summary }
+
+- **Exchange:** Compare source strength at a common reference time and reconcile independent measurements with machine and planning records.
+- **Shielding:** Specify the source positions, workload, distance, occupancy, dose design goal and material before interpreting transmission.
+- **Study example:** [HDR shielding and worked example](../5.10.%20Radiation%20Safety/index.md#hdr-shielding).
+
+## 7. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+
+## 8. Questions for Understanding { #concept-check }
 
 <details markdown="1">
 <summary>1. Why compare the certificate and the well-chamber measurement at the same reference time?</summary>

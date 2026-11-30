@@ -8,39 +8,42 @@
 
 Connect cervical applicator geometry to target coverage, organ-at-risk sparing, and image-guided dose reporting.
 
-## 2. Readings { #readings }
+## 2. Essential Readings { #readings }
+
+- [ABS cervical brachytherapy Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
+- [ABS cervical brachytherapy Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
+- Varian Ring & Tandem planning technical bulletin CTB-BV-345A — supplied equipment-specific reading
+
+## 3. Additional Readings { #additional-readings }
+
+- [ABS cervical brachytherapy Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
+- [ABS hybrid intracavitary and interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
+- [ICRU Report 38 and Report 89 — Intracavitary and cervical brachytherapy reporting](https://www.icru.org/)
+- Khan §§15.6–15.7 and Perez & Brady, Chapter 22 — textbook readings
+- [Published Varian ring and tandem commissioning example](https://doi.org/10.1120/jacmp.v12i4.3447)
+
+### 3.1 Further reading from the study notes
 
 - [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
-- [ICRU online publications](https://www.icru.org/)
 - [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
-
-### 2.1 Additional linked reports
-
-1. [ABS cervical consensus Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
-1. [ABS cervical consensus Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
-1. [ABS cervical consensus Part III — LDR and PDR](https://pubmed.ncbi.nlm.nih.gov/22265438/)
-1. [ABS hybrid intracavitary/interstitial guidance (2025)](https://pubmed.ncbi.nlm.nih.gov/40447530/)
-1. [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
-1. [GEC-ESTRO applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
-
-### 2.2 Additional reading
-
+- [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
+- [GEC-ESTRO applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
 - ABS consensus guidelines for locally advanced cervical carcinoma, Parts I–III; ABS 2025 consensus guidance for hybrid intracavitary/interstitial brachytherapy.
 - ICRU Report 38, Dose and Volume Specification for Reporting Intracavitary Therapy in Gynecology; ICRU Report 89, Prescribing, Recording, and Reporting Brachytherapy for Cancer of the Cervix.
 - Khan, 5th ed., §§15.6–15.7; Perez & Brady, 6th ed., Ch. 22, intracavitary brachytherapy section.
 
-## 3. Practicum { #practice }
+## 4. Practice { #practice }
 
 1. Plan one tandem-and-ring, one tandem-and-ovoid, and one Vienna-style hybrid intracavitary/interstitial training case.
 1. Compare target and OAR DVHs and verify the channel map.
 
-## 4. Study Summary { #study-summary }
+## 5. Study Summary { #study-summary }
 
 ![A tandem and ring have intracavitary paths, while a hybrid configuration adds interstitial needles.](../../assets/brachy-study/week-02.png)
 
 *Conceptual diagram. Geometry is illustrative.*
 
-### 4.1 Why brachytherapy is central to definitive cervical treatment
+### 5.1 Why brachytherapy is central to definitive cervical treatment
 
 - For locally advanced cervical cancer treated with curative intent, brachytherapy is an essential component of the external-beam and concurrent-chemotherapy course.
 - Its steep dose gradient allows high dose to the residual primary target while limiting dose to bladder, rectum, sigmoid, bowel, and other tissues.
@@ -49,7 +52,7 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-### 4.2 Applicators and geometry
+### 5.2 Applicators and geometry
 
 - Tandem-and-ring (T&R) and tandem-and-ovoid (T&O) applicators provide an intracavitary source geometry.
 - Selection depends on anatomy, vaginal fornices, uterine axis, tumor extent, and the ability to seat the applicator safely and reproducibly.
@@ -61,7 +64,7 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
-### 4.3 From Manchester points to modern image-guided reporting
+### 5.3 From Manchester points to modern image-guided reporting
 
 - The Manchester system and ICRU 38 provide a historical two-dimensional framework.
 - Point A, Point B, and bladder/rectal reference points remain useful for communication and comparison with older records, but they do not describe an irregular residual tumor or the full volume of an organ at risk.
@@ -73,7 +76,7 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 **Read alongside** [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [ICRU online publications](https://www.icru.org/)
 
-### 4.4 Advanced GYN case reasoning
+### 5.4 Advanced GYN case reasoning
 
 - Consider hybrid or interstitial geometry when the target is bulky, asymmetric, lateral, parametrial, or otherwise inadequately covered by standard intracavitary loading.
 - Needles can improve conformality, but they add risks: incorrect channel mapping, needle displacement, reconstruction error, and sharp dose gradients near OARs.
@@ -84,11 +87,22 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 [← HDR Foundations and Vaginal Cylinders](week-01.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Prostate HDR and LDR and Ultrasound QA →](week-03.md)
 
-## 5. Detailed references and practicum { #detailed-references }
+### Detailed references and practicum { #detailed-references }
 
 - [5.5 Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
 
-## 6. Concept Check { #concept-check }
+## 6. Radiation Safety Summary { #radiation-safety-summary }
+
+- **Applicator stability:** Reconcile imaging, applicator position, orientation and channel labels through planning and treatment.
+- **Written directive:** Compare the planning record with the authorized directive and confirm the approved delivery geometry.
+- **Further reading:** [§§35.40–35.41](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-B) and [MPPG 13.a Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
+
+## 7. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+
+## 8. Questions for Understanding { #concept-check }
 
 <details markdown="1">
 <summary>1. What geometric limitation can a hybrid applicator address?</summary>

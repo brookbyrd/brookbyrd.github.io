@@ -135,3 +135,10 @@
 [![Screenshot excerpts from 10 CFR §35.75, Patient release and written instructions.](../../assets/brachy-study/cfr-35-75.png)](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75)
 
 - **Screenshot source** [GovInfo 2026 annual CFR edition](https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-sec35-75.pdf). [Read the full current eCFR section](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75).
+
+---
+
+## 8. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>

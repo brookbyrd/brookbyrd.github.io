@@ -86,3 +86,10 @@
 ## 6. Related study pages { #related-study-pages }
 
 - <a href="../5.11_Eight_Week_Brachytherapy_Curriculum/week-06/">Breast APBI and IORT study notes</a>
+
+---
+
+## 7. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>

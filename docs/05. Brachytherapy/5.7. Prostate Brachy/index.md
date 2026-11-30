@@ -58,3 +58,10 @@
 - **HDR:** Review catheter and dwell reconstruction, estimate how geometry changes would affect the plan, and compare dose-volume measures after re-optimization.
 - **Permanent seeds:** Use TG-137 to understand imaging modality, timing, contouring, seed localization and reporting. Edema and seed localization can change apparent coverage between studies.
 - **Reporting discipline:** State the structure, dose units, whether volume is relative or absolute, and the imaging time point when comparing plans.
+
+---
+
+## 5. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>

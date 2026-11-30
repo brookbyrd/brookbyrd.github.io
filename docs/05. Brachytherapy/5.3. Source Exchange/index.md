@@ -51,3 +51,10 @@
 - **MPPG 13.a Part A Table 4:** Source strength is measured at source exchange. The guideline lists 3% recommended and 5% required agreement.
 - **Report 98 scope:** The third-party calibration report concerns low-energy sources. It is useful context for responsibility and traceability alongside the HDR-specific guideline.
 - **Instrument distinction:** An HDR source well chamber measures calibrated source strength. The nuclear medicine radionuclide calibrator in TG-181 measures activity for a radionuclide and assay geometry.
+
+---
+
+## 5. Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>

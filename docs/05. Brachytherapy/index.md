@@ -4,20 +4,20 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-## 1. Topics { #topics }
+## Topics { #topics }
 
-1. [HDR foundations and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/week-01.md)
-1. [Cervical and advanced GYN brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/week-02.md)
-1. [Prostate HDR and LDR and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/week-03.md)
-1. [Source exchange, QA, risk analysis, and shielding](5.11_Eight_Week_Brachytherapy_Curriculum/week-04.md)
-1. [Interstitial GYN, MRI, and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/week-05.md)
-1. [Breast APBI, IORT, and surface brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/week-06.md)
-1. [Intravascular and plaque brachytherapy, licensing, and source safety](5.11_Eight_Week_Brachytherapy_Curriculum/week-07.md)
-1. [Radiopharmaceuticals and PET](5.11_Eight_Week_Brachytherapy_Curriculum/week-08.md)
+- [HDR foundations and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/week-01.md)
+- [Cervical and advanced GYN brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/week-02.md)
+- [Prostate HDR and LDR and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/week-03.md)
+- [Source exchange, QA, risk analysis, and shielding](5.11_Eight_Week_Brachytherapy_Curriculum/week-04.md)
+- [Interstitial GYN, MRI, and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/week-05.md)
+- [Breast APBI, IORT, and surface brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/week-06.md)
+- [Intravascular and plaque brachytherapy, licensing, and source safety](5.11_Eight_Week_Brachytherapy_Curriculum/week-07.md)
+- [Radiopharmaceuticals and PET](5.11_Eight_Week_Brachytherapy_Curriculum/week-08.md)
 
 ---
 
-## 2. Key References: { #key-references }
+## Key References: { #key-references }
 
 - [AAPM TG-43U1 — Dose calculation in brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 - [AAPM MPPG 13.a Part A — HDR brachytherapy program design](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Additional Resources: { #additional-resources }
+## Additional Resources: { #additional-resources }
 
 - [Breast brachytherapy and IORT](5.6%20Surface%20Brachy/index.md#breast-brachytherapy)
 - [HDR shielding and worked example](5.10.%20Radiation%20Safety/index.md#hdr-shielding)
@@ -36,7 +36,7 @@
 
 ---
 
-## 4. Helpful External Links: { #helpful-external-links }
+## Helpful External Links: { #helpful-external-links }
 
 - [American Brachytherapy Society consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/)
 - [AAPM task group reports](https://www.aapm.org/pubs/reports/)
@@ -44,7 +44,7 @@
 
 ---
 
-## 5. Brachytherapy Content Quizzes { #brachytherapy-content-quizzes }
+## Brachytherapy Content Quizzes { #brachytherapy-content-quizzes }
 
 - <a href="/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%208-%20TG43_TG186_Dose_Algorithms.pdf">TG-43 and TG-186 dose algorithms quiz</a>
 - [TG-43 dose calculation practicum](5.1.%20TG-43%20Dosimetry%20Formulism/index.md#practice)
@@ -53,7 +53,11 @@
 
 ---
 
-## 6. Study Resources { #study-resources }
+## Study Resources { #study-resources }
+
+- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+
 
 - [Radiation quantities and units](5.0.%20Radiation%20Units/index.md)
 - [Source exchange and independent verification](5.3.%20Source%20Exchange/index.md#study-summary)
@@ -61,13 +65,13 @@
 
 ---
 
-## 7. Related Topics { #related-topics }
+## Related Topics { #related-topics }
 
 - <a href="/03.%20Quality%20Assurance/">03. Quality Assurance</a>
 - <a href="/04.%20Radiation%20Safety/">04. Radiation Safety</a>
 
 ---
 
-## 8. Last Updated { #last-updated }
+## Last Updated { #last-updated }
 
 November 30, 2026
