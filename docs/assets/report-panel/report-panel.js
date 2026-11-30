@@ -14,8 +14,9 @@ panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask Birdie, the AI assistant</h2><button type="button" data-close aria-label="Close">×</button></header>
-  <p>Your reports stay in this browser profile. Optional AI answers require a one-time model download.</p>
-  <label for="report-profile">Profile on this device</label>
+  <p>Reports and history stay on this device.</p>
+  <details><summary>Local account settings</summary>
+  <label for="report-profile">Saved profile</label>
   <select id="report-profile"><option value="default">Default</option></select>
   <details data-add-profile>
     <summary>Add profile</summary>
@@ -28,22 +29,22 @@ panel.innerHTML = `
       <p data-profile-status role="status"></p>
     </form>
   </details>
+  </details>
   <p data-library role="status">Checking this browser for a saved library…</p>
   <details data-manage-library hidden>
-    <summary>Manage private library</summary>
-    <label for="reports-bundle">Choose a library file from this computer</label>
-    <p>Select the report library file once. It is read locally and saved in this browser profile.</p>
+    <summary>Report library</summary>
+    <label for="reports-bundle">Import library</label>
     <input id="reports-bundle" type="file" accept=".json,.gz">
     <button type="button" data-forget hidden>Forget saved library</button>
   </details>
   <form data-question-form>
     <label for="reports-question">Question or citation</label>
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
-    <div class="report-actions"><button type="submit">Search</button><button type="submit" value="ai">Answer with on-device AI</button></div>
+    <div class="report-actions"><button type="submit">Search</button><button type="submit" value="ai">Ask Birdie</button></div>
   </form>
   <p data-status role="status"></p><div data-answer></div><ol data-sources></ol>
   <details data-history>
-    <summary>History on this device</summary>
+    <summary>History</summary>
     <div class="report-history-controls">
       <p data-history-status role="status">No saved questions.</p>
       <button type="button" data-clear-history hidden>Clear history</button>
