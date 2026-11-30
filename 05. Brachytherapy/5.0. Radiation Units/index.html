@@ -3324,6 +3324,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
 
         <li class="md-nav__item">
+  <a href="#detailed-derivations" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Original Radiation Units Notes
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
@@ -3423,83 +3434,8 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">1. Topic</h2>
-<ul>
-<li>Distinguish activity, air kerma, source strength, absorbed dose, and radiation protection quantities.</li>
-</ul>
-<h2 id="readings">2. Readings</h2>
-<ol>
-<li><a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a></li>
-<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1</a></li>
-<li><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A">10 CFR Part 20 definitions and units</a></li>
-<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=148">AAPM Report 229 — High-energy source dosimetry</a></li>
-<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=123">AAPM TG-138 — Source-strength and dosimetry uncertainty</a></li>
-<li><a href="https://www.nist.gov/pml/xcom-photon-cross-sections-database">NIST XCOM — Photon cross-section data</a></li>
-<li><a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=266">AAPM MPPG 13.a Part A — Calibration and units</a></li>
-</ol>
-<h2 id="practice">3. Practicum</h2>
-<ol>
-<li>Use the schedule’s TG-43 calculation exercise to label the input and output units for a 1D and 2D calculation.</li>
-<li>Keep the activity and source-strength values separate. Convert the final dose rate and dwell time to a consistent dose unit.</li>
-</ol>
-<h2 id="study-summary">4. Study Summary</h2>
-<p><img alt="Activity, air-kerma strength, and absorbed dose are distinct quantities." src="../../assets/brachy-study/units.png" /></p>
-<ul>
-<li><strong>Figure source</strong> Original teaching diagram. See <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1, source-strength definition and Appendix E</a> and <a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a>.</li>
-</ul>
-<h3 id="quantities-and-units">4.1 Quantities and units</h3>
-<table>
-<thead>
-<tr>
-<th>Quantity</th>
-<th>Unit</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Activity</td>
-<td>Bq</td>
-<td>Nuclear transformations per second. One curie equals 3.7 × 10¹⁰ Bq.</td>
-</tr>
-<tr>
-<td>Exposure</td>
-<td>C/kg</td>
-<td>Charge produced per mass of air by photons under the exposure definition. The roentgen is a legacy unit.</td>
-</tr>
-<tr>
-<td>Kerma</td>
-<td>Gy</td>
-<td>Kinetic energy transferred to charged particles per unit mass. State the medium, such as air.</td>
-</tr>
-<tr>
-<td>Absorbed dose</td>
-<td>Gy</td>
-<td>Energy imparted per unit mass. One Gy equals 100 cGy or 100 rad.</td>
-</tr>
-<tr>
-<td>Equivalent and effective dose</td>
-<td>Sv</td>
-<td>Radiation-protection quantities that use weighting factors.</td>
-</tr>
-</tbody>
-</table>
-<h3 id="from-source-calibration-to-a-plan">4.2 From source calibration to a plan</h3>
-<ul>
-<li><strong>Air-kerma strength, Sₖ:</strong> Air-kerma rate in vacuo multiplied by the square of the distance, with the low-energy cutoff specified by the protocol.</li>
-<li><strong>Source-strength unit:</strong> 1 U = 1 cGy·cm²/h = 1 μGy·m²/h.</li>
-<li><strong>Dose-rate constant, Λ:</strong> Converts source strength to reference absorbed dose rate in water for a particular source model.</li>
-<li><strong>Exam check:</strong> Bq describes a rate of transformations. U characterizes radiation output from a source. Gy describes dose or kerma, depending on the quantity named.</li>
-</ul>
-<h3 id="calibration-quantities-and-legacy-notation">4.3 Calibration quantities and legacy notation</h3>
-<ul>
-<li><strong>Source strength versus reference dose rate:</strong> The source certificate reports Sₖ. The treatment-planning dataset supplies Λ for the specific source. Their product gives the absorbed dose rate in water at the TG-43 reference point.</li>
-<li><strong>Decay calculation:</strong> For an elapsed interval Δt, multiply the reference value by 2 raised to −Δt divided by the half-life. Use the same time units and a consistent reference time.</li>
-<li><strong>Historical notation:</strong> The exposure-rate constant Γ, apparent activity, and mg-radium-equivalent appear in older publications. Identify the quantity and reference convention before comparing numbers across sources.</li>
-<li><strong>Worked unit check:</strong> 2 Gy = 200 cGy = 200 rad. A value in U cannot be substituted for a dose in Gy or an activity in Bq.</li>
-</ul>
-<h2 id="detailed-derivations">5. Detailed derivations</h2>
-<details>
+<h2 id="detailed-derivations">Original Radiation Units Notes</h2>
+<details open>
 <summary>Original radiation-units notes</summary>
 <h3 id="activity">#Activity</h3>
 <p>Activity (<span class="arithmatex">\(A\)</span>) represents the number of particles (<span class="arithmatex">\(dN\)</span>) which decay over time (<span class="arithmatex">\(dt\)</span>) for a given radioactive source:<br />
@@ -3931,6 +3867,88 @@ $$</p>
 </tbody>
 </table>
 </details>
+
+<h2 id="topic">1. Topic</h2>
+<ul>
+<li>Distinguish activity, air kerma, source strength, absorbed dose, and radiation protection quantities.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
+<li><a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1</a></li>
+<li><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A">10 CFR Part 20 definitions and units</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=148">AAPM Report 229 — High-energy source dosimetry</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=123">AAPM TG-138 — Source-strength and dosimetry uncertainty</a></li>
+<li><a href="https://www.nist.gov/pml/xcom-photon-cross-sections-database">NIST XCOM — Photon cross-section data</a></li>
+<li><a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=266">AAPM MPPG 13.a Part A — Calibration and units</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Use the schedule’s TG-43 calculation exercise to label the input and output units for a 1D and 2D calculation.</li>
+<li>Keep the activity and source-strength values separate. Convert the final dose rate and dwell time to a consistent dose unit.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
+<p><img alt="Activity, air-kerma strength, and absorbed dose are distinct quantities." src="../../assets/brachy-study/units.png" /></p>
+<ul>
+<li><strong>Figure source</strong> Original teaching diagram. See <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1, source-strength definition and Appendix E</a> and <a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a>.</li>
+</ul>
+<h3 id="quantities-and-units">4.1 Quantities and units</h3>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Unit</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activity</td>
+<td>Bq</td>
+<td>Nuclear transformations per second. One curie equals 3.7 × 10¹⁰ Bq.</td>
+</tr>
+<tr>
+<td>Exposure</td>
+<td>C/kg</td>
+<td>Charge produced per mass of air by photons under the exposure definition. The roentgen is a legacy unit.</td>
+</tr>
+<tr>
+<td>Kerma</td>
+<td>Gy</td>
+<td>Kinetic energy transferred to charged particles per unit mass. State the medium, such as air.</td>
+</tr>
+<tr>
+<td>Absorbed dose</td>
+<td>Gy</td>
+<td>Energy imparted per unit mass. One Gy equals 100 cGy or 100 rad.</td>
+</tr>
+<tr>
+<td>Equivalent and effective dose</td>
+<td>Sv</td>
+<td>Radiation-protection quantities that use weighting factors.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="from-source-calibration-to-a-plan">4.2 From source calibration to a plan</h3>
+<ul>
+<li><strong>Air-kerma strength, Sₖ:</strong> Air-kerma rate in vacuo multiplied by the square of the distance, with the low-energy cutoff specified by the protocol.</li>
+<li><strong>Source-strength unit:</strong> 1 U = 1 cGy·cm²/h = 1 μGy·m²/h.</li>
+<li><strong>Dose-rate constant, Λ:</strong> Converts source strength to reference absorbed dose rate in water for a particular source model.</li>
+<li><strong>Exam check:</strong> Bq describes a rate of transformations. U characterizes radiation output from a source. Gy describes dose or kerma, depending on the quantity named.</li>
+</ul>
+<h3 id="calibration-quantities-and-legacy-notation">4.3 Calibration quantities and legacy notation</h3>
+<ul>
+<li><strong>Source strength versus reference dose rate:</strong> The source certificate reports Sₖ. The treatment-planning dataset supplies Λ for the specific source. Their product gives the absorbed dose rate in water at the TG-43 reference point.</li>
+<li><strong>Decay calculation:</strong> For an elapsed interval Δt, multiply the reference value by 2 raised to −Δt divided by the half-life. Use the same time units and a consistent reference time.</li>
+<li><strong>Historical notation:</strong> The exposure-rate constant Γ, apparent activity, and mg-radium-equivalent appear in older publications. Identify the quantity and reference convention before comparing numbers across sources.</li>
+<li><strong>Worked unit check:</strong> 2 Gy = 200 cGy = 200 rad. A value in U cannot be substituted for a dose in Gy or an activity in Bq.</li>
+</ul>
+<hr />
+<h2 id="study-resources">5. Study Resources</h2>
+<ul>
+<li><a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a></li>
+<li><a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a></li>
+</ul>
 
 
 
