@@ -11,7 +11,7 @@ Use cylinder geometry to explain the relationship between treatment length, dwel
 ## Readings
 
 - [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
-- [AAPM MPPG 13.a Part B](https://doi.org/10.1002/acm2.70118)
+- [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 
 ## Practice
 

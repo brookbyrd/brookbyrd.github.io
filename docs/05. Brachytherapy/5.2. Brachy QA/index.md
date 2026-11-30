@@ -10,8 +10,8 @@ Follow the HDR treatment chain and explain what each layer of QA can detect.
 
 ## Readings
 
-- [AAPM MPPG 13.a Part A](https://doi.org/10.1002/acm2.13829)
-- [AAPM MPPG 13.a Part B](https://doi.org/10.1002/acm2.70118)
+- [AAPM MPPG 13.a Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
+- [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 - [AAPM TG-59](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
 ## Practice
@@ -35,7 +35,7 @@ Follow the HDR treatment chain and explain what each layer of QA can detect.
 - The source date and expected activity must agree across the certificate, treatment-planning system, console, and treatment record.
 - Clinical source exchange schedules and strength entries are unit-specific.
 
-**Read alongside** [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+**Read alongside** [AAPM MPPG 13.a Part A (2023)](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 
 ### Daily QA and emergency readiness
 - Daily QA is a risk-control layer before the first treatment.
@@ -48,7 +48,7 @@ Follow the HDR treatment chain and explain what each layer of QA can detect.
 - Never improvise source handling.
 - A source should be handled only by trained authorized personnel using the specified emergency tools and method.
 
-**Read alongside** [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+**Read alongside** [AAPM MPPG 13.a Part B (2025)](https://www.aapm.org/pubs/mppg/detail.asp?docid=304) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
 ## Related study pages
 

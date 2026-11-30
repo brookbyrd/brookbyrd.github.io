@@ -10,8 +10,8 @@ Connect independent source-strength measurement to the certificate, treatment pl
 
 ## Readings
 
-- [AAPM MPPG 13.a Part B](https://doi.org/10.1002/acm2.70118)
-- [AAPM TG-138 source strength uncertainty](https://doi.org/10.1118/1.3500153)
+- [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+- [AAPM TG-138 source strength uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
 
 ## Practice
 

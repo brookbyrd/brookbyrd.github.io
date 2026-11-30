@@ -23,8 +23,8 @@
 ## Key References:
 
 - [AAPM TG-43U1 — Dose calculation in brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
-- [AAPM MPPG 13.a Part A — HDR brachytherapy program design](https://doi.org/10.1002/acm2.13829)
-- [AAPM MPPG 13.a Part B — HDR brachytherapy practice](https://doi.org/10.1002/acm2.70118)
+- [AAPM MPPG 13.a Part A — HDR brachytherapy program design](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
+- [AAPM MPPG 13.a Part B — HDR brachytherapy practice](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 
 ---
 
