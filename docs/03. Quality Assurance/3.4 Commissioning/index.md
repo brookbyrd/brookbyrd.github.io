@@ -13,6 +13,7 @@
 ## 3. Additional Readings
 
 - [AAPM TG-119 — IMRT commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=112)
+- [AAPM TG-53 — Treatment planning system QA](https://www.aapm.org/pubs/reports/detail.asp?docid=61)
 
 ## 4. Practice
 

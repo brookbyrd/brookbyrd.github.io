@@ -13,6 +13,8 @@
 ## 3. Additional Readings
 
 - [AAPM TG-132 — Image registration](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
+- [AAPM TG-58 — Electronic portal imaging](https://www.aapm.org/pubs/reports/detail.asp?docid=74)
+- [AAPM TG-180 — Image guidance dose management](https://www.aapm.org/pubs/reports/detail.asp?docid=174)
 
 ## 4. Practice
 

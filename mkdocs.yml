@@ -33,7 +33,7 @@ nav:
       - 1.2 Cavity Theory: 01. Therapy Physics Basics/1.2 Cavity Theory/index.md
       - 1.3 PDDs: 01. Therapy Physics Basics/1.3 PDDs/index.md
       - 1.4 Electron Therapy: 01. Therapy Physics Basics/1.4 Electron Therapy/index.md
-      - 1.5 Linac Anatomy: 01. Therapy Physics Basics/1.5 Linac Anatomy/index.md
+      - 1.7 Linac Anatomy: 01. Therapy Physics Basics/1.7 Linac Anatomy/index.md
 
   - 02. IMRT Planning:
       - Overview of IMRT Planning: 02. IMRT Planning/index.md
@@ -106,7 +106,8 @@ nav:
       - IGRT: 08. Imaging/IGRT/index.md
       - MRI: 08. Imaging/MRI/index.md
       - PET: 08. Imaging/PET/index.md
-      - SGRT: 08. Imaging/SGRT/index.md
+      - SGRT: 08. Imaging/SGRT (TG-302)/index.md
+      - Image Registration: 08. Imaging/Image Registration/index.md
       - Ultrasound: 08. Imaging/Ultrasound/index.md
 
   - 09. SRS-SBRT:

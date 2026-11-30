@@ -13,6 +13,8 @@
 ## 3. Additional Readings
 
 - [AAPM TG-155 — Small-field dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=217)
+- [AAPM TG-191 — Luminescence dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=192)
+- [AAPM TG-235 — Radiochromic film dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=206)
 
 ## 4. Practice
 
