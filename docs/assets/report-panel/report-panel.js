@@ -141,7 +141,7 @@ async function generate(question, results) {
   const engine = await enginePromise;
   status.textContent = "Checking the passages on this device…";
   const snippets = results.slice(0, 3).flatMap(({excerpt}, index) =>
-    excerpt.split(/(?<=[.!?;:])\s+/).filter(text => text.length >= 35).slice(0, 4).map(text => ({
+    excerpt.split(/(?<=[.!?])\s+/).filter(text => text.length >= 35).slice(0, 4).map(text => ({
       source: index + 1,
       text: text.slice(0, 440),
     }))
