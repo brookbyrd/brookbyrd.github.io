@@ -25,3 +25,4 @@
 #private-report-panel small { display: block; }
 #private-report-panel a { color: inherit; text-decoration: underline; }
 #private-report-panel blockquote { margin: .5rem 0; border-left: .2rem solid #86dbcb; padding-left: .6rem; }
+#private-report-panel [data-forget] { color: inherit; background: none; padding: .2rem 0; text-decoration: underline; cursor: pointer; }

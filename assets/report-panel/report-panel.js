@@ -2,16 +2,19 @@ const MODEL = "Qwen2.5-0.5B-Instruct-q4f32_1-MLC";
 const STOP_WORDS = new Set("a an and are as be can do does for from how in is it of on or say that the to under was were what when which with about".split(" "));
 let records = [];
 let enginePromise;
+let restored = false;
+let savedOnDevice = false;
 
 const panel = document.createElement("dialog");
 panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask the reports</h2><button type="button" data-close aria-label="Close">×</button></header>
-  <p>Import your private report library to search it on this device. Optional AI answers require a one-time model download.</p>
+  <p>Your imported library stays in this browser. Optional AI answers require a one-time model download.</p>
   <label for="reports-bundle">Private report library</label>
   <input id="reports-bundle" type="file" accept=".json,.gz">
   <p data-library role="status">No library loaded.</p>
+  <button type="button" data-forget hidden>Forget saved library</button>
   <form>
     <label for="reports-question">Question or citation</label>
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
@@ -25,12 +28,14 @@ const answer = panel.querySelector("[data-answer]");
 const sources = panel.querySelector("[data-sources]");
 const form = panel.querySelector("form");
 const bundleInput = panel.querySelector("[type=file]");
+const forgetButton = panel.querySelector("[data-forget]");
 const buttons = [...form.querySelectorAll("button")];
 let launcher;
 document.querySelectorAll("[data-report-panel]").forEach(button => {
   button.addEventListener("click", () => {
     launcher = button;
     panel.showModal();
+    if (!restored) void restoreLibrary();
   });
 });
 panel.querySelector("[data-close]").onclick = () => panel.close();
@@ -61,21 +66,105 @@ async function importLibrary(file) {
   });
 }
 
-bundleInput.addEventListener("change", async () => {
-  const file = bundleInput.files[0];
-  if (!file) return;
-  ready(false);
-  records = [];
+async function libraryStorage(mode, operation) {
+  const database = await new Promise((resolve, reject) => {
+    const request = indexedDB.open("dr-byrd-private-report-library", 1);
+    request.onupgradeneeded = () => request.result.createObjectStore("library");
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+  try {
+    return await new Promise((resolve, reject) => {
+      const transaction = database.transaction("library", mode);
+      const request = operation(transaction.objectStore("library"));
+      transaction.oncomplete = () => resolve(request.result);
+      transaction.onabort = () => reject(transaction.error || request.error);
+    });
+  } finally {
+    database.close();
+  }
+}
+
+function busy(value) {
+  bundleInput.disabled = value;
+  forgetButton.disabled = value;
+  ready(!value && records.length > 0);
+}
+
+function libraryMessage() {
+  forgetButton.hidden = !savedOnDevice && !records.length;
+  if (!records.length) return "No library loaded.";
+  const count = records.length.toLocaleString();
+  return savedOnDevice ? `${count} passages loaded. Library saved in this browser.`
+    : `${count} passages loaded for this tab. Browser storage was unavailable.`;
+}
+
+function clearResults() {
   sources.replaceChildren();
   answer.replaceChildren();
   status.textContent = "";
+}
+
+async function restoreLibrary() {
+  restored = true;
+  busy(true);
+  libraryStatus.textContent = "Checking this browser for a saved library…";
+  try {
+    const file = await libraryStorage("readonly", store => store.get("current"));
+    if (file) {
+      savedOnDevice = true;
+      records = await importLibrary(file);
+    }
+    libraryStatus.textContent = libraryMessage();
+  } catch {
+    libraryMessage();
+    libraryStatus.textContent = savedOnDevice ? "The saved library could not be opened. Import a fresh copy or forget the saved library."
+      : "Could not check for a saved library. You can import it for this tab.";
+  } finally {
+    busy(false);
+  }
+}
+
+bundleInput.addEventListener("change", async () => {
+  const file = bundleInput.files[0];
+  if (!file) return;
+  bundleInput.value = "";
+  busy(true);
+  clearResults();
   libraryStatus.textContent = "Reading your library locally…";
   try {
-    records = await importLibrary(file);
-    libraryStatus.textContent = `${records.length.toLocaleString()} passages loaded for this tab.`;
-    ready(true);
-  } catch (error) {
-    libraryStatus.textContent = "Could not open this library. Choose the report library export again.";
+    const imported = await importLibrary(file);
+    try {
+      await libraryStorage("readwrite", store => store.put(file, "current"));
+      savedOnDevice = true;
+      records = imported;
+      libraryStatus.textContent = libraryMessage();
+    } catch {
+      records = imported;
+      forgetButton.hidden = false;
+      libraryStatus.textContent = "Loaded for this tab. The browser could not save this import.";
+    }
+  } catch {
+    libraryStatus.textContent = records.length
+      ? "Could not open that file. Your previous library is still loaded."
+      : "Could not open this library. Choose the report library export again.";
+  } finally {
+    busy(false);
+  }
+});
+
+forgetButton.addEventListener("click", async () => {
+  busy(true);
+  try {
+    if (savedOnDevice) await libraryStorage("readwrite", store => store.delete("current"));
+    savedOnDevice = false;
+    records = [];
+    clearResults();
+    libraryStatus.textContent = libraryMessage();
+  } catch {
+    libraryStatus.textContent = "Could not remove the saved library. Try again or clear this site’s browser data.";
+  } finally {
+    busy(false);
   }
 });
 
@@ -172,8 +261,7 @@ form.addEventListener("submit", async event => {
   event.preventDefault();
   if (!records.length) return;
   const question = form.querySelector("input").value;
-  ready(false);
-  bundleInput.disabled = true;
+  busy(true);
   status.textContent = "Searching your library…";
   sources.replaceChildren();
   answer.replaceChildren();
@@ -193,7 +281,6 @@ form.addEventListener("submit", async event => {
     console.warn("On-device model error:", error.name, error.message);
     status.textContent = navigator.gpu ? "The model could not complete an answer. You can still use report search." : "On-device AI needs a WebGPU-capable browser. You can still use report search.";
   } finally {
-    bundleInput.disabled = false;
-    ready(true);
+    busy(false);
   }
 });
