@@ -1,8 +1,8 @@
 # Overview of Brachytherapy
 
-<link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=4">
+<link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=5">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask the reports</button>
-<script type="module" src="/assets/report-panel/report-panel.js?v=4"></script>
+<script type="module" src="/assets/report-panel/report-panel.js?v=5"></script>
 
 
 [Eight-Week Brachytherapy Rotation Curriculum](5.11_Eight_Week_Brachytherapy_Curriculum.md)

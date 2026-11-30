@@ -14,7 +14,7 @@ panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask the reports</h2><button type="button" data-close aria-label="Close">×</button></header>
-  <p>Your imported library stays in this browser. Optional AI answers require a one-time model download.</p>
+  <p>Your reports stay in this browser profile. Optional AI answers require a one-time model download.</p>
   <label for="report-profile">Profile on this device</label>
   <select id="report-profile"><option value="default">Default</option></select>
   <details data-add-profile>
@@ -28,10 +28,14 @@ panel.innerHTML = `
       <p data-profile-status role="status"></p>
     </form>
   </details>
-  <label for="reports-bundle">Private report library</label>
-  <input id="reports-bundle" type="file" accept=".json,.gz">
-  <p data-library role="status">No library loaded.</p>
-  <button type="button" data-forget hidden>Forget saved library</button>
+  <p data-library role="status">Checking this browser for a saved library…</p>
+  <details data-manage-library hidden>
+    <summary>Manage private library</summary>
+    <label for="reports-bundle">Choose a library file from this computer</label>
+    <p>Select the report library file once. It is read locally and saved in this browser profile.</p>
+    <input id="reports-bundle" type="file" accept=".json,.gz">
+    <button type="button" data-forget hidden>Forget saved library</button>
+  </details>
   <form data-question-form>
     <label for="reports-question">Question or citation</label>
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
@@ -56,6 +60,7 @@ const profilePicker = panel.querySelector("#report-profile");
 const profileForm = panel.querySelector("[data-profile-form]");
 const profileName = panel.querySelector("#report-profile-name");
 const profileStatus = panel.querySelector("[data-profile-status]");
+const libraryControls = panel.querySelector("[data-manage-library]");
 const bundleInput = panel.querySelector("[type=file]");
 const forgetButton = panel.querySelector("[data-forget]");
 const historyStatus = panel.querySelector("[data-history-status]");
@@ -301,6 +306,8 @@ function busy(value) {
 }
 
 function libraryMessage() {
+  libraryControls.hidden = false;
+  libraryControls.open = !records.length;
   forgetButton.hidden = !savedOnDevice && !records.length;
   if (!records.length) return "No library loaded.";
   const count = records.length.toLocaleString();
@@ -342,6 +349,12 @@ bundleInput.addEventListener("change", async () => {
   const file = bundleInput.files[0];
   if (!file) return;
   bundleInput.value = "";
+  // This browser-level request grants site storage, never access to a directory.
+  try {
+    navigator.storage?.persist?.().catch(() => {});
+  } catch {
+    // Some browsers deny the request even when standard storage is available.
+  }
   busy(true);
   clearResults();
   libraryStatus.textContent = "Reading your library locally…";
