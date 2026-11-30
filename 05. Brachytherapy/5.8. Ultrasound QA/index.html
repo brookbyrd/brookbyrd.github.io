@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ultrasound-qa-tg-128" class="md-skip">
+        <a href="#topic" class="md-skip">
           Skip to content
         </a>
       
@@ -111,10 +111,8 @@
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
-            
               5.8 Ultrasound QA
-            
-          </span>
+            </span>
         </div>
       </div>
     </div>
@@ -3297,30 +3295,76 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
+
+
+
+
+
+
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
+
         <li class="md-nav__item">
-  <a href="#ultrasound-qa-tg-128" class="md-nav__link">
+  <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        Ultrasound QA (TG-128)
-      
+
+        Topic
+
     </span>
   </a>
-  
+
 </li>
-      
-    </ul>
-  
-</nav>
+
+        <li class="md-nav__item">
+  <a href="#readings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Readings
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#practice" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Practice
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#study-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Study Summary
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Study Summary">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#ultrasound-image-formation-and-qa" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Ultrasound image formation and QA
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
                   </div>
                 </div>
               </div>
@@ -3330,19 +3374,44 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-                
-                  
-
-
-
-  <h1>5.8 Ultrasound QA</h1>
-
-<h2 id="ultrasound-qa-tg-128">Ultrasound QA (TG-128)</h2>
 
 
 
 
 
+<h1 id="58-ultrasound-qa">5.8 Ultrasound QA</h1>
+<p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
+<button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
+<script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
+
+<h2 id="topic">Topic</h2>
+<p>Explain how TRUS image geometry, volume accuracy, and needle-grid alignment affect prostate planning.</p>
+<h2 id="readings">Readings</h2>
+<ul>
+<li><a href="https://aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 prostate ultrasound QA</a></li>
+</ul>
+<h2 id="practice">Practice</h2>
+<ul>
+<li>Sketch how image coordinates map to the needle grid.</li>
+<li>Describe how a phantom can reveal distance or volume errors.</li>
+<li>Explain how an incorrect grid overlay can propagate into the implant geometry.</li>
+</ul>
+<h2 id="study-summary">Study Summary</h2>
+<p><img alt="Image coordinates must align with the needle grid." src="../../assets/brachy-study/week-03.png" /></p>
+<h3 id="ultrasound-image-formation-and-qa">Ultrasound image formation and QA</h3>
+<ul>
+<li>Ultrasound images result from transmitted pulses and echoes at tissue boundaries.</li>
+<li>Acoustic impedance is Z = density × speed of sound.</li>
+<li>Reflection is stronger when adjacent tissues have different impedances.</li>
+<li>In soft tissue, systems commonly assume a sound speed near 1540 m/s; the assumption can produce range error when actual tissue properties differ.</li>
+<li>Higher frequency generally improves spatial resolution but reduces penetration.</li>
+<li>TG-128 describes QA for prostate brachytherapy ultrasound systems.</li>
+<li>Tests should be performed in the clinical configuration and include image uniformity/grayscale, penetration depth, axial and lateral resolution, distance and area/volume accuracy, probe characterization, grid alignment, and needle visibility.</li>
+<li>A physical needle or a suitable phantom test can reveal misregistration between the electronic grid and the actual needle path.</li>
+<li>Artifacts such as reverberation or ringdown around needles can obscure the needle tip or distort apparent anatomy.</li>
+<li>The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.</li>
+</ul>
+<p><strong>Read alongside</strong> <a href="https://aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Prostate Brachytherapy Ultrasound QA</a></p>
 
 
 
@@ -3350,7 +3419,12 @@
 
 
 
-                
+
+
+
+
+
+
               </article>
             </div>
           

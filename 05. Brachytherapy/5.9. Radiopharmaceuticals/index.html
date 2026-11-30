@@ -106,10 +106,8 @@
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
-            
               5.9 Radiopharmaceuticals
-            
-          </span>
+            </span>
         </div>
       </div>
     </div>
@@ -3246,11 +3244,98 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
-</nav>
+
+
+
+
+
+
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+
+        <li class="md-nav__item">
+  <a href="#topic" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Topic
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#readings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Readings
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#practice" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Practice
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#study-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Study Summary
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Study Summary">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#petct-image-formation-and-quantitation" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        PET/CT image formation and quantitation
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#activity-measurement-and-dose-calibrators" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Activity measurement and dose calibrators
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#therapeutic-radiopharmaceutical-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Therapeutic radiopharmaceutical examples
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
                   </div>
                 </div>
               </div>
@@ -3260,17 +3345,69 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-                
-                  
-
-
-
-  <h1>5.9 Radiopharmaceuticals</h1>
 
 
 
 
 
+<h1 id="59-radiopharmaceuticals">5.9 Radiopharmaceuticals</h1>
+<p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
+<button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
+<script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
+
+<h2 id="topic">Topic</h2>
+<p>Distinguish PET/CT image QA, radionuclide activity assay, and therapy verification.</p>
+<h2 id="readings">Readings</h2>
+<ul>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=193">AAPM TG-126 PET/CT QA</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181 radionuclide calibrator QA</a></li>
+<li><a href="https://aapm.org/pubs/reports/detail.asp?docid=275">AAPM MPPG 14.a Y-90 radioembolization</a></li>
+</ul>
+<h2 id="practice">Practice</h2>
+<ul>
+<li>Draw the line of response from a PET coincidence and explain what timing adds.</li>
+<li>Compare a radionuclide-calibrator constancy check with an HDR source-strength assay.</li>
+<li>Compare how the emissions of I-131, Lu-177, Ra-223, and Y-90 affect physics checks.</li>
+</ul>
+<h2 id="study-summary">Study Summary</h2>
+<p><img alt="PET detectors measure two coincident photons along a line of response." src="../../assets/brachy-study/week-08.png" /></p>
+<h3 id="petct-image-formation-and-quantitation">PET/CT image formation and quantitation</h3>
+<ul>
+<li>A positron-emitting radionuclide emits a positron that travels a short distance before annihilating with an electron, producing two photons of approximately 511 keV traveling in nearly opposite directions.</li>
+<li>PET detectors record coincidence events.</li>
+<li>The scanner uses timing and geometry to estimate the line of response; time-of-flight information narrows the likely location along that line.</li>
+<li>Image reconstruction must account for attenuation, scatter, random coincidences, detector normalization, dead time, and patient motion.</li>
+<li>CT data are commonly used for attenuation correction and anatomical localization; registration error between CT and PET can create misleading uptake localization or quantification.</li>
+<li>SUV is a normalized measure of tracer uptake, not a direct measurement of absorbed dose or tumor biology.</li>
+<li>It depends on acquisition timing, injected activity, body-size normalization, uptake conditions, reconstruction, scanner calibration, and region-of-interest definition.</li>
+<li>Quantitative comparison requires a standardized protocol and harmonized scanner performance.</li>
+<li>AAPM TG-126 recommends a PET/CT QA program with acceptance testing to establish baseline performance and periodic tests of resolution, alignment, sensitivity, count-rate behavior, correction accuracy, contrast, and uniformity.</li>
+<li>PET and CT subsystems each need suitable QA, and the registration between them must be assessed.</li>
+</ul>
+<p><strong>Read alongside</strong> <a href="https://aapm.org/pubs/reports/detail.asp?docid=193">AAPM TG-126, PET/CT Acceptance Testing and QA</a> · <a href="https://doi.org/10.1016/J.EANMJ.2025.100006">EANM FDG PET/CT Tumour Imaging Guideline, Version 3.0</a></p>
+<h3 id="activity-measurement-and-dose-calibrators">Activity measurement and dose calibrators</h3>
+<ul>
+<li>A radionuclide calibrator, often called a dose calibrator, measures activity in a geometry-dependent ionization chamber.</li>
+<li>Correct radionuclide setting, container type, volume, position, and calibration factors matter.</li>
+<li>Constancy, accuracy, linearity, and geometry dependence are core QA concepts.</li>
+<li>Record the measured activity and assay time, apply decay correction only with the correct reference time and radionuclide half-life, and reconcile the assay with the prescribed activity and written directive.</li>
+<li>AAPM TG-181 concerns radionuclide calibrators used in nuclear medicine.</li>
+<li>It is not the same device or calibration procedure as a brachytherapy source well chamber used to measure source strength.</li>
+<li>This distinction matters because the instruments, geometries, source models, and calibration conventions differ.</li>
+</ul>
+<p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Radionuclide Calibrators in Nuclear Medicine</a></p>
+<h3 id="therapeutic-radiopharmaceutical-examples">Therapeutic radiopharmaceutical examples</h3>
+<ul>
+<li>Radiopharmaceutical therapies combine a radionuclide with a molecule that localizes to a tissue or target.</li>
+<li>The radiation type and emissions shape both biological effect and radiation-safety workflow.</li>
+<li><strong>I-131 sodium iodide</strong> emits beta particles and photons and is used for selected thyroid indications. Administration requires the correct written directive, verified activity, contamination precautions, and release assessment with instructions as required.</li>
+<li><strong>Lu-177 DOTATATE</strong> is a beta-emitting therapy with accompanying photons useful for imaging and verification. Workflow includes product and activity checks, an authorized treatment plan, patient-specific clinical monitoring, shielding and contamination precautions, and post-administration instructions under the applicable procedure.</li>
+<li><strong>Ra-223 dichloride</strong> is an alpha-emitting radiopharmaceutical that localizes to areas of increased bone turnover. The radiation-protection plan must consider excretion and contamination pathways as well as external exposure.</li>
+<li><strong>Y-90 microsphere radioembolization</strong> delivers beta-emitting microspheres to hepatic arterial territories. Medical-physics tasks include program support, mapping and planning, activity verification, dosimetry, delivery checks, and post-treatment imaging/assessment. AAPM MPPG 14.a describes minimum medical-physics practice elements. Product-specific dosimetry and physician judgment determine the clinical plan.</li>
+<li>For every therapy, the physicist verifies the activity assay, radionuclide and product, patient identity, route, written directive, dose calculation, assay time, and transfer of the correct information to the treatment record.</li>
+<li>Staff protection uses time, distance, shielding, contamination prevention, and appropriate survey or wipe testing.</li>
+</ul>
+<p><strong>Read alongside</strong> <a href="https://aapm.org/pubs/reports/detail.asp?docid=275">AAPM MPPG 14.a, Y-90 Microsphere Radioembolization</a> · <a href="https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2024/Somatostatin%20Receptor-Based%20Peptide%20Receptor%20Radionuclide%20Therapy%20with%20177LU_DOTATATE.pdf">SNMMI/EANM Lu-177 DOTATATE procedure standard</a></p>
 
 
 
@@ -3280,7 +3417,10 @@
 
 
 
-                
+
+
+
+
               </article>
             </div>
           

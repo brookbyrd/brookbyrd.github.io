@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#radiation-units" class="md-skip">
+        <a href="#topic" class="md-skip">
           Skip to content
         </a>
       
@@ -111,10 +111,8 @@
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
-            
               5.0 Radiation Units
-            
-          </span>
+            </span>
         </div>
       </div>
     </div>
@@ -3312,43 +3310,87 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
+
+
+
+
+
+
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
+
         <li class="md-nav__item">
-  <a href="#activity" class="md-nav__link">
+  <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        #Activity
-      
+
+        Topic
+
     </span>
   </a>
-  
+
 </li>
-      
+
         <li class="md-nav__item">
-  <a href="#exposure" class="md-nav__link">
+  <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        #Exposure
-      
+
+        Readings
+
     </span>
   </a>
-  
+
 </li>
-      
-    </ul>
-  
-</nav>
+
+        <li class="md-nav__item">
+  <a href="#practice" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Practice
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#study-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Study Summary
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Study Summary">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#quantities-and-units" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Quantities and units
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#from-source-calibration-to-a-plan" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        From source calibration to a plan
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
                   </div>
                 </div>
               </div>
@@ -3358,12 +3400,79 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-                
-                  
 
 
 
-<h1 id="radiation-units">Radiation Units</h1>
+
+
+<h1 id="50-radiation-units">5.0 Radiation Units</h1>
+<p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
+<button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
+<script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
+
+<h2 id="topic">Topic</h2>
+<p>Distinguish activity, air kerma, source strength, absorbed dose, and radiation protection quantities.</p>
+<h2 id="readings">Readings</h2>
+<ul>
+<li><a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1</a></li>
+<li><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A">10 CFR Part 20 definitions and units</a></li>
+</ul>
+<h2 id="practice">Practice</h2>
+<ul>
+<li>Convert 2 Gy to cGy and rad.</li>
+<li>Explain why two sources with equal activity can have different air-kerma strengths.</li>
+<li>Identify the quantity and unit on an HDR source certificate versus a dose-volume histogram.</li>
+</ul>
+<h2 id="study-summary">Study Summary</h2>
+<p><img alt="Activity, air-kerma strength, and absorbed dose are distinct quantities." src="../../assets/brachy-study/units.png" /></p>
+<h3 id="quantities-and-units">Quantities and units</h3>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Unit</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activity</td>
+<td>Bq</td>
+<td>Nuclear transformations per second. One curie equals 3.7 × 10¹⁰ Bq.</td>
+</tr>
+<tr>
+<td>Exposure</td>
+<td>C/kg</td>
+<td>Charge produced per mass of air by photons under the exposure definition. The roentgen is a legacy unit.</td>
+</tr>
+<tr>
+<td>Kerma</td>
+<td>Gy</td>
+<td>Kinetic energy transferred to charged particles per unit mass. State the medium, such as air.</td>
+</tr>
+<tr>
+<td>Absorbed dose</td>
+<td>Gy</td>
+<td>Energy imparted per unit mass. One Gy equals 100 cGy or 100 rad.</td>
+</tr>
+<tr>
+<td>Equivalent and effective dose</td>
+<td>Sv</td>
+<td>Radiation-protection quantities that use weighting factors.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="from-source-calibration-to-a-plan">From source calibration to a plan</h3>
+<ul>
+<li><strong>Air-kerma strength, Sₖ:</strong> Air-kerma rate in vacuo multiplied by the square of the distance, with the low-energy cutoff specified by the protocol.</li>
+<li><strong>Source-strength unit:</strong> 1 U = 1 cGy·cm²/h = 1 μGy·m²/h.</li>
+<li><strong>Dose-rate constant, Λ:</strong> Converts source strength to reference absorbed dose rate in water for a particular source model.</li>
+<li><strong>Exam check:</strong> Bq describes a rate of transformations. U characterizes radiation output from a source. Gy describes dose or kerma, depending on the quantity named.</li>
+</ul>
+<h2 id="detailed-derivations">Detailed derivations</h2>
+<details>
+<summary>Original radiation-units notes</summary>
 <h3 id="activity">#Activity</h3>
 <p>Activity (<span class="arithmatex">\(A\)</span>) represents the number of particles (<span class="arithmatex">\(dN\)</span>) which decay over time (<span class="arithmatex">\(dt\)</span>) for a given radioactive source:<br />
 $$<br />
@@ -3376,7 +3485,7 @@ where:
 - (A) = Activity
 - (dN) = number of particles to decay.
 - (dt) = over time</p>
-<p>Units of Activity are the following: 
+<p>Units of Activity are the following:
 $$<br />
 \begin{aligned}<br />
 1\,\mathrm{Bq} &amp;= 1\, \mathrm{disintegration\,  per\,  second\, }(\mathrm{dps})\[4pt]<br />
@@ -3390,9 +3499,9 @@ $$</p>
 </p>
 </blockquote>
 <p>Source activity (<span class="arithmatex">\(A\)</span>) decays as an exponential function of time (<span class="arithmatex">\(t\)</span>) and the decay constant (<span class="arithmatex">\(\lambda\)</span>), using Equation 2: </p>
-<div class="arithmatex">\[  
-A(t)=A_0e^{-\lambda t}  
-\tag{2}  
+<div class="arithmatex">\[
+A(t)=A_0e^{-\lambda t}
+\tag{2}
 \]</div>
 <p>The derivation of Equation (2) from Equation (1) is shown below:
 $$<br />
@@ -3424,18 +3533,18 @@ where:
 - (X) = exposure
 - (dQ) = total charge of one sign produced in air
 - (dm) = mass of dry air</p>
-<p>Units of Exposure (X) are the following: 
+<p>Units of Exposure (X) are the following:
 $<span class="arithmatex">\(\begin{aligned}1\,\mathrm{C/kg} &amp;= 3.876\times10^{3}\,\mathrm{R} \\[4pt]1\,\mathrm{R} &amp;= 2.58\times10^{-4}\,\mathrm{C/kg} \\[4pt]\,\end{aligned}\)</span>$</p>
 <h4 id="to-go-from-activity-a-rightarrow-exposure-x">To go from Activity (<span class="arithmatex">\(A\)</span>) <span class="arithmatex">\(\rightarrow\)</span> Exposure (<span class="arithmatex">\(X\)</span>):</h4>
-<div class="arithmatex">\[ 
+<div class="arithmatex">\[
 \\X = \frac{\Gamma A \, t}{r^2 }
-\tag{5}  
+\tag{5}
 \\
 $$
-And exposure rate $\dot{X}$ can be defined as the following:  
-$$  
-\dot{X}=\frac{\Gamma A}{r^2}  
-\tag{6}  
+And exposure rate $\dot{X}$ can be defined as the following:
+$$
+\dot{X}=\frac{\Gamma A}{r^2}
+\tag{6}
 \]</div>
 <p>where <span class="arithmatex">\(\Gamma\)</span> is the exposure rate constant, with units of <span class="arithmatex">\(\frac{\mathrm{R}\cdot\mathrm{cm^2}}{\mathrm{mCi}\cdot\mathrm{hr}}\)</span> or <span class="arithmatex">\(\frac{\mathrm{R}\cdot\mathrm{m^2}}{\mathrm{Ci}\cdot\mathrm{hr}}\)</span>.</p>
 <h4 id="to-go-from-exposure-x-rightarrow-air-kerma-k_mathrmair">To go from Exposure (<span class="arithmatex">\(X\)</span>) <span class="arithmatex">\(\rightarrow\)</span> Air KERMA (<span class="arithmatex">\(K_{\mathrm{air}}\)</span>):</h4>
@@ -3517,18 +3626,18 @@ $$</p>
 \end{aligned}
 \tag{8}
 $$
-$$  
+$$
 \dot{K}= 0.876 \dot{X}
-\tag{9}  
+\tag{9}
 \]</div>
 <hr />
 <h3 id="airkermastrength">#AirKermaStrength</h3>
 <p>TG-43 using the convention of <strong>Air Kerma Strength (<span class="arithmatex">\(S_K\)</span>)</strong> to describe the source strength, rather than activity. </p>
 <p>$$ </p>
 <p>S_K = \dot{K} \times  {d^2}
-\tag{10} 
+\tag{10}
 $$
-Where: 
+Where:
 $$<br />
 \begin{aligned}<br />
 \mathrm{Air \, Kerma \, Strength}  = S_K<br />
@@ -3549,7 +3658,7 @@ $$<br />
 \end{aligned}<br />
 $$</p>
 <h4 id="to-calculate-the-total-reference-air-kerma-trak">To calculate the total reference air kerma  (TRAK):</h4>
-<div class="arithmatex">\[ TRAK = \sum S_k \times t 
+<div class="arithmatex">\[ TRAK = \sum S_k \times t
 \tag{11}
 \]</div>
 <h4 id="to-go-from-s_k-rightarrow-dose-rate-dotd">To go from  (<span class="arithmatex">\(S_k\)</span>) <span class="arithmatex">\(\rightarrow\)</span> Dose Rate (<span class="arithmatex">\(\dot{D}\)</span>):</h4>
@@ -3606,12 +3715,12 @@ S_K<br />
 }  </p>
 <p>$$</p>
 <ol>
-<li>We go from Activity (A) to exposure rate (<span class="arithmatex">\(\dot{X}\)</span>), using Equation (6). 
+<li>We go from Activity (A) to exposure rate (<span class="arithmatex">\(\dot{X}\)</span>), using Equation (6).
 $$<br />
 \dot{X}=\frac{\Gamma A}{r^2}<br />
 \tag{6}<br />
 $$</li>
-<li>We go from Exposure rate (<span class="arithmatex">\(\dot{X}\)</span>) to Kerma Rate (<span class="arithmatex">\(\dot{K}\)</span>) in Equation (9). 
+<li>We go from Exposure rate (<span class="arithmatex">\(\dot{X}\)</span>) to Kerma Rate (<span class="arithmatex">\(\dot{K}\)</span>) in Equation (9).
 $$<br />
 \dot{K}= 0.876 \dot{X}
 \tag{9}<br />
@@ -3620,7 +3729,7 @@ $$</li>
 $$ </li>
 </ol>
 <p>S_K = \dot{K} \times  {d^2}
-\tag{10} 
+\tag{10}
 $$
 4.  We go from Air Kerma Strength (<span class="arithmatex">\(S_k\)</span>) to Dose Rate, using Equation (12). </p>
 <p>$$ </p>
@@ -3793,6 +3902,7 @@ $$</p>
 </tr>
 </tbody>
 </table>
+</details>
 
 
 
@@ -3805,7 +3915,7 @@ $$</p>
 
 
 
-                
+
               </article>
             </div>
           
@@ -3887,9 +3997,8 @@ $$</p>
     
       <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
       
-        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-      
-        <script src="../../javascripts/mathjax.js"></script>
+        <script src="/javascripts/mathjax.js"></script>
+      <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>

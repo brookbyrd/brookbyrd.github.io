@@ -25,7 +25,7 @@
     
     
       
-        <title>5.1 TG-43 Dosimetry Formulism - Dr. Byrd's Eye View</title>
+        <title>5.1 TG-43 Dosimetry Formalism - Dr. Byrd's Eye View</title>
       
     
     
@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#tg-43-brachy-dosimetry" class="md-skip">
+        <a href="#topic" class="md-skip">
           Skip to content
         </a>
       
@@ -111,10 +111,8 @@
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
-            
-              5.1 TG-43 Dosimetry Formulism
-            
-          </span>
+              5.1 TG-43 Dosimetry Formalism
+            </span>
         </div>
       </div>
     </div>
@@ -3351,74 +3349,85 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
+
+
+
+
+
+
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
+
         <li class="md-nav__item">
-  <a href="#key-references" class="md-nav__link">
+  <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        Key References:
-      
+
+        Topic
+
     </span>
   </a>
-  
+
 </li>
-      
+
         <li class="md-nav__item">
-  <a href="#helpful-external-links" class="md-nav__link">
+  <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        Helpful External Links:
-      
+
+        Readings
+
     </span>
   </a>
-  
+
 </li>
-      
+
         <li class="md-nav__item">
-  <a href="#-" class="md-nav__link">
+  <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        -
-      
+
+        Practice
+
     </span>
   </a>
-  
+
 </li>
-      
+
         <li class="md-nav__item">
-  <a href="#topics" class="md-nav__link">
+  <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        Topics
-      
+
+        Study Summary
+
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Topics">
+
+    <nav class="md-nav" aria-label="Study Summary">
       <ul class="md-nav__list">
-        
+
           <li class="md-nav__item">
-  <a href="#related-topics" class="md-nav__link">
+  <a href="#the-line-source-dose-rate-equation" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        Related Topics
-      
+
+        The line-source dose-rate equation
+
     </span>
   </a>
-  
+
 </li>
-        
+
+          <li class="md-nav__item">
+  <a href="#interpretation-and-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Interpretation and limitations
+
+    </span>
+  </a>
+
+</li>
+
       </ul>
     </nav>
   
@@ -3436,27 +3445,71 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-                
-                  
 
 
 
-<h1 id="tg-43-brachy-dosimetry">TG-43 Brachy Dosimetry</h1>
-<h2 id="key-references">Key References:</h2>
+
+
+<h1 id="51-tg-43-dosimetry-formalism">5.1 TG-43 Dosimetry Formalism</h1>
+<p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
+<button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
+<script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
+
+<h2 id="topic">Topic</h2>
+<p>Explain how TG-43 turns source strength and source-specific data into dose rate in water.</p>
+<h2 id="readings">Readings</h2>
 <ul>
-<li></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=138">AAPM TG-186</a></li>
+<li><a href="https://aapm.org/pubs/reports/detail.asp?docid=272">AAPM Report 372</a></li>
 </ul>
-<hr />
-<h2 id="helpful-external-links">Helpful External Links:</h2>
-<h2 id="-">-</h2>
-<h2 id="topics">Topics</h2>
-<ol>
-<li></li>
-</ol>
-<hr />
-<h3 id="related-topics">Related Topics</h3>
+<h2 id="practice">Practice</h2>
 <ul>
-<li></li>
+<li>Show which terms reduce to unity at the reference position.</li>
+<li>With geometry and source model fixed, explain what happens to calculated dose rate if the source strength doubles.</li>
+<li>Explain which TG-43 assumption an air gap or high-density applicator violates.</li>
+</ul>
+<h2 id="study-summary">Study Summary</h2>
+<p><img alt="Source axis, polar angle, and transverse reference point in TG-43." src="../../assets/brachy-study/tg43.png" /></p>
+<h3 id="the-line-source-dose-rate-equation">The line-source dose-rate equation</h3>
+<p><strong>Ḋ(r, θ) = Sₖ Λ × [Gᴸ(r, θ) / Gᴸ(r₀, θ₀)] × gᴸ(r) × F(r, θ)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>What it represents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sₖ</td>
+<td>Air-kerma strength in U, at the reference time for the calculation.</td>
+</tr>
+<tr>
+<td>Λ</td>
+<td>Dose-rate constant in cGy/h/U at the reference point in water.</td>
+</tr>
+<tr>
+<td>Gᴸ ratio</td>
+<td>Relative geometric falloff for the line-source approximation.</td>
+</tr>
+<tr>
+<td>gᴸ(r)</td>
+<td>Radial dose function accounting for attenuation and scatter in water after removing geometric falloff.</td>
+</tr>
+<tr>
+<td>F(r, θ)</td>
+<td>Anisotropy function describing angular variation for the source model.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="interpretation-and-limitations">Interpretation and limitations</h3>
+<ul>
+<li><strong>Reference point:</strong> r₀ = 1 cm and θ₀ = 90° from the source axis. By normalization, the geometry ratio, radial dose function, and 2D anisotropy function equal one there.</li>
+<li><strong>Unit check:</strong> At the reference point, Sₖ × Λ gives cGy/h. For an HDR dwell of fixed strength, multiplying dose rate by time in hours gives dose in cGy.</li>
+<li><strong>Superposition:</strong> At a point, add the contributions from individual dwell positions or sources.</li>
+<li><strong>Model specificity:</strong> Use the dataset for the actual radionuclide and source design. Geometry, encapsulation, and active length influence the tabulated parameters.</li>
+<li><strong>Water assumption:</strong> TG-43 calculations use a water reference medium. Model-based methods can account for effects such as air, shielding, and finite patient boundaries, subject to validation and commissioning.</li>
 </ul>
 
 
@@ -3470,7 +3523,7 @@
 
 
 
-                
+
               </article>
             </div>
           
