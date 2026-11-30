@@ -57,6 +57,7 @@
 
 
 
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
 
 
@@ -3235,7 +3236,66 @@
                   <div class="md-sidebar__inner">
 
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents"><ul class="md-nav__list"><li class="md-nav__item"><a href="#topic" class="md-nav__link">Topic</a></li><li class="md-nav__item"><a href="#readings" class="md-nav__link">Readings</a></li><li class="md-nav__item"><a href="#additional-reading" class="md-nav__link">Additional reading</a></li><li class="md-nav__item"><a href="#practice" class="md-nav__link">Practice</a></li><li class="md-nav__item"><a href="#study-summary" class="md-nav__link">Study Summary</a></li><li class="md-nav__item"><a href="#when-interstitial-geometry-is-useful" class="md-nav__link">When interstitial geometry is useful</a></li><li class="md-nav__item"><a href="#mri-implementation-and-geometric-accuracy" class="md-nav__link">MRI implementation and geometric accuracy</a></li><li class="md-nav__item"><a href="#eqd2-and-cumulative-dose" class="md-nav__link">EQD2 and cumulative dose</a></li></ul></nav>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+
+
+
+
+
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+
+        <li class="md-nav__item">
+  <a href="#topic" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        1. Topic
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#readings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        2. Readings
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="2. Readings">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#21-additional-linked-reports" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        2.1 Additional linked reports
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#22-additional-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        2.2 Additional reading
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
                   </div>
                 </div>
               </div>
@@ -3255,31 +3315,40 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
+<h2 id="topic">1. Topic</h2>
 <p>Connect interstitial geometry and MRI reconstruction to dose reporting, then use EQD2 to compare fractionation schedules.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="readings">2. Readings</h2>
 <ul>
 <li><a href="https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/">ABS GYN consensus statements</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=226">AAPM TG-303, MRI Implementation in HDR Brachytherapy</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=138">AAPM TG-186, Model-Based Dose Calculation in Brachytherapy</a></li>
 <li><a href="https://aapm.org/pubs/reports/detail.asp?docid=272">AAPM/ESTRO/ABG/ABS Report 372, MBDCA Commissioning</a></li>
 </ul>
-<h3 id="additional-reading">Additional reading</h3>
+<h3 id="21-additional-linked-reports">2.1 Additional linked reports</h3>
+<ol>
+<li><a href="https://www.icru.org/">ICRU publications, including Report 89</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22265436/">ABS cervical consensus Part I — General principles</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22265437/">ABS cervical consensus Part II — HDR</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22265438/">ABS cervical consensus Part III — LDR and PDR</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/40447530/">ABS hybrid intracavitary/interstitial guidance (2025)</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/22265440/">ABS interstitial brachytherapy for vaginal cancer</a></li>
+<li><a href="https://doi.org/10.1016/j.radonc.2010.06.004">GEC-ESTRO applicator commissioning and reconstruction</a></li>
+</ol>
+<h3 id="22-additional-reading">2.2 Additional reading</h3>
 <ul>
 <li>ABS Consensus Guidelines for Interstitial Vaginal Cancer Brachytherapy.</li>
 <li>AAPM TG-303, MRI Implementation in HDR Brachytherapy: Considerations from Simulation to Treatment; AAPM TG-284 for MRI simulation QA context.</li>
 <li>ICRU Report 89; GEC-ESTRO/EMBRACE target and OAR contouring/reporting resources.</li>
 </ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Sketch an interstitial or hybrid applicator and identify how each channel would be reconstructed and verified.</li>
-<li>Calculate BED and EQD2 for two example fractionation schedules using stated α/β assumptions.</li>
-<li>Explain how MRI distortion or an incorrect needle tip would propagate into the dose calculation.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Plan two Syed or Kelowna interstitial training cases, or analogous template cases available to you.</li>
+<li>For each, record image modality, reconstruction and channel map. Compare target and OAR DVH values and complete an EQD2 worksheet using stated assumptions.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="MRI localization feeds source-path reconstruction and physical dose reporting. EQD2 compares fractionation schedules." src="../../../assets/brachy-study/week-05.png" /></p>
 <p><em>Conceptual diagram. Geometry is illustrative.</em></p>
-<h3 id="when-interstitial-geometry-is-useful">When interstitial geometry is useful</h3>
+<h3 id="41-when-interstitial-geometry-is-useful">4.1 When interstitial geometry is useful</h3>
 <ul>
 <li>Interstitial brachytherapy places source channels or needles within tissue rather than relying only on a cavity applicator.</li>
 <li>It can be useful for vaginal tumors, recurrent disease, bulky or asymmetric targets, and anatomy that cannot be adequately covered with a cylinder or intracavitary applicator.</li>
@@ -3291,7 +3360,7 @@
 <li>Check plan geometry against the operative or simulation record and review the 3D dose distribution.</li>
 </ul>
 <p><strong>Read alongside</strong> <a href="https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/">ABS GYN consensus statements</a></p>
-<h3 id="mri-implementation-and-geometric-accuracy">MRI implementation and geometric accuracy</h3>
+<h3 id="42-mri-implementation-and-geometric-accuracy">4.2 MRI implementation and geometric accuracy</h3>
 <ul>
 <li>MRI offers strong soft-tissue contrast for GYN target and OAR delineation.</li>
 <li>A safe MRI workflow includes an MR safety screen, confirmation that applicators and accessories are MR Safe or MR Conditional under the stated conditions, selection of appropriate coils and sequences, geometric-accuracy QA, distortion review, and a validated reconstruction method.</li>
@@ -3303,7 +3372,7 @@
 <li>Record the sequence, coil, applicator, reconstruction method, and any limitations.</li>
 </ul>
 <p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=226">AAPM TG-303, MRI Implementation in HDR Brachytherapy</a></p>
-<h3 id="eqd2-and-cumulative-dose">EQD2 and cumulative dose</h3>
+<h3 id="43-eqd2-and-cumulative-dose">4.3 EQD2 and cumulative dose</h3>
 <ul>
 <li>The linear-quadratic model expresses biologically effective dose as BED = n × d × [1 + d/(α/β)], where n is the number of fractions and d is dose per fraction.</li>
 <li>Equivalent dose in 2-Gy fractions is EQD2 = D × (d + α/β)/(2 + α/β), where D = n × d.</li>
@@ -3316,6 +3385,23 @@
 </ul>
 <p><strong>Read alongside</strong> <a href="https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/">ABS GYN consensus statements</a></p>
 <p><a href="../week-04/">← Source Exchange, QA, Risk Analysis, and Shielding</a> · <a href="../">All study topics</a> · <a href="../week-06/">Breast APBI, IORT, and Surface Brachytherapy →</a></p>
+<h2 id="detailed-references">5. Detailed references and practicum</h2>
+<ul>
+<li><a href="../../5.5.%20Gyn%20Brachy/">5.5 Gyn Brachy</a></li>
+</ul>
+<h2 id="concept-check">6. Concept Check</h2>
+<details>
+<summary>1. Why does changing α/β change EQD2 without changing the treatment delivery?</summary>
+<ul>
+<li><strong>Answer</strong> α/β is a model input for sensitivity to fraction size. It changes the biological comparison while the delivered physical dose remains the same.</li>
+</ul>
+</details>
+<details>
+<summary>2. How does an MRI distortion near an applicator affect a treatment plan?</summary>
+<ul>
+<li><strong>Answer</strong> Distortion can shift the reconstructed source path relative to anatomy. The calculation then evaluates dwell contributions at the wrong geometric relationship to the target or organs at risk.</li>
+</ul>
+</details>
 
 
 

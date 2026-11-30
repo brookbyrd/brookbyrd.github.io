@@ -59,6 +59,7 @@
 
     
     
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
   
   
@@ -3311,7 +3312,7 @@
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Topic
+        1. Topic
 
     </span>
   </a>
@@ -3322,7 +3323,7 @@
   <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Readings
+        2. Readings
 
     </span>
   </a>
@@ -3333,7 +3334,7 @@
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Practice
+        3. Practicum
 
     </span>
   </a>
@@ -3344,19 +3345,30 @@
   <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Study Summary
+        4. Study Summary
 
     </span>
   </a>
 
-    <nav class="md-nav" aria-label="Study Summary">
+    <nav class="md-nav" aria-label="4. Study Summary">
       <ul class="md-nav__list">
 
           <li class="md-nav__item">
   <a href="#ultrasound-image-formation-and-qa" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Ultrasound image formation and QA
+        4.1 Ultrasound image formation and QA
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#tg-128-test-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4.2 TG-128 test groups
 
     </span>
   </a>
@@ -3380,25 +3392,34 @@
 
 
 <h1 id="58-ultrasound-qa">5.8 Ultrasound QA</h1>
+<p><link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study></p>
 <p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
-<p>Explain how TRUS image geometry, volume accuracy, and needle-grid alignment affect prostate planning.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="topic">1. Topic</h2>
 <ul>
+<li>Explain how TRUS image geometry, volume accuracy, and needle-grid alignment affect prostate planning.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
 <li><a href="https://aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 prostate ultrasound QA</a></li>
-</ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Sketch how image coordinates map to the needle grid.</li>
-<li>Describe how a phantom can reveal distance or volume errors.</li>
-<li>Explain how an incorrect grid overlay can propagate into the implant geometry.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<li><a href="https://doi.org/10.1016/j.brachy.2011.07.005">ABS TRUS-guided permanent prostate implants</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=67">AAPM TG-64 — Permanent prostate seed implant physics</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=122">AAPM TG-137 — Postimplant dosimetry and reporting</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=139">AAPM TG-192 — Image-guided robotic brachytherapy</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>For the prostate practicum, review TRUS acquisition and template registration in a supervised or training case.</li>
+<li>Use a QA phantom or sample QA record to compare axial and lateral distances, volume, and grid alignment. Include the transfer to the planning system.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="Image coordinates must align with the needle grid." src="../../assets/brachy-study/week-03.png" /></p>
-<h3 id="ultrasound-image-formation-and-qa">Ultrasound image formation and QA</h3>
+<ul>
+<li><strong>Figure source</strong> Original grid-alignment diagram. Compare the published <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">TG-128 phantom and setup Figures 2–3, measurement Figures 8–12, and Table II</a>.</li>
+</ul>
+<h3 id="ultrasound-image-formation-and-qa">4.1 Ultrasound image formation and QA</h3>
 <ul>
 <li>Ultrasound images result from transmitted pulses and echoes at tissue boundaries.</li>
 <li>Acoustic impedance is Z = density × speed of sound.</li>
@@ -3409,9 +3430,45 @@
 <li>Tests should be performed in the clinical configuration and include image uniformity/grayscale, penetration depth, axial and lateral resolution, distance and area/volume accuracy, probe characterization, grid alignment, and needle visibility.</li>
 <li>A physical needle or a suitable phantom test can reveal misregistration between the electronic grid and the actual needle path.</li>
 <li>Artifacts such as reverberation or ringdown around needles can obscure the needle tip or distort apparent anatomy.</li>
-<li>The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.</li>
-</ul>
+<li>
+<p>The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.</p>
+</li>
+<li>
 <p><strong>Read alongside</strong> <a href="https://aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Prostate Brachytherapy Ultrasound QA</a></p>
+</li>
+</ul>
+<h3 id="tg-128-test-groups">4.2 TG-128 test groups</h3>
+<table>
+<thead>
+<tr>
+<th>Test group</th>
+<th>What to compare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Image quality</td>
+<td>Grayscale visibility, penetration depth and axial/lateral resolution</td>
+</tr>
+<tr>
+<td>Measurement accuracy</td>
+<td>Known phantom distances, areas and volumes versus displayed measurements</td>
+</tr>
+<tr>
+<td>Template alignment</td>
+<td>Physical needle trajectories versus the electronic grid</td>
+</tr>
+<tr>
+<td>Planning-system transfer</td>
+<td>Geometry and volume consistency after transfer</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>TG-128 Table II:</strong> Distinguish periodic probe and grid tests from acceptance checks of the treatment-planning system. Read the test-specific action levels and setup in the original table.</li>
+<li><strong>Teaching sequence:</strong> Confirm the probe and phantom configuration, record the baseline and compare measurements, then repeat the test after a suspected setup error.</li>
+<li><strong>Failure mode:</strong> A shifted grid can lead to correct-looking contour measurements with incorrect predicted needle coordinates.</li>
+</ul>
 
 
 

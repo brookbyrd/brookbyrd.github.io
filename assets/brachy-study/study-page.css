@@ -1,0 +1,29 @@
+.md-typeset:has([data-brachy-study]) {
+  --study-line: color-mix(in srgb, var(--md-default-fg-color) 18%, transparent);
+  --study-fill: color-mix(in srgb, var(--md-default-fg-color) 5%, transparent);
+}
+.md-typeset:has([data-brachy-study]) h2 {
+  border-top: 1px solid var(--study-line);
+  padding-top: .75rem;
+  font-weight: 600;
+}
+.md-typeset:has([data-brachy-study]) h3 {
+  font-weight: 650;
+  margin-top: 1.2rem;
+}
+.md-typeset:has([data-brachy-study]) li { margin-bottom: .27em; }
+.md-typeset:has([data-brachy-study]) table:not([class]) th {
+  background: var(--study-fill);
+  font-weight: 700;
+}
+.md-typeset:has([data-brachy-study]) table:not([class]) td:first-child { font-weight: 600; }
+.md-typeset:has([data-brachy-study]) img {
+  border-radius: .35rem;
+  border: 1px solid var(--study-line);
+  max-width: 100%;
+}
+.md-typeset:has([data-brachy-study]) [id^="cfr-"] + p img {
+  max-height: 44rem;
+  object-fit: contain;
+  background: white;
+}

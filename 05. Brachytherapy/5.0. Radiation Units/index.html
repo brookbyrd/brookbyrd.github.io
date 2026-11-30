@@ -59,6 +59,7 @@
 
     
     
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
   
   
@@ -3326,7 +3327,7 @@
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Topic
+        1. Topic
 
     </span>
   </a>
@@ -3337,7 +3338,7 @@
   <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Readings
+        2. Readings
 
     </span>
   </a>
@@ -3348,7 +3349,7 @@
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Practice
+        3. Practicum
 
     </span>
   </a>
@@ -3359,19 +3360,19 @@
   <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Study Summary
+        4. Study Summary
 
     </span>
   </a>
 
-    <nav class="md-nav" aria-label="Study Summary">
+    <nav class="md-nav" aria-label="4. Study Summary">
       <ul class="md-nav__list">
 
           <li class="md-nav__item">
   <a href="#quantities-and-units" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Quantities and units
+        4.1 Quantities and units
 
     </span>
   </a>
@@ -3382,7 +3383,18 @@
   <a href="#from-source-calibration-to-a-plan" class="md-nav__link">
     <span class="md-ellipsis">
 
-        From source calibration to a plan
+        4.2 From source calibration to a plan
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#calibration-quantities-and-legacy-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4.3 Calibration quantities and legacy notation
 
     </span>
   </a>
@@ -3406,27 +3418,36 @@
 
 
 <h1 id="50-radiation-units">5.0 Radiation Units</h1>
+<p><link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study></p>
 <p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
-<p>Distinguish activity, air kerma, source strength, absorbed dose, and radiation protection quantities.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="topic">1. Topic</h2>
 <ul>
+<li>Distinguish activity, air kerma, source strength, absorbed dose, and radiation protection quantities.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
 <li><a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1</a></li>
 <li><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A">10 CFR Part 20 definitions and units</a></li>
-</ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Convert 2 Gy to cGy and rad.</li>
-<li>Explain why two sources with equal activity can have different air-kerma strengths.</li>
-<li>Identify the quantity and unit on an HDR source certificate versus a dose-volume histogram.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=148">AAPM Report 229 — High-energy source dosimetry</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=123">AAPM TG-138 — Source-strength and dosimetry uncertainty</a></li>
+<li><a href="https://www.nist.gov/pml/xcom-photon-cross-sections-database">NIST XCOM — Photon cross-section data</a></li>
+<li><a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=266">AAPM MPPG 13.a Part A — Calibration and units</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Use the schedule’s TG-43 calculation exercise to label the input and output units for a 1D and 2D calculation.</li>
+<li>Keep the activity and source-strength values separate. Convert the final dose rate and dwell time to a consistent dose unit.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="Activity, air-kerma strength, and absorbed dose are distinct quantities." src="../../assets/brachy-study/units.png" /></p>
-<h3 id="quantities-and-units">Quantities and units</h3>
+<ul>
+<li><strong>Figure source</strong> Original teaching diagram. See <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1, source-strength definition and Appendix E</a> and <a href="https://www.bipm.org/en/publications/si-brochure">BIPM SI Brochure</a>.</li>
+</ul>
+<h3 id="quantities-and-units">4.1 Quantities and units</h3>
 <table>
 <thead>
 <tr>
@@ -3463,14 +3484,21 @@
 </tr>
 </tbody>
 </table>
-<h3 id="from-source-calibration-to-a-plan">From source calibration to a plan</h3>
+<h3 id="from-source-calibration-to-a-plan">4.2 From source calibration to a plan</h3>
 <ul>
 <li><strong>Air-kerma strength, Sₖ:</strong> Air-kerma rate in vacuo multiplied by the square of the distance, with the low-energy cutoff specified by the protocol.</li>
 <li><strong>Source-strength unit:</strong> 1 U = 1 cGy·cm²/h = 1 μGy·m²/h.</li>
 <li><strong>Dose-rate constant, Λ:</strong> Converts source strength to reference absorbed dose rate in water for a particular source model.</li>
 <li><strong>Exam check:</strong> Bq describes a rate of transformations. U characterizes radiation output from a source. Gy describes dose or kerma, depending on the quantity named.</li>
 </ul>
-<h2 id="detailed-derivations">Detailed derivations</h2>
+<h3 id="calibration-quantities-and-legacy-notation">4.3 Calibration quantities and legacy notation</h3>
+<ul>
+<li><strong>Source strength versus reference dose rate:</strong> The source certificate reports Sₖ. The treatment-planning dataset supplies Λ for the specific source. Their product gives the absorbed dose rate in water at the TG-43 reference point.</li>
+<li><strong>Decay calculation:</strong> For an elapsed interval Δt, multiply the reference value by 2 raised to −Δt divided by the half-life. Use the same time units and a consistent reference time.</li>
+<li><strong>Historical notation:</strong> The exposure-rate constant Γ, apparent activity, and mg-radium-equivalent appear in older publications. Identify the quantity and reference convention before comparing numbers across sources.</li>
+<li><strong>Worked unit check:</strong> 2 Gy = 200 cGy = 200 rad. A value in U cannot be substituted for a dose in Gy or an activity in Bq.</li>
+</ul>
+<h2 id="detailed-derivations">5. Detailed derivations</h2>
 <details>
 <summary>Original radiation-units notes</summary>
 <h3 id="activity">#Activity</h3>

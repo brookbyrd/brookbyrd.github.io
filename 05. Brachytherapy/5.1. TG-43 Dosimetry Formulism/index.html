@@ -59,6 +59,7 @@
 
     
     
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
   
   
@@ -3365,7 +3366,7 @@
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Topic
+        1. Topic
 
     </span>
   </a>
@@ -3376,7 +3377,7 @@
   <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Readings
+        2. Readings
 
     </span>
   </a>
@@ -3387,7 +3388,7 @@
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Practice
+        3. Practicum
 
     </span>
   </a>
@@ -3398,19 +3399,19 @@
   <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Study Summary
+        4. Study Summary
 
     </span>
   </a>
 
-    <nav class="md-nav" aria-label="Study Summary">
+    <nav class="md-nav" aria-label="4. Study Summary">
       <ul class="md-nav__list">
 
           <li class="md-nav__item">
   <a href="#the-line-source-dose-rate-equation" class="md-nav__link">
     <span class="md-ellipsis">
 
-        The line-source dose-rate equation
+        4.1 The line-source dose-rate equation
 
     </span>
   </a>
@@ -3421,7 +3422,18 @@
   <a href="#interpretation-and-limitations" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Interpretation and limitations
+        4.2 Interpretation and limitations
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#one-dimensional-and-two-dimensional-calculations" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4.3 One-dimensional and two-dimensional calculations
 
     </span>
   </a>
@@ -3451,27 +3463,38 @@
 
 
 <h1 id="51-tg-43-dosimetry-formalism">5.1 TG-43 Dosimetry Formalism</h1>
+<p><link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study></p>
 <p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
-<p>Explain how TG-43 turns source strength and source-specific data into dose rate in water.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="topic">1. Topic</h2>
 <ul>
+<li>Explain how TG-43 turns source strength and source-specific data into dose rate in water.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=138">AAPM TG-186</a></li>
 <li><a href="https://aapm.org/pubs/reports/detail.asp?docid=272">AAPM Report 372</a></li>
-</ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Show which terms reduce to unity at the reference position.</li>
-<li>With geometry and source model fixed, explain what happens to calculated dose rate if the source strength doubles.</li>
-<li>Explain which TG-43 assumption an air gap or high-density applicator violates.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=50">AAPM TG-43 (1995) — Original formalism</a></li>
+<li><a href="https://doi.org/10.1118/1.2736790">TG-43U1 Supplement 1 — Low-energy source datasets</a></li>
+<li><a href="https://doi.org/10.1002/mp.12430">TG-43U1 Supplement 2 — Additional source datasets</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=148">AAPM Report 229 — High-energy sources including Ir-192</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=123">AAPM TG-138 — Dosimetric uncertainty</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Complete a 1D and 2D TG-43 calculation for one teaching source using its tabulated dataset.</li>
+<li>Identify each parameter in the report and show a unit check at the transverse reference point.</li>
+<li>Compare the water-based result with the assumptions of a model-based calculation for an illustrative air gap or shielded applicator.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="Source axis, polar angle, and transverse reference point in TG-43." src="../../assets/brachy-study/tg43.png" /></p>
-<h3 id="the-line-source-dose-rate-equation">The line-source dose-rate equation</h3>
+<ul>
+<li><strong>Figure source</strong> Original diagram of the coordinate convention. Compare <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1, Figure 1, and §III</a> and <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=148">Report 229, high-energy source geometry</a>.</li>
+</ul>
+<h3 id="the-line-source-dose-rate-equation">4.1 The line-source dose-rate equation</h3>
 <p><strong>Ḋ(r, θ) = Sₖ Λ × [Gᴸ(r, θ) / Gᴸ(r₀, θ₀)] × gᴸ(r) × F(r, θ)</strong></p>
 <table>
 <thead>
@@ -3503,13 +3526,41 @@
 </tr>
 </tbody>
 </table>
-<h3 id="interpretation-and-limitations">Interpretation and limitations</h3>
+<h3 id="interpretation-and-limitations">4.2 Interpretation and limitations</h3>
 <ul>
 <li><strong>Reference point:</strong> r₀ = 1 cm and θ₀ = 90° from the source axis. By normalization, the geometry ratio, radial dose function, and 2D anisotropy function equal one there.</li>
 <li><strong>Unit check:</strong> At the reference point, Sₖ × Λ gives cGy/h. For an HDR dwell of fixed strength, multiplying dose rate by time in hours gives dose in cGy.</li>
 <li><strong>Superposition:</strong> At a point, add the contributions from individual dwell positions or sources.</li>
 <li><strong>Model specificity:</strong> Use the dataset for the actual radionuclide and source design. Geometry, encapsulation, and active length influence the tabulated parameters.</li>
 <li><strong>Water assumption:</strong> TG-43 calculations use a water reference medium. Model-based methods can account for effects such as air, shielding, and finite patient boundaries, subject to validation and commissioning.</li>
+</ul>
+<h3 id="one-dimensional-and-two-dimensional-calculations">4.3 One-dimensional and two-dimensional calculations</h3>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Geometry</th>
+<th>Angular correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1D</td>
+<td>Use the geometry convention supplied with the dataset.</td>
+<td>Use the distance-dependent 1D anisotropy function for that model.</td>
+</tr>
+<tr>
+<td>2D</td>
+<td>Use the line-source geometry factor when the dataset is line-source based.</td>
+<td>Use F(r, θ) for the calculation point.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Worked reference-point check:</strong> For an illustrative Sₖ of 10 U and Λ of 1 cGy/h/U, the reference rate is 10 cGy/h. A fixed-strength dwell of 0.1 h contributes 1 cGy at that point.</li>
+<li><strong>Dataset consistency:</strong> Keep Λ, active length, geometry convention, radial dose function, and anisotropy data from the same source model. Verify interpolation and any permitted extrapolation against the applicable report.</li>
+<li><strong>High-energy HDR:</strong> AAPM Report 229 supplies TG-43–based recommendations and datasets for high-energy sources, including Ir-192. The original TG-43U1 consensus tables are chiefly low-energy examples.</li>
+<li><strong>Model-based comparison:</strong> Keep the same dwell configuration when comparing algorithms. Identify air, shielding, finite scatter, material assignment, and dose reporting convention as potential contributors to differences.</li>
 </ul>
 
 

@@ -59,6 +59,7 @@
 
     
     
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
   
   
@@ -3260,7 +3261,7 @@
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Topic
+        1. Topic
 
     </span>
   </a>
@@ -3271,7 +3272,7 @@
   <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Readings
+        2. Readings
 
     </span>
   </a>
@@ -3282,7 +3283,7 @@
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Practice
+        3. Practicum
 
     </span>
   </a>
@@ -3293,19 +3294,19 @@
   <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Study Summary
+        4. Study Summary
 
     </span>
   </a>
 
-    <nav class="md-nav" aria-label="Study Summary">
+    <nav class="md-nav" aria-label="4. Study Summary">
       <ul class="md-nav__list">
 
           <li class="md-nav__item">
   <a href="#hdr-treatment-pathway-and-remote-afterloader" class="md-nav__link">
     <span class="md-ellipsis">
 
-        HDR treatment pathway and remote afterloader
+        4.1 HDR treatment pathway and remote afterloader
 
     </span>
   </a>
@@ -3316,7 +3317,18 @@
   <a href="#daily-qa-and-emergency-readiness" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Daily QA and emergency readiness
+        4.2 Daily QA and emergency readiness
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#reading-aapm-mppg-13a-part-a-table-4" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4.3 Reading AAPM MPPG 13.a Part A Table 4
 
     </span>
   </a>
@@ -3340,27 +3352,38 @@
 
 
 <h1 id="52-brachy-qa">5.2 Brachy QA</h1>
+<p><link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study></p>
 <p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
-<p>Follow the HDR treatment chain and explain what each layer of QA can detect.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="topic">1. Topic</h2>
 <ul>
+<li>Follow the HDR treatment chain and explain what each layer of QA can detect.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
 <li><a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=266">AAPM MPPG 13.a Part A</a></li>
 <li><a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=304">AAPM MPPG 13.a Part B</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59</a></li>
-</ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Trace a wrong-channel scenario from plan export to the room setup. Identify two checks that could detect it.</li>
-<li>Explain what a timer check and a source-position check each measure.</li>
-<li>Compare a machine QA record with an independent patient-plan check.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">AAPM TG-56 — Brachytherapy physics code of practice</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=45">AAPM TG-40 — Historical comprehensive QA framework</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156">AAPM TG-100 — Failure modes and risk analysis</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/">AAPM MPPG 11.a — Plan and chart review</a></li>
+<li><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643">10 CFR §35.643 — Periodic spot-checks</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Observe one supervised daily HDR QA session or use an equivalent afterloader simulation.</li>
+<li>Repeat the daily QA checklist independently in a supervised or simulated setting. Record what each check measures, the result, and the expected follow-up for a failed check.</li>
+<li>Propose two HDR workflow failures. Assign severity, occurrence, and detectability scores in a training FMEA and identify a control for each.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="HDR afterloader, transfer tube, and planned dwell positions." src="../../assets/brachy-study/week-01.png" /></p>
-<h3 id="hdr-treatment-pathway-and-remote-afterloader">HDR treatment pathway and remote afterloader</h3>
+<ul>
+<li><strong>Figure source</strong> Original afterloader diagram. Compare <a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=266">MPPG 13.a Part A, Table 4 and §7.1</a> and the workflow in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/">Part B</a>.</li>
+</ul>
+<h3 id="hdr-treatment-pathway-and-remote-afterloader">4.1 HDR treatment pathway and remote afterloader</h3>
 <ul>
 <li>HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.</li>
 <li>In a remote afterloader, the source remains shielded in the unit until a treatment command sends it through a transfer tube into a planned channel.</li>
@@ -3370,10 +3393,14 @@
 <li>A mismatch anywhere in that chain can cause a wrong-site, wrong-channel, or wrong-dose event.</li>
 <li>For Ir-192, the half-life is about 73.8 days, so source strength decreases continuously.</li>
 <li>The source date and expected activity must agree across the certificate, treatment-planning system, console, and treatment record.</li>
-<li>Clinical source exchange schedules and strength entries are unit-specific.</li>
-</ul>
+<li>
+<p>Clinical source exchange schedules and strength entries are unit-specific.</p>
+</li>
+<li>
 <p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=266">AAPM MPPG 13.a Part A (2023)</a> · <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, HDR Brachytherapy Treatment Delivery</a> · <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1 brachytherapy dosimetry</a></p>
-<h3 id="daily-qa-and-emergency-readiness">Daily QA and emergency readiness</h3>
+</li>
+</ul>
+<h3 id="daily-qa-and-emergency-readiness">4.2 Daily QA and emergency readiness</h3>
 <ul>
 <li>Daily QA is a risk-control layer before the first treatment.</li>
 <li>The local checklist should verify the correct source and source date, displayed activity or decay information, timer performance, source-position accuracy, channel identification, transfer-tube integrity, applicator compatibility, door and console interlocks, emergency stop/retract functions, audiovisual communication, and radiation monitor operation.</li>
@@ -3383,13 +3410,61 @@
 <li>Secure the room and notify the supervising physicist or RSO according to procedure.</li>
 <li>For a suspected failure to retract, use the facility’s written emergency procedure: protect staff and patient, call for assistance, use a survey meter from the prescribed location, and follow the approved recovery steps.</li>
 <li>Never improvise source handling.</li>
-<li>A source should be handled only by trained authorized personnel using the specified emergency tools and method.</li>
-</ul>
+<li>
+<p>A source should be handled only by trained authorized personnel using the specified emergency tools and method.</p>
+</li>
+<li>
 <p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/mppg/detail.asp?docid=304">AAPM MPPG 13.a Part B (2025)</a> · <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, HDR Brachytherapy Treatment Delivery</a></p>
-<h2 id="related-study-pages">Related study pages</h2>
+</li>
+</ul>
+<h3 id="reading-aapm-mppg-13a-part-a-table-4">4.3 Reading AAPM MPPG 13.a Part A Table 4</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Timing in Table 4</th>
+<th>Published value or comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source positioning accuracy</td>
+<td>Source exchange and patient treatment day</td>
+<td>1 mm recommended and 2 mm required</td>
+</tr>
+<tr>
+<td>Timer accuracy</td>
+<td>Source exchange and patient treatment day</td>
+<td>1 second or 1%, whichever is greater</td>
+</tr>
+<tr>
+<td>Decayed source value in the console</td>
+<td>Source exchange and patient treatment day</td>
+<td>1% relative to the decay chart</td>
+</tr>
+<tr>
+<td>Timer linearity</td>
+<td>After service</td>
+<td>1% recommended and 3% required</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Different checks:</strong> A timer-accuracy measurement tests elapsed time. Timer linearity tests proportionality across programmed times. Independent clinical plan review addresses the patient and plan.</li>
+<li><strong>Independent calculation versus review:</strong> MPPG 13.a Part B distinguishes a secondary independent dose calculation, which it treats as optional, from independent review of the clinical plan.</li>
+<li><strong>FMEA:</strong> Map the process, list what can fail, and estimate severity, occurrence and detectability. Use the ratings to support prioritization and revisit the controls after changes.</li>
+<li><strong>Applicability:</strong> Use the report’s definitions and notes, the license requirements, and the facility’s approved QA procedure when applying these values.</li>
+</ul>
+<h2 id="related-study-pages">5. Related study pages</h2>
 <ul>
 <li><a href="Daily,%20Monthly,%20and%20Annual%20QA/">Daily, monthly, and annual QA</a></li>
 <li><a href="Planning%20Chart%20Check/">Planning chart check</a></li>
+</ul>
+<h2 id="cfr-source-excerpts">6. 10 CFR source excerpts</h2>
+<h3 id="cfr-35-643">6.1 §35.643 Remote afterloader periodic spot checks</h3>
+<p><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643"><img alt="Screenshot excerpts from 10 CFR §35.643, Remote afterloader periodic spot checks." src="../../assets/brachy-study/cfr-35-643.png" /></a></p>
+<ul>
+<li><strong>Screenshot source</strong> <a href="https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-sec35-643.pdf">GovInfo 2026 annual CFR edition</a>. <a href="https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643">Read the full current eCFR section</a>.</li>
 </ul>
 
 

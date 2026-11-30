@@ -59,6 +59,7 @@
 
     
     
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
   
   
@@ -3365,7 +3366,7 @@
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Topic
+        1. Topic
 
     </span>
   </a>
@@ -3376,7 +3377,7 @@
   <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Readings
+        2. Readings
 
     </span>
   </a>
@@ -3387,7 +3388,7 @@
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Practice
+        3. Practicum
 
     </span>
   </a>
@@ -3398,19 +3399,30 @@
   <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Study Summary
+        4. Study Summary
 
     </span>
   </a>
 
-    <nav class="md-nav" aria-label="Study Summary">
+    <nav class="md-nav" aria-label="4. Study Summary">
       <ul class="md-nav__list">
 
           <li class="md-nav__item">
   <a href="#surface-brachytherapy" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Surface brachytherapy
+        4.1 Surface brachytherapy
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#comparing-superficial-and-related-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4.2 Comparing superficial and related techniques
 
     </span>
   </a>
@@ -3440,35 +3452,125 @@
 
 
 <h1 id="56-surface-brachy">5.6 Surface Brachy</h1>
+<p><link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study></p>
 <p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
-<p>Explain how applicator contact, curvature, and target depth affect superficial dose.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="topic">1. Topic</h2>
 <ul>
+<li>Explain how applicator contact, curvature, and target depth affect superficial dose.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=205">AAPM and GEC-ESTRO TG-253 Surface Brachytherapy</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=138">AAPM TG-186 model-based dose calculation</a></li>
-</ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Compare how a flat applicator and a custom mold contact a curved surface.</li>
-<li>Explain how a small air gap or depth error can change superficial dose.</li>
-<li>Identify the geometry and output checks that would apply to a training setup.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=158">AAPM TG-167 — Evaluation of innovative brachytherapy devices</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/">AAPM MPPG 13.a Part B — Skin applicator comparison in Table 4</a></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2022.07.004">ABS updated partial breast irradiation consensus</a></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2019.01.015">ABS consensus on intraoperative radiation therapy</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">AAPM TG-72 — Mobile electron IORT</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Plan one or two surface brachytherapy library cases using de-identified training data.</li>
+<li>Compare a cone-type applicator with a flap or custom mold. Document contact, target depth and channel geometry before reviewing the dose.</li>
+<li>For related APBI practice, contour and plan one intracavitary breast training case. The supplemental breast and IORT notes cover this exercise.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="Conceptual comparison of APBI, IORT, and surface applicator contact." src="../../assets/brachy-study/week-06.png" /></p>
-<h3 id="surface-brachytherapy">Surface brachytherapy</h3>
+<ul>
+<li><strong>Figure source</strong> Original geometry comparison. See <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=205">TG-253 for surface applicators and commissioning</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/">MPPG 13.a Part B, Table 4</a>.</li>
+</ul>
+<h3 id="surface-brachytherapy">4.1 Surface brachytherapy</h3>
 <ul>
 <li>Surface applicators bring a source close to a superficial lesion.</li>
 <li>A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.</li>
 <li>Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.</li>
 <li>Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.</li>
-<li>Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.</li>
-</ul>
+<li>
+<p>Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.</p>
+</li>
+<li>
 <p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=205">AAPM/GEC-ESTRO TG-253, Surface Brachytherapy</a></p>
-<h2 id="related-study-pages">Related study pages</h2>
+</li>
+</ul>
+<h3 id="comparing-superficial-and-related-techniques">4.2 Comparing superficial and related techniques</h3>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Geometry to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shielded cone</td>
+<td>Applicator diameter, source-to-surface geometry, cap and contact</td>
+</tr>
+<tr>
+<td>Flap or custom mold</td>
+<td>Curvature, conformity, catheter spacing, reconstruction and air gaps</td>
+</tr>
+<tr>
+<td>Breast APBI</td>
+<td>Cavity geometry, target coverage and nearby skin, ribs or chest wall</td>
+</tr>
+<tr>
+<td>Electron IORT</td>
+<td>Applicator orientation, output and the depth-dose characteristics of the system</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>TG-253 context:</strong> Compare how dose calculation and commissioning differ among radionuclide applicators and electronic sources. Treat manufacturer data as part of a locally validated workflow.</li>
+<li><strong>TG-72 scope:</strong> The report covers mobile electron IORT. Electronic surface brachytherapy and low-energy x-ray IORT require their own commissioning context.</li>
+<li><strong>Technique choice:</strong> Start with the anatomy, depth and geometry. Compare the applicable report and local commissioning data before interpreting a dose distribution.</li>
+</ul>
+<h2 id="breast-brachytherapy">5. Breast Brachytherapy</h2>
+<h3 id="breast-apbi">5.1 APBI planning and applicators</h3>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>What to compare in a teaching case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intracavitary balloon or strut device</td>
+<td>Cavity conformance, device orientation, active channels and proximity to skin or chest wall</td>
+</tr>
+<tr>
+<td>Multicatheter interstitial implant</td>
+<td>Catheter layout, tumor-bed coverage, intercatheter spacing and high-dose regions</td>
+</tr>
+<tr>
+<td>Breast IORT</td>
+<td>Applicator geometry, tissue contact, depth-dose shape and commissioning for the specific system</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Imaging and contours:</strong> Identify the lumpectomy cavity, target definition, skin, ribs and chest wall as relevant to the study protocol.</li>
+<li><strong>Plan review:</strong> Record how applicator geometry affects the target DVH, skin and chest-wall dose, and dose homogeneity.</li>
+<li><strong>Study comparison:</strong> Match clinical selection, technique and reporting to the study you are reading. Keep electron IORT and low-energy x-ray systems distinct.</li>
+</ul>
+<h3 id="breast-practicum">5.2 Breast Practicum</h3>
+<ol>
+<li>Contour and plan one intracavitary breast brachytherapy library case using de-identified training images.</li>
+<li>Record the cavity, applicator, target and organs at risk. Review the dose distribution and compare the results with the selected study protocol.</li>
+<li>Compare the applicator contact, dose falloff and verification steps with a conceptual IORT setup.</li>
+</ol>
+<h3 id="breast-readings">5.3 Breast readings</h3>
+<ol>
+<li><a href="https://doi.org/10.1016/j.brachy.2022.07.004">ABS 2022 consensus update — Partial breast irradiation</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7199428/">NSABP B-39/RTOG 0413 trial — Published results</a></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2019.01.015">ABS consensus on intraoperative radiation therapy</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">AAPM TG-72 — Mobile electron IORT</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/">AAPM MPPG 13.a Part B — Breast imaging and verification</a></li>
+</ol>
+<h2 id="related-study-pages">6. Related study pages</h2>
 <ul>
 <li><a href="../5.11_Eight_Week_Brachytherapy_Curriculum/week-06/">Breast APBI and IORT study notes</a></li>
 </ul>

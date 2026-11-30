@@ -59,6 +59,7 @@
 
     
     
+  <script defer src="/javascripts/theme-switch.js?v=1"></script>
   </head>
   
   
@@ -3365,7 +3366,7 @@
   <a href="#topic" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Topic
+        1. Topic
 
     </span>
   </a>
@@ -3376,7 +3377,7 @@
   <a href="#readings" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Readings
+        2. Readings
 
     </span>
   </a>
@@ -3387,7 +3388,7 @@
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Practice
+        3. Practicum
 
     </span>
   </a>
@@ -3398,19 +3399,30 @@
   <a href="#study-summary" class="md-nav__link">
     <span class="md-ellipsis">
 
-        Study Summary
+        4. Study Summary
 
     </span>
   </a>
 
-    <nav class="md-nav" aria-label="Study Summary">
+    <nav class="md-nav" aria-label="4. Study Summary">
       <ul class="md-nav__list">
 
           <li class="md-nav__item">
   <a href="#hdr-and-permanent-seed-pathways" class="md-nav__link">
     <span class="md-ellipsis">
 
-        HDR and permanent seed pathways
+        4.1 HDR and permanent seed pathways
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#postimplant-evaluation-and-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        4.2 Postimplant evaluation and reporting
 
     </span>
   </a>
@@ -3440,26 +3452,36 @@
 
 
 <h1 id="57-prostate-brachy">5.7 Prostate Brachy</h1>
+<p><link rel="stylesheet" href="/assets/brachy-study/study-page.css" data-brachy-study></p>
 <p><link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button></p>
 <script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
 
-<h2 id="topic">Topic</h2>
-<p>Compare temporary HDR implants and permanent LDR seeds by delivery method and dose evaluation.</p>
-<h2 id="readings">Readings</h2>
+<h2 id="topic">1. Topic</h2>
 <ul>
+<li>Compare temporary HDR implants and permanent LDR seeds by delivery method and dose evaluation.</li>
+</ul>
+<h2 id="readings">2. Readings</h2>
+<ol>
 <li><a href="https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/">ABS prostate brachytherapy guidance</a></li>
-<li><a href="https://www.aapm.org/pubs/reports/default.asp?s=Prostate+Seed">AAPM TG-64 and TG-137 permanent prostate implants</a></li>
-</ul>
-<h2 id="practice">Practice</h2>
-<ul>
-<li>Compare what remains in the patient after HDR and permanent seed delivery.</li>
-<li>Explain what D90 and V100 describe in a training DVH.</li>
-<li>Explain why post-implant assessment is useful for permanent seeds.</li>
-</ul>
-<h2 id="study-summary">Study Summary</h2>
+<li><a href="https://cancer.ucsf.edu/node/64981">ABS HDR prostate consensus</a></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2011.07.005">ABS TRUS-guided permanent prostate implants</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=67">AAPM TG-64 — Permanent prostate seed implant physics</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=122">AAPM TG-137 — Postimplant dose prescription and reporting</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 — Prostate ultrasound QA</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=139">AAPM TG-192 — Image-guided robotic brachytherapy</a></li>
+</ol>
+<h2 id="practice">3. Practicum</h2>
+<ol>
+<li>Observe or plan two to four supervised HDR prostate cases or use de-identified library cases.</li>
+<li>Copy one training plan, re-optimize it, and compare the original and revised target and OAR DVHs. Record what changed in the dwell weighting and why.</li>
+</ol>
+<h2 id="study-summary">4. Study Summary</h2>
 <p><img alt="TRUS probe and template grid support prostate implant geometry." src="../../assets/brachy-study/week-03.png" /></p>
-<h3 id="hdr-and-permanent-seed-pathways">HDR and permanent seed pathways</h3>
+<ul>
+<li><strong>Figure source</strong> Original TRUS and grid diagram. Compare <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">TG-128, Figures 1–3 for probe and test setup</a> and <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=122">TG-137 for permanent implant reporting</a>.</li>
+</ul>
+<h3 id="hdr-and-permanent-seed-pathways">4.1 HDR and permanent seed pathways</h3>
 <ul>
 <li>HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.</li>
 <li>The patient is positioned, the prostate and nearby structures are imaged, catheters are inserted through a template or freehand approach, and the applicator geometry is reconstructed for planning.</li>
@@ -3472,9 +3494,41 @@
 <li>Post-implant imaging and dosimetry assess the delivered implant; ultrasound-based intraoperative planning and CT-based post-implant analysis answer different questions.</li>
 <li>HDR and LDR prescriptions, margins, and constraints are guideline- and protocol-specific.</li>
 <li>Avoid transplanting a numeric constraint from one regimen to another.</li>
-<li>Review the physician’s written prescription, risk group, prior treatment, target definition, urethra, rectum, bladder, and any relevant treatment history.</li>
-</ul>
+<li>
+<p>Review the physician’s written prescription, risk group, prior treatment, target definition, urethra, rectum, bladder, and any relevant treatment history.</p>
+</li>
+<li>
 <p><strong>Read alongside</strong> <a href="https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/">ABS prostate consensus statements</a> · <a href="https://www.aapm.org/pubs/reports/default.asp?s=Prostate+Seed">AAPM TG-64, Permanent Prostate Seed Implant Brachytherapy</a> · <a href="https://aapm.org/pubs/reports/default.asp?s=Dose+Prescription">AAPM TG-137, Dose Prescription and Reporting for Permanent Prostate Implants</a></p>
+</li>
+</ul>
+<h3 id="postimplant-evaluation-and-reporting">4.2 Postimplant evaluation and reporting</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Meaning in a named structure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D90</td>
+<td>Dose received by 90% of the volume</td>
+</tr>
+<tr>
+<td>V100</td>
+<td>Volume or percentage receiving at least the prescription dose</td>
+</tr>
+<tr>
+<td>V150</td>
+<td>Volume or percentage receiving at least 150% of prescription</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>HDR:</strong> Review catheter and dwell reconstruction, estimate how geometry changes would affect the plan, and compare dose-volume measures after re-optimization.</li>
+<li><strong>Permanent seeds:</strong> Use TG-137 to understand imaging modality, timing, contouring, seed localization and reporting. Edema and seed localization can change apparent coverage between studies.</li>
+<li><strong>Reporting discipline:</strong> State the structure, dose units, whether volume is relative or absolute, and the imaging time point when comparing plans.</li>
+</ul>
 
 
 
