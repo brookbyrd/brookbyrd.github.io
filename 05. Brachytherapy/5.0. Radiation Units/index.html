@@ -3437,101 +3437,112 @@
 <h2 id="detailed-derivations">Original Radiation Units Notes</h2>
 <details open>
 <summary>Original radiation-units notes</summary>
-<h3 id="activity">#Activity</h3>
-<p>Activity (<span class="arithmatex">\(A\)</span>) represents the number of particles (<span class="arithmatex">\(dN\)</span>) which decay over time (<span class="arithmatex">\(dt\)</span>) for a given radioactive source:<br />
-$$<br />
-\
-Activity {\,} (A) = -\frac{dN}{dt}<br />
-= \lambda N <br />
-\tag{1}</p>
-<p>$$
-where:
-- (A) = Activity
-- (dN) = number of particles to decay.
-- (dt) = over time</p>
-<p>Units of Activity are the following:
-$$<br />
-\begin{aligned}<br />
-1\,\mathrm{Bq} &amp;= 1\, \mathrm{disintegration\,  per\,  second\, }(\mathrm{dps})\[4pt]<br />
-1\,\mathrm{Ci} &amp;= 3.7\times10^{10}\,\mathrm{Bq} \[4pt]<br />
-1\,\mathrm{mg\,Ra\,eq} &amp;= 8.25\,\mathrm{mCi} \[4pt]<br />
-&amp;= 3.05\times10^{8}\,\mathrm{Bq}<br />
-\end{aligned}<br />
-$$</p>
+<h3 id="activity">Activity</h3>
+<p>Activity (<span class="arithmatex">\(A\)</span>) represents the number of particles (<span class="arithmatex">\(dN\)</span>) which decay over time (<span class="arithmatex">\(dt\)</span>) for a given radioactive source:
+
+</p><div class="arithmatex">\[
+Activity {\,} (A) = -\frac{dN}{dt}
+= \lambda N 
+\tag{1}
+\]</div>
+
+Where:<p></p><ul><li>(A) = Activity</li><li>(dN) = number of particles to decay.</li><li>(dt) = over time</li></ul><p>Units of Activity are the following:
+
+</p><div class="arithmatex">\[
+\begin{aligned}
+1\,\mathrm{Bq} &amp;= 1\, \mathrm{disintegration\,  per\,  second\, }(\mathrm{dps})\\[4pt]
+1\,\mathrm{Ci} &amp;= 3.7\times10^{10}\,\mathrm{Bq} \\[4pt]
+1\,\mathrm{mg\,Ra\,eq} &amp;= 8.25\,\mathrm{mCi} \\[4pt]
+&amp;= 3.05\times10^{8}\,\mathrm{Bq}
+\end{aligned}
+\]</div>
+<p></p>
 <blockquote>
-<p>[!NOTE] The <strong>SI unit</strong> of activity is the <strong>becquerel (Bq)</strong>. The <strong>curie (Ci)</strong> is still widely used in nuclear medicine and brachytherapy in the United States. <strong>Milligram radium equivalent (mg Ra eq)</strong> is a <strong>historical brachytherapy unit</strong> that has largely been replaced by <strong>air-kerma strength (SKS_KSK​)</strong> in modern dosimetry (TG-43).
+<p>The <strong>SI unit</strong> of activity is the <strong>becquerel (Bq)</strong>. The <strong>curie (Ci)</strong> is still widely used in nuclear medicine and brachytherapy in the United States. <strong>Milligram radium equivalent (mg Ra eq)</strong> is a <strong>historical brachytherapy unit</strong> that has largely been replaced by <strong>air-kerma strength (<span class="arithmatex">\(S_K\)</span>)</strong> in modern dosimetry (TG-43).
 </p>
 </blockquote>
 <p>Source activity (<span class="arithmatex">\(A\)</span>) decays as an exponential function of time (<span class="arithmatex">\(t\)</span>) and the decay constant (<span class="arithmatex">\(\lambda\)</span>), using Equation 2: </p>
+
 <div class="arithmatex">\[
 A(t)=A_0e^{-\lambda t}
 \tag{2}
 \]</div>
+
 <p>The derivation of Equation (2) from Equation (1) is shown below:
-$$<br />
-\
-\begin{aligned}<br />
-A &amp;= -\frac{dN}{dt} \<br />
-\frac{dN}{dt} &amp;= -\lambda N \<br />
-\frac{dN}{N} &amp;= -\lambda\,dt \<br />
-\int \frac{1}{N}\,dN &amp;= \int -\lambda\,dt \<br />
-\ln N &amp;= -\lambda t + C \<br />
-N(t) &amp;= N_0 e^{-\lambda t} \<br />
-A &amp;= \lambda N \<br />
-A &amp;= \lambda N_0 e^{-\lambda t} \<br />
-A &amp;= A_0 e^{-\lambda t}<br />
-\end{aligned}<br />
+
+</p><div class="arithmatex">\[
+\begin{aligned}
+A &amp;= -\frac{dN}{dt} \\
+\frac{dN}{dt} &amp;= -\lambda N \\
+\frac{dN}{N} &amp;= -\lambda\,dt \\
+\int \frac{1}{N}\,dN &amp;= \int -\lambda\,dt \\
+\ln N &amp;= -\lambda t + C \\
+N(t) &amp;= N_0 e^{-\lambda t} \\
+A &amp;= \lambda N \\
+A &amp;= \lambda N_0 e^{-\lambda t} \\
+A &amp;= A_0 e^{-\lambda t}
+\end{aligned}
 \tag{3}
-\
-$$</p>
-<hr />
-<h3 id="exposure">#Exposure</h3>
-<h1 id="exposure-x-describes-the-electric-charge-dq-per-mass-in-dry-air-dm">Exposure (<span class="arithmatex">\(X\)</span>) describes the electric charge (<span class="arithmatex">\(dQ\)</span>) per mass in dry air (<span class="arithmatex">\(dm\)</span>):</h1>
-<p>$$
+\]</div>
+<p></p>
+<hr/>
+<h3 id="exposure">Exposure</h3>
+<p id="exposure-x-describes-the-electric-charge-dq-per-mass-in-dry-air-dm">Exposure (<span class="arithmatex">\(X\)</span>) describes the electric charge (<span class="arithmatex">\(dQ\)</span>) per mass in dry air (<span class="arithmatex">\(dm\)</span>):
+
+</p><div class="arithmatex">\[
 \begin{aligned}
 X &amp;= \frac{dQ}{dm} = \frac{\mathrm{C}}{\mathrm{kg}}
 \end{aligned}
 \tag{4}
-$$
-where:
-- (X) = exposure
-- (dQ) = total charge of one sign produced in air
-- (dm) = mass of dry air</p>
-<p>Units of Exposure (X) are the following:
-$<span class="arithmatex">\(\begin{aligned}1\,\mathrm{C/kg} &amp;= 3.876\times10^{3}\,\mathrm{R} \\[4pt]1\,\mathrm{R} &amp;= 2.58\times10^{-4}\,\mathrm{C/kg} \\[4pt]\,\end{aligned}\)</span>$</p>
+\]</div>
+
+Where:<p></p><ul><li>(X) = exposure</li><li>(dQ) = total charge of one sign produced in air</li><li>(dm) = mass of dry air</li></ul><p>Units of Exposure (X) are the following:
+
+</p><div class="arithmatex">\[
+\begin{aligned}1\,\mathrm{C/kg} &amp;= 3.876\times10^{3}\,\mathrm{R} \\[4pt]1\,\mathrm{R} &amp;= 2.58\times10^{-4}\,\mathrm{C/kg} \\[4pt]\,\end{aligned}
+\]</div>
+<p></p>
 <h4 id="to-go-from-activity-a-rightarrow-exposure-x">To go from Activity (<span class="arithmatex">\(A\)</span>) <span class="arithmatex">\(\rightarrow\)</span> Exposure (<span class="arithmatex">\(X\)</span>):</h4>
+
 <div class="arithmatex">\[
-\\X = \frac{\Gamma A \, t}{r^2 }
+X = \frac{\Gamma A \, t}{r^2 }
 \tag{5}
-\\
-$$
-And exposure rate $\dot{X}$ can be defined as the following:
-$$
+\]</div>
+
+And exposure rate <span class="arithmatex">\(\dot{X}\)</span> can be defined as the following:
+
+<div class="arithmatex">\[
 \dot{X}=\frac{\Gamma A}{r^2}
 \tag{6}
 \]</div>
+
 <p>where <span class="arithmatex">\(\Gamma\)</span> is the exposure rate constant, with units of <span class="arithmatex">\(\frac{\mathrm{R}\cdot\mathrm{cm^2}}{\mathrm{mCi}\cdot\mathrm{hr}}\)</span> or <span class="arithmatex">\(\frac{\mathrm{R}\cdot\mathrm{m^2}}{\mathrm{Ci}\cdot\mathrm{hr}}\)</span>.</p>
 <h4 id="to-go-from-exposure-x-rightarrow-air-kerma-k_mathrmair">To go from Exposure (<span class="arithmatex">\(X\)</span>) <span class="arithmatex">\(\rightarrow\)</span> Air KERMA (<span class="arithmatex">\(K_{\mathrm{air}}\)</span>):</h4>
+
 <div class="arithmatex">\[
 K_{\mathrm{air}}
 =
 X\left(\frac{W}{e}\right)
 \tag{7}
 \]</div>
+
 <p>where:
-$$
+
+</p><div class="arithmatex">\[
 \begin{aligned}
 X
 &amp;=
 \frac{\mathrm{C}}{\mathrm{kg}}
-\[6pt]
+\\[6pt]
 \frac{W}{e}
 &amp;=
 33.97\,\frac{\mathrm{J}}{\mathrm{C}}
-\[6pt]
+\\[6pt]
 \end{aligned}
-$$ Substituting in units:
-$$
+\]</div>
+ Substituting in units:
+
+<div class="arithmatex">\[
 \begin{aligned}
 K_{\mathrm{air}}
 &amp;=
@@ -3541,15 +3552,17 @@ K_{\mathrm{air}}
 \left(
 \frac{\mathrm{J}}{\mathrm{C}}
 \right)
-\[6pt]
+\\[6pt]
 &amp;K_{\mathrm{air}}=
 \frac{\mathrm{J}}{\mathrm{kg}}
-\[6pt]
+\\[6pt]
 &amp;K_{\mathrm{air}}=
 \mathrm{Gy}
 \end{aligned}
-$$</p>
+\]</div>
+<p></p>
 <p>Finally, using Equation (5) and Equation (7), we are able to go from source activity (<span class="arithmatex">\(A\)</span>) to air KERMA (<span class="arithmatex">\(K_{\mathrm{air}}\)</span>).</p>
+
 <div class="arithmatex">\[
 \begin{aligned}
 \dot{K}_{\mathrm{air}}
@@ -3589,55 +3602,68 @@ $$</p>
 (\mathrm{cGy/hr})
 \end{aligned}
 \tag{8}
-$$
-$$
+\]</div>
+
+
+<div class="arithmatex">\[
 \dot{K}= 0.876 \dot{X}
 \tag{9}
 \]</div>
-<hr />
-<h3 id="airkermastrength">#AirKermaStrength</h3>
-<p>TG-43 using the convention of <strong>Air Kerma Strength (<span class="arithmatex">\(S_K\)</span>)</strong> to describe the source strength, rather than activity. </p>
-<p>$$ </p>
-<p>S_K = \dot{K} \times  {d^2}
+
+<hr/>
+<h3 id="airkermastrength">Air-Kerma Strength</h3>
+<p>TG-43 using the convention of <strong>Air Kerma Strength (<span class="arithmatex">\(S_K\)</span>)</strong> to describe the source strength, rather than activity. 
+
+</p><div class="arithmatex">\[
+S_K = \dot{K} \times  {d^2}
 \tag{10}
-$$
+\]</div>
+
 Where:
-$$<br />
-\begin{aligned}<br />
-\mathrm{Air \, Kerma \, Strength}  = S_K<br />
-&amp;=<br />
-\mathrm{U}<br />
-=<br />
-\mu\mathrm{Gy}\cdot\mathrm{m^2}/\mathrm{hr}<br />
-=<br />
-\mathrm{cGy}\cdot\mathrm{cm^2}/\mathrm{hr}<br />
-\[6pt]<br />
-\mathrm{Kerma \, Dose \, Rate}  =  \dot{K}_{\mathrm{air}}<br />
-&amp;=<br />
-\frac{\mathrm{cGy}}{\mathrm{hr}}<br />
-\[6pt]<br />
-\mathrm{Distance \, from \, source}  = d<br />
-&amp;=<br />
-\mathrm{cm}<br />
-\end{aligned}<br />
-$$</p>
+
+<div class="arithmatex">\[
+\begin{aligned}
+\mathrm{Air \, Kerma \, Strength}  = S_K
+&amp;=
+\mathrm{U}
+=
+\mu\mathrm{Gy}\cdot\mathrm{m^2}/\mathrm{hr}
+=
+\mathrm{cGy}\cdot\mathrm{cm^2}/\mathrm{hr}
+\\[6pt]
+\mathrm{Kerma \, Dose \, Rate}  =  \dot{K}_{\mathrm{air}}
+&amp;=
+\frac{\mathrm{cGy}}{\mathrm{hr}}
+\\[6pt]
+\mathrm{Distance \, from \, source}  = d
+&amp;=
+\mathrm{cm}
+\end{aligned}
+\]</div>
+<p></p>
 <h4 id="to-calculate-the-total-reference-air-kerma-trak">To calculate the total reference air kerma  (TRAK):</h4>
-<div class="arithmatex">\[ TRAK = \sum S_k \times t
+
+<div class="arithmatex">\[
+TRAK = \sum S_k \times t
 \tag{11}
 \]</div>
+
 <h4 id="to-go-from-s_k-rightarrow-dose-rate-dotd">To go from  (<span class="arithmatex">\(S_k\)</span>) <span class="arithmatex">\(\rightarrow\)</span> Dose Rate (<span class="arithmatex">\(\dot{D}\)</span>):</h4>
-<p>$$ </p>
-<p>\dot{D} = S_k \times \Lambda = \dot{K} \frac{\mu_{en}}{\rho}
+<p>
+</p><div class="arithmatex">\[
+\dot{D} = S_k \times \Lambda = \dot{K} \frac{\mu_{en}}{\rho}
 \tag{12}
-$$Where:
-$$
+\]</div>
+Where:
+
+<div class="arithmatex">\[
 \begin{aligned}
 \mathrm{Dose \, Rate \, to \, Water}
 = \dot{D}
 &amp;=
 \frac{\mathrm{cGy}}{\mathrm{hr}}
-\[6pt]</p>
-<p>\mathrm{Air \, Kerma \, Strength}
+\\[6pt]
+\mathrm{Air \, Kerma \, Strength}
 = S_K
 &amp;=
 \mathrm{U}
@@ -3645,61 +3671,48 @@ $$
 \mu\mathrm{Gy}\cdot\mathrm{m^2}/\mathrm{hr}
 =
 \mathrm{cGy}\cdot\mathrm{cm^2}/\mathrm{hr}
-\[6pt]</p>
-<p>\mathrm{Dose \, Rate \, Constant}
+\\[6pt]
+\mathrm{Dose \, Rate \, Constant}
 = \Lambda
 &amp;=
 \frac{\mathrm{cGy/hr}}{\mathrm{U}}
-\[6pt]</p>
-<p>\mathrm{Air \, Kerma \, Rate}
+\\[6pt]
+\mathrm{Air \, Kerma \, Rate}
 = \dot{K}_{\mathrm{air}}
 &amp;=
 \frac{\mathrm{cGy}}{\mathrm{hr}}
-\[6pt]</p>
-<h1 id="mathrmmass-energytext-absorption-coefficient">\mathrm{Mass \, Energy\text{-}Absorption \, Coefficient}</h1>
-<p>\frac{\mu_{\mathrm{en}}}{\rho}
+\\[6pt]
+\mathrm{Mass \, Energy\text{-}Absorption \, Coefficient}
+\frac{\mu_{\mathrm{en}}}{\rho}
 &amp;=
 \frac{\mathrm{cm^2}}{\mathrm{g}}
 \end{aligned}
-$$</p>
-<hr />
+\]</div>
+<p></p>
+<hr/>
 <h3 id="piecing-it-all-together">Piecing it all together:</h3>
 <h4 id="overarching-connections-to-remember">Overarching connections to remember:</h4>
-<p>$$<br />
-\boxed{<br />
-A<br />
-\;\xrightarrow{\Gamma}\;<br />
-\dot{X}<br />
-\;\xrightarrow{W/e}\;<br />
-\dot{K}<em _mathrm_water="\mathrm{water">{\mathrm{air}}<br />
-\;\xrightarrow{\times d^2}\;<br />
-S_K<br />
-\;\xrightarrow{\Lambda}\;<br />
-\dot{D}</em>}<br />
-}  </p>
-<p>$$</p>
+<p>
+</p><div class="arithmatex">\[
+\boxed{
+A
+\;\xrightarrow{\Gamma}\;
+\dot{X}
+\;\xrightarrow{W/e}\;
+\dot{K}_{\mathrm{air}}
+\;\xrightarrow{\times d^2}\;
+S_K
+\;\xrightarrow{\Lambda}\;
+\dot{D}_{\mathrm{water}}
+}
+\]</div>
+<p></p>
 <ol>
-<li>We go from Activity (A) to exposure rate (<span class="arithmatex">\(\dot{X}\)</span>), using Equation (6).
-$$<br />
-\dot{X}=\frac{\Gamma A}{r^2}<br />
-\tag{6}<br />
-$$</li>
-<li>We go from Exposure rate (<span class="arithmatex">\(\dot{X}\)</span>) to Kerma Rate (<span class="arithmatex">\(\dot{K}\)</span>) in Equation (9).
-$$<br />
-\dot{K}= 0.876 \dot{X}
-\tag{9}<br />
-$$</li>
-<li>We go from Kerma Rate (<span class="arithmatex">\(\dot{K}\)</span>) to Air Kerma Strength (<span class="arithmatex">\(S_k\)</span>), using Equation (10).
-$$ </li>
+<li>Activity to exposure rate (6): <span class="arithmatex">\(\dot X=\Gamma A/r^2\)</span></li>
+<li>Exposure rate to air-kerma rate (9): <span class="arithmatex">\(\dot K=0.876\,\dot X\)</span> for R/h and cGy/h.</li>
+<li>Air-kerma rate to source strength (10): <span class="arithmatex">\(S_K=\dot K\,d^2\)</span></li>
+<li>Source strength to reference dose rate (12): <span class="arithmatex">\(\dot D=\Lambda S_K\)</span></li>
 </ol>
-<p>S_K = \dot{K} \times  {d^2}
-\tag{10}
-$$
-4.  We go from Air Kerma Strength (<span class="arithmatex">\(S_k\)</span>) to Dose Rate, using Equation (12). </p>
-<p>$$ </p>
-<p>\dot{D} = S_k \times \Lambda = \dot{K} \frac{\mu_{en}}{\rho}
-\tag{12}
-$$</p>
 <h4 id="table-of-radiation-constants-to-know">Table of Radiation Constants  to Know:</h4>
 <table>
 <thead>
