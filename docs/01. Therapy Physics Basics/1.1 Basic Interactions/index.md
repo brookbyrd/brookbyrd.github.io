@@ -147,7 +147,7 @@ ____
 ###  Coherent (Rayleigh Scattering)
 
 
-![Coherent Scatter](https://chatgpt.com/c/images/coherent_scatter.png)
+![Coherent Scatter](/assets/physics-diagrams/coherent_scatter.png)
 In **coherent scatter**, also called Rayleigh scatter, the photon interacts with the atom as a whole. The photon changes direction but does not lose significant energy.
 
 ### Key Features
@@ -236,7 +236,7 @@ In **pair production**, a photon interacts near the nuclear field and converts i
 6. Two 511 keV photons are produced.
 
 
-![Annihilation Photons|159](https://chatgpt.com/c/images/annihilation_photons.png)
+![Annihilation Photons|159](/assets/physics-diagrams/annihilation_photons.png)
 
 ### Key Features
 - Energy threshold is 1.022 MeV.
@@ -305,7 +305,7 @@ ___
 
 ## Energy Dependence Summary
 
-![Interaction Probability vs Energy](https://chatgpt.com/c/images/interaction_probability_vs_energy.png)
+![Interaction Probability vs Energy](/assets/physics-diagrams/interaction_probability_vs_energy.png)
 
 | Energy Region      | Most Important Interaction           | Practical Meaning                           |
 | ------------------ | ------------------------------------ | ------------------------------------------- |
@@ -327,7 +327,7 @@ ___
 | Characteristic X-rays     | Requires $E_e > E_{binding}$                            |
 
 
-![Basic Interactions Summary](https://chatgpt.com/c/images/basic_interactions_summary.png)
+![Basic Interactions Summary](/assets/physics-diagrams/basic_interactions_summary.png)
 
 
 ## Attenuation
@@ -357,7 +357,7 @@ Attenuation describes loss of photons from the beam. Dose deposition describes w
 
 ## Clinical Example: kV vs MV
 
-![kV vs MV Interactions](https://chatgpt.com/c/images/kv_vs_mv_interactions.png)
+![kV vs MV Interactions](/assets/physics-diagrams/kv_vs_mv_interactions.png)
 
 ### kV Imaging
 
@@ -371,7 +371,7 @@ In MV therapy, Compton scatter dominates. This makes dose deposition depend more
 
 ## Clinical Example: CT Density and Dose Calculation
 
-![Electron Density and Dose Calculation](https://chatgpt.com/c/images/electron_density_dose_calculation.png)
+![Electron Density and Dose Calculation](/assets/physics-diagrams/electron_density_dose_calculation.png)
 
 Treatment planning systems use CT information to estimate electron density. This matters because Compton interactions dominate in the MV range.
 
@@ -432,3 +432,4 @@ Photon beams deposit dose mostly by producing secondary charged particles. In th
 
 ---
 
+*Original teaching diagrams based on the [IAEA Radiation Oncology Physics handbook, Chapters 1–2](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf).*

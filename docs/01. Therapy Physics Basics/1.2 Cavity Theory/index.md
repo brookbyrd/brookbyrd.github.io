@@ -21,7 +21,7 @@ By the end of this section you should be able to:
 
 # Why Cavity Theory Exists
 
-![Ion Chamber in Water Phantom](https://chatgpt.com/c/images/ion_chamber_water_phantom.png)
+![Ion Chamber in Water Phantom](/assets/physics-diagrams/ion_chamber_water_phantom.png)
 
 When we place an ion chamber into a phantom:
 
@@ -44,7 +44,7 @@ That is the purpose of cavity theory.
 
 # What is a Cavity?
 
-![Detector Cavity Diagram](https://chatgpt.com/c/images/detector_cavity.png)
+![Detector Cavity Diagram](/assets/physics-diagrams/detector_cavity.png)
 
 A cavity is a small region embedded inside another medium.
 
@@ -71,7 +71,7 @@ The surrounding medium may be:
 
 # Charged Particle Equilibrium (CPE)
 
-![Charged Particle Equilibrium](https://chatgpt.com/c/images/cpe_diagram.png)
+![Charged Particle Equilibrium](/assets/physics-diagrams/cpe_diagram.png)
 
 Charged particle equilibrium exists when:
 
@@ -106,7 +106,7 @@ For every electron leaving a volume:
 
 ## When CPE Fails
 
-![Build Up Region](https://chatgpt.com/c/images/build_up_region.png)
+![Build Up Region](/assets/physics-diagrams/build_up_region.png)
 
 Examples:
 
@@ -127,7 +127,7 @@ Kerma ≠ Dose
 
 # Electronic Equilibrium
 
-![Electronic Equilibrium](https://chatgpt.com/c/images/electronic_equilibrium.png)
+![Electronic Equilibrium](/assets/physics-diagrams/electronic_equilibrium.png)
 
 Electronic equilibrium is closely related to CPE.
 
@@ -146,7 +146,7 @@ This assumption is fundamental to most cavity theories.
 
 # Bragg-Gray Cavity Theory
 
-![Bragg Gray Cavity](https://chatgpt.com/c/images/bragg_gray_cavity.png)
+![Bragg Gray Cavity](/assets/physics-diagrams/bragg_gray_cavity.png)
 
 The Bragg-Gray model is the foundation of modern cavity theory.
 
@@ -205,7 +205,7 @@ Bragg-Gray forms the basis for:
 
 # Small Cavity Requirement
 
-![Small vs Large Cavity](https://chatgpt.com/c/images/small_vs_large_cavity.png)
+![Small vs Large Cavity](/assets/physics-diagrams/small_vs_large_cavity.png)
 
 A Bragg-Gray cavity must be:
 
@@ -226,7 +226,7 @@ If the cavity becomes large:
 
 # Spencer-Attix Cavity Theory
 
-![Spencer Attix Diagram](https://chatgpt.com/c/images/spencer_attix.png)
+![Spencer Attix Diagram](/assets/physics-diagrams/spencer_attix.png)
 
 Spencer-Attix improved Bragg-Gray theory.
 
@@ -281,7 +281,7 @@ rather than pure Bragg-Gray stopping powers.
 
 # Burlin Cavity Theory
 
-![Burlin Theory Diagram](https://chatgpt.com/c/images/burlin_cavity.png)
+![Burlin Theory Diagram](/assets/physics-diagrams/burlin_cavity.png)
 
 Burlin theory bridges:
 
@@ -320,7 +320,7 @@ with weighting between the two.
 
 # Large Cavity Theory
 
-![Large Cavity Diagram](https://chatgpt.com/c/images/large_cavity_theory.png)
+![Large Cavity Diagram](/assets/physics-diagrams/large_cavity_theory.png)
 
 For large cavities:
 
@@ -339,7 +339,7 @@ Large cavity theory becomes more appropriate.
 
 # Cavity Theory Family Tree
 
-![Cavity Theory Flowchart](https://chatgpt.com/c/images/cavity_theory_flowchart.png)
+![Cavity Theory Flowchart](/assets/physics-diagrams/cavity_theory_flowchart.png)
 
 |Theory|Best For|
 |---|---|
@@ -352,7 +352,7 @@ Large cavity theory becomes more appropriate.
 
 # Ion Chambers and Cavity Theory
 
-![Farmer Chamber Cross Section](https://chatgpt.com/c/images/farmer_chamber_cross_section.png)
+![Farmer Chamber Cross Section](/assets/physics-diagrams/farmer_chamber_cross_section.png)
 
 The Farmer chamber is essentially:
 
@@ -376,7 +376,7 @@ Collected charge
 
 # TG-51 Connection
 
-![TG51 Workflow](https://chatgpt.com/c/images/tg51_workflow.png)
+![TG51 Workflow](/assets/physics-diagrams/tg51_workflow.png)
 
 The entire TG-51 protocol depends on cavity theory.
 
@@ -457,7 +457,7 @@ They relate energy deposition in the gas cavity to energy deposition in the surr
 
 # Clinical Applications
 
-![Clinical Detectors](https://chatgpt.com/c/images/clinical_detectors.png)
+![Clinical Detectors](/assets/physics-diagrams/clinical_detectors.png)
 
 Applications include:
 
@@ -480,7 +480,7 @@ Applications include:
 
 # One-Page Summary
 
-![Cavity Theory Summary](https://chatgpt.com/c/images/cavity_theory_summary.png)
+![Cavity Theory Summary](/assets/physics-diagrams/cavity_theory_summary.png)
 
 ### Bragg-Gray
 
@@ -538,3 +538,5 @@ Applications include:
 # Key Takeaway
 
 Cavity theory provides the mathematical bridge between ionization measured inside a detector cavity and absorbed dose in the surrounding medium. Modern clinical dosimetry, including TG-51, relies primarily on **Spencer-Attix cavity theory**, which extends the original Bragg-Gray framework to better describe real electron transport.
+
+*Original teaching diagrams based on the [IAEA Radiation Oncology Physics handbook, Chapters 1–2](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf).*
