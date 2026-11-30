@@ -1,8 +1,8 @@
 # Radiopharmaceuticals and PET
 
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
-<button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask ByrdsNest (AI agent)</button>
-<script type="module" src="/assets/report-panel/report-panel.js?v=6"></script>
+<button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
+<script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 ## 1. Topic { #topic }
 
