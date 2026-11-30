@@ -3363,22 +3363,22 @@
     </span>
   </a>
 
-</li>
+    <nav class="md-nav" aria-label="5. Study Resources">
+      <ul class="md-nav__list">
 
-        <li class="md-nav__item">
-  <a href="#6-questions-for-understanding" class="md-nav__link">
+          <li class="md-nav__item">
+  <a href="#flashcards" class="md-nav__link">
     <span class="md-ellipsis">
 
-        6. Questions for Understanding
+        Flashcards
 
     </span>
   </a>
 
 </li>
 
-    </ul>
-
-</nav>
+      </ul>
+    </nav>
                   </div>
                 </div>
               </div>
@@ -3393,7 +3393,7 @@
 
 
 
-<h1 id="81-computed-tomography-simulation">8.1 Computed Tomography Simulation</h1>
+<h1 id="81-ct-sim">8.1 CT Sim</h1>
 <h2 id="1-topic">1. Topic</h2>
 <ul>
 <li><strong>Image formation.</strong> CT reconstructs spatial attenuation from many projections. Filtered back projection applies a frequency filter to compensate for blurring. Iterative reconstruction updates an image estimate using the measured data and a model.</li>
@@ -3409,17 +3409,46 @@
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=186">AAPM TG-233 — CT performance evaluation</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=92">AAPM TG-76 — Respiratory motion management</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=233">AAPM TG-324 — Respiratory motion management survey</a></li>
-<li><a href="https://doi.org/10.1002/mp.70677">AAPM MPPG 91.b / TG-324 — Respiratory motion management</a></li>
+<li>
+<p><a href="https://doi.org/10.1002/mp.70677">AAPM MPPG 91.b / TG-324 — Respiratory motion management</a></p>
+</li>
+<li>
+<p><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=109">AAPM TG-111 — CT dosimetry methodology</a></p>
+</li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=193">AAPM TG-126 — PET/CT acceptance and QA</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=215">AAPM TG-198 — Implementation of accelerator QA</a></li>
 </ul>
 <h2 id="4-practice">4. Practice</h2>
 <ul>
 <li>Generate a DRR from a teaching CT and compare it with a portal image. On a phantom scan, measure uniformity and CT numbers and report the difference from baseline.</li>
 </ul>
 <h2 id="5-study-resources">5. Study Resources</h2>
-<ul>
-<li><a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a></li>
-<li><a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a></li>
-</ul>
+<h3 id="flashcards">Flashcards</h3>
+<details>
+<summary>What does a CT number describe?</summary>
+<p>A voxel’s reconstructed X-ray attenuation relative to water, on the Hounsfield scale.</p>
+</details>
+
+<details>
+<summary>Why does filtered back projection use a filter?</summary>
+<p>Simple back projection blurs the image. Filtering compensates for that blur while shaping the noise–resolution trade-off.</p>
+</details>
+
+<details>
+<summary>How does a DRR differ from a portal image?</summary>
+<p>A DRR is a synthetic projection calculated from the planning CT. A portal image is acquired with the treatment imaging system.</p>
+</details>
+
+<details>
+<summary>Why check both the scan and the planning-system import?</summary>
+<p>Scanner image quality can pass while patient orientation, geometric coordinates, or transferred data are wrong.</p>
+</details>
+
+<details>
+<summary>What can irregular breathing do to a 4DCT?</summary>
+<p>It can lead to phase-sorting artifacts such as duplicated or missing anatomy. Inspect individual phases as well as derived images.</p>
+</details>
+
 <h2 id="6-questions-for-understanding">6. Questions for Understanding</h2>
 <details>
 <summary>Why do you need both image-quality and geometric checks for a CT simulator?</summary>

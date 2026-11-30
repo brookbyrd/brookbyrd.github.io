@@ -3428,22 +3428,22 @@
     </span>
   </a>
 
-</li>
+    <nav class="md-nav" aria-label="5. Study Resources">
+      <ul class="md-nav__list">
 
-        <li class="md-nav__item">
-  <a href="#6-questions-for-understanding" class="md-nav__link">
+          <li class="md-nav__item">
+  <a href="#flashcards" class="md-nav__link">
     <span class="md-ellipsis">
 
-        6. Questions for Understanding
+        Flashcards
 
     </span>
   </a>
 
 </li>
 
-    </ul>
-
-</nav>
+      </ul>
+    </nav>
   
 </li>
       
@@ -3464,7 +3464,7 @@
 
 
 
-<h1 id="88-imaging-metrics-and-registration">8.8 Imaging Metrics and Registration</h1>
+<h1 id="88-image-registration">8.8 Image Registration</h1>
 <h2 id="1-topic">1. Topic</h2>
 <ul>
 <li><strong>Imaging metrics.</strong> Contrast describes signal separation, resolution describes spatial detail, MTF describes transfer of contrast by spatial frequency, and DQE describes preservation of signal-to-noise performance.</li>
@@ -3477,17 +3477,46 @@
 </ul>
 <h2 id="3-additional-readings">3. Additional Readings</h2>
 <ul>
-<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=136">AAPM TG-179 — CT-based image guidance QA</a></li>
+<li>
+<p><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=136">AAPM TG-179 — CT-based image guidance QA</a></p>
+</li>
+<li>
+<p><a href="https://www.aapm.org/pubs/reports/report132.asp">AAPM TG-132 — Registration datasets</a></p>
+</li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=213">AAPM TG-201 — External beam therapy data transfer</a></li>
+<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=211">AAPM TG-284 — MRI simulation</a></li>
 </ul>
 <h2 id="4-practice">4. Practice</h2>
 <ul>
 <li>Estimate an MTF from a teaching edge profile. Perform a CT–MR or CT–PET fusion and compare landmarks used by the optimizer with landmarks near the target.</li>
 </ul>
 <h2 id="5-study-resources">5. Study Resources</h2>
-<ul>
-<li><a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a></li>
-<li><a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a></li>
-</ul>
+<h3 id="flashcards">Flashcards</h3>
+<details>
+<summary>What is the difference between registration and fusion?</summary>
+<p>Registration calculates a spatial mapping. Fusion displays information from images brought into correspondence.</p>
+</details>
+
+<details>
+<summary>What changes when moving from rigid to deformable registration?</summary>
+<p>Rigid transforms preserve distances. Deformable transforms permit local displacement and can change shape.</p>
+</details>
+
+<details>
+<summary>Why use mutual information for multimodality registration?</summary>
+<p>It measures statistical dependence between image intensities without requiring equal intensities for corresponding tissue.</p>
+</details>
+
+<details>
+<summary>What does MTF represent?</summary>
+<p>The fraction of contrast an imaging system transfers as a function of spatial frequency.</p>
+</details>
+
+<details>
+<summary>Why check landmarks near the target after automatic registration?</summary>
+<p>A global similarity score can look good even when the clinically relevant local anatomy is misaligned.</p>
+</details>
+
 <h2 id="6-questions-for-understanding">6. Questions for Understanding</h2>
 <details>
 <summary>Why can a high similarity score fail to detect a clinically meaningful mismatch?</summary>
