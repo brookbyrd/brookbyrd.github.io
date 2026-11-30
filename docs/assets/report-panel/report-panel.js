@@ -13,7 +13,7 @@ const panel = document.createElement("dialog");
 panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
-  <header><h2 id="private-report-title">Ask the reports</h2><button type="button" data-close aria-label="Close">×</button></header>
+  <header><h2 id="private-report-title">Ask ByrdsNest (AI agent)</h2><button type="button" data-close aria-label="Close">×</button></header>
   <p>Your reports stay in this browser profile. Optional AI answers require a one-time model download.</p>
   <label for="report-profile">Profile on this device</label>
   <select id="report-profile"><option value="default">Default</option></select>

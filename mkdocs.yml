@@ -83,7 +83,16 @@ nav:
       - 5.8 Ultrasound QA: 05. Brachytherapy/5.8. Ultrasound QA/index.md
       - 5.9 Radiopharmaceuticals: 05. Brachytherapy/5.9. Radiopharmaceuticals/index.md
       - 5.10 Radiation Safety: 05. Brachytherapy/5.10. Radiation Safety/index.md
-      - 5.11 Eight-Week Brachytherapy Rotation Curriculum: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum.md
+      - Eight-Week Brachytherapy Rotation:
+          - Rotation overview: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum.md
+          - Week 1 · HDR Foundations and Vaginal Cylinders: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-01.md
+          - Week 2 · Cervical and Advanced GYN Brachytherapy: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-02.md
+          - Week 3 · Prostate HDR and LDR and Ultrasound QA: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-03.md
+          - Week 4 · Source Exchange, QA, Risk Analysis, and Shielding: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-04.md
+          - Week 5 · Interstitial GYN, MRI, and EQD2: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-05.md
+          - Week 6 · Breast APBI, IORT, and Surface Brachytherapy: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-06.md
+          - Week 7 · Intravascular Brachytherapy, Licensing, and Source Safety: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-07.md
+          - Week 8 · Radiopharmaceuticals and PET: 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-08.md
 
   - 06. Proton Therapy:
       - Overview of Proton Therapy: 06. Proton Therapy/index.md

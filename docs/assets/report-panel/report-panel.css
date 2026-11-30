@@ -37,3 +37,10 @@
 #private-report-panel [data-add-profile] { margin: .55rem 0; }
 #private-report-panel #report-profile-name { border: 1px solid #78818c; border-radius: .35rem; padding: .45rem; flex: 1; min-width: 8rem; }
 #private-report-panel [data-manage-library] { margin-bottom: .65rem; }
+[data-report-panel] {
+  position: fixed;
+  right: max(.75rem, env(safe-area-inset-right));
+  bottom: max(.75rem, env(safe-area-inset-bottom));
+  z-index: 20;
+  box-shadow: 0 .2rem .7rem #14172155;
+}
