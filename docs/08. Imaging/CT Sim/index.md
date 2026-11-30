@@ -14,7 +14,8 @@
 
 - [AAPM TG-233 — CT performance evaluation](https://www.aapm.org/pubs/reports/detail.asp?docid=186)
 - [AAPM TG-76 — Respiratory motion management](https://www.aapm.org/pubs/reports/detail.asp?docid=92)
-- [AAPM TG-324 — Management of respiratory motion](https://www.aapm.org/pubs/reports/detail.asp?docid=233)
+- [AAPM TG-324 — Respiratory motion management survey](https://www.aapm.org/pubs/reports/detail.asp?docid=233)
+- [AAPM MPPG 91.b / TG-324 — Respiratory motion management](https://doi.org/10.1002/mp.70677)
 
 ## 4. Practice
 
