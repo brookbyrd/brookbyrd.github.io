@@ -1,5 +1,8 @@
 const MODEL = "Qwen2.5-0.5B-Instruct-q4f32_1-MLC";
 const HISTORY_LIMIT = 50;
+const DEFAULT_PROFILE = {id: "default", name: "Default"};
+let profiles = [DEFAULT_PROFILE];
+let activeProfile = DEFAULT_PROFILE.id;
 const STOP_WORDS = new Set("a an and are as be can do does for from how in is it of on or say that the to under was were what when which with about".split(" "));
 let records = [];
 let enginePromise;
@@ -12,11 +15,24 @@ panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask the reports</h2><button type="button" data-close aria-label="Close">×</button></header>
   <p>Your imported library stays in this browser. Optional AI answers require a one-time model download.</p>
+  <label for="report-profile">Profile on this device</label>
+  <select id="report-profile"><option value="default">Default</option></select>
+  <details data-add-profile>
+    <summary>Add profile</summary>
+    <form data-profile-form>
+      <label for="report-profile-name">Profile name</label>
+      <div class="report-actions">
+        <input id="report-profile-name" maxlength="40" required>
+        <button type="submit">Create profile</button>
+      </div>
+      <p data-profile-status role="status"></p>
+    </form>
+  </details>
   <label for="reports-bundle">Private report library</label>
   <input id="reports-bundle" type="file" accept=".json,.gz">
   <p data-library role="status">No library loaded.</p>
   <button type="button" data-forget hidden>Forget saved library</button>
-  <form>
+  <form data-question-form>
     <label for="reports-question">Question or citation</label>
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
     <div class="report-actions"><button type="submit">Search</button><button type="submit" value="ai">Answer with on-device AI</button></div>
@@ -35,7 +51,11 @@ const libraryStatus = panel.querySelector("[data-library]");
 const status = panel.querySelector("[data-status]");
 const answer = panel.querySelector("[data-answer]");
 const sources = panel.querySelector("[data-sources]");
-const form = panel.querySelector("form");
+const form = panel.querySelector("[data-question-form]");
+const profilePicker = panel.querySelector("#report-profile");
+const profileForm = panel.querySelector("[data-profile-form]");
+const profileName = panel.querySelector("#report-profile-name");
+const profileStatus = panel.querySelector("[data-profile-status]");
 const bundleInput = panel.querySelector("[type=file]");
 const forgetButton = panel.querySelector("[data-forget]");
 const historyStatus = panel.querySelector("[data-history-status]");
@@ -50,7 +70,7 @@ document.querySelectorAll("[data-report-panel]").forEach(button => {
     launcher = button;
     panel.showModal();
     if (!restored) void restoreLibrary();
-    void refreshHistory();
+    else void refreshHistory();
   });
 });
 panel.querySelector("[data-close]").onclick = () => panel.close();
@@ -100,6 +120,86 @@ async function libraryStorage(mode, operation) {
   }
 }
 
+function historyKey(profileId = activeProfile) {
+  return profileId === DEFAULT_PROFILE.id ? "question-history" : `question-history:${profileId}`;
+}
+
+function renderProfiles() {
+  const options = profiles.map(profile => new Option(profile.name, profile.id));
+  profilePicker.replaceChildren(...options);
+  profilePicker.value = activeProfile;
+}
+
+async function loadProfiles() {
+  try {
+    const saved = await libraryStorage("readonly", store => store.get("report-profiles"));
+    if (saved) {
+      profiles = saved.profiles;
+      activeProfile = profiles.some(profile => profile.id === saved.active) ? saved.active : DEFAULT_PROFILE.id;
+    }
+  } catch {
+    profileStatus.textContent = "Profiles are unavailable in this browser.";
+  }
+  renderProfiles();
+}
+
+async function selectProfile(profileId, name) {
+  let state;
+  await libraryStorage("readwrite", store => {
+    const request = store.get("report-profiles");
+    request.onsuccess = () => {
+      const saved = request.result?.profiles || [DEFAULT_PROFILE];
+      if (name && saved.some(profile => profile.name.toLocaleLowerCase() === name.toLocaleLowerCase())) return;
+      if (!name && !saved.some(profile => profile.id === profileId)) return;
+      state = {profiles: name ? [...saved, {id: profileId, name}] : saved, active: profileId};
+      store.put(state, "report-profiles");
+    };
+    return request;
+  });
+  if (!state) throw new Error("Choose a different profile name or reload the page.");
+  profiles = state.profiles;
+  activeProfile = state.active;
+  renderProfiles();
+  form.reset();
+  clearResults();
+  renderHistory([]);
+  await refreshHistory();
+}
+
+profilePicker.addEventListener("change", async () => {
+  const selection = profilePicker.value;
+  busy(true);
+  try {
+    await selectProfile(selection);
+  } catch {
+    renderProfiles();
+    historyStatus.textContent = "Could not switch profiles. Try again.";
+  } finally {
+    busy(false);
+  }
+});
+
+profileForm.addEventListener("submit", async event => {
+  event.preventDefault();
+  const name = profileName.value.trim();
+  if (!name) {
+    profileStatus.textContent = "Enter a profile name.";
+    return;
+  }
+  busy(true);
+  try {
+    await selectProfile(crypto.randomUUID(), name);
+    profileForm.reset();
+    profileStatus.textContent = "";
+    panel.querySelector("[data-add-profile]").open = false;
+    profilePicker.focus();
+  } catch (error) {
+    profileStatus.textContent = error.message || "Could not create the profile.";
+  } finally {
+    busy(false);
+  }
+});
+
 function citationTitle(source) {
   const url = regulationLink(source.url);
   const title = document.createElement(url ? "a" : "strong");
@@ -147,22 +247,23 @@ let historyRefresh = 0;
 async function refreshHistory() {
   const revision = ++historyRefresh;
   try {
-    const saved = await libraryStorage("readonly", store => store.get("question-history"));
+    const saved = await libraryStorage("readonly", store => store.get(historyKey()));
     if (revision === historyRefresh) renderHistory(saved?.entries || []);
   } catch {
     if (revision === historyRefresh) historyStatus.textContent = "History is unavailable in this browser.";
   }
 }
 
-async function rememberQuestion(entry) {
+async function rememberQuestion(profileId, entry) {
+  const key = historyKey(profileId);
   try {
     await libraryStorage("readwrite", store => {
-      const request = store.get("question-history");
+      const request = store.get(key);
       request.onsuccess = () => {
         const saved = request.result || {entries: [], clearedAt: 0};
         if (entry.date <= saved.clearedAt) return;
         const entries = [entry, ...saved.entries].sort((a, b) => b.date - a.date).slice(0, HISTORY_LIMIT);
-        store.put({entries, clearedAt: saved.clearedAt}, "question-history");
+        store.put({entries, clearedAt: saved.clearedAt}, key);
       };
       return request;
     });
@@ -174,9 +275,10 @@ async function rememberQuestion(entry) {
 }
 
 clearHistory.addEventListener("click", async () => {
-  clearHistory.disabled = true;
+  const key = historyKey();
+  busy(true);
   try {
-    await libraryStorage("readwrite", store => store.put({entries: [], clearedAt: Date.now()}, "question-history"));
+    await libraryStorage("readwrite", store => store.put({entries: [], clearedAt: Date.now()}, key));
     historyRefresh += 1;
     renderHistory([]);
     historyStatus.textContent = "History cleared.";
@@ -184,11 +286,15 @@ clearHistory.addEventListener("click", async () => {
   } catch {
     historyStatus.textContent = "Could not clear history. Try again or clear this site’s browser data.";
   } finally {
-    clearHistory.disabled = false;
+    busy(false);
   }
 });
 
 function busy(value) {
+  profilePicker.disabled = value;
+  profileName.disabled = value;
+  profileForm.querySelector("button").disabled = value;
+  clearHistory.disabled = value;
   bundleInput.disabled = value;
   forgetButton.disabled = value;
   ready(!value && records.length > 0);
@@ -213,7 +319,10 @@ async function restoreLibrary() {
   busy(true);
   libraryStatus.textContent = "Checking this browser for a saved library…";
   try {
-    const file = await libraryStorage("readonly", store => store.get("current"));
+    const [file] = await Promise.all([
+      libraryStorage("readonly", store => store.get("current")),
+      loadProfiles(),
+    ]);
     if (file) {
       savedOnDevice = true;
       records = await importLibrary(file);
@@ -224,6 +333,7 @@ async function restoreLibrary() {
     libraryStatus.textContent = savedOnDevice ? "The saved library could not be opened. Import a fresh copy or forget the saved library."
       : "Could not check for a saved library. You can import it for this tab.";
   } finally {
+    await refreshHistory();
     busy(false);
   }
 }
@@ -359,6 +469,7 @@ form.addEventListener("submit", async event => {
   const question = form.querySelector("input").value.trim();
   if (!records.length || !question) return;
   const date = Date.now();
+  const profileId = activeProfile;
   let results = [];
   let picked;
   let label = "Search";
@@ -384,7 +495,7 @@ form.addEventListener("submit", async event => {
     status.textContent = navigator.gpu ? "The model could not complete an answer. You can still use report search." : "On-device AI needs a WebGPU-capable browser. You can still use report search.";
   } finally {
     const citations = (picked ? [results[picked.source - 1]] : results).map(({title, locator, url}) => ({title, locator, url}));
-    await rememberQuestion({question, date, quote: picked?.text || "", citations,
+    await rememberQuestion(profileId, {question, date, quote: picked?.text || "", citations,
       label: picked ? "AI answer" : citations.length ? (label === "AI answer" ? "Sources found" : "Search") : "No sources found"});
     busy(false);
   }
