@@ -462,9 +462,7 @@ $$</p>
 
 ## 4. Study Summary { #study-summary }
 
-![Activity, air-kerma strength, and absorbed dose are distinct quantities.](../../assets/brachy-study/units.png)
-
-- **Figure source** Original teaching diagram. See [TG-43U1, source-strength definition and Appendix E](https://www.aapm.org/pubs/reports/detail.asp?docid=85) and [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure).
+- **Related references** See [TG-43U1, source-strength definition and Appendix E](https://www.aapm.org/pubs/reports/detail.asp?docid=85) and [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure).
 
 ### 4.1 Quantities and units { #quantities-and-units }
 

@@ -32,9 +32,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![PET detectors measure two coincident photons along a line of response.](../../assets/brachy-study/week-08.png)
-
-- **Figure source** Original PET coincidence diagram. See [TG-126 for PET/CT testing](https://www.aapm.org/pubs/reports/detail.asp?docid=193) and [TG-181 for activity assays](https://www.aapm.org/pubs/reports/detail.asp?docid=137).
+- **Related references** See [TG-126 for PET/CT testing](https://www.aapm.org/pubs/reports/detail.asp?docid=193) and [TG-181 for activity assays](https://www.aapm.org/pubs/reports/detail.asp?docid=137).
 
 ### 4.1 PET/CT image formation and quantitation { #petct-image-formation-and-quantitation }
 - A positron-emitting radionuclide emits a positron that travels a short distance before annihilating with an electron, producing two photons of approximately 511 keV traveling in nearly opposite directions.

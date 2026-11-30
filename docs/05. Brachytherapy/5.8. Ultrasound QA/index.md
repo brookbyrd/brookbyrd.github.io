@@ -25,9 +25,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![Image coordinates must align with the needle grid.](../../assets/brachy-study/week-03.png)
-
-- **Figure source** Original grid-alignment diagram. Compare the published [TG-128 phantom and setup Figures 2–3, measurement Figures 8–12, and Table II](https://www.aapm.org/pubs/reports/detail.asp?docid=117).
+- **Related references** Compare the published [TG-128 phantom and setup Figures 2–3, measurement Figures 8–12, and Table II](https://www.aapm.org/pubs/reports/detail.asp?docid=117).
 
 ### 4.1 Ultrasound image formation and QA { #ultrasound-image-formation-and-qa }
 - Ultrasound images result from transmitted pulses and echoes at tissue boundaries.

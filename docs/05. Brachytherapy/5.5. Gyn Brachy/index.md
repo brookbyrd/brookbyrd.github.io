@@ -30,9 +30,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![Intracavitary tandem-and-ring and hybrid geometry with needles.](../../assets/brachy-study/week-02.png)
-
-- **Figure source** Original applicator diagram. Compare the published applicator examples in [ABS cervical HDR guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC3489267/) and the MRI reconstruction discussion in [TG-303](https://www.aapm.org/pubs/reports/detail.asp?docid=226).
+- **Related references** Compare the published applicator examples in [ABS cervical HDR guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC3489267/) and the MRI reconstruction discussion in [TG-303](https://www.aapm.org/pubs/reports/detail.asp?docid=226).
 
 ### 4.1 Applicators and geometry { #applicators-and-geometry }
 - Tandem-and-ring (T&R) and tandem-and-ovoid (T&O) applicators provide an intracavitary source geometry.

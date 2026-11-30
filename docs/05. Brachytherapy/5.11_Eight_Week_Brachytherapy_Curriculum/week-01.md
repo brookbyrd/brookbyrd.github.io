@@ -46,10 +46,6 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 ## 5. Study Summary { #study-summary }
 
-![An HDR source travels from a shielded afterloader through a transfer tube to dwell positions inside a vaginal cylinder.](../../assets/brachy-study/week-01.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 HDR treatment pathway and remote afterloader
 
 - HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.

@@ -29,9 +29,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![Source axis, polar angle, and transverse reference point in TG-43.](../../assets/brachy-study/tg43.png)
-
-- **Figure source** Original diagram of the coordinate convention. Compare [TG-43U1, Figure 1, and §III](https://www.aapm.org/pubs/reports/detail.asp?docid=85) and [Report 229, high-energy source geometry](https://www.aapm.org/pubs/reports/detail.asp?docid=148).
+- **Related references** Compare [TG-43U1, Figure 1, and §III](https://www.aapm.org/pubs/reports/detail.asp?docid=85) and [Report 229, high-energy source geometry](https://www.aapm.org/pubs/reports/detail.asp?docid=148).
 
 ### 4.1 The line-source dose-rate equation { #the-line-source-dose-rate-equation }
 

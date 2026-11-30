@@ -40,10 +40,6 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 ## 5. Study Summary { #study-summary }
 
-![MRI localization feeds source-path reconstruction and physical dose reporting. EQD2 compares fractionation schedules.](../../assets/brachy-study/week-05.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 When interstitial geometry is useful
 
 - Interstitial brachytherapy places source channels or needles within tissue rather than relying only on a cavity applicator.

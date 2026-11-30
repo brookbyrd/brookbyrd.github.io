@@ -34,9 +34,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![Source exchange checks connect source accountability and equipment verification.](../../assets/brachy-study/week-04.png)
-
-- **Figure source** Original verification diagram. Compare [MPPG 13.a Part A, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [10 CFR Part 35, Subpart H](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-H).
+- **Related references** Compare [MPPG 13.a Part A, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [10 CFR Part 35, Subpart H](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-H).
 
 ### 4.1 Written directives and operating procedures { #written-directives-and-operating-procedures }
 - 10 CFR Part 35 establishes requirements for medical use of byproduct material.

@@ -69,10 +69,6 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 ## 5. Study Summary { #study-summary }
 
-![Source-exchange verification compares the certificate, independent assay, treatment planning and console records, and QA documentation.](../../assets/brachy-study/week-04.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 Source exchange and independent verification
 
 - A source exchange changes the physical source and the source data used by the planning and delivery systems.

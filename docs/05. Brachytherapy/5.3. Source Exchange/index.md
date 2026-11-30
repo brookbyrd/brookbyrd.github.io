@@ -28,9 +28,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![Source exchange certificate, independent assay, system records, and QA checks.](../../assets/brachy-study/week-04.png)
-
-- **Figure source** Original verification diagram. Compare [MPPG 13.a Part A, Table 4 and §7.1.2](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [TG-138, air-kerma-strength calibration chain](https://www.aapm.org/pubs/reports/detail.asp?docid=123).
+- **Related references** Compare [MPPG 13.a Part A, Table 4 and §7.1.2](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [TG-138, air-kerma-strength calibration chain](https://www.aapm.org/pubs/reports/detail.asp?docid=123).
 
 ### 4.1 Source exchange and independent verification { #source-exchange-and-independent-verification }
 - A source exchange changes the physical source and the source data used by the planning and delivery systems.

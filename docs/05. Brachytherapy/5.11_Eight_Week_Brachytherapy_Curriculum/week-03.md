@@ -39,10 +39,6 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 
 ## 5. Study Summary { #study-summary }
 
-![The TRUS probe supplies the image coordinate system and the template grid guides the needle paths.](../../assets/brachy-study/week-03.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 HDR and permanent seed pathways
 
 - HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.

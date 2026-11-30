@@ -39,10 +39,6 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 ## 5. Study Summary { #study-summary }
 
-![Three applicator arrangements illustrate the effect of target depth and surface contact on technique.](../../assets/brachy-study/week-06.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 Accelerated partial breast irradiation
 
 - APBI treats the portion of the breast at greatest risk of recurrence after breast-conserving surgery.

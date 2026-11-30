@@ -39,10 +39,6 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 ## 5. Study Summary { #study-summary }
 
-![A tandem and ring have intracavitary paths, while a hybrid configuration adds interstitial needles.](../../assets/brachy-study/week-02.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 Why brachytherapy is central to definitive cervical treatment
 
 - For locally advanced cervical cancer treated with curative intent, brachytherapy is an essential component of the external-beam and concurrent-chemotherapy course.

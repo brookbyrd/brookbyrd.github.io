@@ -29,9 +29,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![HDR afterloader, transfer tube, and planned dwell positions.](../../assets/brachy-study/week-01.png)
-
-- **Figure source** Original afterloader diagram. Compare [MPPG 13.a Part A, Table 4 and §7.1](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and the workflow in [Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
+- **Related references** Compare [MPPG 13.a Part A, Table 4 and §7.1](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and the workflow in [Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
 
 ### 4.1 HDR treatment pathway and remote afterloader { #hdr-treatment-pathway-and-remote-afterloader }
 - HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.

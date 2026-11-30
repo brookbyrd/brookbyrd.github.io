@@ -28,9 +28,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![Conceptual comparison of APBI, IORT, and surface applicator contact.](../../assets/brachy-study/week-06.png)
-
-- **Figure source** Original geometry comparison. See [TG-253 for surface applicators and commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=205) and [MPPG 13.a Part B, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
+- **Related references** See [TG-253 for surface applicators and commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=205) and [MPPG 13.a Part B, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
 
 ### 4.1 Surface brachytherapy { #surface-brachytherapy }
 - Surface applicators bring a source close to a superficial lesion.

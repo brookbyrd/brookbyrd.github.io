@@ -26,9 +26,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![The cylinder applicator and dwell positions along its central channel.](../../assets/brachy-study/week-01.png)
-
-- **Figure source** Original cylinder diagram. Open the published [multichannel cylinder documentation, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001) and [setup photograph, Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002).
+- **Related references** Open the published [multichannel cylinder documentation, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001) and [setup photograph, Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002).
 
 ### 4.1 Vaginal cylinder anatomy and planning { #vaginal-cylinder-anatomy-and-planning }
 - A vaginal cylinder is most often used to treat the vaginal cuff or a superficial vaginal target.

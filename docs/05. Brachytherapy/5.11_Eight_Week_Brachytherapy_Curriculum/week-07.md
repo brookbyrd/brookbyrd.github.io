@@ -49,10 +49,6 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 ## 5. Study Summary { #study-summary }
 
-![A centered source train and the space between the catheter and vessel wall illustrate the geometry of intravascular brachytherapy.](../../assets/brachy-study/week-07.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 Intravascular brachytherapy physics
 
 - Intravascular brachytherapy (IVBT) places a sealed source within a vessel, historically to reduce restenosis after coronary intervention.

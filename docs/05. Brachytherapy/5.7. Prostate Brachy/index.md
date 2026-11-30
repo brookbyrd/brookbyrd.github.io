@@ -27,9 +27,7 @@
 
 ## 4. Study Summary { #study-summary }
 
-![TRUS probe and template grid support prostate implant geometry.](../../assets/brachy-study/week-03.png)
-
-- **Figure source** Original TRUS and grid diagram. Compare [TG-128, Figures 1–3 for probe and test setup](https://www.aapm.org/pubs/reports/detail.asp?docid=117) and [TG-137 for permanent implant reporting](https://www.aapm.org/pubs/reports/detail.asp?docid=122).
+- **Related references** Compare [TG-128, Figures 1–3 for probe and test setup](https://www.aapm.org/pubs/reports/detail.asp?docid=117) and [TG-137 for permanent implant reporting](https://www.aapm.org/pubs/reports/detail.asp?docid=122).
 
 ### 4.1 HDR and permanent seed pathways { #hdr-and-permanent-seed-pathways }
 - HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.

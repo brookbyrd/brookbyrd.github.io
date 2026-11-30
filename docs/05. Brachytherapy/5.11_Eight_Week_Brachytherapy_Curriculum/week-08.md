@@ -47,10 +47,6 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 ## 5. Study Summary { #study-summary }
 
-![Two coincident 511 keV photon detections define a PET line of response.](../../assets/brachy-study/week-08.png)
-
-*Conceptual diagram. Geometry is illustrative.*
-
 ### 5.1 PET/CT image formation and quantitation
 
 - A positron-emitting radionuclide emits a positron that travels a short distance before annihilating with an electron, producing two photons of approximately 511 keV traveling in nearly opposite directions.
