@@ -1,0 +1,27 @@
+[data-report-panel], #private-report-panel .report-actions button {
+  background: #86dbcb; color: #142827; border: 0; border-radius: .5rem;
+  font-size: .72rem; font-weight: 700; padding: .5rem .75rem; cursor: pointer;
+}
+#private-report-panel {
+  background: var(--md-default-bg-color, #22252d);
+  color: var(--md-default-fg-color, #f3f4f6);
+  box-sizing: border-box; border: 0; border-left: 1px solid #6a737c;
+  width: min(28rem, 100vw); max-width: 100vw; height: 100dvh; max-height: none;
+  inset: 0 0 0 auto; margin: 0; padding: 1.1rem; overflow: auto;
+  font: .78rem/1.55 system-ui, sans-serif;
+}
+#private-report-panel::backdrop { background: #11162177; }
+#private-report-panel header, #private-report-panel .report-actions { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
+#private-report-panel header { justify-content: space-between; }
+#private-report-panel h2 { font-size: 1.15rem; margin: 0; }
+#private-report-panel [data-close] { color: inherit; background: transparent; font-size: 1.25rem; padding: .2rem .5rem; cursor: pointer; }
+#private-report-panel label { display: block; font-weight: 700; margin: .5rem 0 .2rem; }
+#private-report-panel input { width: 100%; box-sizing: border-box; color: inherit; }
+#reports-question { border: 1px solid #78818c; border-radius: .35rem; padding: .45rem; margin-bottom: .55rem; }
+#private-report-panel button:disabled { opacity: .55; cursor: default; }
+#private-report-panel :focus-visible, [data-report-panel]:focus-visible { outline: 2px solid #82d7cc; outline-offset: 3px; }
+#private-report-panel ol { padding-left: 1rem; }
+#private-report-panel li { border-top: 1px solid #6a737c; padding-top: .5rem; overflow-wrap: anywhere; }
+#private-report-panel small { display: block; }
+#private-report-panel a { color: inherit; text-decoration: underline; }
+#private-report-panel blockquote { margin: .5rem 0; border-left: .2rem solid #86dbcb; padding-left: .6rem; }
