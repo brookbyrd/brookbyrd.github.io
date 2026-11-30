@@ -30,3 +30,9 @@
 #private-report-panel summary { cursor: pointer; font-weight: 700; overflow-wrap: anywhere; }
 #private-report-panel .report-history-controls { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 #private-report-panel [data-clear-history] { color: inherit; background: none; padding: .2rem 0; text-decoration: underline; cursor: pointer; }
+#private-report-panel #report-profile {
+  color: inherit; background: var(--md-default-bg-color, #22252d); border: 1px solid #78818c;
+  border-radius: .35rem; padding: .35rem; max-width: 100%; min-width: 10rem;
+}
+#private-report-panel [data-add-profile] { margin: .55rem 0; }
+#private-report-panel #report-profile-name { border: 1px solid #78818c; border-radius: .35rem; padding: .45rem; flex: 1; min-width: 8rem; }
