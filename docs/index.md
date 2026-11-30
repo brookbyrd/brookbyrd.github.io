@@ -2,9 +2,9 @@
 
 # 🎓 Welcome
 
-<link rel="stylesheet" href="/assets/report-panel/report-panel.css">
+<link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=3">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask the reports</button>
-<script type="module" src="/assets/report-panel/report-panel.js?v=2"></script>
+<script type="module" src="/assets/report-panel/report-panel.js?v=3"></script>
 
 
 ## Dr. Byrd's Eye View

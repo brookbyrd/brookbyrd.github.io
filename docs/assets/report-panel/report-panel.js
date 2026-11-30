@@ -1,4 +1,5 @@
 const MODEL = "Qwen2.5-0.5B-Instruct-q4f32_1-MLC";
+const HISTORY_LIMIT = 50;
 const STOP_WORDS = new Set("a an and are as be can do does for from how in is it of on or say that the to under was were what when which with about".split(" "));
 let records = [];
 let enginePromise;
@@ -20,7 +21,15 @@ panel.innerHTML = `
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
     <div class="report-actions"><button type="submit">Search</button><button type="submit" value="ai">Answer with on-device AI</button></div>
   </form>
-  <p data-status role="status"></p><div data-answer></div><ol data-sources></ol>`;
+  <p data-status role="status"></p><div data-answer></div><ol data-sources></ol>
+  <details data-history>
+    <summary>History on this device</summary>
+    <div class="report-history-controls">
+      <p data-history-status role="status">No saved questions.</p>
+      <button type="button" data-clear-history hidden>Clear history</button>
+    </div>
+    <ol data-history-entries></ol>
+  </details>`;
 document.body.append(panel);
 const libraryStatus = panel.querySelector("[data-library]");
 const status = panel.querySelector("[data-status]");
@@ -29,6 +38,11 @@ const sources = panel.querySelector("[data-sources]");
 const form = panel.querySelector("form");
 const bundleInput = panel.querySelector("[type=file]");
 const forgetButton = panel.querySelector("[data-forget]");
+const historyStatus = panel.querySelector("[data-history-status]");
+const historyEntries = panel.querySelector("[data-history-entries]");
+const clearHistory = panel.querySelector("[data-clear-history]");
+const historyChannel = typeof BroadcastChannel === "function" ? new BroadcastChannel("dr-byrd-report-history") : null;
+historyChannel?.addEventListener("message", () => { if (panel.open) void refreshHistory(); });
 const buttons = [...form.querySelectorAll("button")];
 let launcher;
 document.querySelectorAll("[data-report-panel]").forEach(button => {
@@ -36,6 +50,7 @@ document.querySelectorAll("[data-report-panel]").forEach(button => {
     launcher = button;
     panel.showModal();
     if (!restored) void restoreLibrary();
+    void refreshHistory();
   });
 });
 panel.querySelector("[data-close]").onclick = () => panel.close();
@@ -84,6 +99,94 @@ async function libraryStorage(mode, operation) {
     database.close();
   }
 }
+
+function citationTitle(source) {
+  const url = regulationLink(source.url);
+  const title = document.createElement(url ? "a" : "strong");
+  title.textContent = source.title;
+  if (url) {
+    title.href = url;
+    title.target = "_blank";
+    title.rel = "noopener noreferrer";
+  }
+  return title;
+}
+
+function renderHistory(entries) {
+  clearHistory.hidden = entries.length === 0;
+  historyStatus.textContent = entries.length ? `${entries.length} saved ${entries.length === 1 ? "question" : "questions"}` : "No saved questions.";
+  historyEntries.replaceChildren();
+  for (const entry of entries) {
+    const item = document.createElement("li");
+    const details = document.createElement("details");
+    const summary = document.createElement("summary");
+    summary.textContent = entry.question;
+    const label = document.createElement("small");
+    label.textContent = `${entry.label} · ${new Date(entry.date).toLocaleString()}`;
+    details.append(summary, label);
+    if (entry.quote) {
+      const quote = document.createElement("blockquote");
+      quote.textContent = entry.quote;
+      details.append(quote);
+    }
+    if (entry.citations.length) {
+      const citations = document.createElement("ul");
+      for (const source of entry.citations) {
+        const line = document.createElement("li");
+        line.append(citationTitle(source), document.createTextNode(` · ${source.locator}`));
+        citations.append(line);
+      }
+      details.append(citations);
+    }
+    item.append(details);
+    historyEntries.append(item);
+  }
+}
+
+let historyRefresh = 0;
+async function refreshHistory() {
+  const revision = ++historyRefresh;
+  try {
+    const saved = await libraryStorage("readonly", store => store.get("question-history"));
+    if (revision === historyRefresh) renderHistory(saved?.entries || []);
+  } catch {
+    if (revision === historyRefresh) historyStatus.textContent = "History is unavailable in this browser.";
+  }
+}
+
+async function rememberQuestion(entry) {
+  try {
+    await libraryStorage("readwrite", store => {
+      const request = store.get("question-history");
+      request.onsuccess = () => {
+        const saved = request.result || {entries: [], clearedAt: 0};
+        if (entry.date <= saved.clearedAt) return;
+        const entries = [entry, ...saved.entries].sort((a, b) => b.date - a.date).slice(0, HISTORY_LIMIT);
+        store.put({entries, clearedAt: saved.clearedAt}, "question-history");
+      };
+      return request;
+    });
+    await refreshHistory();
+    historyChannel?.postMessage("changed");
+  } catch {
+    historyStatus.textContent = "This question could not be saved in browser history.";
+  }
+}
+
+clearHistory.addEventListener("click", async () => {
+  clearHistory.disabled = true;
+  try {
+    await libraryStorage("readwrite", store => store.put({entries: [], clearedAt: Date.now()}, "question-history"));
+    historyRefresh += 1;
+    renderHistory([]);
+    historyStatus.textContent = "History cleared.";
+    historyChannel?.postMessage("changed");
+  } catch {
+    historyStatus.textContent = "Could not clear history. Try again or clear this site’s browser data.";
+  } finally {
+    clearHistory.disabled = false;
+  }
+});
 
 function busy(value) {
   bundleInput.disabled = value;
@@ -203,13 +306,7 @@ function showSources(results) {
   results.forEach((source, index) => {
     const item = document.createElement("li");
     item.id = `private-report-source-${index + 1}`;
-    const title = document.createElement(source.url ? "a" : "strong");
-    title.textContent = source.title;
-    if (source.url) {
-      title.href = source.url;
-      title.target = "_blank";
-      title.rel = "noopener noreferrer";
-    }
+    const title = citationTitle(source);
     const locator = document.createElement("small");
     locator.textContent = source.locator;
     const excerpt = document.createElement("p");
@@ -254,26 +351,31 @@ async function generate(question, results) {
   cite.textContent = `[${selected.source}]`;
   quote.append(selected.text, " ", cite);
   answer.append(quote);
-  return true;
+  return selected;
 }
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
-  if (!records.length) return;
-  const question = form.querySelector("input").value;
+  const question = form.querySelector("input").value.trim();
+  if (!records.length || !question) return;
+  const date = Date.now();
+  let results = [];
+  let picked;
+  let label = "Search";
   busy(true);
   status.textContent = "Searching your library…";
   sources.replaceChildren();
   answer.replaceChildren();
   await new Promise(requestAnimationFrame);
   try {
-    const results = retrieve(question);
+    results = retrieve(question);
     showSources(results);
     if (!results.length) {
       status.textContent = "No matching passages in this library.";
     } else if (event.submitter?.value === "ai") {
-      const supported = await generate(question, results);
-      status.textContent = supported ? "On-device answer with a checked source quote" : "The model did not return a verifiable answer. Review the source passages.";
+      label = "AI answer";
+      picked = await generate(question, results);
+      status.textContent = picked ? "On-device answer with a checked source quote" : "The model did not return a verifiable answer. Review the source passages.";
     } else {
       status.textContent = `${results.length} source passages`;
     }
@@ -281,6 +383,9 @@ form.addEventListener("submit", async event => {
     console.warn("On-device model error:", error.name, error.message);
     status.textContent = navigator.gpu ? "The model could not complete an answer. You can still use report search." : "On-device AI needs a WebGPU-capable browser. You can still use report search.";
   } finally {
+    const citations = (picked ? [results[picked.source - 1]] : results).map(({title, locator, url}) => ({title, locator, url}));
+    await rememberQuestion({question, date, quote: picked?.text || "", citations,
+      label: picked ? "AI answer" : citations.length ? (label === "AI answer" ? "Sources found" : "Search") : "No sources found"});
     busy(false);
   }
 });

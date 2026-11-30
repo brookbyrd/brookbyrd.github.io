@@ -26,3 +26,7 @@
 #private-report-panel a { color: inherit; text-decoration: underline; }
 #private-report-panel blockquote { margin: .5rem 0; border-left: .2rem solid #86dbcb; padding-left: .6rem; }
 #private-report-panel [data-forget] { color: inherit; background: none; padding: .2rem 0; text-decoration: underline; cursor: pointer; }
+#private-report-panel [data-history] { border-top: 1px solid #6a737c; margin-top: .8rem; padding-top: .6rem; }
+#private-report-panel summary { cursor: pointer; font-weight: 700; overflow-wrap: anywhere; }
+#private-report-panel .report-history-controls { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+#private-report-panel [data-clear-history] { color: inherit; background: none; padding: .2rem 0; text-decoration: underline; cursor: pointer; }
