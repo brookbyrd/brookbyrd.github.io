@@ -102,14 +102,14 @@ nav:
 
   - 08. Imaging:
       - Overview of Imaging: 08. Imaging/index.md
-      - CT Sim: 08. Imaging/CT Sim/index.md
-      - DECT: 08. Imaging/DECT/index.md
-      - IGRT: 08. Imaging/IGRT/index.md
-      - MRI: 08. Imaging/MRI/index.md
-      - PET: 08. Imaging/PET/index.md
-      - SGRT: 08. Imaging/SGRT (TG-302)/index.md
-      - Image Registration: 08. Imaging/Image Registration/index.md
-      - Ultrasound: 08. Imaging/Ultrasound/index.md
+      - 8.1 CT Sim: 08. Imaging/CT Sim/index.md
+      - 8.2 DECT: 08. Imaging/DECT/index.md
+      - 8.3 PET: 08. Imaging/PET/index.md
+      - 8.4 MRI: 08. Imaging/MRI/index.md
+      - 8.5 Ultrasound: 08. Imaging/Ultrasound/index.md
+      - 8.6 IGRT: 08. Imaging/IGRT/index.md
+      - 8.7 SGRT (TG-302): 08. Imaging/SGRT (TG-302)/index.md
+      - 8.8 Image Registration: 08. Imaging/Image Registration/index.md
 
   - 09. SRS-SBRT:
       - Overview of SRS-SBRT: 09. SRS-SBRT/index.md

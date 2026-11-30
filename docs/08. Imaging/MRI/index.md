@@ -1,4 +1,4 @@
-# 8.4 MRI Fundamentals and Simulation
+# 8.4 MRI
 
 ## 1. Topic
 
@@ -14,14 +14,41 @@
 
 - [AAPM TG-132 — Image registration](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
 
+- [AAPM Report 100 — MRI acceptance testing and QA](https://www.aapm.org/pubs/reports/rpt_100.pdf)
+- [AAPM TG-325 — Static magnetic field homogeneity](https://www.aapm.org/pubs/reports/detail.asp?docid=289)
+
 ## 4. Practice
 
 - Compare T1- and T2-weighted images on a teaching dataset, then review distortion near the edge of a phantom’s field of view.
 
 ## 5. Study Resources
 
-- [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
-- [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+### Flashcards { #flashcards }
+
+<details>
+<summary>What do T1 and T2 describe?</summary>
+<p>T1 describes longitudinal recovery. T2 describes decay of transverse coherence from spin interactions.</p>
+</details>
+
+<details>
+<summary>Why can MRI geometric distortion increase away from isocenter?</summary>
+<p>Gradient nonlinearities generally grow with distance from the scanner’s center.</p>
+</details>
+
+<details>
+<summary>How do field inhomogeneity and gradient nonlinearity differ?</summary>
+<p>Field inhomogeneity shifts local resonance frequencies. Gradient nonlinearity changes the relationship between applied gradients and spatial position.</p>
+</details>
+
+<details>
+<summary>Why use a study phantom over the full planning field of view?</summary>
+<p>Spatial accuracy near the center does not establish accuracy at peripheral anatomy or large targets.</p>
+</details>
+
+<details>
+<summary>Why evaluate MRI in treatment position?</summary>
+<p>Immobilization and coil choices affect image quality and geometry. Differences in position can also complicate CT–MR registration.</p>
+</details>
 
 ## 6. Questions for Understanding
 

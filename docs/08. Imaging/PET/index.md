@@ -1,4 +1,4 @@
-# 8.3 PET and PET/CT QA
+# 8.3 PET
 
 ## 1. Topic
 
@@ -14,14 +14,41 @@
 
 - [AAPM TG-66 — CT simulation QA](https://www.aapm.org/pubs/reports/detail.asp?docid=83)
 
+- [AAPM TG-174 — FDG-PET in radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=188)
+- [AAPM TG-132 — Registration and fusion](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
+
 ## 4. Practice
 
 - Compare a sample PET/CT QA worksheet with TG-126. Identify the tests for calibration, spatial resolution, and PET/CT alignment.
 
 ## 5. Study Resources
 
-- [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
-- [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+### Flashcards { #flashcards }
+
+<details>
+<summary>What does detection of a coincidence localize?</summary>
+<p>It identifies a line of response between two detector locations, subject to timing and geometry limits.</p>
+</details>
+
+<details>
+<summary>What does time-of-flight information add?</summary>
+<p>The arrival-time difference constrains where along the line the annihilation likely occurred.</p>
+</details>
+
+<details>
+<summary>What causes partial-volume bias?</summary>
+<p>Finite spatial resolution spreads activity over nearby voxels, often reducing measured concentration in small structures.</p>
+</details>
+
+<details>
+<summary>Why check the PET and CT components for alignment?</summary>
+<p>Misalignment affects anatomical localization and can bias PET attenuation correction.</p>
+</details>
+
+<details>
+<summary>What can bias a longitudinal SUV comparison?</summary>
+<p>Changes in uptake time, scanner calibration, reconstruction, attenuation correction, or lesion size can change the measurement.</p>
+</details>
 
 ## 6. Questions for Understanding
 

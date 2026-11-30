@@ -1,4 +1,4 @@
-# 8.6 Image-Guided Radiation Therapy
+# 8.6 IGRT
 
 ## 1. Topic
 
@@ -16,14 +16,42 @@
 - [AAPM TG-58 — Electronic portal imaging](https://www.aapm.org/pubs/reports/detail.asp?docid=74)
 - [AAPM TG-180 — Image guidance dose management](https://www.aapm.org/pubs/reports/detail.asp?docid=174)
 
+- [AAPM TG-142 — Accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=125)
+- [AAPM TG-198 — Implementation of accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=215)
+- [AAPM TG-111 — CT dosimetry methodology](https://www.aapm.org/pubs/reports/detail.asp?docid=109)
+
 ## 4. Practice
 
 - Re-register a teaching scan using bony and soft-tissue match regions. Describe why the shifts differ and how to assess the intended match.
 
 ## 5. Study Resources
 
-- [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
-- [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+### Flashcards { #flashcards }
+
+<details>
+<summary>How do planar kV imaging and CBCT differ for localization?</summary>
+<p>Planar views compare projections and can show landmarks or markers. CBCT reconstructs a volume and can show soft-tissue relationships.</p>
+</details>
+
+<details>
+<summary>Why can a bone match disagree with a soft-tissue match?</summary>
+<p>The target or organ can move relative to the skeleton.</p>
+</details>
+
+<details>
+<summary>What is imaging-to-treatment coincidence?</summary>
+<p>The correspondence between imaging coordinates and the treatment beam’s coordinate system.</p>
+</details>
+
+<details>
+<summary>Why does a metal artifact matter even if most of the CBCT looks acceptable?</summary>
+<p>An artifact can obscure or bias the landmarks within the specific region used for the match.</p>
+</details>
+
+<details>
+<summary>What belongs in a review of imaging dose?</summary>
+<p>Modality, protocol, scan region, acquisition frequency, and how the exposure relates to the clinical imaging task.</p>
+</details>
 
 ## 6. Questions for Understanding
 

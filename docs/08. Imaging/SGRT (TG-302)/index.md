@@ -1,4 +1,4 @@
-# 8.7 Surface-Guided Radiation Therapy
+# 8.7 SGRT (TG-302)
 
 ## 1. Topic
 
@@ -14,14 +14,41 @@
 
 - [AAPM TG-147 — Nonradiographic localization QA](https://www.aapm.org/pubs/reports/detail.asp?docid=127)
 
+- [AAPM TG-180 — Image guidance dose](https://www.aapm.org/pubs/reports/detail.asp?docid=174)
+- [AAPM TG-100 — Risk analysis for radiation therapy QA](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
+
 ## 4. Practice
 
 - Compare surface guidance, planar imaging, CBCT, and ultrasound for initial setup, intrafraction monitoring, and internal target localization.
 
 ## 5. Study Resources
 
-- [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
-- [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+### Flashcards { #flashcards }
+
+<details>
+<summary>What does the region of interest control?</summary>
+<p>It determines which part of the measured surface contributes to position and motion estimates.</p>
+</details>
+
+<details>
+<summary>When is a camera-acquired reference useful?</summary>
+<p>It can record the external surface at a position already verified by independent imaging for intrafraction monitoring.</p>
+</details>
+
+<details>
+<summary>Why test camera occlusion during commissioning?</summary>
+<p>The gantry, couch, or accessories can block views during actual delivery and degrade tracking.</p>
+</details>
+
+<details>
+<summary>What does an SGRT gating test evaluate?</summary>
+<p>Whether the beam responds correctly to motion or loss of tracking under the conditions being commissioned.</p>
+</details>
+
+<details>
+<summary>Can surface position establish internal target position on its own?</summary>
+<p>The external surface is a surrogate. Its relationship to internal anatomy depends on the site and workflow.</p>
+</details>
 
 ## 6. Questions for Understanding
 
