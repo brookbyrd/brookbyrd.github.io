@@ -1,8 +1,16 @@
-import {member, signIn} from "../member/member.js";
+import {getMember} from "../member/member.js";
 const MODEL = "Qwen2.5-0.5B-Instruct-q4f32_1-MLC";
 const HISTORY_LIMIT = 50;
 const STOP_WORDS = new Set("a an and are as be can do does for from how in is it of on or say that the to under was were what when which with about".split(" "));
 let records = [];
+let sharedRecords = [];
+let signedIn = false;
+const publicUrl = "https://raw.githubusercontent.com/brookbyrd/brookbyrd.github.io/main/public-library/shared.json";
+async function fetchJson(url) {
+  const response = await fetch(url, {credentials:"omit", referrerPolicy:"no-referrer"});
+  if (!response.ok) throw new Error("Could not load shared library.");
+  return response.json();
+}
 let enginePromise;
 let restored = false;
 let savedOnDevice = false;
@@ -12,13 +20,19 @@ panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask Birdie, the AI assistant</h2><button type="button" data-close aria-label="Close">×</button></header>
-  <p>Reports and history stay on this device.</p>
+  <p>Search Eye View and shared reports. Personal files and history stay on this device.</p>
   <p data-library role="status">Checking this browser for a saved library…</p>
   <details data-manage-library hidden>
-    <summary>Report library</summary>
-    <label for="reports-bundle">Import library</label>
-    <input id="reports-bundle" type="file" accept=".json,.gz">
+    <summary>Private report library</summary>
+    <label for="reports-bundle">Add reports</label>
+    <input id="reports-bundle" type="file" multiple>
+    <small>PDF, Office, text, images, or a Birdie library export.</small>
     <button type="button" data-forget hidden>Forget saved library</button>
+  </details>
+  <details data-publish hidden><summary>Publish shared reports</summary>
+    <label>Choose reports for everyone <input type="file" multiple data-public-files></label>
+    <p data-publish-status role="status"></p>
+    <a href="https://github.com/brookbyrd/brookbyrd.github.io/upload/main/public-library" target="_blank" rel="noopener noreferrer">Publish shared.json on GitHub</a>
   </details>
   <form data-question-form>
     <label for="reports-question">Question or citation</label>
@@ -53,12 +67,15 @@ let launcher;
 document.querySelectorAll("[data-report-panel]").forEach(button => {
   button.addEventListener("click", async () => {
     try {
-      if (!(await member)) { await signIn(); return; }
+      const user = await getMember();
+      signedIn = Boolean(user);
+      panel.querySelector("[data-publish]").hidden = user?.profile.sub !== "01dbd5f0-2081-705d-6483-4b40e8f96961";
+      panel.querySelector("[data-history]").hidden = !signedIn;
     } catch { window.alert("Sign-in is unavailable. Please try again."); return; }
     launcher = button;
     panel.showModal();
     if (!restored) void restoreLibrary();
-    else void refreshHistory();
+    else if (signedIn) void refreshHistory();
   });
 });
 panel.querySelector("[data-close]").onclick = () => panel.close();
@@ -70,6 +87,10 @@ function ready(value) {
 ready(false);
 
 function regulationLink(value) {
+  try {
+    const parsed = new URL(value, location.origin);
+    if (value && parsed.origin === location.origin && (value.startsWith("/") || value.startsWith(location.origin + "/"))) return parsed.href;
+  } catch {}
   return /^https:\/\/www\.ecfr\.gov\/current\/title-10(?:\/[a-zA-Z0-9_.-]+)*$/.test(value) ? value : "";
 }
 
@@ -80,7 +101,11 @@ async function importLibrary(file) {
   if (data.format !== "dr-byrd-report-library-v1" || !Array.isArray(data.passages) || !data.passages.length) {
     throw new Error("Choose a Dr. Byrd report library export.");
   }
-  return data.passages.map(row => {
+  return data.passages;
+}
+
+function indexRows(rows) {
+  return rows.map(row => {
     if (!Array.isArray(row) || row.length !== 4 || row.some(value => typeof value !== "string")) {
       throw new Error("A library passage is invalid.");
     }
@@ -90,7 +115,7 @@ async function importLibrary(file) {
 }
 
 async function libraryStorage(mode, operation) {
-  const user = await member;
+  const user = await getMember();
   if (!user || user.expired) throw new Error("Sign in to open your library.");
   const database = await new Promise((resolve, reject) => {
     const request = indexedDB.open("eye-view-member:" + user.profile.sub, 1);
@@ -204,14 +229,14 @@ function busy(value) {
   clearHistory.disabled = value;
   bundleInput.disabled = value;
   forgetButton.disabled = value;
-  ready(!value && records.length > 0);
+  ready(!value && (records.length > 0 || sharedRecords.length > 0));
 }
 
 function libraryMessage() {
-  libraryControls.hidden = false;
+  libraryControls.hidden = !signedIn;
   libraryControls.open = !records.length;
   forgetButton.hidden = !savedOnDevice && !records.length;
-  if (!records.length) return "No library loaded.";
+  if (!records.length) return sharedRecords.length ? "Shared library ready." : "No library loaded.";
   const count = records.length.toLocaleString();
   return savedOnDevice ? `${count} passages loaded. Library saved in this browser.`
     : `${count} passages loaded for this tab. Browser storage was unavailable.`;
@@ -227,11 +252,25 @@ async function restoreLibrary() {
   restored = true;
   busy(true);
   libraryStatus.textContent = "Checking this browser for a saved library…";
+  const sharedErrors = [];
+  for (const [name,url] of [["Eye View pages",new URL("./site-passages.json",import.meta.url)],["Shared reports",publicUrl]]) {
+    try {
+      const data = await fetchJson(url);
+      sharedRecords = sharedRecords.concat(indexRows(Array.isArray(data) ? data : data.passages));
+    } catch { sharedErrors.push(name + " unavailable."); }
+  }
   try {
+    if (!signedIn) { libraryStatus.textContent = libraryMessage(); return; }
     const file = await libraryStorage("readonly", store => store.get("current"));
     if (file) {
       savedOnDevice = true;
-      records = await importLibrary(file);
+      records = indexRows(await importLibrary(file));
+    }
+    const imports = await libraryStorage("readonly", store => store.getAll(importRange()));
+    for (const entry of imports) {
+      records = records.concat(indexRows(entry.rows));
+      loadedImports.add(entry.id);
+      savedOnDevice = true;
     }
     libraryStatus.textContent = libraryMessage();
   } catch {
@@ -239,41 +278,44 @@ async function restoreLibrary() {
     libraryStatus.textContent = savedOnDevice ? "The saved library could not be opened. Import a fresh copy or forget the saved library."
       : "Could not check for a saved library. You can import it for this tab.";
   } finally {
-    await refreshHistory();
+    if (signedIn) await refreshHistory();
+    if (sharedErrors.length) libraryStatus.textContent += " " + sharedErrors.join(" ");
     busy(false);
   }
 }
 
+const loadedImports = new Set();
+const importRange = () => IDBKeyRange.bound("import:", "import:~");
 bundleInput.addEventListener("change", async () => {
-  const file = bundleInput.files[0];
-  if (!file) return;
+  const files = [...bundleInput.files];
+  if (!files.length) return;
   bundleInput.value = "";
-  // This browser-level request grants site storage, never access to a directory.
-  try {
-    navigator.storage?.persist?.().catch(() => {});
-  } catch {
-    // Some browsers deny the request even when standard storage is available.
-  }
   busy(true);
   clearResults();
-  libraryStatus.textContent = "Reading your library locally…";
+  const messages = [];
+  let duplicates = 0;
   try {
-    const imported = await importLibrary(file);
-    try {
-      await libraryStorage("readwrite", store => store.put(file, "current"));
-      savedOnDevice = true;
-      records = imported;
-      libraryStatus.textContent = libraryMessage();
-    } catch {
-      records = imported;
-      forgetButton.hidden = false;
-      libraryStatus.textContent = "Loaded for this tab. The browser could not save this import.";
+    const {extract} = await import("./import/documents.js");
+    for (const file of files) {
+      libraryStatus.textContent = "Reading " + file.name + "…";
+      try {
+        const hash = new Uint8Array(await crypto.subtle.digest("SHA-256", await file.arrayBuffer()));
+        const id = "import:" + [...hash].map(n => n.toString(16).padStart(2,"0")).join("");
+        if (loadedImports.has(id)) { duplicates++; continue; }
+        const rows = /\.(json|gz)$/i.test(file.name) ? await importLibrary(file) : await extract(file);
+        const indexed = indexRows(rows);
+        await libraryStorage("readwrite", store => store.put({id, rows}, id));
+        loadedImports.add(id);
+        records = records.concat(indexed);
+        savedOnDevice = true;
+      } catch (error) {
+        messages.push(file.name + " — " + (error.name === "QuotaExceededError"
+          ? "Browser storage is full." : error.message || "Could not read this file."));
+      }
     }
-  } catch {
-    libraryStatus.textContent = records.length
-      ? "Could not open that file. Your previous library is still loaded."
-      : "Could not open this library. Choose the report library export again.";
-  } finally {
+  } catch { messages.push("Could not load the local document reader. Reload and try again."); }
+  finally {
+    libraryStatus.textContent = [libraryMessage(), duplicates ? duplicates + " already imported." : "", ...messages].filter(Boolean).join(" ");
     busy(false);
   }
 });
@@ -281,7 +323,11 @@ bundleInput.addEventListener("change", async () => {
 forgetButton.addEventListener("click", async () => {
   busy(true);
   try {
-    if (savedOnDevice) await libraryStorage("readwrite", store => store.delete("current"));
+    if (savedOnDevice) await libraryStorage("readwrite", store => {
+      store.delete(importRange());
+      return store.delete("current");
+    });
+    loadedImports.clear();
     savedOnDevice = false;
     records = [];
     clearResults();
@@ -300,7 +346,7 @@ function retrieve(question) {
   if (!terms.length) return [];
   const patterns = terms.map(term => new RegExp(`\\b${term.replace(".", "\\.")}\\b`));
   const top = [];
-  for (const record of records) {
+  for (const record of [...records, ...sharedRecords]) {
     let score = 0, matched = 0;
     for (const pattern of patterns) {
       const titleMatch = pattern.test(record.lowerTitle);
@@ -379,7 +425,7 @@ async function generate(question, results) {
 form.addEventListener("submit", async event => {
   event.preventDefault();
   const question = form.querySelector("input").value.trim();
-  if (!records.length || !question) return;
+  if ((!records.length && !sharedRecords.length) || !question) return;
   const date = Date.now();
   let results = [];
   let picked;
@@ -406,8 +452,41 @@ form.addEventListener("submit", async event => {
     status.textContent = navigator.gpu ? "The model could not complete an answer. You can still use report search." : "On-device AI needs a WebGPU-capable browser. You can still use report search.";
   } finally {
     const citations = (picked ? [results[picked.source - 1]] : results).map(({title, locator, url}) => ({title, locator, url}));
-    await rememberQuestion({question, date, quote: picked?.text || "", citations,
+    if (signedIn) await rememberQuestion({question, date, quote: picked?.text || "", citations,
       label: picked ? "AI answer" : citations.length ? (label === "AI answer" ? "Sources found" : "Search") : "No sources found"});
     busy(false);
   }
+});
+
+panel.querySelector("[data-public-files]").addEventListener("change", async event => {
+  const input = event.target;
+  const files = [...input.files];
+  input.value = "";
+  if (!files.length) return;
+  input.disabled = true;
+  const message = panel.querySelector("[data-publish-status]");
+  let name = "";
+  try {
+    const data = await fetchJson(publicUrl);
+    const seen = new Set(data.passages.map(row => JSON.stringify(row)));
+    const {extract} = await import("./import/documents.js");
+    for (const file of files) {
+      name = file.name;
+      message.textContent = "Preparing " + name;
+      const rows = /\.(json|gz)$/i.test(name) ? await importLibrary(file) : await extract(file);
+      indexRows(rows);
+      for (const row of rows) {
+        const key = JSON.stringify(row);
+        if (!seen.has(key)) { seen.add(key); data.passages.push(row); }
+      }
+    }
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data)], {type:"application/json"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "shared.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    message.textContent = "Upload the downloaded shared.json using the link below and commit it to make these passages public.";
+  } catch (error) { message.textContent = (name ? name + " — " : "") + error.message; }
+  finally { input.disabled = false; }
 });

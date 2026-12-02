@@ -24,17 +24,41 @@ async function initialize() {
       loginError = "Sign-in could not finish. Please try again.";
     }
   }
-  const user = await manager.getUser();
-  return user && !user.expired && user.profile.sub ? user : null;
+
 }
-export const member = initialize();
+const initialized = initialize();
+let renewal;
+export async function getMember() {
+  await initialized;
+  const user = await manager.getUser();
+  if (!user?.profile.sub) return null;
+  if (!user.expired && user.expires_in > 30) return user;
+  if (!user.refresh_token) return user.expired ? null : user;
+  if (!renewal) {
+    const refresh = async () => {
+      const latest = await manager.getUser();
+      if (!latest || latest.profile.sub !== user.profile.sub) return null;
+      if (latest.expires_in > 30) return latest;
+      try { return await manager.signinSilent(); }
+      catch (error) {
+        if (error.error !== "invalid_grant") throw error;
+        await manager.removeUser();
+        return null;
+      }
+    };
+    renewal = (navigator.locks ? navigator.locks.request("eye-view-session", refresh) : refresh())
+      .finally(() => { renewal = undefined; });
+  }
+  return renewal;
+}
 window.addEventListener("storage", e => {
-  if (e.key === sessionKey || e.key === null) location.reload();
+  if (e.key === null || (e.key === sessionKey &&
+      JSON.parse(e.oldValue)?.profile?.sub !== JSON.parse(e.newValue)?.profile?.sub)) location.reload();
 });
 window.addEventListener("pageshow", e => { if (e.persisted) location.reload(); });
-manager.events.addAccessTokenExpired(async () => { await manager.removeUser(); location.reload(); });
+manager.events.addAccessTokenExpired(async () => { try { if (!(await getMember())) location.reload(); } catch { /* Retry on next use. */ } });
 export function signIn() {
-  return manager.signinRedirect({prompt: "login", state: {returnTo: location.href}});
+  return manager.signinRedirect({state: {returnTo: location.href}});
 }
 async function signOut() {
   await manager.removeUser();
@@ -52,7 +76,7 @@ export async function installHeader(header) {
   button.style.cssText = "white-space:nowrap;font-size:.65rem;cursor:pointer";
   header.append(button);
   try {
-    const user = await member;
+    const user = await getMember();
     button.textContent = user ? "Sign out" : "Sign in";
     if (user) button.title = "Signed in as " + (user.profile.email || user.profile["cognito:username"] || "member");
     if (loginError) window.alert(loginError);
