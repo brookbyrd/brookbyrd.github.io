@@ -6,14 +6,16 @@
 
 ## Topics { #topics }
 
-- [HDR foundations and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/week-01.md)
-- [Cervical and advanced GYN brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/week-02.md)
-- [Prostate HDR and LDR and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/week-03.md)
-- [Source exchange, QA, risk analysis, and shielding](5.11_Eight_Week_Brachytherapy_Curriculum/week-04.md)
-- [Interstitial GYN, MRI, and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/week-05.md)
-- [Breast APBI, IORT, and surface brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/week-06.md)
-- [Intravascular and plaque brachytherapy, licensing, and source safety](5.11_Eight_Week_Brachytherapy_Curriculum/week-07.md)
-- [Radiopharmaceuticals and PET](5.11_Eight_Week_Brachytherapy_Curriculum/week-08.md)
+- [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md)
+
+- [1. Remote afterloaders, HDR QA, and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/session-01.md)
+- [2. TG-43 dosimetry and interstitial implant systems](5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md)
+- [3. Intracavitary, hybrid, and interstitial GYN brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md)
+- [4. LDR and HDR prostate brachytherapy and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/session-04.md)
+- [5. Breast APBI, IORT, and surface brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/session-05.md)
+- [6. Eye plaque and intravascular brachytherapy](5.11_Eight_Week_Brachytherapy_Curriculum/session-06.md)
+- [7. Radiopharmaceutical therapy, licensing, and radiation safety](5.11_Eight_Week_Brachytherapy_Curriculum/session-07.md)
+- [8. HDR shielding, brachytherapy events, and program safety](5.11_Eight_Week_Brachytherapy_Curriculum/session-08.md)
 
 ---
 
@@ -74,4 +76,4 @@
 
 ## Last Updated { #last-updated }
 
-November 30, 2026
+December 3, 2026

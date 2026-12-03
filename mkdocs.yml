@@ -69,16 +69,14 @@ nav:
   - 05. Brachytherapy:
       - Overview of Brachytherapy: 05. Brachytherapy/index.md
       - 5.0 Radiation Units: 05. Brachytherapy/5.0. Radiation Units/index.md
-      - 5.1 TG-43 Dosimetry Formulism: 05. Brachytherapy/5.1. TG-43 Dosimetry Formulism/index.md
-      - 5.2 Brachy QA: 05. Brachytherapy/5.2. Brachy QA/index.md
-      - 5.3 Source Exchange: 05. Brachytherapy/5.3. Source Exchange/index.md
-      - 5.4 Vaginal Cylinder: 05. Brachytherapy/5.4. Vaginal Cylinder/index.md
-      - 5.5 Gyn Brachy: 05. Brachytherapy/5.5. Gyn Brachy/index.md
-      - 5.6 Surface Brachy: 05. Brachytherapy/5.6 Surface Brachy/index.md
-      - 5.7 Prostate Brachy: 05. Brachytherapy/5.7. Prostate Brachy/index.md
-      - 5.8 Ultrasound QA: 05. Brachytherapy/5.8. Ultrasound QA/index.md
-      - 5.9 Radiopharmaceuticals: 05. Brachytherapy/5.9. Radiopharmaceuticals/index.md
-      - 5.10 Radiation Safety: 05. Brachytherapy/5.10. Radiation Safety/index.md
+      - "1. Remote afterloaders, HDR QA, and vaginal cylinders": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-01.md
+      - "2. TG-43 dosimetry and interstitial implant systems": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md
+      - "3. Intracavitary, hybrid, and interstitial GYN brachytherapy": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md
+      - "4. LDR and HDR prostate brachytherapy and ultrasound QA": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-04.md
+      - "5. Breast APBI, IORT, and surface brachytherapy": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-05.md
+      - "6. Eye plaque and intravascular brachytherapy": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-06.md
+      - "7. Radiopharmaceutical therapy, licensing, and radiation safety": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-07.md
+      - "8. HDR shielding, brachytherapy events, and program safety": 05. Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-08.md
 
   - 06. Proton Therapy:
       - Overview of Proton Therapy: 06. Proton Therapy/index.md
