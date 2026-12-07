@@ -182,7 +182,7 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 
 ## Study resources
 
-- [🧠 Flashcards for 5.3](../Flashcards/index.md#topic-5-3)
+- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
 ## Questions for understanding
 

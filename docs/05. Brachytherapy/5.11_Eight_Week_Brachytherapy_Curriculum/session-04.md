@@ -105,7 +105,7 @@ Read alongside [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.
 
 ## Study resources
 
-- [🧠 Flashcards for 5.4](../Flashcards/index.md#topic-5-4)
+- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
 ## Questions for understanding
 

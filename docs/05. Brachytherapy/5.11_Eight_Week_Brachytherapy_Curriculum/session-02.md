@@ -142,7 +142,7 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 
 ## Study resources
 
-- [🧠 Flashcards for 5.2](../Flashcards/index.md#topic-5-2)
+- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
 ## Questions for understanding
 

@@ -201,7 +201,7 @@ Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/
 
 ## Study resources
 
-- [🧠 Flashcards for 5.7](../Flashcards/index.md#topic-5-7)
+- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
 ## Questions for understanding
 

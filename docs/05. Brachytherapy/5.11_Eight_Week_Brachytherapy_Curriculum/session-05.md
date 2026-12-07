@@ -81,7 +81,7 @@ Read alongside [ABS breast consensus statements](https://www.americanbrachythera
 
 ## Study resources
 
-- [🧠 Flashcards for 5.5](../Flashcards/index.md#topic-5-5)
+- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
 ## Questions for understanding
 

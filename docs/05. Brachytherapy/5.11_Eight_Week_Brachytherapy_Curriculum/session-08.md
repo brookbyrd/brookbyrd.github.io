@@ -92,7 +92,7 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 ## Study resources
 
-- [🧠 Flashcards for 5.8](../Flashcards/index.md#topic-5-8)
+- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
 ## Questions for understanding
 
