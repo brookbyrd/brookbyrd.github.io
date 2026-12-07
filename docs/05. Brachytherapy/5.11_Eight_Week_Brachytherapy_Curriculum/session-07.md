@@ -1,4 +1,4 @@
-# 7. Radiopharmaceutical therapy, licensing, medical use, patient release and shipping
+# 5.7 Radiopharmaceutical therapy, licensing, medical use, patient release and shipping
 
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>

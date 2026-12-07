@@ -8,14 +8,14 @@
 
 - [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md)
 
-- [1. Remote afterloaders, daily QA and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/session-01.md)
-- [2. TG-43U1, MBDCA, source exchange QA and well chambers](5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md)
-- [3. Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md)
-- [4. Prostate brachytherapy (LDR and HDR) and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/session-04.md)
-- [5. APBI and IORT](5.11_Eight_Week_Brachytherapy_Curriculum/session-05.md)
-- [6. Interstitial implant dosimetry systems, surface brachytherapy and eye plaques](5.11_Eight_Week_Brachytherapy_Curriculum/session-06.md)
-- [7. Radiopharmaceutical therapy, licensing, medical use, patient release and shipping](5.11_Eight_Week_Brachytherapy_Curriculum/session-07.md)
-- [8. HDR shielding, program safeguards, FMEA and brachytherapy plan checks](5.11_Eight_Week_Brachytherapy_Curriculum/session-08.md)
+- [5.1 Remote afterloaders, daily QA and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/session-01.md)
+- [5.2 TG-43U1, MBDCA, source exchange QA and well chambers](5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md)
+- [5.3 Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md)
+- [5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/session-04.md)
+- [5.5 APBI and IORT](5.11_Eight_Week_Brachytherapy_Curriculum/session-05.md)
+- [5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques](5.11_Eight_Week_Brachytherapy_Curriculum/session-06.md)
+- [5.7 Radiopharmaceutical therapy, licensing, medical use, patient release and shipping](5.11_Eight_Week_Brachytherapy_Curriculum/session-07.md)
+- [5.8 HDR shielding, program safeguards, FMEA and brachytherapy plan checks](5.11_Eight_Week_Brachytherapy_Curriculum/session-08.md)
 
 ---
 

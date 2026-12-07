@@ -1,4 +1,4 @@
-# 8. HDR shielding, program safeguards, FMEA and brachytherapy plan checks
+# 5.8 HDR shielding, program safeguards, FMEA and brachytherapy plan checks
 
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>

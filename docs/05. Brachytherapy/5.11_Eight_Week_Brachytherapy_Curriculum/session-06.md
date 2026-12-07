@@ -1,4 +1,4 @@
-# 6. Interstitial implant dosimetry systems, surface brachytherapy and eye plaques
+# 5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques
 
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
