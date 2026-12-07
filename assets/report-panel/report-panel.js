@@ -39,7 +39,7 @@ panel.innerHTML = `
   </details>
   <form data-question-form>
     <label for="reports-question">Question or citation</label>
-    <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
+    <input id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
     <div class="report-actions"><button type="submit">Ask Birdie</button></div>
   </form>
   <p data-status role="status"></p><div data-answer></div><ol data-sources></ol>
@@ -57,6 +57,15 @@ const status = panel.querySelector("[data-status]");
 const answer = panel.querySelector("[data-answer]");
 const sources = panel.querySelector("[data-sources]");
 const form = panel.querySelector("[data-question-form]");
+const questionInput = form.querySelector("#reports-question");
+questionInput.addEventListener("keydown", event => {
+  if (event.key !== "Tab" || event.shiftKey || event.altKey || event.ctrlKey || event.metaKey ||
+      event.isComposing || questionInput.value || !questionInput.placeholder) return;
+  event.preventDefault();
+  questionInput.value = questionInput.placeholder;
+  questionInput.setSelectionRange(questionInput.value.length, questionInput.value.length);
+  questionInput.dispatchEvent(new Event("input", {bubbles: true}));
+});
 const libraryControls = panel.querySelector("[data-manage-library]");
 const bundleInput = panel.querySelector("[type=file]");
 const forgetButton = panel.querySelector("[data-forget]");
