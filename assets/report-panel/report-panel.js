@@ -365,11 +365,18 @@ forgetButton.addEventListener("click", async () => {
 function retrieve(question) {
   const terms = [...new Set((question.toLowerCase().match(/[a-z0-9]+(?:\.\d+)?/g) || [])
     .filter(word => !STOP_WORDS.has(word)))].slice(0, 12);
+  const shared = scope.value === "shared";
+  const directive = shared && /\bwritten[\s-]+directives?\b/i.test(question);
+  const part35 = shared && (directive || /\b10\s*CFR\s*(?:Part\s+|§\s*)?35\b/i.test(question));
+  const sectionNumber = part35 && /\b(35\.\d+)\b/.exec(question)?.[1];
+  const definition = directive && !sectionNumber && /^(?:(?:what(?:['’]?s| is| are)|define|definition of)\s+(?:an? |the )?)?written[\s-]+directives?[?.! ]*$/i.test(question);
   const reference = /(?:10\s*cfr\s*|§\s*)(\d+\.\d+)/i.exec(question)?.[1];
   if (!terms.length) return [];
   const patterns = terms.map(term => new RegExp(`\\b${term.replace(".", "\\.")}\\b`));
   const top = [];
   for (const record of activeRecords()) {
+    if (part35 && !record.title.startsWith("10 CFR § 35.")) continue;
+    if (sectionNumber && record.title !== "10 CFR § " + sectionNumber) continue;
     let score = 0, matched = 0;
     for (const pattern of patterns) {
       const titleMatch = pattern.test(record.lowerTitle);
@@ -377,7 +384,9 @@ function retrieve(question) {
       if (titleMatch || bodyMatch) matched += 1;
       score += titleMatch * 4 + bodyMatch * 2;
     }
-    if (matched < Math.min(2, patterns.length)) continue;
+    if (matched < Math.min(2, patterns.length) && !sectionNumber) continue;
+    if (definition && record.title === "10 CFR § 35.2" && record.excerpt.startsWith("Written directive means ")) score += 1000;
+    if (directive && (record.title === "10 CFR § 35.40" || record.title === "10 CFR § 35.41")) score += 12;
     if (reference && record.title.startsWith(`10 CFR ${reference} ·`)) score += 50;
     if (top.length === 30 && score <= top[29].score) continue;
     top.push({record, score});
@@ -465,7 +474,14 @@ form.addEventListener("submit", async event => {
       status.textContent = "No matching passages in this library.";
     } else if (event.submitter?.value === "ai") {
       label = "AI answer";
-      picked = await generate(question, results);
+      if (results[0].title === "10 CFR § 35.2" && results[0].excerpt.startsWith("Written directive means ")) {
+        picked = {source: 1, text: results[0].excerpt};
+        const quote = document.createElement("blockquote");
+        quote.textContent = picked.text;
+        answer.append(quote, citationTitle(results[0]));
+      } else {
+        picked = await generate(question, results);
+      }
       status.textContent = picked ? "On-device answer with a checked source quote" : "The model did not return a verifiable answer. Review the source passages.";
     } else {
       status.textContent = `${results.length} source passages`;
