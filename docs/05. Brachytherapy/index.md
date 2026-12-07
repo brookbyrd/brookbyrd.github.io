@@ -8,12 +8,12 @@
 
 [Practice questions and flashcards](Flashcards/index.md) · [Figure and table index](#figure-index)
 
-## Rotation chapters { #topics }
+## Chapters { #topics }
 
 Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Practice units](Flashcards/index.md#5.0-questions)
 
 <ol class="brachy-topics">
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span> <span><b>Remote afterloaders</b><small>Daily QA and vaginal cylinders</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span> <span><b>Remote afterloaders, daily QA and vaginal cylinders</b><small>Tests and tolerances · Cuff anatomy · Template-based and manual planning · Fractionation and prescription points</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/"><span class="chapter-number">5.2</span> <span><b>Source dosimetry</b><small>TG-43U1, MBDCA, source exchange QA and well chambers</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/"><span class="chapter-number">5.3</span> <span><b>GYN brachytherapy</b><small>Cervix, MRI, applicator commissioning, endometrial cancer and EQD2</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/"><span class="chapter-number">5.4</span> <span><b>Prostate brachytherapy</b><small>LDR and HDR implants, ultrasound QA</small></span></a></li>

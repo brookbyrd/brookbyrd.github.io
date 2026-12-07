@@ -6,7 +6,23 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
+
+## Discussion topics
+
+**[Systems of Interstitial Implant Dosimetry](#systems-of-interstitial-implant-dosimetry)**
+
+- Manchester, Quimby, Paris systems
+
+**[Surface Brachy](#surface-brachy)**
+
+- Leipzig/Valencia and flap-based applicators
+- Clinical workflow, commissioning, dose calc for surface brachy.
+
+**[Eye Plaque Brachytherapy](#eye-plaque-brachytherapy)**
+
+- Fundus diagram
+- Typical Rx and clinical workflow
+- COMS clinical trial guidance
 
 <section class="rotation-notes"><h2>Implant geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system.</td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface.</td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures.</td></tr></tbody></table><figure id="fig-r5-slide-108" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure></div></section>
 
@@ -107,7 +123,7 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 - [TG 129](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
 - [TG 221](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
 
-<details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/19XbdkcIYu5SdUBU7gVIzEtyxtiBHCUef/view?usp=drivesdk">ABS · Ophthalmic plaque brachytherapy consensus</a><small>Week 8 - ABS consensus on plaques brachyhterapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1N2Fxsv29QgP4n9_j7QxAlHH3rzBH8-am/view?usp=drivesdk">AAPM TG-60 · Intravascular brachytherapy</a><small>Week 9 - TG 60_intravascular brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1JsrfbsZM4pUDvIvzhzg2jof_2ZO4zd_u/view?usp=drivesdk">AAPM TG-167 · Innovative brachytherapy devices</a><small>Week 9 - TG 167 Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</small></li><li><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s notes · Brachytherapy Dosimetry</a><small>Brachytherapy Dosimetry.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>Week 7 - MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/19XbdkcIYu5SdUBU7gVIzEtyxtiBHCUef/view?usp=drivesdk">ABS · Ophthalmic plaque brachytherapy consensus</a><small>ABS consensus on plaques brachyhterapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1N2Fxsv29QgP4n9_j7QxAlHH3rzBH8-am/view?usp=drivesdk">AAPM TG-60 · Intravascular brachytherapy</a><small>TG 60_intravascular brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1JsrfbsZM4pUDvIvzhzg2jof_2ZO4zd_u/view?usp=drivesdk">AAPM TG-167 · Innovative brachytherapy devices</a><small>TG 167 Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</small></li><li><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s notes · Brachytherapy Dosimetry</a><small>Brachytherapy Dosimetry.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 ## Additional readings
 
@@ -119,7 +135,7 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 
 ## Practicum
 
-- Observe an eye proton plan and discuss with mentor the pros and cons of eye plaques vs proton eyeline.
+- Observe an eye proton plan and compare eye plaques with ocular proton therapy.
 
 ## Radiation safety summary
 

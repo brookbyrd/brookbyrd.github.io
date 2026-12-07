@@ -6,7 +6,24 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-Week of 12/28/26 · Mentors: Lucas Sapienza and Brook Byrd
+
+## Discussion topics
+
+**[Cervical brachytherapy: T&R, T&O, Vienna (Hybrid IC/IS)](#cervical-brachytherapy-tr-to-vienna-hybrid-icis)**
+
+- Anatomy and clinical background
+- Manchester system (points A, B, bladder, rectum points) and dose reporting.
+- Image-based (CT, MRI) treatment planning.
+- Prescriptions and OAR dose limits.
+- Benefit and types of hybrid applicators
+
+**[MRI in GYN brachy](#mri-in-gyn-brachy)**
+
+**[Applicator Commissioning](#applicator-commissioning)**
+
+**[Medically Inoperable endometrial cancer](#medically-inoperable-endometrial-cancer)**
+
+**[ABS EQD2 spreadsheet and how we use it](#abs-eqd2-spreadsheet-and-how-we-use-it)**
 
 <section class="rotation-notes"><h2>GYN applicators</h2><div class="notes-spread"><table><thead><tr><th scope="col">Geometry</th><th scope="col">Where the source can dwell</th></tr></thead><tbody><tr><th scope="row">Intracavitary</th><td>In the tandem and ring or ovoids. The applicator defines the available source paths.</td></tr><tr><th scope="row">Hybrid</th><td>In the intracavitary applicator and supplementary needles extending into tissue.</td></tr><tr><th scope="row">Interstitial</th><td>In implanted needles or catheters arranged around the target.</td></tr></tbody></table><figure id="fig-r5-slide-40" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a><figcaption><strong>Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>Brook Byrd, R5 Reading Notes, slide 40.</small></figcaption></figure></div></section>
 
@@ -218,7 +235,7 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 - [ABS Consensus guidelines for interstitial vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
 - [Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy](https://doi.org/10.1016/j.radonc.2010.06.004)
 
-<details class="course-sources"><summary>Supplied course files (9)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1h59x03zFRE6cFYYCJlaXpR10ecuKySdV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part I</a><small>Week 2 - ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li><a href="https://drive.google.com/file/d/1DXKtq7ymSVWhVndvPb3m6u2oF6BOmEpV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part II</a><small>Week 2 - ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li><a href="https://drive.google.com/file/d/1yvOoWhopBpwq2PIFNRmVDro3Gx78NZZE/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part III</a><small>Week 2 - ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li><a href="https://drive.google.com/file/d/19gAtBnoy5SmHZPzonJTPsCvmn9_6JdP_/view?usp=drivesdk">ABS · Interstitial brachytherapy for vaginal cancer</a><small>Week 5 - ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li><a href="https://drive.google.com/file/d/1wiYnGahYgD4oSDA_OLMUnBh1b-MGqCh1/view?usp=drivesdk">Equivalent doses in HDR brachytherapy</a><small>Week 5 - A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1IYbZaSCYfPFbQQWVb5WkM98UHJ-XU-ZU/view?usp=drivesdk">Instructions for GYN radiobiology worksheets</a><small>Week 5 - instructions_radiobiology_spreadsheets.pdf</small></li><li><a href="https://drive.google.com/file/d/1gtc9xOZq53grWW4cPeSknX31BfsV9gjf/view?usp=drivesdk">Varian · Ring and tandem treatment planning</a><small>Week 2 - Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li><a href="https://drive.google.com/file/d/1lWhtki_nvWY5N1h5QDFjcQivPhoaxxsr/view?usp=drivesdk">Megan’s notes · Guidelines</a><small>Guidelines.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>Week 7 - MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (9)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1h59x03zFRE6cFYYCJlaXpR10ecuKySdV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part I</a><small>ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li><a href="https://drive.google.com/file/d/1DXKtq7ymSVWhVndvPb3m6u2oF6BOmEpV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part II</a><small>ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li><a href="https://drive.google.com/file/d/1yvOoWhopBpwq2PIFNRmVDro3Gx78NZZE/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part III</a><small>ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li><a href="https://drive.google.com/file/d/19gAtBnoy5SmHZPzonJTPsCvmn9_6JdP_/view?usp=drivesdk">ABS · Interstitial brachytherapy for vaginal cancer</a><small>ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li><a href="https://drive.google.com/file/d/1wiYnGahYgD4oSDA_OLMUnBh1b-MGqCh1/view?usp=drivesdk">Equivalent doses in HDR brachytherapy</a><small>A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1IYbZaSCYfPFbQQWVb5WkM98UHJ-XU-ZU/view?usp=drivesdk">Instructions for GYN radiobiology worksheets</a><small>instructions_radiobiology_spreadsheets.pdf</small></li><li><a href="https://drive.google.com/file/d/1gtc9xOZq53grWW4cPeSknX31BfsV9gjf/view?usp=drivesdk">Varian · Ring and tandem treatment planning</a><small>Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li><a href="https://drive.google.com/file/d/1lWhtki_nvWY5N1h5QDFjcQivPhoaxxsr/view?usp=drivesdk">Megan’s notes · Guidelines</a><small>Guidelines.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 ## Additional readings
 

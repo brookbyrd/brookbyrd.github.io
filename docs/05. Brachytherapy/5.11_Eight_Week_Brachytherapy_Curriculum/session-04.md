@@ -6,7 +6,18 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-Week of 01/04/27 · Mentors: Hardev Grewal and Mo Saki
+
+## Discussion topics
+
+**[Prostate Brachytherapy (LDR and HDR)](#prostate-brachytherapy-ldr-and-hdr)**
+
+- Anatomy and clinical background for prostate brachy
+- LDR & HDR (workflows, prescriptions, isotopes, pros and cons)
+
+**[Ultrasound QA](#ultrasound-qa)**
+
+- US Fundamentals
+- TG-128 Tests and tolerances
 
 <section class="rotation-notes"><h2>Prostate implants</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled.</td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery.</td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid.</td></tr></tbody></table><figure id="fig-r5-slide-59" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a><figcaption><strong>Peripheral seed loading.</strong> Compare the peripheral seed positions with the urethra in the center of this planning illustration. <small>Brook Byrd, R5 Reading Notes, slide 59.</small></figcaption></figure></div></section>
 
@@ -118,7 +129,7 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 - [ABS consensus guidelines for HDR prostate brachy](https://cancer.ucsf.edu/node/64981)
 - [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](https://doi.org/10.1016/j.brachy.2011.07.005)
 
-<details class="course-sources"><summary>Supplied course files (7)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1UwJaCy_cLuvMVje4ok3rQ-ei_7S6OZIO/view?usp=drivesdk">ABS · HDR prostate brachytherapy guidelines</a><small>Week 3 - ABS guidelines on HDR prostate brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1GoxqzIYr77ewMHqhJUgAhhThwM0nTHJI/view?usp=drivesdk">ABS · TRUS-guided permanent prostate implants</a><small>Week 3 - ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</small></li><li><a href="https://drive.google.com/file/d/12Fst0Q6uHaHNt0uJobs8BMOUJWbReEza/view?usp=drivesdk">AAPM TG-64 · Permanent prostate seed implants</a><small>Week 3 - TG 64_permanent prostate seed implant brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA</a><small>Week 3 - TG 128_QA for prostate brachytherapy ultrasound.pdf</small></li><li><a href="https://drive.google.com/file/d/1NaxvaVayid-PT2zyL4pjfYSTmp49jUf0/view?usp=drivesdk">AAPM TG-137 · Permanent prostate implant dose reporting</a><small>Week 3 - TG 137_dose prescriptions for PSI.pdf</small></li><li><a href="https://drive.google.com/file/d/1-BYGOppnFIQr4DkPHheCjgLehZo-mcVL/view?usp=drivesdk">Megan’s notes · Prostate Brachy</a><small>Prostate Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>Week 7 - MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (7)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1UwJaCy_cLuvMVje4ok3rQ-ei_7S6OZIO/view?usp=drivesdk">ABS · HDR prostate brachytherapy guidelines</a><small>ABS guidelines on HDR prostate brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1GoxqzIYr77ewMHqhJUgAhhThwM0nTHJI/view?usp=drivesdk">ABS · TRUS-guided permanent prostate implants</a><small>ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</small></li><li><a href="https://drive.google.com/file/d/12Fst0Q6uHaHNt0uJobs8BMOUJWbReEza/view?usp=drivesdk">AAPM TG-64 · Permanent prostate seed implants</a><small>TG 64_permanent prostate seed implant brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA</a><small>TG 128_QA for prostate brachytherapy ultrasound.pdf</small></li><li><a href="https://drive.google.com/file/d/1NaxvaVayid-PT2zyL4pjfYSTmp49jUf0/view?usp=drivesdk">AAPM TG-137 · Permanent prostate implant dose reporting</a><small>TG 137_dose prescriptions for PSI.pdf</small></li><li><a href="https://drive.google.com/file/d/1-BYGOppnFIQr4DkPHheCjgLehZo-mcVL/view?usp=drivesdk">Megan’s notes · Prostate Brachy</a><small>Prostate Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 ## Additional readings
 

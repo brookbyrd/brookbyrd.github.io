@@ -6,7 +6,18 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-Week of 01/11/27 · Mentors: Brook Byrd, Mo Saki, Hardev Grewal, and Julie Bradley
+
+## Discussion topics
+
+**[APBI](#apbi)**
+
+- Methods for delivery
+- Types of HDR applicators
+- Contouring, dose constraints, prescriptions for HDR APBI.
+
+**[IORT](#iort)**
+
+- Basics of the currently available clinical systems.
 
 <section class="rotation-notes"><h2>Partial-breast irradiation</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">Source and geometry</th></tr></thead><tbody><tr><th scope="row">Balloon-based APBI</th><td>An intracavitary device places one or more source channels inside the surgical cavity.</td></tr><tr><th scope="row">Interstitial APBI</th><td>Multiple catheters surround the tumor bed. Their spacing shapes target coverage.</td></tr><tr><th scope="row">IORT</th><td>An applicator directs electrons or low-energy x-rays at the exposed surgical bed.</td></tr></tbody></table><figure id="fig-r5-slide-77" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure></div></section>
 
@@ -91,7 +102,7 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 - RTOG 0413/NSABP B39 protocol (sections 11-14)
 - APBI: A review of available techniques (Njeh et al)
 
-<details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1jOVTSrl2CVexoyKWcvFWB_M9zeeVrwi6/view?usp=drivesdk">ABS · Partial breast irradiation consensus</a><small>Week 6 - Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li><a href="https://drive.google.com/file/d/1jY5hOtrrVWHFlDbNL5TJTxnxj0wJVy1t/view?usp=drivesdk">ABS · Intraoperative radiation therapy consensus</a><small>Week 6 - ABS consessus statement on IORT.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT</a><small>Week 6 - TG 72.pdf</small></li><li><a href="https://drive.google.com/file/d/1N5wNgpSTvtZoOhAinAIb07auruzoG5rp/view?usp=drivesdk">Megan’s notes · Breast</a><small>Breast.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>Week 7 - MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1jOVTSrl2CVexoyKWcvFWB_M9zeeVrwi6/view?usp=drivesdk">ABS · Partial breast irradiation consensus</a><small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li><a href="https://drive.google.com/file/d/1jY5hOtrrVWHFlDbNL5TJTxnxj0wJVy1t/view?usp=drivesdk">ABS · Intraoperative radiation therapy consensus</a><small>ABS consessus statement on IORT.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT</a><small>TG 72.pdf</small></li><li><a href="https://drive.google.com/file/d/1N5wNgpSTvtZoOhAinAIb07auruzoG5rp/view?usp=drivesdk">Megan’s notes · Breast</a><small>Breast.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 ## Additional readings
 
