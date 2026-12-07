@@ -505,5 +505,13 @@ S_K
 
 ## 5. Study Resources { #study-resources }
 
-- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
-- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+- <a href="/05.%20Brachytherapy/Flashcards/#5.0-cards">Flashcards</a>
+- <a href="/05.%20Brachytherapy/Flashcards/#5.0-questions">ABR Part 2 Question Bank</a>
+
+## ABR-style practice questions { #questions-for-understanding }
+
+<div data-prompt><p><strong>1. What does a becquerel count, and over what interval?</strong></p><details><summary>Show answer and source</summary><p>One nuclear disintegration per second. The becquerel measures source activity.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-0-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-0-1.png" alt="Source excerpt from Megan’s Brachytherapy Dosimetry notes, PDF p. 1"></a><figcaption><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s Brachytherapy Dosimetry notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-0-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
+
+<div data-prompt><p><strong>2. How would you express one curie in becquerels?</strong></p><details><summary>Show answer and source</summary><p>One curie equals 3.7 × 10¹⁰ Bq, or 37 GBq.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-0-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-0-2.png" alt="Source excerpt from Megan’s Brachytherapy Dosimetry notes, PDF p. 1"></a><figcaption><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s Brachytherapy Dosimetry notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-0-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
+
+<div data-prompt><p><strong>3. Which distance correction converts the in-vacuo air-kerma rate into air-kerma strength in the TG-43U1 definition?</strong></p><details><summary>Show answer and source</summary><p>Multiply the air-kerma rate for photons above the specified energy cutoff by the square of the source-to-measurement distance.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-0-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-0-3.png" alt="Source excerpt from Megan’s Brachytherapy Dosimetry notes, PDF p. 1"></a><figcaption><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s Brachytherapy Dosimetry notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-0-3.png">Enlarge excerpt</a></figcaption></figure></details></div>

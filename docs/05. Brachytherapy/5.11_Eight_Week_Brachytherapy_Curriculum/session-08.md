@@ -153,13 +153,10 @@ Place patient identification, independent plan review and the post-treatment sur
 
 Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 12–13 (2023).
 
-## Questions for understanding
+## ABR-style practice questions { #questions-for-understanding }
 
-[Practice this chapter with answers and sources](../Flashcards/index.md#5.8-questions)
+<div data-prompt><p><strong>1. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 124"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<details markdown="1">
-<summary>How would you turn a high-risk failure mode into an independent plan check?</summary>
+<div data-prompt><p><strong>2. After remote afterloading, what must the portable-instrument survey confirm under §35.604(a)?</strong></p><details><summary>Show answer and source</summary><p>Survey both the patient and the remote afterloader to confirm removal of the source from the patient and its return to the shielded position.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-8-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-2.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 51"></a><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 51</a> · <a href="/assets/brachy-study/review/5-8-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-For each failure mode, specify an independent input, a check, the point in the workflow and the action if the check fails. Examples include reconstructing the channel map from the insertion record and reconciling treatment parameters with the written directive.
-
-</details>
+<div data-prompt><p><strong>3. Under §35.41(b)(4), what transfer must the written procedures verify for computer-generated dose calculations?</strong></p><details><summary>Show answer and source</summary><p>They must verify correct transfer of the calculations into the consoles of the applicable therapeutic medical units.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-8-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-3.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 19"></a><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 19</a> · <a href="/assets/brachy-study/review/5-8-3.png">Enlarge excerpt</a></figcaption></figure></details></div>

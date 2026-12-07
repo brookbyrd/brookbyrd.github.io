@@ -139,13 +139,10 @@ Draw the cavity, skin and available source channels. Which dose-shaping choices 
 
 Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49–53 (2023).
 
-## Questions for understanding
+## ABR-style practice questions { #questions-for-understanding }
 
-[Practice this chapter with answers and sources](../Flashcards/index.md#5.5-questions)
+<div data-prompt><p><strong>1. How do the source paths differ between the original MammoSite and Contura balloon applicators?</strong></p><details><summary>Show answer and source</summary><p>The original MammoSite has a single central channel. Contura has five nonparallel channels.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-5-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-5-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 77"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 77</a> · <a href="/assets/brachy-study/review/5-5-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<details markdown="1">
-<summary>How does beam or source geometry change the comparison between APBI and IORT?</summary>
+<div data-prompt><p><strong>2. In the balloon APBI example, how is the evaluation target constructed?</strong></p><details><summary>Show answer and source</summary><p>Expand the balloon by 1 cm, then exclude the balloon, skin and chest wall from the evaluation volume.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-5-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-5-2.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 79"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 79</a> · <a href="/assets/brachy-study/review/5-5-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-Compare electron and low-energy x-ray IORT systems by applicator geometry, depth-dose behavior, shielding and verification before delivery.
-
-</details>
+<div data-prompt><p><strong>3. What physical distinction does TG-72 draw between soft and hard docking for electron IORT?</strong></p><details><summary>Show answer and source</summary><p>Soft docking aligns the accelerator with the applicator across an air gap. Hard docking directly and rigidly couples the applicator to the beam collimation system.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-5-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-5-3.png" alt="Source excerpt from AAPM TG-72 · Electron IORT, PDF p. 6"></a><figcaption><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT, PDF p. 6</a> · <a href="/assets/brachy-study/review/5-5-3.png">Enlarge excerpt</a></figcaption></figure></details></div>

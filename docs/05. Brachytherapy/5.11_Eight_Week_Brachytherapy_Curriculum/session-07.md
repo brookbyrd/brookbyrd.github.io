@@ -292,13 +292,10 @@ Trace the path to the treatment site for each therapy. Arterial perfusion and mi
 
 Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radiopharmaceuticals*, opening discussions.
 
-## Questions for understanding
+## ABR-style practice questions { #questions-for-understanding }
 
-[Practice this chapter with answers and sources](../Flashcards/index.md#5.7-questions)
+<div data-prompt><p><strong>1. Under §35.75(a) in the supplied CFR, whose dose determines whether a treated individual may be released, and what is the criterion?</strong></p><details><summary>Show answer and source</summary><p>The total effective dose equivalent to any other individual from exposure to the released individual must be unlikely to exceed 5 mSv (0.5 rem).</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-7-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-1.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 30"></a><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 30</a> · <a href="/assets/brachy-study/review/5-7-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<details markdown="1">
-<summary>What first decision belongs in the medical-event logic diagram?</summary>
+<div data-prompt><p><strong>2. Under §35.75(b), when must the licensee give instructions, including written instructions, to keep doses to others as low as reasonably achievable?</strong></p><details><summary>Show answer and source</summary><p>When the total effective dose equivalent to any other individual is likely to exceed 1 mSv (0.1 rem).</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-7-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-2.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 30"></a><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 30</a> · <a href="/assets/brachy-study/review/5-7-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-Build the medical-event diagram by identifying the type of administration first. Check the applicable branch of §35.3045, its conditions and exceptions; permanent implants have separate criteria. Review the completed diagram against the rule with the mentor.
-
-</details>
+<div data-prompt><p><strong>3. Why can activity in the body decline faster than the radionuclide’s physical half-life would predict?</strong></p><details><summary>Show answer and source</summary><p>Biological clearance removes activity while radioactive decay proceeds. Effective half-life reflects both processes.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-7-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-3.png" alt="Source excerpt from Megan’s Radiopharmaceuticals notes, PDF p. 1"></a><figcaption><a href="https://drive.google.com/file/d/1J7w2V6bIp-pIdyudkYvRT4kdSjHEemYw/view?usp=drivesdk">Megan’s Radiopharmaceuticals notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-7-3.png">Enlarge excerpt</a></figcaption></figure></details></div>

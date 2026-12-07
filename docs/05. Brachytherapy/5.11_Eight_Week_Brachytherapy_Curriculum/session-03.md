@@ -274,13 +274,10 @@ On one implant, identify Point A and the MRI-defined high-risk target. Explain h
 
 Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 8–16 (2023).
 
-## Questions for understanding
+## ABR-style practice questions { #questions-for-understanding }
 
-[Practice this chapter with answers and sources](../Flashcards/index.md#5.3-questions)
+<div data-prompt><p><strong>1. How do the geometric references for Manchester points A and B differ in the supplied diagram?</strong></p><details><summary>Show answer and source</summary><p>Point A is defined relative to the applicator, 2 cm lateral at the indicated level. Point B is 5 cm lateral to the patient midline at that level.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-3-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 35"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 35</a> · <a href="/assets/brachy-study/review/5-3-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<details markdown="1">
-<summary>How would you check the cumulative target and organ doses across treatment components?</summary>
+<div data-prompt><p><strong>2. What modification makes the illustrated tandem-and-ring applicator a hybrid implant?</strong></p><details><summary>Show answer and source</summary><p>A ring cap with needle channels allows interstitial needles to supplement the intracavitary applicator.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-3-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-2.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 40"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 40</a> · <a href="/assets/brachy-study/review/5-3-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-In the ABS worksheet, enter each external-beam and brachytherapy component separately using its fraction size, fraction count and the appropriate tissue α/β. Check target and organ-at-risk totals independently.
-
-</details>
+<div data-prompt><p><strong>3. Which target geometry motivates adding interstitial needles to the ring in the supplied example?</strong></p><details><summary>Show answer and source</summary><p>A wider or asymmetric target. The needles extend the available source paths while retaining the intracavitary component.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-3-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 40"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 40</a> · <a href="/assets/brachy-study/review/5-3-3.png">Enlarge excerpt</a></figcaption></figure></details></div>

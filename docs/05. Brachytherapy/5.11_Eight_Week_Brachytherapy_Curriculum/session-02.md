@@ -209,13 +209,10 @@ For a shielded applicator, sketch what the TG-43 calculation treats as water. Th
 
 Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 26–31 (2023).
 
-## Questions for understanding
+## ABR-style practice questions { #questions-for-understanding }
 
-[Practice this chapter with answers and sources](../Flashcards/index.md#5.2-questions)
+<div data-prompt><p><strong>1. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 93"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<details markdown="1">
-<summary>Why might the same dwell sequence give different calculated doses in TG-43 and MBDCA?</summary>
+<div data-prompt><p><strong>2. Why can a TG-43 calculation miss the effects of an applicator or an air cavity?</strong></p><details><summary>Show answer and source</summary><p>Its water-medium assumption omits the different material properties of the applicator and the air cavity.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-2-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-2.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 103"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 103</a> · <a href="/assets/brachy-study/review/5-2-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-TG-43 assumes a water medium and reference scatter conditions. A model-based algorithm can use patient materials, applicator shielding and finite scatter. The size and direction of the difference depend on geometry and reporting medium. Commission against benchmark cases, then compare paired clinical calculations with identical dwell positions and times.
-
-</details>
+<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption></figure></details></div>

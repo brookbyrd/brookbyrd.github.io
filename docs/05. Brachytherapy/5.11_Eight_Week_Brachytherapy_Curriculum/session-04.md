@@ -167,13 +167,10 @@ Compare two postimplant scans acquired at different times. Explain how edema can
 
 Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 33–35 (2023).
 
-## Questions for understanding
+## ABR-style practice questions { #questions-for-understanding }
 
-[Practice this chapter with answers and sources](../Flashcards/index.md#5.4-questions)
+<div data-prompt><p><strong>1. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 59"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<details markdown="1">
-<summary>Which ultrasound measurements matter most for reliable needle localization?</summary>
+<div data-prompt><p><strong>2. Why does the timing of a postimplant prostate CT matter for dosimetry?</strong></p><details><summary>Show answer and source</summary><p>Needle-related edema changes prostate geometry and resolves over time. The timing of CT determines which anatomy is used to evaluate the implant.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-4-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-2.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 61"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 61</a> · <a href="/assets/brachy-study/review/5-4-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-In the ultrasound lab, relate a phantom measurement to the clinical error it detects. Check scale, resolution, depth of visualization and grid alignment against the TG-128 test and the local baseline.
-
-</details>
+<div data-prompt><p><strong>3. If ultrasound distance measurements pass, which separate TG-128 test checks whether the needle template corresponds to the displayed grid?</strong></p><details><summary>Show answer and source</summary><p>Needle-template/electronic-grid alignment. Correct image scale alone does not establish registration of the physical template to the displayed grid.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-4-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-3.png" alt="Source excerpt from AAPM TG-128 · Prostate ultrasound QA, PDF p. 1"></a><figcaption><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-4-3.png">Enlarge excerpt</a></figcaption></figure></details></div>
