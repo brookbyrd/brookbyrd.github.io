@@ -18,8 +18,7 @@
 .md-typeset ul.brachy-topics li {margin:0;max-width:none}
 .brachy-topics a {display:flex;align-items:flex-start;gap:.7rem;height:100%;box-sizing:border-box;padding:.7rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.3rem;font-family:var(--md-text-font-family,sans-serif);line-height:1.35}
 .brachy-topics a:hover,.brachy-topics a:focus-visible {border-color:var(--md-accent-fg-color);background:var(--md-code-bg-color)}
-.brachy-topics svg {flex:0 0 1.2rem;width:1.2rem;height:1.2rem;fill:currentColor}
-.brachy-topics em {font-style:normal;font-variant-numeric:tabular-nums}
+.brachy-topics .chapter-number {flex:0 0 2.25rem;border-right:1px solid var(--md-default-fg-color--lightest);color:var(--md-default-fg-color--light);font:500 .87rem/1.45 var(--md-text-font-family,sans-serif);font-variant-numeric:tabular-nums}
 .brachy-topics small {font-size:.72rem;margin-top:.2rem}
 
 /* Compact study sheets on the eight rotation pages. */
