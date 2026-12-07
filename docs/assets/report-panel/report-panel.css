@@ -44,3 +44,5 @@
   z-index: 20;
   box-shadow: 0 .2rem .7rem #14172155;
 }
+
+#private-report-panel [hidden] { display: none; }
