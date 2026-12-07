@@ -77,6 +77,10 @@ Read alongside [ABS breast consensus statements](https://www.americanbrachythera
 
 - [Surface Brachy](../5.6%20Surface%20Brachy/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.5](../Flashcards/index.md#topic-5-5)
+
 ## Questions for understanding
 
 <details markdown="1">

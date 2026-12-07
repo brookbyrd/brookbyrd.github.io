@@ -174,6 +174,10 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 
 - [Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.3](../Flashcards/index.md#topic-5-3)
+
 ## Questions for understanding
 
 <details markdown="1">

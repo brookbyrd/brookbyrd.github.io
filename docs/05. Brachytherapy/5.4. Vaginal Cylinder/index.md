@@ -61,5 +61,5 @@
 
 ## 6. Study Resources { #study-resources }
 
-- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>

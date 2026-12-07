@@ -102,7 +102,7 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 ## 7. Study Resources { #study-resources }
 
-- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
+- <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
 
 ## 8. Questions for Understanding { #concept-check }

@@ -26,3 +26,8 @@
 
 import("/assets/member/member.js").then(({installHeader}) =>
   installHeader(document.querySelector(".md-header__inner")));
+
+if (decodeURI(location.pathname).replace(/(?:index\.html)?\/?$/, "") === "/05. Brachytherapy/5.0. Radiation Units") {
+  const link = document.querySelector('article a[href="/01.%20Therapy%20Physics%20Basics/Flashcards/"]');
+  if (link) link.href = "/05.%20Brachytherapy/Flashcards/#topic-5-0";
+}

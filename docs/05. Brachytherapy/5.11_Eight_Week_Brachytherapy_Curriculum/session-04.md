@@ -99,6 +99,10 @@ Read alongside [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.
 - [Prostate Brachy](../5.7.%20Prostate%20Brachy/index.md)
 - [Ultrasound QA](../5.8.%20Ultrasound%20QA/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.4](../Flashcards/index.md#topic-5-4)
+
 ## Questions for understanding
 
 <details markdown="1">

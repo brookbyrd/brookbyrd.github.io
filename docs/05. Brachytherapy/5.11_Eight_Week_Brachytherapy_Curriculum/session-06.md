@@ -84,6 +84,10 @@ Read alongside [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pub
 
 - [Surface applicators and commissioning](../5.6%20Surface%20Brachy/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.6](../Flashcards/index.md#topic-5-6)
+
 ## Questions for understanding
 
 <details markdown="1">

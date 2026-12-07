@@ -31,6 +31,11 @@ Week of 12/21/26 · Mentors: Mo Saki and Hardev Grewal
 
 ### TG43 U1
 
+![TG-43 line-source geometry with the calculation point and transverse reference point](../../assets/brachy-study/tg43u1-fig1.png)
+
+Rivard et al., AAPM TG-43U1 (2004), Figure 1, p. 637. [Source report](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+
+
 - All terms in equation, definitions, where/how to find values, units, typical values
 
 - Where does consensus data come from
@@ -126,6 +131,10 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 
 - [TG-43 Dosimetry Formulism](../5.1.%20TG-43%20Dosimetry%20Formulism/index.md)
 - [Source exchange and independent verification](../5.3.%20Source%20Exchange/index.md)
+
+## Study resources
+
+- [🧠 Flashcards for 5.2](../Flashcards/index.md#topic-5-2)
 
 ## Questions for understanding
 

@@ -197,6 +197,10 @@ Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/
 - [Radiopharmaceuticals](../5.9.%20Radiopharmaceuticals/index.md)
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.7](../Flashcards/index.md#topic-5-7)
+
 ## Questions for understanding
 
 <details markdown="1">

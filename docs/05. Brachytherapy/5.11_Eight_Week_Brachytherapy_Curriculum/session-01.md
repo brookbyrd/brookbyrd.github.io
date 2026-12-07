@@ -114,6 +114,10 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 - [Brachy QA](../5.2.%20Brachy%20QA/index.md)
 - [Vaginal Cylinder](../5.4.%20Vaginal%20Cylinder/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.1](../Flashcards/index.md#topic-5-1)
+
 ## Questions for understanding
 
 <details markdown="1">

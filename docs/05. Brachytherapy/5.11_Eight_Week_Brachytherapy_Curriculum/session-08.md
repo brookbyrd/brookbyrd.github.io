@@ -88,6 +88,10 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 
+## Study resources
+
+- [🧠 Flashcards for 5.8](../Flashcards/index.md#topic-5-8)
+
 ## Questions for understanding
 
 <details markdown="1">
