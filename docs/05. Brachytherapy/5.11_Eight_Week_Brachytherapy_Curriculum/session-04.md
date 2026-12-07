@@ -10,7 +10,7 @@ Week of 01/04/27 · Mentors: Hardev Grewal and Mo Saki
 
 <section class="rotation-notes"><h2>Prostate implants</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled.</td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery.</td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a><figcaption><strong>Peripheral seed loading.</strong> Compare the peripheral seed positions with the urethra in the center of this planning illustration. <small>Brook Byrd, R5 Reading Notes, slide 59.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.4-questions) · [Flashcards](../Flashcards/index.md#5.4-cards)
 
 ## Study notes
 
@@ -123,7 +123,15 @@ Read alongside [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+Compare two postimplant scans acquired at different times. Explain how edema can change the prostate contour and the interpretation of a dose–volume metric.
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 33–35 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.4-questions)
 
 <details markdown="1">
 <summary>Which ultrasound measurements matter most for reliable needle localization?</summary>

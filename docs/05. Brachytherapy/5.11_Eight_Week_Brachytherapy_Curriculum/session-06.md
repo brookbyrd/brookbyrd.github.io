@@ -10,7 +10,7 @@ Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
 
 <section class="rotation-notes"><h2>Implant geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system.</td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface.</td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.6-questions) · [Flashcards](../Flashcards/index.md#5.6-cards)
 
 ## Study notes
 
@@ -25,7 +25,7 @@ Compare the source distribution assumed by Manchester, the uniform distribution 
 
 - The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
 
-- Manchester emphasizes dose at a defined basal point, Quimby uses a more uniform source distribution with a central hot region, and Paris system implants rely on linear, parallel, equidistant sources with a reference isodose prescription.
+- Manchester uses loading rules, often with greater peripheral activity, to improve dose uniformity. Quimby uses a more uniform source distribution with a central high-dose region. In the Paris system, dose-rate minima between parallel, equally spaced source lines establish the basal dose rate.
 
 - Modern image-guided planning adds 3D volumes and explicit source reconstruction.
 
@@ -113,7 +113,15 @@ Read alongside [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pub
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+Sketch an ocular plaque in cross section. Identify which components govern seed position and which affect attenuation or scatter.
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 42–46 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.6-questions)
 
 <details markdown="1">
 <summary>Which localization uncertainties differ between an eye plaque and a proton eyeline?</summary>

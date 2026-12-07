@@ -10,7 +10,7 @@ Week of 12/28/26 · Mentors: Lucas Sapienza and Brook Byrd
 
 <section class="rotation-notes"><h2>GYN applicators</h2><div class="notes-spread"><table><thead><tr><th scope="col">Geometry</th><th scope="col">Where the source can dwell</th></tr></thead><tbody><tr><th scope="row">Intracavitary</th><td>In the tandem and ring or ovoids. The applicator defines the available source paths.</td></tr><tr><th scope="row">Hybrid</th><td>In the intracavitary applicator and supplementary needles extending into tissue.</td></tr><tr><th scope="row">Interstitial</th><td>In implanted needles or catheters arranged around the target.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a><figcaption><strong>Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>Brook Byrd, R5 Reading Notes, slide 40.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.3-questions) · [Flashcards](../Flashcards/index.md#5.3-cards)
 
 ## Study notes
 
@@ -207,7 +207,15 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+On one implant, identify Point A and the MRI-defined high-risk target. Explain how a point dose and target coverage could suggest different conclusions about a lateral extension.
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 8–16 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.3-questions)
 
 <details markdown="1">
 <summary>How would you check the cumulative target and organ doses across treatment components?</summary>

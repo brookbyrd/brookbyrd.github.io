@@ -10,7 +10,7 @@ Week of 12/21/26 · Mentors: Mo Saki and Hardev Grewal
 
 <section class="rotation-notes"><h2>From source assay to dose</h2><div class="notes-spread"><table><thead><tr><th scope="col">Quantity</th><th scope="col">Role in the calculation</th></tr></thead><tbody><tr><th scope="row">Air-kerma strength</th><td>Describes source output. Compare the well-chamber assay and the certificate at the same reference time.</td></tr><tr><th scope="row">TG-43U1</th><td>Calculates dose using source-specific data in a water reference geometry.</td></tr><tr><th scope="row">Model-based calculation</th><td>Accounts for material composition, applicator geometry and scatter conditions.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-70.png" aria-label="Enlarge Inside a well chamber"><img loading="lazy" src="/assets/brachy-study/r5-slide-70.png" alt="Inside a well chamber"></a><figcaption><strong>Inside a well chamber.</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.2-questions) · [Flashcards](../Flashcards/index.md#5.2-cards)
 
 ## Study notes
 
@@ -160,7 +160,15 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+For a shielded applicator, sketch what the TG-43 calculation treats as water. Then identify the source, applicator and patient information a model-based calculation would require.
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 26–31 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.2-questions)
 
 <details markdown="1">
 <summary>Why might the same dwell sequence give different calculated doses in TG-43 and MBDCA?</summary>

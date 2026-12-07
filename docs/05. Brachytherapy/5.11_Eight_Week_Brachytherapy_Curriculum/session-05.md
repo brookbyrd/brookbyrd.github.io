@@ -10,7 +10,7 @@ Week of 01/11/27 · Mentors: Brook Byrd, Mo Saki, Hardev Grewal, and Julie Bradl
 
 <section class="rotation-notes"><h2>Partial-breast irradiation</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">Source and geometry</th></tr></thead><tbody><tr><th scope="row">Balloon-based APBI</th><td>An intracavitary device places one or more source channels inside the surgical cavity.</td></tr><tr><th scope="row">Interstitial APBI</th><td>Multiple catheters surround the tumor bed. Their spacing shapes target coverage.</td></tr><tr><th scope="row">IORT</th><td>An applicator directs electrons or low-energy x-rays at the exposed surgical bed.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.5-questions) · [Flashcards](../Flashcards/index.md#5.5-cards)
 
 ## Study notes
 
@@ -99,7 +99,15 @@ Read alongside [ABS breast consensus statements](https://www.americanbrachythera
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+Draw the cavity, skin and available source channels. Which dose-shaping choices come from catheter placement, and which are still available through dwell weighting?
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49–53 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.5-questions)
 
 <details markdown="1">
 <summary>How does beam or source geometry change the comparison between APBI and IORT?</summary>

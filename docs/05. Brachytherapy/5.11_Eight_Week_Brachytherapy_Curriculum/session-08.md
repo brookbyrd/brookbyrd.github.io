@@ -10,7 +10,7 @@ Week of 02/01/27 · Mentors: Perry Johnson and Brook Byrd
 
 <section class="rotation-notes"><h2>Risk analysis</h2><div class="notes-spread"><table><thead><tr><th scope="col">FMEA factor</th><th scope="col">Question to ask</th></tr></thead><tbody><tr><th scope="row">Occurrence</th><td>How often might the failure happen?</td></tr><tr><th scope="row">Severity</th><td>What would the consequence be if the failure reached the patient?</td></tr><tr><th scope="row">Detectability</th><td>How likely is the failure to escape the existing checks?</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-124.png" aria-label="Enlarge Ranking failure modes"><img loading="lazy" src="/assets/brachy-study/r5-slide-124.png" alt="Ranking failure modes"></a><figcaption><strong>Ranking failure modes.</strong> Compare the occurrence, severity and detectability scales. Huq et al., TG-100, Table II, p. 4222. <small>Brook Byrd, R5 Reading Notes, slide 124.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.8-questions) · [Flashcards](../Flashcards/index.md#5.8-cards)
 
 ## Study notes
 
@@ -114,7 +114,15 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+Place patient identification, independent plan review and the post-treatment survey on a timeline. Name a different failure that each check can detect.
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 12–13 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.8-questions)
 
 <details markdown="1">
 <summary>How would you turn a high-risk failure mode into an independent plan check?</summary>

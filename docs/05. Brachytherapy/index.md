@@ -1,4 +1,4 @@
-# 05. BRACHYTHERAPY
+# Brachytherapy study guide
 
 <link rel="stylesheet" href="/assets/brachy-study/textbook.css">
 
@@ -6,12 +6,13 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-[🧠 Open the brachytherapy flashcard bank](Flashcards/index.md)
+[Practice questions and flashcards](Flashcards/index.md)
 
-## Topics { #topics }
+## Rotation chapters { #topics }
 
-<ul class="brachy-topics">
-<li><a href="./5.0.%20Radiation%20Units/"><span class="chapter-number">5.0</span> <span><b>Radiation units</b><small>Activity, exposure and air kerma</small></span></a></li>
+Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Practice units](Flashcards/index.md#5.0-questions)
+
+<ol class="brachy-topics">
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span> <span><b>Remote afterloaders</b><small>Daily QA and vaginal cylinders</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/"><span class="chapter-number">5.2</span> <span><b>Source dosimetry</b><small>TG-43U1, MBDCA, source exchange QA and well chambers</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/"><span class="chapter-number">5.3</span> <span><b>GYN brachytherapy</b><small>Cervix, MRI, applicator commissioning, endometrial cancer and EQD2</small></span></a></li>
@@ -20,7 +21,7 @@
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/"><span class="chapter-number">5.6</span> <span><b>Interstitial, surface and ocular brachytherapy</b><small>Implant dosimetry systems, surface applicators and eye plaques</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/"><span class="chapter-number">5.7</span> <span><b>Radiopharmaceutical therapy</b><small>Licensing, medical use, patient release and shipping</small></span></a></li>
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/"><span class="chapter-number">5.8</span> <span><b>HDR program safety</b><small>Shielding, safeguards, FMEA and plan checks</small></span></a></li>
-</ul>
+</ol>
 
 ---
 
@@ -62,8 +63,8 @@
 
 ## Study Resources { #study-resources }
 
-- <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+- <a href="/05.%20Brachytherapy/Flashcards/">Brachytherapy practice bank</a>
+- [Brachytherapy oral practice](Flashcards/index.md#5.1-questions)
 
 
 - [Radiation quantities and units](5.0.%20Radiation%20Units/index.md)

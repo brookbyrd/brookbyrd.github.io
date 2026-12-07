@@ -10,7 +10,7 @@ Week of 12/14/26 · Mentors: Mo Saki and Brook Byrd
 
 <section class="rotation-notes"><h2>Cylinder geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.1-questions) · [Flashcards](../Flashcards/index.md#5.1-cards)
 
 ## Study notes
 
@@ -143,7 +143,15 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Penn seminar discussion
+
+If two fractions have the same prescription, what evidence tells you the applicator is in the same position? Explain what an independent dose calculation checks and what requires a new placement assessment.
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 42–44 (2023).
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.1-questions)
 
 <details markdown="1">
 <summary>Which daily check would help identify a source-path problem, and how would you document the result?</summary>

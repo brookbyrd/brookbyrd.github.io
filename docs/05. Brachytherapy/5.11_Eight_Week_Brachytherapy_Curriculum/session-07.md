@@ -10,7 +10,7 @@ Week of 01/25/27 · Mentors: Perry Johnson and Hardev Grewal
 
 <section class="rotation-notes"><h2>Radiopharmaceutical localization</h2><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>Brook Byrd, R5 Reading Notes, slide 121.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.7-questions) · [Flashcards](../Flashcards/index.md#5.7-cards)
 
 ## Study notes
 
@@ -237,7 +237,15 @@ Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
 
+### Comparing microspheres and radioligands
+
+Trace the path to the treatment site for each therapy. Arterial perfusion and microsphere deposition shape the distribution of hepatic Y-90 microspheres. For a circulating radioligand, consider molecular target binding and biological clearance when explaining the activity distribution over time.
+
+Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radiopharmaceuticals*, opening discussions.
+
 ## Questions for understanding
+
+[Practice this chapter with answers and sources](../Flashcards/index.md#5.7-questions)
 
 <details markdown="1">
 <summary>What first decision belongs in the medical-event logic diagram?</summary>
