@@ -52,3 +52,7 @@
 #private-report-panel [data-answer] section > p {margin:.4rem 0 .65rem}
 #private-report-panel [data-answer] details {font-size:.7rem;margin:.3rem 0;overflow-wrap:anywhere}
 #private-report-panel [data-new-chat] {color:inherit;text-decoration:underline;cursor:pointer}
+
+#private-report-panel .birdie-composer {display:flex;gap:.45rem;align-items:center}
+#private-report-panel .birdie-composer input {min-width:0;flex:1;margin:0;min-height:44px}
+#private-report-panel [data-send] {display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#86dbcb;color:#142827;font:600 24px/1 system-ui;cursor:pointer}
