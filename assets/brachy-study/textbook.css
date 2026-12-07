@@ -14,9 +14,9 @@
 .md-typeset .chapter-figure img {display:block;max-width:100%;max-height:18rem;width:auto;height:auto;background:#fff}
 .md-typeset .chapter-figure figcaption {font-style:normal;text-align:left;max-width:70ch;margin:.5rem 0;font-size:.78rem}
 .chapter-figure small,.brachy-topics small {display:block;color:var(--md-default-fg-color--light)}
-.md-typeset ul.brachy-topics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.5rem;margin:1rem 0;list-style:none;padding:0}
-.md-typeset ul.brachy-topics li {margin:0;max-width:none}
-.brachy-topics a {display:flex;align-items:flex-start;gap:.7rem;height:100%;box-sizing:border-box;padding:.7rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.3rem;font-family:var(--md-text-font-family,sans-serif);line-height:1.35}
+.md-typeset ol.brachy-topics {display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:1rem 0;list-style:none;padding:0}
+.md-typeset ol.brachy-topics li {margin:0;max-width:none}
+.brachy-topics a {display:flex;align-items:flex-start;gap:.7rem;height:100%;box-sizing:border-box;padding:.8rem .45rem;border-bottom:1px solid var(--md-default-fg-color--lightest);font-family:var(--md-text-font-family,sans-serif);line-height:1.35}
 .brachy-topics a:hover,.brachy-topics a:focus-visible {border-color:var(--md-accent-fg-color);background:var(--md-code-bg-color)}
 .brachy-topics .chapter-number {flex:0 0 2.25rem;border-right:1px solid var(--md-default-fg-color--lightest);color:var(--md-default-fg-color--light);font:500 .87rem/1.45 var(--md-text-font-family,sans-serif);font-variant-numeric:tabular-nums}
 .brachy-topics small {font-size:.72rem;margin-top:.2rem}
@@ -38,3 +38,21 @@
 .md-typeset .notes-spread .chapter-figure {margin:0}
 .md-typeset .notes-spread img {max-height:13rem;margin:0 auto}
 @media (max-width: 46rem){.md-typeset .notes-spread {grid-template-columns:minmax(0,1fr)}}
+
+.brachy-practice [hidden] {display:none!important}
+.brachy-practice .bank-controls {display:flex;flex-wrap:wrap;gap:.7rem 1.3rem;align-items:end;margin:1rem 0}
+.bank-controls label,.brachy-practice button,.brachy-practice select,.bank-pager {font-family:var(--md-text-font-family,sans-serif)}
+.bank-controls label {display:grid;gap:.2rem;font-size:.76rem}
+.brachy-practice select,.brachy-practice button {color:var(--md-default-fg-color);background:var(--md-default-bg-color);border:1px solid var(--md-default-fg-color--lighter);padding:.45rem .65rem;border-radius:.2rem;font-size:.76rem}
+.brachy-practice select {max-width:100%}
+.brachy-practice button {cursor:pointer}
+.brachy-practice button[aria-pressed=true] {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
+.brachy-practice button:disabled {opacity:.45;cursor:default}
+.brachy-practice [data-deck] {padding:.1rem 1rem .8rem;border-left:.14rem solid var(--md-accent-fg-color);background:var(--md-code-bg-color);margin:1rem 0}
+.brachy-practice [data-deck] h2 {font-size:1rem;border:0;margin:1rem 0;color:var(--md-default-fg-color--light)}
+.brachy-practice [data-prompt] h3 {margin:.7rem 0;font-size:1.18rem}
+.md-typeset .brachy-practice details {font:inherit;background:transparent;color:inherit;border:0;box-shadow:none;margin:.65rem 0}
+.md-typeset .brachy-practice summary {margin:0;padding:.35rem 0;background:transparent;color:var(--md-typeset-a-color);font-weight:600;cursor:pointer}
+.md-typeset .brachy-practice summary::before,.md-typeset .brachy-practice summary::after {display:none}
+.brachy-practice .bank-pager {display:flex;gap:.7rem;align-items:center;justify-content:flex-end}
+.bank-pager output {margin-right:auto;font-size:.78rem}
