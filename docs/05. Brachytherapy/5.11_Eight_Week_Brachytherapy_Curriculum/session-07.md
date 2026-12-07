@@ -7,47 +7,27 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 
-## Discussion topics
+## Chapter sequence { #discussion-topics }
 
-**[Radiopharmaceutical therapy](#radiopharmaceutical-therapy)**
+1. [Radiopharmaceutical therapy and localization](#radiopharmaceutical-therapy)
+2. [Licensing and radiation safety](#licensing-and-radiation-safety)
+3. [Medical use of byproduct material](#medical-use-of-byproduct-material)
+4. [Patient release](#patient-release-and-nureg-appendix-u)
+5. [Shipping radioactive materials](#shipping-regulation-labels-etc)
+
+<span id="study-notes"></span>
+
+## 1. Radiopharmaceutical therapy and localization { #radiopharmaceutical-therapy }
 
 - I131, Ra223, Lu177, Y-90 liver radioembolization
 - Clinical indication, workflow, dose calc equation, rad safety considerations, assay
-
-**[Licensing and radiation safety](#licensing-and-radiation-safety)**
-
-**[Medical Use of byproduct material](#medical-use-of-byproduct-material)**
-
-- Requirements for daily, source change QA
-- Requirements for written directives
-- Definition of medical event
-
-**[Patient release and NUREG Appendix U](#patient-release-and-nureg-appendix-u)**
-
-- Release criteria
-
-**[Shipping regulation, labels etc](#shipping-regulation-labels-etc)**
-
-<section class="rotation-notes"><h2>Radiopharmaceutical localization</h2><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption></figure></div></section>
-
-[Report guide](#report-guide) · [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.7-questions) · [Flashcards](../Flashcards/index.md#5.7-cards)
-
-## What to know from each report { #report-guide }
-
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=137">TG-181</a></th><td>Explain why radionuclide selection, container geometry, fill volume and activity range matter when measuring activity in a radionuclide calibrator.</td><td><details><summary>Practice task</summary>An unchanged sample gives different readings in a vial and syringe. Identify a geometry-dependent test that could explain this observation and distinguish it from the daily constancy check.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Match a medical radiation safety officer’s training, practical experience, authority and resources to the facility’s radioactive-materials program.</td><td><details><summary>Practice task</summary>For a service adding radiopharmaceutical therapy, name an experience or staffing gap to evaluate and identify who can authorize corrective action. Distinguish the report’s professional guidance from the applicable license conditions.</details></td></tr></tbody></table>
-
-## Study notes
-
-### Radiopharmaceutical therapy:
 
 For each agent, connect localization and emissions to indication, assay geometry, dosimetry and contamination precautions. Measured activity alone does not specify absorbed dose; uptake, retention, target mass and emitted energy also matter.
 
+<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption></figure></div></section>
+
 <details markdown="1">
 <summary>Detailed study notes</summary>
-
-- I131, Ra223, Lu177, Y-90 liver radioembolization
-
-- Clinical indication, workflow, dose calc equation, rad safety considerations, assay
 
 - A radionuclide calibrator, often called a dose calibrator, measures activity in a geometry-dependent ionization chamber.
 
@@ -143,23 +123,20 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 </details>
 
-### Licensing and radiation safety
+## 2. Licensing and radiation safety { #licensing-and-radiation-safety }
 
 Identify the license conditions, authorized roles, surveys and records relevant to the observed service.
 
+## 3. Medical use of byproduct material { #medical-use-of-byproduct-material }
 
-### Medical Use of byproduct material
+- Requirements for daily, source change QA
+- Requirements for written directives
+- Definition of medical event
 
 Build the medical-event diagram by identifying the type of administration first. Check the applicable branch of §35.3045, its conditions and exceptions; permanent implants have separate criteria. Review the completed diagram against the rule with the mentor.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
-
-- Requirements for daily, source change QA
-
-- Requirements for written directives
-
-- Definition of medical event
 
 - 10 CFR Part 35 establishes requirements for medical use of byproduct material.
 
@@ -185,18 +162,20 @@ Build the medical-event diagram by identifying the type of administration first.
 
 </details>
 
-### Patient release and NUREG Appendix U
+## 4. Patient release { #patient-release-and-nureg-appendix-u }
+
+- Release criteria
 
 [Review the effective half-life figure from slide 121](#fig-r5-slide-121).
 
+Distinguish the dose-based release decision from the threshold for giving instructions. Record the assumptions and patient-specific precautions used in the example.
+
 <figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a><figcaption><strong>Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small></figcaption></figure>
 
-Distinguish the dose-based release decision from the threshold for giving instructions. Record the assumptions and patient-specific precautions used in the example.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Release criteria
 
 - Under 10 CFR 35.75, release is based on whether the projected dose to another individual is likely to exceed the regulatory threshold; when the applicable instruction threshold is reached, the licensee provides written instructions to maintain doses ALARA.
 
@@ -216,7 +195,7 @@ Distinguish the dose-based release decision from the threshold for giving instru
 
 </details>
 
-### Shipping regulation, labels etc
+## 5. Shipping radioactive materials { #shipping-regulation-labels-etc }
 
 Compare package markings, labels, measured radiation levels and transport documentation against the assigned DOT provisions.
 
@@ -243,7 +222,29 @@ Compare package markings, labels, measured radiation levels and transport docume
 
 </details>
 
-## Essential readings
+## Practicum
+
+- Observe PET or nuclear medicine workflow if available
+
+- Review a sample written directive, and licensee conditions.
+
+- Create a logic diagram for determining a medical event.
+
+### Radiation safety summary
+
+- Review the written directive, activity assay, license conditions, release assessment and transport documentation for the selected agent.
+
+### Comparing microspheres and radioligands
+
+Trace the path to the treatment site for each therapy. Arterial perfusion and microsphere deposition shape the distribution of hepatic Y-90 microspheres. For a circulating radioligand, consider molecular target binding and biological clearance when explaining the activity distribution over time.
+
+Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radiopharmaceuticals*, opening discussions.
+
+## What to know from each report { #report-guide }
+
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=137">TG-181</a></th><td>Explain why radionuclide selection, container geometry, fill volume and activity range matter when measuring activity in a radionuclide calibrator.</td><td><details><summary>Practice task</summary>An unchanged sample gives different readings in a vial and syringe. Identify a geometry-dependent test that could explain this observation and distinguish it from the daily constancy check.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Match a medical radiation safety officer’s training, practical experience, authority and resources to the facility’s radioactive-materials program.</td><td><details><summary>Practice task</summary>For a service adding radiopharmaceutical therapy, name an experience or staffing gap to evaluate and identify who can authorize corrective action. Distinguish the report’s professional guidance from the applicable license conditions.</details></td></tr></tbody></table>
+
+### Essential readings
 
 - AAPM Report 144 (Y90s) or MPPG14a · [MPPG 14.a](https://aapm.org/pubs/reports/detail.asp?docid=275)
 - [NRC 10 CFR 20](https://www.ecfr.gov/current/title-10/chapter-I/part-20)
@@ -253,7 +254,7 @@ Compare package markings, labels, measured radiation levels and transport docume
 
 <details class="course-sources"><summary>Supplied course files (16)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1I81oNfiy0QAOToGO6MGb6iCPvHayuuWh/view?usp=drivesdk">English et al. · Physics and radiobiology of radiopharmaceutical therapies</a><small>Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</small></li><li><a href="https://drive.google.com/file/d/14NnD1B1ZElCfQF5Z2WDJKWhUfJbvJBCQ/view?usp=drivesdk">ACR–ACNM–ASTRO–SNMMI · Lu-177 practice parameter</a><small>Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</small></li><li><a href="https://drive.google.com/file/d/1Qxv2mQWCp7W0KyMMYdsDyGCT956y5BAw/view?usp=drivesdk">Patient release and instructions for lutetium therapies</a><small>patient_release_and_instructions_for_lutetium.10.pdf</small></li><li><a href="https://drive.google.com/file/d/1rAsfB_Vh65VbGy_6FSzzrMroVXwncD_B/view?usp=drivesdk">Sisson et al. · Radioiodine-131 radiation safety</a><small>sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</small></li><li><a href="https://drive.google.com/file/d/1i4W_mFgmd2PAjuTRaiXRdhG58K-9eKrJ/view?usp=drivesdk">Du et al. · Clinical recommendations for radium-223</a><small>Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwNtOIySzlkYloOC_ui9yp6hbWeaDmP5/view?usp=drivesdk">AAPM TG-181 · Radionuclide calibrators</a><small>TG 181 dose calibrators.pdf</small></li><li><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy</a><small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/1p_fLMMg3GdQFC6QwZn4e5u8Qih3KYvFW/view?usp=drivesdk">10 CFR Part 71 · 2024 course copy</a><small>10 CFR Part 71 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/19v49btMImd0gKNzJWqdopPrylIQoQ0bS/view?usp=drivesdk">49 CFR Part 173 Subpart I · 2023 course copy</a><small>49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</small></li><li><a href="https://drive.google.com/file/d/1T-d25W5yLUrQu_vBteF7VFmAOl6iB6Q9/view?usp=drivesdk">10 CFR Part 19 · 2024 course copy</a><small>10 CFR Part 19 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://docs.google.com/document/d/18K8sVAJgG7pR8RAAxLOyo1i8BxcAfTfj/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">10 CFR Part 20 · Course copy</a><small>10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</small></li><li><a href="https://drive.google.com/file/d/1TpYWB6yFX9PTY1RsyWXgZjaSkwkPQPFx/view?usp=drivesdk">AAPM TG-160 · Radiation safety officer qualifications</a><small>TG 160 - RSO qualifications.pdf</small></li><li><a href="https://drive.google.com/file/d/1J7w2V6bIp-pIdyudkYvRT4kdSjHEemYw/view?usp=drivesdk">Megan’s notes · Radiopharmaceuticals</a><small>Radiopharmaceuticals.pdf</small></li><li><a href="https://drive.google.com/file/d/1GK8MfMtAzQMIFv5MWI5Cxd-MS04LU-H7/view?usp=drivesdk">Megan’s notes · Iodine-131 for Thyroid Disease</a><small>Iodine-131 for Thyroid Disease.pdf</small></li><li><a href="https://drive.google.com/file/d/1brhPbeAo6UpAsDbhxKCvCi6C0TXYragQ/view?usp=drivesdk">Megan’s notes · Hepatic Brachytherapy (Y90 Microspheres)</a><small>Hepatic Brachytherapy (Y90 Microspheres).pdf</small></li><li><a href="https://drive.google.com/file/d/1Bl73hLpzIhuQ3LrGe1BzpiYnmObPklak/view?usp=drivesdk">Megan’s notes · NRC Regulations</a><small>NRC Regulations.pdf</small></li></ul></details>
 
-## Additional readings
+### Additional readings
 
 <details markdown="1"><summary>Supplemental reading list</summary>
 
@@ -265,34 +266,16 @@ Compare package markings, labels, measured radiation levels and transport docume
 
 </details>
 
-## Practicum
-
-- Observe PET or nuclear medicine workflow if available
-
-- Review a sample written directive, and licensee conditions.
-
-- Create a logic diagram for determining a medical event.
-
-## Radiation safety summary
-
-- Review the written directive, activity assay, license conditions, release assessment and transport documentation for the selected agent.
-
-## Detailed topic resources
+### Detailed topic resources
 
 [Read a scored risk analysis](session-08.md#fig-liu-jones-hdr-fmea-t4) · [Figure and table index](../index.md#figure-index) · [5.8 Program safeguards and independent checks](session-08.md#study-notes)
 
 - [Radiopharmaceuticals](../5.9.%20Radiopharmaceuticals/index.md)
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 
-## Study resources
+### Study resources
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
-
-### Comparing microspheres and radioligands
-
-Trace the path to the treatment site for each therapy. Arterial perfusion and microsphere deposition shape the distribution of hepatic Y-90 microspheres. For a circulating radioligand, consider molecular target binding and biological clearance when explaining the activity distribution over time.
-
-Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radiopharmaceuticals*, opening discussions.
 
 ## ABR-style practice questions { #questions-for-understanding }
 

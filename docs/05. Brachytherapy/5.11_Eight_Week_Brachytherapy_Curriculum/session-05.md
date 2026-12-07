@@ -7,44 +7,30 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 
-## Discussion topics
+## Chapter sequence { #discussion-topics }
 
-**[APBI](#apbi)**
+1. [Accelerated partial breast irradiation](#apbi)
+2. [Intraoperative radiotherapy](#iort)
+
+<span id="study-notes"></span>
+
+## 1. Accelerated partial breast irradiation { #apbi }
 
 - Methods for delivery
 - Types of HDR applicators
 - Contouring, dose constraints, prescriptions for HDR APBI.
 
-**[IORT](#iort)**
+For the library case, identify the cavity, skin and chest wall, then review target coverage and high-dose volumes under the assigned protocol.
 
-- Basics of the currently available clinical systems.
-
-<section class="rotation-notes"><h2>Partial-breast irradiation</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">Source and geometry</th></tr></thead><tbody><tr><th scope="row">Balloon-based APBI</th><td>An intracavitary device places one or more source channels inside the surgical cavity.</td></tr><tr><th scope="row">Interstitial APBI</th><td>Multiple catheters surround the tumor bed. Their spacing shapes target coverage.</td></tr><tr><th scope="row">IORT</th><td>An applicator directs electrons or low-energy x-rays at the exposed surgical bed.</td></tr></tbody></table><figure id="fig-r5-slide-77" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure></div></section>
-
-[Report guide](#report-guide) · [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.5-questions) · [Flashcards](../Flashcards/index.md#5.5-cards)
-
-## What to know from each report { #report-guide }
-
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1016/0360-3016(95)00280-C">TG-48</a></th><td>Relate the energy, applicator diameter, bevel and prescription depth of an intraoperative electron field to its measured depth-dose and off-axis profiles.</td><td><details><summary>Practice task</summary>Given two commissioned cones at the same nominal energy, select the measured distribution matching the proposed diameter and bevel. Mark the prescription isodose and explain whether it covers the distal and lateral target boundaries.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">TG-72</a></th><td>Explain how moving an electron accelerator into an operating room changes docking checks, output verification and radiation protection.</td><td><details><summary>Practice task</summary>Using the soft-docking illustration, identify what is fixed to the patient and what is aligned to it. Describe one check of alignment and one room-survey measurement relevant to this setup.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Distinguish multicatheter placement from cavity-based applicator placement.</td><td><details><summary>Practice task</summary>Use the technique table to identify the image that defines the cavity and channels. See Table 3.</details></td></tr></tbody></table>
-
-## Study notes
-
-### APBI
+<section class="rotation-notes"><h3>Partial-breast irradiation</h3><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">Source and geometry</th></tr></thead><tbody><tr><th scope="row">Balloon-based APBI</th><td>An intracavitary device places one or more source channels inside the surgical cavity.</td></tr><tr><th scope="row">Interstitial APBI</th><td>Multiple catheters surround the tumor bed. Their spacing shapes target coverage.</td></tr><tr><th scope="row">IORT</th><td>An applicator directs electrons or low-energy x-rays at the exposed surgical bed.</td></tr></tbody></table><figure id="fig-r5-slide-77" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure></div></section>
 
 <figure class="chapter-figure" id="figure-r5-76"><a href="/assets/brachy-study/slide-figures/r5-076.png" aria-label="Enlarge Balloon applicator and source channel"><img src="/assets/brachy-study/slide-figures/r5-076.png" loading="lazy" alt="Balloon applicator and source channel"></a><figcaption><strong>Balloon applicator and source channel.</strong> Trace the multilumen catheter to the balloon and identify the source port and obturator. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 76</a>. </small></figcaption></figure>
 
 <figure id="fig-mppg13b-t3" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-t3.png" aria-label="Enlarge Breast applicator techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t3.png" alt="Breast applicator techniques"></a><figcaption><strong>Breast applicator techniques.</strong> Compare the geometry of a cavity applicator with a multicatheter implant. Identify the structures that constrain loading near skin and chest wall. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 3, p. 10</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 
-For the library case, identify the cavity, skin and chest wall, then review target coverage and high-dose volumes under the assigned protocol.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
-
-- Methods for delivery
-
-- Types of HDR applicators
-
-- Contouring, dose constraints, prescriptions for HDR APBI.
 
 - APBI treats the portion of the breast at greatest risk of recurrence after breast-conserving surgery.
 
@@ -68,14 +54,15 @@ For the library case, identify the cavity, skin and chest wall, then review targ
 
 </details>
 
-### IORT
+## 2. Intraoperative radiotherapy { #iort }
+
+- Basics of the currently available clinical systems.
 
 Compare electron and low-energy x-ray IORT systems by applicator geometry, depth-dose behavior, shielding and verification before delivery.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Basics of the currently available clinical systems.
 
 - IORT delivers radiation during surgery using either an electron beam or a low-energy x-ray source.
 
@@ -97,8 +84,25 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 </details>
 
+## Practicum
 
-## Essential readings
+- Plan one intracavitary breast library case (including contours) if available.
+
+### Radiation safety summary
+
+- Verify applicator geometry, treatment depth and the plan-specific checks for the selected breast or IORT technique.
+
+### Penn seminar discussion
+
+Draw the cavity, skin and available source channels. Which dose-shaping choices come from catheter placement, and which are still available through dwell weighting?
+
+Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49–53 (2023).
+
+## What to know from each report { #report-guide }
+
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1016/0360-3016(95)00280-C">TG-48</a></th><td>Relate the energy, applicator diameter, bevel and prescription depth of an intraoperative electron field to its measured depth-dose and off-axis profiles.</td><td><details><summary>Practice task</summary>Given two commissioned cones at the same nominal energy, select the measured distribution matching the proposed diameter and bevel. Mark the prescription isodose and explain whether it covers the distal and lateral target boundaries.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">TG-72</a></th><td>Explain how moving an electron accelerator into an operating room changes docking checks, output verification and radiation protection.</td><td><details><summary>Practice task</summary>Using the soft-docking illustration, identify what is fixed to the patient and what is aligned to it. Describe one check of alignment and one room-survey measurement relevant to this setup.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Distinguish multicatheter placement from cavity-based applicator placement.</td><td><details><summary>Practice task</summary>Use the technique table to identify the image that defines the cavity and channels. See Table 3.</details></td></tr></tbody></table>
+
+### Essential readings
 
 - [ABS guidelines for accelerated partial breast (B Anderson et all, 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
 - RTOG 0413/NSABP B39 protocol (sections 11-14)
@@ -106,7 +110,7 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 <details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1jOVTSrl2CVexoyKWcvFWB_M9zeeVrwi6/view?usp=drivesdk">ABS · Partial breast irradiation consensus</a><small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li><a href="https://drive.google.com/file/d/1jY5hOtrrVWHFlDbNL5TJTxnxj0wJVy1t/view?usp=drivesdk">ABS · Intraoperative radiation therapy consensus</a><small>ABS consessus statement on IORT.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT</a><small>TG 72.pdf</small></li><li><a href="https://drive.google.com/file/d/1N5wNgpSTvtZoOhAinAIb07auruzoG5rp/view?usp=drivesdk">Megan’s notes · Breast</a><small>Breast.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
-## Additional readings
+### Additional readings
 
 <details markdown="1"><summary>Supplemental reading list</summary>
 
@@ -117,29 +121,15 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 </details>
 
-## Practicum
-
-- Plan one intracavitary breast library case (including contours) if available.
-
-## Radiation safety summary
-
-- Verify applicator geometry, treatment depth and the plan-specific checks for the selected breast or IORT technique.
-
-## Detailed topic resources
+### Detailed topic resources
 
 [Compare skin applicator geometry](session-06.md#fig-mppg13b-t4) · [Figure and table index](../index.md#figure-index) · [5.6 Applicator geometry and surface dose](session-06.md#study-notes)
 
 - [Surface Brachy](../5.6%20Surface%20Brachy/index.md)
 
-## Study resources
+### Study resources
 
 - [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
-
-### Penn seminar discussion
-
-Draw the cavity, skin and available source channels. Which dose-shaping choices come from catheter placement, and which are still available through dwell weighting?
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49–53 (2023).
 
 ## ABR-style practice questions { #questions-for-understanding }
 
