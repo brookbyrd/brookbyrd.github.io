@@ -29,12 +29,19 @@
 
 ### Anatomy of an afterloader
 
-Follow the source from its shielded safe through the drive assembly, transfer tube and applicator to each programmed dwell position.
+Trace the source path from storage to treatment and back.
+
+| Component | What to identify |
+| --- | --- |
+| Shielded safe | The source’s storage position before and after irradiation. |
+| Drive assembly and source cable | The mechanism that advances and retracts the source. |
+| Afterloader channel and transfer tube | The physical connection between the selected afterloader channel and the applicator. |
+| Applicator channel | The path that defines where the source can dwell. The plan specifies the dwell positions and the time at each position. |
+
+**Technical guides.** Use [MPPG 13.a Part A](https://doi.org/10.1002/acm2.13829) for equipment and commissioning guidance. Follow [TG-59 Figure 2](#fig-tg59-fig2) to trace the handoff from planning to delivery and identify where the team checks the channel assignment.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
-
-- Anatomy of an afterloader
 
 - HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.
 
