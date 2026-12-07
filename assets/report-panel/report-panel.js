@@ -39,8 +39,8 @@ panel.innerHTML = `
   </details>
   <form data-question-form>
     <label for="reports-question">Question or citation</label>
-    <input id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
-    <div class="report-actions"><button type="submit">Ask Birdie</button></div>
+    <input enterkeyhint="send" id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
+    <small>Press Enter to ask Birdie.</small>
   </form>
   <p data-status role="status"></p><div data-answer></div><ol data-sources></ol>
   <details data-history>
@@ -74,7 +74,7 @@ const historyEntries = panel.querySelector("[data-history-entries]");
 const clearHistory = panel.querySelector("[data-clear-history]");
 const historyChannel = typeof BroadcastChannel === "function" ? new BroadcastChannel("dr-byrd-report-history") : null;
 historyChannel?.addEventListener("message", () => { if (panel.open) void refreshHistory(); });
-const buttons = [...form.querySelectorAll("button")];
+let canSubmit = false;
 const scope = panel.querySelector("[data-scope]");
 function activeRecords() { return signedIn && scope.value === "private" ? records : sharedRecords; }
 scope.addEventListener("change", () => { clearResults(); busy(false); });
@@ -96,10 +96,7 @@ document.querySelectorAll("[data-report-panel]").forEach(button => {
 panel.querySelector("[data-close]").onclick = () => panel.close();
 panel.addEventListener("close", () => launcher?.focus());
 
-function ready(value) {
-  buttons.forEach(button => { button.disabled = !value; });
-}
-ready(false);
+
 
 function regulationLink(value) {
   try {
@@ -255,7 +252,7 @@ function busy(value) {
   bundleInput.disabled = value;
   forgetButton.disabled = value;
   scope.disabled = value;
-  ready(!value && activeRecords().length > 0);
+  canSubmit = !value && activeRecords().length > 0;
 }
 
 function libraryMessage() {
@@ -472,7 +469,7 @@ async function generate(question, results) {
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
-  if (buttons[0].disabled) return;
+  if (!canSubmit) return;
   const question = form.querySelector("input").value.trim();
   if (!activeRecords().length || !question) return;
   const date = Date.now();
