@@ -8,6 +8,83 @@
 
 Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
 
+<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure>
+
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+
+## Study notes
+
+### Systems of Interstitial Implant Dosimetry
+
+Compare the source distribution assumed by Manchester, the uniform distribution used by Quimby and the parallel, equidistant lines of the Paris system. Identify the dose reference used in each.
+
+<details markdown="1">
+<summary>Detailed notes · Systems of Interstitial Implant Dosimetry</summary>
+
+- Manchester, Quimby, Paris systems
+
+- The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
+
+- Manchester emphasizes dose at a defined basal point, Quimby uses a more uniform source distribution with a central hot region, and Paris system implants rely on linear, parallel, equidistant sources with a reference isodose prescription.
+
+- Modern image-guided planning adds 3D volumes and explicit source reconstruction.
+
+</details>
+
+
+
+### Surface Brachy
+
+Rigid Leipzig and Valencia applicators use fixed treatment geometry. Flexible flaps follow the surface; contour, channel spacing and air gaps affect the dose at depth. Review the commissioned applicator and prescription depth together.
+
+<details markdown="1">
+<summary>Detailed notes · Surface Brachy</summary>
+
+- Leipzig/Valencia and flap-based applicators
+
+- Clinical workflow, commissioning, dose calc for surface brachy.
+
+- Surface applicators bring a source close to a superficial lesion.
+
+- A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.
+
+- Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.
+
+- Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.
+
+- Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.
+
+</details>
+
+Read alongside [AAPM/GEC-ESTRO TG-253, Surface Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)
+
+### Eye Plaque Brachytherapy
+
+On the fundus diagram, locate the tumor base relative to the disc and macula. Review plaque diameter, margin, loading, prescription depth and placement verification. Compare these geometric uncertainties with gaze fixation, beam direction and range in the observed eye proton plan. Discuss the applicable COMS cohort and endpoint with the mentor.
+
+<details markdown="1">
+<summary>Detailed notes · Eye Plaque Brachytherapy</summary>
+
+- Fundus diagram
+
+- Typical Rx and clinical workflow
+
+- COMS clinical trial guidance
+
+- Ocular plaque brachytherapy requires careful plaque selection, source orientation and loading, tumor apex/base geometry, and protection of critical structures such as optic nerve and macula.
+
+- Independent dose verification and applicator/source QA are central.
+
+- TG-129 and TG-221 address ophthalmic plaque dosimetry and interstitial brachytherapy physics; the ABS ocular consensus provides clinical context.
+
+- Prescriptions and source models are case- and protocol-specific.
+
+</details>
+
+<figure class="chapter-figure"><a href="/assets/brachy-study/tg129-fig2.png" aria-label="Enlarge COMS plaque in cross section"><img loading="lazy" src="/assets/brachy-study/tg129-fig2.png" alt="COMS plaque in cross section"></a><figcaption><strong>COMS plaque in cross section.</strong> Locate the seed grooves, Silastic insert and gold-alloy backing relative to the eye. <small><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a>.</small></figcaption></figure>
+
+Read alongside [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118) · [AAPM TG-221, Ocular Plaque Brachytherapy Practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196) · [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
+
 ## Essential readings
 
 - Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
@@ -23,60 +100,6 @@ Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
 ## Practicum
 
 - Observe an eye proton plan and discuss with mentor the pros and cons of eye plaques vs proton eyeline.
-
-## Study notes
-
-### Systems of Interstitial Implant Dosimetry
-
-- Manchester, Quimby, Paris systems
-
-Compare the source distribution assumed by Manchester, the uniform distribution used by Quimby and the parallel, equidistant lines of the Paris system. Identify the dose reference used in each.
-
-- The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
-
-- Manchester emphasizes dose at a defined basal point, Quimby uses a more uniform source distribution with a central hot region, and Paris system implants rely on linear, parallel, equidistant sources with a reference isodose prescription.
-
-- Modern image-guided planning adds 3D volumes and explicit source reconstruction.
-
-### Surface Brachy
-
-- Leipzig/Valencia and flap-based applicators
-
-- Clinical workflow, commissioning, dose calc for surface brachy.
-
-Rigid Leipzig and Valencia applicators use fixed treatment geometry. Flexible flaps follow the surface; contour, channel spacing and air gaps affect the dose at depth. Review the commissioned applicator and prescription depth together.
-
-- Surface applicators bring a source close to a superficial lesion.
-
-- A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.
-
-- Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.
-
-- Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.
-
-- Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.
-
-Read alongside [AAPM/GEC-ESTRO TG-253, Surface Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)
-
-### Eye Plaque Brachytherapy
-
-- Fundus diagram
-
-- Typical Rx and clinical workflow
-
-- COMS clinical trial guidance
-
-On the fundus diagram, locate the tumor base relative to the disc and macula. Review plaque diameter, margin, loading, prescription depth and placement verification. Compare these geometric uncertainties with gaze fixation, beam direction and range in the observed eye proton plan. Discuss the applicable COMS cohort and endpoint with the mentor.
-
-- Ocular plaque brachytherapy requires careful plaque selection, source orientation and loading, tumor apex/base geometry, and protection of critical structures such as optic nerve and macula.
-
-- Independent dose verification and applicator/source QA are central.
-
-- TG-129 and TG-221 address ophthalmic plaque dosimetry and interstitial brachytherapy physics; the ABS ocular consensus provides clinical context.
-
-- Prescriptions and source models are case- and protocol-specific.
-
-Read alongside [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118) · [AAPM TG-221, Ocular Plaque Brachytherapy Practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196) · [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
 
 ## Radiation safety summary
 

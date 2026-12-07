@@ -8,6 +8,68 @@
 
 Week of 01/11/27 · Mentors: Brook Byrd, Mo Saki, Hardev Grewal, and Julie Bradley
 
+<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure>
+
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
+
+## Study notes
+
+### APBI
+
+For the library case, identify the cavity, skin and chest wall, then review target coverage and high-dose volumes under the assigned protocol.
+
+<details markdown="1">
+<summary>Detailed notes · APBI</summary>
+
+- Methods for delivery
+
+- Types of HDR applicators
+
+- Contouring, dose constraints, prescriptions for HDR APBI.
+
+- APBI treats the portion of the breast at greatest risk of recurrence after breast-conserving surgery.
+
+- Patient selection depends on pathology, age, tumor size and biology, nodal status, margin status, and other protocol-specific factors.
+
+- The current ABS consensus and the clinical protocol define eligibility; a physicist should not infer eligibility from one isolated feature.
+
+- Brachytherapy options include multi-catheter interstitial implants and intracavitary devices.
+
+- Geometry, cavity definition, clip locations, catheter spacing, dose falloff, skin distance, and heart/lung exposure determine plan quality.
+
+- Review the operative note, post-operative imaging, cavity and target contours, and the protocol’s dose and reporting metrics.
+
+- Avoid accepting a good-looking dose distribution when the target volume, cavity, or implant geometry is uncertain.
+
+</details>
+
+Read alongside [ABS breast consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/breast/)
+
+### IORT
+
+Compare electron and low-energy x-ray IORT systems by applicator geometry, depth-dose behavior, shielding and verification before delivery.
+
+<details markdown="1">
+<summary>Detailed notes · IORT</summary>
+
+- Basics of the currently available clinical systems.
+
+- IORT delivers radiation during surgery using either an electron beam or a low-energy x-ray source.
+
+- These systems differ in source geometry, depth-dose, applicator selection, shielding, and dosimetry.
+
+- Physics responsibilities may include output calibration, applicator verification, treatment-time or monitor-unit calculation, cone or applicator integrity, room and patient protection, and treatment documentation.
+
+- The clinical team must confirm that the applicator is seated, the target tissue is positioned as intended, and the surgical field meets the approved treatment conditions.
+
+- Use the relevant device commissioning and protocol materials; do not transfer an HDR source model or QA method to an IORT system.
+
+</details>
+
+<figure class="chapter-figure"><a href="/assets/brachy-study/tg72-fig1.png" aria-label="Enlarge Soft docking for electron IORT"><img loading="lazy" src="/assets/brachy-study/tg72-fig1.png" alt="Soft docking for electron IORT"></a><figcaption><strong>Soft docking for electron IORT.</strong> The applicator stays in contact with the surgical bed while the accelerator is aligned above it. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">AAPM TG-72, Figure 1, PDF p. 6</a>.</small></figcaption></figure>
+
+Read alongside [ABS breast consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/breast/) · [AAPM TG-48, Intraoperative Electron Beam Radiation Therapy](https://www.aapm.org/pubs/reports/default.asp?s=Intraoperative)
+
 ## Essential readings
 
 - [ABS guidelines for accelerated partial breast (B Anderson et all, 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
@@ -24,52 +86,6 @@ Week of 01/11/27 · Mentors: Brook Byrd, Mo Saki, Hardev Grewal, and Julie Bradl
 ## Practicum
 
 - Plan 1 intracavitary breast library cases (including contours) if available.
-
-## Study notes
-
-### APBI
-
-- Methods for delivery
-
-- Types of HDR applicators
-
-- Contouring, dose constraints, prescriptions for HDR APBI.
-
-For the library case, identify the cavity, skin and chest wall, then review target coverage and high-dose volumes under the assigned protocol.
-
-- APBI treats the portion of the breast at greatest risk of recurrence after breast-conserving surgery.
-
-- Patient selection depends on pathology, age, tumor size and biology, nodal status, margin status, and other protocol-specific factors.
-
-- The current ABS consensus and the clinical protocol define eligibility; a physicist should not infer eligibility from one isolated feature.
-
-- Brachytherapy options include multi-catheter interstitial implants and intracavitary devices.
-
-- Geometry, cavity definition, clip locations, catheter spacing, dose falloff, skin distance, and heart/lung exposure determine plan quality.
-
-- Review the operative note, post-operative imaging, cavity and target contours, and the protocol’s dose and reporting metrics.
-
-- Avoid accepting a good-looking dose distribution when the target volume, cavity, or implant geometry is uncertain.
-
-Read alongside [ABS breast consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/breast/)
-
-### IORT
-
-- Basics of the currently available clinical systems.
-
-Compare electron and low-energy x-ray IORT systems by applicator geometry, depth-dose behavior, shielding and verification before delivery.
-
-- IORT delivers radiation during surgery using either an electron beam or a low-energy x-ray source.
-
-- These systems differ in source geometry, depth-dose, applicator selection, shielding, and dosimetry.
-
-- Physics responsibilities may include output calibration, applicator verification, treatment-time or monitor-unit calculation, cone or applicator integrity, room and patient protection, and treatment documentation.
-
-- The clinical team must confirm that the applicator is seated, the target tissue is positioned as intended, and the surgical field meets the approved treatment conditions.
-
-- Use the relevant device commissioning and protocol materials; do not transfer an HDR source model or QA method to an IORT system.
-
-Read alongside [ABS breast consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/breast/) · [AAPM TG-48, Intraoperative Electron Beam Radiation Therapy](https://www.aapm.org/pubs/reports/default.asp?s=Intraoperative)
 
 ## Radiation safety summary
 

@@ -9,3 +9,15 @@
 .md-typeset .source-table figcaption {margin:0 0 .65em;text-align:left;max-width:76ch;font-style:normal}
 .md-typeset .source-table img {display:block;width:auto;max-width:100%;max-height:45rem;background:white}
 .md-typeset .source-table p {margin:.6em 0 0;font-size:.75rem}
+
+.md-typeset .chapter-figure {margin:1.2rem 0;padding:0;text-align:left;max-width:38rem}
+.md-typeset .chapter-figure img {display:block;max-width:100%;max-height:18rem;width:auto;height:auto;background:#fff}
+.md-typeset .chapter-figure figcaption {font-style:normal;text-align:left;max-width:70ch;margin:.5rem 0;font-size:.78rem}
+.chapter-figure small,.brachy-topics small {display:block;color:var(--md-default-fg-color--light)}
+.md-typeset ul.brachy-topics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.5rem;margin:1rem 0;list-style:none;padding:0}
+.md-typeset ul.brachy-topics li {margin:0;max-width:none}
+.brachy-topics a {display:flex;align-items:flex-start;gap:.7rem;height:100%;box-sizing:border-box;padding:.7rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.3rem;font-family:var(--md-text-font-family,sans-serif);line-height:1.35}
+.brachy-topics a:hover,.brachy-topics a:focus-visible {border-color:var(--md-accent-fg-color);background:var(--md-code-bg-color)}
+.brachy-topics svg {flex:0 0 1.2rem;width:1.2rem;height:1.2rem;fill:currentColor}
+.brachy-topics em {font-style:normal;font-variant-numeric:tabular-nums}
+.brachy-topics small {font-size:.72rem;margin-top:.2rem}

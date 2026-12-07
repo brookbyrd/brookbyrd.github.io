@@ -8,31 +8,20 @@
 
 Week of 12/14/26 · Mentors: Mo Saki and Brook Byrd
 
-## Essential readings
+<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure>
 
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
-- MPPG 13.a Parts A/B · [Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) · [Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
-- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
-- [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
-
-## Additional readings
-
-- [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
-- [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](https://pubmed.ncbi.nlm.nih.gov/20206777/)
-
-## Practicum
-
-- Plan 1-2 library vaginal cylinder cases.
-
-- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
 ## Study notes
 
 ### Remote afterloaders
 
-- Anatomy of an afterloader
-
 Follow the source from its shielded safe through the drive assembly, transfer tube and applicator to each programmed dwell position.
+
+<details markdown="1">
+<summary>Detailed notes · Remote afterloaders</summary>
+
+- Anatomy of an afterloader
 
 - HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.
 
@@ -52,13 +41,20 @@ Follow the source from its shielded safe through the drive assembly, transfer tu
 
 - Clinical source exchange schedules and strength entries are unit-specific.
 
+</details>
+
+<figure class="chapter-figure"><a href="/assets/brachy-study/tg59-fig2.png" aria-label="Enlarge HDR procedure flow"><img loading="lazy" src="/assets/brachy-study/tg59-fig2.png" alt="HDR procedure flow"></a><figcaption><strong>HDR procedure flow.</strong> TG-59 shows how imaging, planning and independent checks fit into one staffing model. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a>.</small></figcaption></figure>
+
 Read alongside [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 
 ### Daily QA
 
-- Tests and tolerances
-
 For each TG-59 or MPPG check, record the observable result, the locally approved tolerance and the action taken for a failed check. Separate treatment-day tests from checks after a source change.
+
+<details markdown="1">
+<summary>Detailed notes · Daily QA</summary>
+
+- Tests and tolerances
 
 - Daily QA is a risk-control layer before the first treatment.
 
@@ -78,19 +74,24 @@ For each TG-59 or MPPG check, record the observable result, the locally approved
 
 - A source should be handled only by trained authorized personnel using the specified emergency tools and method.
 
+</details>
+
 Read alongside [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
 <figure class="source-table"><figcaption><strong>Afterloader QA</strong><br>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 ### Vaginal cylinders
 
+Compare prescription depth, cylinder diameter, treatment length and contact on the two library plans.
+
+<details markdown="1">
+<summary>Detailed notes · Vaginal cylinders</summary>
+
 - Anatomy and clinical background
 
 - Template-based planning and manual planning
 
 - Dose fractionations and prescription points
-
-Compare prescription depth, cylinder diameter, treatment length and contact on the two library plans.
 
 - A vaginal cylinder is most often used to treat the vaginal cuff or a superficial vaginal target.
 
@@ -106,7 +107,27 @@ Compare prescription depth, cylinder diameter, treatment length and contact on t
 
 - Template plans are useful starting points; they must be checked against the actual applicator and patient anatomy.
 
+</details>
+
 Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+
+## Essential readings
+
+- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- MPPG 13.a Parts A/B · [Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) · [Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
+- [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
+
+## Additional readings
+
+- [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
+- [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](https://pubmed.ncbi.nlm.nih.gov/20206777/)
+
+## Practicum
+
+- Plan 1-2 library vaginal cylinder cases.
+
+- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
 
 ## Radiation safety summary
 

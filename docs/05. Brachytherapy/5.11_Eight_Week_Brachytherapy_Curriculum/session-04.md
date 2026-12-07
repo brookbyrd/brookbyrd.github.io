@@ -8,33 +8,22 @@
 
 Week of 01/04/27 · Mentors: Hardev Grewal and Mo Saki
 
-## Essential readings
+<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a><figcaption><strong>Peripheral seed loading.</strong> Compare the peripheral seed positions with the urethra in the center of this planning illustration. <small>Brook Byrd, R5 Reading Notes, slide 59.</small></figcaption></figure>
 
-- [TG 64 Permanent prostate seed implants](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
-- [TG 128 (QA for prostate brachy ultrasound)](https://aapm.org/pubs/reports/detail.asp?docid=117)
-- [ABS consensus guidelines for HDR prostate brachy](https://cancer.ucsf.edu/node/64981)
-- [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](https://doi.org/10.1016/j.brachy.2011.07.005)
-
-## Additional readings
-
-- Khan Ch 24
-- NRC Fact Sheet: Failed Prostate LDR Procedures
-
-## Practicum
-
-- US Lab with Brook
-
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
+[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
 ## Study notes
 
 ### Prostate Brachytherapy (LDR and HDR)
 
+Compare permanent seed placement and postimplant imaging with temporary HDR catheter placement, reconstruction, optimization and removal.
+
+<details markdown="1">
+<summary>Detailed notes · Prostate Brachytherapy (LDR and HDR)</summary>
+
 - Anatomy and clinical background for prostate brachy
 
 - LDR & HDR (workflows, prescriptions, isotopes, pros and cons)
-
-Compare permanent seed placement and postimplant imaging with temporary HDR catheter placement, reconstruction, optimization and removal.
 
 - HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.
 
@@ -60,15 +49,20 @@ Compare permanent seed placement and postimplant imaging with temporary HDR cath
 
 - Review the physician’s written prescription, risk group, prior treatment, target definition, urethra, rectum, bladder, and any relevant treatment history.
 
+</details>
+
 Read alongside [ABS prostate consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/) · [AAPM TG-64, Permanent Prostate Seed Implant Brachytherapy](https://www.aapm.org/pubs/reports/default.asp?s=Prostate+Seed) · [AAPM TG-137, Dose Prescription and Reporting for Permanent Prostate Implants](https://aapm.org/pubs/reports/default.asp?s=Dose+Prescription)
 
 ### Ultrasound QA
 
+In the ultrasound lab, relate a phantom measurement to the clinical error it detects. Check scale, resolution, depth of visualization and grid alignment against the TG-128 test and the local baseline.
+
+<details markdown="1">
+<summary>Detailed notes · Ultrasound QA</summary>
+
 - US Fundamentals
 
 - TG-128 Tests and tolerances
-
-In the ultrasound lab, relate a phantom measurement to the clinical error it detects. Check scale, resolution, depth of visualization and grid alignment against the TG-128 test and the local baseline.
 
 - Ultrasound images result from transmitted pulses and echoes at tissue boundaries.
 
@@ -90,9 +84,31 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 
 - The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.
 
+</details>
+
+<figure class="chapter-figure"><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a><figcaption><strong>Ultrasound QA phantom.</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small></figcaption></figure>
+
 Read alongside [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.org/pubs/reports/detail.asp?docid=117)
 
 <figure class="source-table"><figcaption><strong>Prostate brachytherapy ultrasound QA</strong><br>Compare the minimum frequency and action level for each phantom measurement.</figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
+
+## Essential readings
+
+- [TG 64 Permanent prostate seed implants](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
+- [TG 128 (QA for prostate brachy ultrasound)](https://aapm.org/pubs/reports/detail.asp?docid=117)
+- [ABS consensus guidelines for HDR prostate brachy](https://cancer.ucsf.edu/node/64981)
+- [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](https://doi.org/10.1016/j.brachy.2011.07.005)
+
+## Additional readings
+
+- Khan Ch 24
+- NRC Fact Sheet: Failed Prostate LDR Procedures
+
+## Practicum
+
+- US Lab with Brook
+
+- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
 
 ## Radiation safety summary
 
