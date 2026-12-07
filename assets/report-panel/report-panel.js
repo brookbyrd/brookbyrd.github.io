@@ -24,6 +24,9 @@ panel.innerHTML = `
   <p data-library role="status">Checking this browser for a saved library…</p>
   <details data-manage-library hidden>
     <summary>Private report library</summary>
+    <label data-scope-label hidden>Answer from
+      <select data-scope><option value="shared">Shared TG and CFR reports</option><option value="private">My private files</option></select>
+    </label>
     <label for="reports-bundle">Add reports</label>
     <input id="reports-bundle" type="file" multiple>
     <small>PDF, Office, text, images, or a Birdie library export.</small>
@@ -35,12 +38,9 @@ panel.innerHTML = `
     <a href="https://github.com/brookbyrd/brookbyrd.github.io/upload/main/public-library" target="_blank" rel="noopener noreferrer">Publish shared.json on GitHub</a>
   </details>
   <form data-question-form>
-    <label data-scope-label hidden>Search library
-      <select data-scope><option value="shared">Shared TG and CFR reports</option><option value="private">My private files</option></select>
-    </label>
     <label for="reports-question">Question or citation</label>
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
-    <div class="report-actions"><button type="submit">Search</button><button type="submit" value="ai">Ask Birdie</button></div>
+    <div class="report-actions"><button type="submit">Ask Birdie</button></div>
   </form>
   <p data-status role="status"></p><div data-answer></div><ol data-sources></ol>
   <details data-history>
@@ -66,7 +66,7 @@ const clearHistory = panel.querySelector("[data-clear-history]");
 const historyChannel = typeof BroadcastChannel === "function" ? new BroadcastChannel("dr-byrd-report-history") : null;
 historyChannel?.addEventListener("message", () => { if (panel.open) void refreshHistory(); });
 const buttons = [...form.querySelectorAll("button")];
-const scope = form.querySelector("[data-scope]");
+const scope = panel.querySelector("[data-scope]");
 function activeRecords() { return signedIn && scope.value === "private" ? records : sharedRecords; }
 scope.addEventListener("change", () => { clearResults(); busy(false); });
 let launcher;
@@ -251,7 +251,7 @@ function busy(value) {
 
 function libraryMessage() {
   libraryControls.hidden = !signedIn;
-  form.querySelector("[data-scope-label]").hidden = !signedIn || !records.length;
+  panel.querySelector("[data-scope-label]").hidden = !signedIn || !records.length;
   if (!records.length || !signedIn) scope.value = "shared";
   libraryControls.open = !records.length;
   forgetButton.hidden = !savedOnDevice && !records.length;
@@ -463,14 +463,15 @@ async function generate(question, results) {
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
+  if (buttons[0].disabled) return;
   const question = form.querySelector("input").value.trim();
   if (!activeRecords().length || !question) return;
   const date = Date.now();
   let results = [];
   let picked;
-  let label = "Search";
+  let label = "Ask Birdie";
   busy(true);
-  status.textContent = "Searching your library…";
+  status.textContent = "Checking sources…";
   sources.replaceChildren();
   answer.replaceChildren();
   await new Promise(requestAnimationFrame);
@@ -486,7 +487,7 @@ form.addEventListener("submit", async event => {
       answer.append(paragraph, citationTitle(results[0]));
       label = "Part 35 answer";
       status.textContent = "Source: 10 CFR § 35.40(a), (a)(1), (b), and (b)(5).";
-    } else if (event.submitter?.value === "ai") {
+    } else {
       label = "AI answer";
       if (results[0].title === "10 CFR § 35.2" && results[0].excerpt.startsWith("Written directive means ")) {
         picked = {source: 1, text: results[0].excerpt};
@@ -497,8 +498,6 @@ form.addEventListener("submit", async event => {
         picked = await generate(question, results);
       }
       status.textContent = picked ? "On-device answer with a checked source quote" : "The model did not return a verifiable answer. Review the source passages.";
-    } else {
-      status.textContent = `${results.length} source passages`;
     }
   } catch (error) {
     console.warn("On-device model error:", error.name, error.message);
@@ -506,7 +505,7 @@ form.addEventListener("submit", async event => {
   } finally {
     const citations = (picked ? [results[picked.source - 1]] : results).map(({title, locator, url}) => ({title, locator, url}));
     if (signedIn) await rememberQuestion({question, date, quote: picked?.text || "", citations,
-      label: picked ? "AI answer" : citations.length ? (label === "AI answer" ? "Sources found" : "Search") : "No sources found"});
+      label: picked || label === "Part 35 answer" ? label : citations.length ? "Sources found" : "No sources found"});
     busy(false);
   }
 });
