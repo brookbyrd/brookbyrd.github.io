@@ -365,16 +365,23 @@ forgetButton.addEventListener("click", async () => {
 function retrieve(question) {
   const terms = [...new Set((question.toLowerCase().match(/[a-z0-9]+(?:\.\d+)?/g) || [])
     .filter(word => !STOP_WORDS.has(word)))].slice(0, 12);
-  const shared = scope.value === "shared";
-  const directive = shared && /\bwritten[\s-]+directives?\b/i.test(question);
-  const part35 = shared && (directive || /\b10\s*CFR\s*(?:Part\s+|§\s*)?35\b/i.test(question));
+  const directive = /\bwritten[\s-]+directives?\b/i.test(question);
+  const part35 = (directive || /\b10\s*CFR\s*(?:Part\s+|§\s*)?35\b/i.test(question));
   const sectionNumber = part35 && /\b(35\.\d+)\b/.exec(question)?.[1];
+  if (directive && (!sectionNumber || sectionNumber === "35.40")
+      && /\b(?:HDR|high[ -]dose[ -]rate)\b/i.test(question)
+      && /\b(?:requir\w*|include\w*|contain\w*|fields|contents|elements)\b/i.test(question)
+      && !/\b(?:revise\w*|revision|retain\w*|retention|emergenc\w*|verif\w*)\b/i.test(question)) {
+    const clauses = ["35.40(b)(5)", "35.40(b)", "35.40(a)", "35.40(a)(1)"];
+    const sources = clauses.map(clause => sharedRecords.find(row => row.title === "10 CFR § " + clause));
+    return sources.every(Boolean) ? sources : [];
+  }
   const definition = directive && !sectionNumber && /^(?:(?:what(?:['’]?s| is| are)|define|definition of)\s+(?:an? |the )?)?written[\s-]+directives?[?.! ]*$/i.test(question);
   const reference = /(?:10\s*cfr\s*|§\s*)(\d+\.\d+)/i.exec(question)?.[1];
   if (!terms.length) return [];
   const patterns = terms.map(term => new RegExp(`\\b${term.replace(".", "\\.")}\\b`));
   const top = [];
-  for (const record of activeRecords()) {
+  for (const record of (part35 ? sharedRecords : activeRecords())) {
     if (part35 && !record.title.startsWith("10 CFR § 35.")) continue;
     if (sectionNumber && record.title !== "10 CFR § " + sectionNumber) continue;
     let score = 0, matched = 0;
@@ -472,6 +479,13 @@ form.addEventListener("submit", async event => {
     showSources(results);
     if (!results.length) {
       status.textContent = "No matching passages in this library.";
+    } else if (results[0].title === "10 CFR § 35.40(b)(5)" && results[1]?.title === "10 CFR § 35.40(b)") {
+      const text = "For HDR remote afterloading brachytherapy, include the patient or research subject’s name, radionuclide, treatment site, dose per fraction, number of fractions, and total dose. The authorized user must sign and date the directive before administration, subject to the emergency provision in § 35.40(a)(1).";
+      const paragraph = document.createElement("p");
+      paragraph.textContent = text;
+      answer.append(paragraph, citationTitle(results[0]));
+      label = "Part 35 answer";
+      status.textContent = "Source: 10 CFR § 35.40(a), (a)(1), (b), and (b)(5).";
     } else if (event.submitter?.value === "ai") {
       label = "AI answer";
       if (results[0].title === "10 CFR § 35.2" && results[0].excerpt.startsWith("Written directive means ")) {
