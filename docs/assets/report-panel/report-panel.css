@@ -46,3 +46,9 @@
 }
 
 #private-report-panel [hidden] { display: none; }
+
+#private-report-panel [data-answer] section {border-top:1px solid var(--md-default-fg-color--lighter,#778);padding:.85rem 0}
+#private-report-panel [data-answer] section > strong {display:block;color:var(--md-default-fg-color--light);font-size:.72rem}
+#private-report-panel [data-answer] section > p {margin:.4rem 0 .65rem}
+#private-report-panel [data-answer] details {font-size:.7rem;margin:.3rem 0;overflow-wrap:anywhere}
+#private-report-panel [data-new-chat] {color:inherit;text-decoration:underline;cursor:pointer}
