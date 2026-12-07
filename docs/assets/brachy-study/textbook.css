@@ -21,3 +21,21 @@
 .brachy-topics svg {flex:0 0 1.2rem;width:1.2rem;height:1.2rem;fill:currentColor}
 .brachy-topics em {font-style:normal;font-variant-numeric:tabular-nums}
 .brachy-topics small {font-size:.72rem;margin-top:.2rem}
+
+/* Compact study sheets on the eight rotation pages. */
+.md-typeset:has(.rotation-notes) {font-family:var(--md-text-font-family,sans-serif);line-height:1.5}
+.md-typeset:has(.rotation-notes) :is(h1,h2,h3) {font-family:inherit}
+.md-typeset:has(.rotation-notes) h1 {font-size:1.65rem;line-height:1.16;max-width:32em}
+.md-typeset:has(.rotation-notes) h2 {font-size:1.14rem;margin-top:1.35rem}
+.md-typeset:has(.rotation-notes) h3 {font-size:.98rem;margin:1rem 0 .3rem}
+.md-typeset:has(.rotation-notes) li+li {margin-top:.18rem}
+.md-typeset:has(.rotation-notes) details {margin:.6rem 0 1rem}
+.md-typeset .notes-spread {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start;gap:1.1rem}
+.md-typeset .notes-spread table {display:table;width:100%;min-width:0;font-size:.75rem;border-collapse:collapse;box-shadow:none}
+.md-typeset .notes-spread :is(td,th) {min-width:0;padding:.45rem .5rem;line-height:1.4;vertical-align:top;text-align:left}
+.md-typeset .notes-spread th[scope=row] {font-weight:650;width:31%}
+.md-typeset .notes-spread thead {background:var(--md-code-bg-color);color:var(--md-default-fg-color)}
+.md-typeset .notes-spread tbody tr:nth-child(even) {background:var(--md-code-bg-color)}
+.md-typeset .notes-spread .chapter-figure {margin:0}
+.md-typeset .notes-spread img {max-height:13rem;margin:0 auto}
+@media (max-width: 46rem){.md-typeset .notes-spread {grid-template-columns:minmax(0,1fr)}}

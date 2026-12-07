@@ -8,7 +8,7 @@
 
 Week of 02/01/27 · Mentors: Perry Johnson and Brook Byrd
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-124.png" aria-label="Enlarge Ranking failure modes"><img loading="lazy" src="/assets/brachy-study/r5-slide-124.png" alt="Ranking failure modes"></a><figcaption><strong>Ranking failure modes.</strong> Compare the occurrence, severity and detectability scales. Huq et al., TG-100, Table II, p. 4222. <small>Brook Byrd, R5 Reading Notes, slide 124.</small></figcaption></figure>
+<section class="rotation-notes"><h2>Risk analysis</h2><div class="notes-spread"><table><thead><tr><th scope="col">FMEA factor</th><th scope="col">Question to ask</th></tr></thead><tbody><tr><th scope="row">Occurrence</th><td>How often might the failure happen?</td></tr><tr><th scope="row">Severity</th><td>What would the consequence be if the failure reached the patient?</td></tr><tr><th scope="row">Detectability</th><td>How likely is the failure to escape the existing checks?</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-124.png" aria-label="Enlarge Ranking failure modes"><img loading="lazy" src="/assets/brachy-study/r5-slide-124.png" alt="Ranking failure modes"></a><figcaption><strong>Ranking failure modes.</strong> Compare the occurrence, severity and detectability scales. Huq et al., TG-100, Table II, p. 4222. <small>Brook Byrd, R5 Reading Notes, slide 124.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 02/01/27 · Mentors: Perry Johnson and Brook Byrd
 State workload, source position, distance, occupancy, barrier material and design goal for each occupied location in the assigned problems.
 
 <details markdown="1">
-<summary>Detailed notes · HDR Shielding</summary>
+<summary>Detailed study notes</summary>
 
 - Shielding design starts with the room layout, source travel range, workload, treatment time, occupancy, distance to occupied locations, neighboring area classification, and the applicable dose-design goals.
 
@@ -52,7 +52,7 @@ Trace normal and interrupted treatments through access controls, source monitori
 Score severity, occurrence and detectability for each of two workflow failures. Calculate RPN as their product and explain which control changes which score.
 
 <details markdown="1">
-<summary>Detailed notes · FMEA, Brachytherapy events and program safety</summary>
+<summary>Detailed study notes</summary>
 
 - AAPM TG-100 frames quality management around the actual clinical process.
 

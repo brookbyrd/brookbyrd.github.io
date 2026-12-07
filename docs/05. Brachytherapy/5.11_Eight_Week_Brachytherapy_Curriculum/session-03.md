@@ -8,7 +8,7 @@
 
 Week of 12/28/26 · Mentors: Lucas Sapienza and Brook Byrd
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a><figcaption><strong>Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>Brook Byrd, R5 Reading Notes, slide 40.</small></figcaption></figure>
+<section class="rotation-notes"><h2>GYN applicators</h2><div class="notes-spread"><table><thead><tr><th scope="col">Geometry</th><th scope="col">Where the source can dwell</th></tr></thead><tbody><tr><th scope="row">Intracavitary</th><td>In the tandem and ring or ovoids. The applicator defines the available source paths.</td></tr><tr><th scope="row">Hybrid</th><td>In the intracavitary applicator and supplementary needles extending into tissue.</td></tr><tr><th scope="row">Interstitial</th><td>In implanted needles or catheters arranged around the target.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a><figcaption><strong>Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>Brook Byrd, R5 Reading Notes, slide 40.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 12/28/26 · Mentors: Lucas Sapienza and Brook Byrd
 Identify Point A and B on a reconstruction, then compare what the point doses and volume metrics describe. Record the prescription and organ-at-risk limits used for the case.
 
 <details markdown="1">
-<summary>Detailed notes · Cervical brachytherapy: T&amp;R, T&amp;O, Vienna (Hybrid IC/IS)</summary>
+<summary>Detailed study notes</summary>
 
 - Anatomy and clinical background
 
@@ -108,7 +108,7 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 Assess artifact and distortion near each source channel and identify how reconstruction is tied to the commissioned applicator geometry.
 
 <details markdown="1">
-<summary>Detailed notes · MRI in GYN brachy</summary>
+<summary>Detailed study notes</summary>
 
 - MRI offers strong soft-tissue contrast for GYN target and OAR delineation.
 
@@ -151,7 +151,7 @@ For a medically inoperable patient, disease extent and uterine anatomy guide app
 In the ABS worksheet, enter each external-beam and brachytherapy component separately using its fraction size, fraction count and the appropriate tissue α/β. Check target and organ-at-risk totals independently.
 
 <details markdown="1">
-<summary>Detailed notes · ABS EQD2 spreadsheet and how we use it</summary>
+<summary>Detailed study notes</summary>
 
 - The linear-quadratic model expresses biologically effective dose as BED = n × d × \[1 + d/(α/β)\], where n is the number of fractions and d is dose per fraction.
 

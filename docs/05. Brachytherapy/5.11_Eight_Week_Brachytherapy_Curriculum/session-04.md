@@ -8,7 +8,7 @@
 
 Week of 01/04/27 · Mentors: Hardev Grewal and Mo Saki
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a><figcaption><strong>Peripheral seed loading.</strong> Compare the peripheral seed positions with the urethra in the center of this planning illustration. <small>Brook Byrd, R5 Reading Notes, slide 59.</small></figcaption></figure>
+<section class="rotation-notes"><h2>Prostate implants</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled.</td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery.</td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a><figcaption><strong>Peripheral seed loading.</strong> Compare the peripheral seed positions with the urethra in the center of this planning illustration. <small>Brook Byrd, R5 Reading Notes, slide 59.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 01/04/27 · Mentors: Hardev Grewal and Mo Saki
 Compare permanent seed placement and postimplant imaging with temporary HDR catheter placement, reconstruction, optimization and removal.
 
 <details markdown="1">
-<summary>Detailed notes · Prostate Brachytherapy (LDR and HDR)</summary>
+<summary>Detailed study notes</summary>
 
 - Anatomy and clinical background for prostate brachy
 
@@ -58,7 +58,7 @@ Read alongside [ABS prostate consensus statements](https://www.americanbrachythe
 In the ultrasound lab, relate a phantom measurement to the clinical error it detects. Check scale, resolution, depth of visualization and grid alignment against the TG-128 test and the local baseline.
 
 <details markdown="1">
-<summary>Detailed notes · Ultrasound QA</summary>
+<summary>Detailed study notes</summary>
 
 - US Fundamentals
 

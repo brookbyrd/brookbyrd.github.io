@@ -8,7 +8,7 @@
 
 Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure>
+<section class="rotation-notes"><h2>Implant geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system.</td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface.</td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
 Compare the source distribution assumed by Manchester, the uniform distribution used by Quimby and the parallel, equidistant lines of the Paris system. Identify the dose reference used in each.
 
 <details markdown="1">
-<summary>Detailed notes · Systems of Interstitial Implant Dosimetry</summary>
+<summary>Detailed study notes</summary>
 
 - Manchester, Quimby, Paris systems
 
@@ -38,7 +38,7 @@ Compare the source distribution assumed by Manchester, the uniform distribution 
 Rigid Leipzig and Valencia applicators use fixed treatment geometry. Flexible flaps follow the surface; contour, channel spacing and air gaps affect the dose at depth. Review the commissioned applicator and prescription depth together.
 
 <details markdown="1">
-<summary>Detailed notes · Surface Brachy</summary>
+<summary>Detailed study notes</summary>
 
 - Leipzig/Valencia and flap-based applicators
 
@@ -63,7 +63,7 @@ Read alongside [AAPM/GEC-ESTRO TG-253, Surface Brachytherapy](https://www.aapm.o
 On the fundus diagram, locate the tumor base relative to the disc and macula. Review plaque diameter, margin, loading, prescription depth and placement verification. Compare these geometric uncertainties with gaze fixation, beam direction and range in the observed eye proton plan. Discuss the applicable COMS cohort and endpoint with the mentor.
 
 <details markdown="1">
-<summary>Detailed notes · Eye Plaque Brachytherapy</summary>
+<summary>Detailed study notes</summary>
 
 - Fundus diagram
 

@@ -8,7 +8,7 @@
 
 Week of 01/25/27 · Mentors: Perry Johnson and Hardev Grewal
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>Brook Byrd, R5 Reading Notes, slide 121.</small></figcaption></figure>
+<section class="rotation-notes"><h2>Radiopharmaceutical localization</h2><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>Brook Byrd, R5 Reading Notes, slide 121.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 01/25/27 · Mentors: Perry Johnson and Hardev Grewal
 For each agent, connect localization and emissions to indication, assay geometry, dosimetry and contamination precautions. Measured activity alone does not specify absorbed dose; uptake, retention, target mass and emitted energy also matter.
 
 <details markdown="1">
-<summary>Detailed notes · Radiopharmaceutical therapy</summary>
+<summary>Detailed study notes</summary>
 
 - I131, Ra223, Lu177, Y-90 liver radioembolization
 
@@ -39,15 +39,17 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 - This distinction matters because the instruments, geometries, source models, and calibration conventions differ.
 
-- Targeting: Thyroid tissue takes up iodide. Beta radiation contributes most of the local absorbed dose.
+**Iodine-131**
 
-- Photon emissions: Escaping photons support imaging and contribute to external exposure to others.
+- **Targeting.** Thyroid tissue takes up iodide. Beta radiation contributes most of the local absorbed dose.
 
-- Physics record: Verify the radionuclide, dosage form, prescribed and measured activity, assay time, and applicable written directive.
+- **Photon emissions.** Escaping photons support imaging and contribute to external exposure to others.
 
-- Release considerations: Consider the likely contact pattern, effective clearance, breastfeeding when applicable, and contamination pathways. Use the release rule and current NRC guidance.
+- **Physics record.** Verify the radionuclide, dosage form, prescribed and measured activity, assay time, and applicable written directive.
 
-- Resources
+- **Release considerations.** Consider the likely contact pattern, effective clearance, breastfeeding when applicable, and contamination pathways. Use the release rule and current NRC guidance.
+
+**References**
 
 - [ATA practice recommendations for I-131 radiation safety](https://doi.org/10.1089/thy.2010.0403)
 
@@ -55,15 +57,17 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 - [NRC Regulatory Guide 8.39](https://www.nrc.gov/regulations-legislation/regulatory-guides-by-division/division-8---occupational-health/regulatory-guides-821---840)
 
-- Targeting: DOTATATE binds somatostatin receptors on appropriate tumors. Lu-177 beta radiation deposits energy in tissue.
+**Lutetium-177 DOTATATE**
 
-- Photon emissions: Photons permit post-therapy imaging under an appropriate acquisition and calibration method.
+- **Targeting.** DOTATATE binds somatostatin receptors on appropriate tumors. Lu-177 beta radiation deposits energy in tissue.
 
-- Physics record: Verify the product and activity, record assay and administration times, and account for residual activity as required by the local procedure.
+- **Photon emissions.** Photons permit post-therapy imaging under an appropriate acquisition and calibration method.
 
-- Radiation protection: Evaluate both external exposure and contamination. Account for excretion and expected contacts in patient-specific instructions.
+- **Physics record.** Verify the product and activity, record assay and administration times, and account for residual activity as required by the local procedure.
 
-- Resources
+- **Radiation protection.** Evaluate both external exposure and contamination. Account for excretion and expected contacts in patient-specific instructions.
+
+**References**
 
 - [ACR–ACNM–ASTRO–SNMMI joint practice parameter](https://doi.org/10.1097/COC.0000000000000903)
 
@@ -71,15 +75,17 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 - [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
-- Targeting: Ra-223 behaves as a calcium analogue and localizes to areas of increased bone turnover.
+**Radium-223**
+
+- **Targeting.** Ra-223 behaves as a calcium analogue and localizes to areas of increased bone turnover.
 
 - Emissions: Alpha particles have a short range and high linear energy transfer. The decay chain is relevant to detection and handling.
 
-- Physics record: Verify the authorized product, computed and assayed activity, administration time and applicable documentation.
+- **Physics record.** Verify the authorized product, computed and assayed activity, administration time and applicable documentation.
 
-- Radiation protection: Pay particular attention to excretion and contamination. Use the facility’s procedures for spills, waste and handling.
+- **Radiation protection.** Pay particular attention to excretion and contamination. Use the facility’s procedures for spills, waste and handling.
 
-- Resources
+**References**
 
 - [Practical recommendations for Ra-223 therapy](https://doi.org/10.1007/s00259-017-3756-7)
 
@@ -95,7 +101,7 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 - Verification: Check the intended activity and product, account for residual activity, and review appropriate post-treatment imaging or other verification.
 
-- Resources
+**References**
 
 - [AAPM MPPG 14.a — Y-90 microsphere radioembolization](https://aapm.org/pubs/reports/detail.asp?docid=275)
 
@@ -120,7 +126,7 @@ Identify the license conditions, authorized roles, surveys and records relevant 
 Build the medical-event diagram by identifying the type of administration first. Check the applicable branch of §35.3045, its conditions and exceptions; permanent implants have separate criteria. Review the completed diagram against the rule with the mentor.
 
 <details markdown="1">
-<summary>Detailed notes · Medical Use of byproduct material</summary>
+<summary>Detailed study notes</summary>
 
 - Requirements for daily, source change QA
 
@@ -153,7 +159,7 @@ Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/
 Distinguish the dose-based release decision from the threshold for giving instructions. Record the assumptions and patient-specific precautions used in the example.
 
 <details markdown="1">
-<summary>Detailed notes · NUREG appendix U</summary>
+<summary>Detailed study notes</summary>
 
 - Release criteria
 
@@ -176,7 +182,7 @@ Read alongside [NRC patient-release guidance and Part 35 FAQs](https://www.nrc.g
 Compare package markings, labels, measured radiation levels and transport documentation against the assigned DOT provisions.
 
 <details markdown="1">
-<summary>Detailed notes · Shipping regulation, labels etc</summary>
+<summary>Detailed study notes</summary>
 
 - Radiation safety controls include inventory and accountability, access control, leak testing where required, trained personnel, calibrated survey instruments, contamination controls, and written emergency response.
 

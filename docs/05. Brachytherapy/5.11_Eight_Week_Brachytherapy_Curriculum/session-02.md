@@ -8,7 +8,7 @@
 
 Week of 12/21/26 · Mentors: Mo Saki and Hardev Grewal
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-70.png" aria-label="Enlarge Inside a well chamber"><img loading="lazy" src="/assets/brachy-study/r5-slide-70.png" alt="Inside a well chamber"></a><figcaption><strong>Inside a well chamber.</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption></figure>
+<section class="rotation-notes"><h2>From source assay to dose</h2><div class="notes-spread"><table><thead><tr><th scope="col">Quantity</th><th scope="col">Role in the calculation</th></tr></thead><tbody><tr><th scope="row">Air-kerma strength</th><td>Describes source output. Compare the well-chamber assay and the certificate at the same reference time.</td></tr><tr><th scope="row">TG-43U1</th><td>Calculates dose using source-specific data in a water reference geometry.</td></tr><tr><th scope="row">Model-based calculation</th><td>Accounts for material composition, applicator geometry and scatter conditions.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-70.png" aria-label="Enlarge Inside a well chamber"><img loading="lazy" src="/assets/brachy-study/r5-slide-70.png" alt="Inside a well chamber"></a><figcaption><strong>Inside a well chamber.</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 12/21/26 · Mentors: Mo Saki and Hardev Grewal
 Use the transverse reference point to locate the calculation point in the TG-43 coordinate system.
 
 <details markdown="1">
-<summary>Detailed notes · TG43 U1</summary>
+<summary>Detailed study notes</summary>
 
 
 - All terms in equation, definitions, where/how to find values, units, typical values
@@ -88,7 +88,7 @@ TG-43 assumes a water medium and reference scatter conditions. A model-based alg
 Compare the certificate and well-chamber assay at the same reference time. Record the source model, insert, position of maximum response, chamber calibration and independent check before clinical release. Coordinate the exchange when the source is available.
 
 <details markdown="1">
-<summary>Detailed notes · Source exchange QA</summary>
+<summary>Detailed study notes</summary>
 
 [Review the source-exchange rows in MPPG 13.a Table 4](session-01.md#daily-qa).
 

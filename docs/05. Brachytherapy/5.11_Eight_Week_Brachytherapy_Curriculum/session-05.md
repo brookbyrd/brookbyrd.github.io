@@ -8,7 +8,7 @@
 
 Week of 01/11/27 · Mentors: Brook Byrd, Mo Saki, Hardev Grewal, and Julie Bradley
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure>
+<section class="rotation-notes"><h2>Partial-breast irradiation</h2><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">Source and geometry</th></tr></thead><tbody><tr><th scope="row">Balloon-based APBI</th><td>An intracavitary device places one or more source channels inside the surgical cavity.</td></tr><tr><th scope="row">Interstitial APBI</th><td>Multiple catheters surround the tumor bed. Their spacing shapes target coverage.</td></tr><tr><th scope="row">IORT</th><td>An applicator directs electrons or low-energy x-rays at the exposed surgical bed.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a><figcaption><strong>Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>Brook Byrd, R5 Reading Notes, slide 77.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 01/11/27 · Mentors: Brook Byrd, Mo Saki, Hardev Grewal, and Julie Bradl
 For the library case, identify the cavity, skin and chest wall, then review target coverage and high-dose volumes under the assigned protocol.
 
 <details markdown="1">
-<summary>Detailed notes · APBI</summary>
+<summary>Detailed study notes</summary>
 
 - Methods for delivery
 
@@ -50,7 +50,7 @@ Read alongside [ABS breast consensus statements](https://www.americanbrachythera
 Compare electron and low-energy x-ray IORT systems by applicator geometry, depth-dose behavior, shielding and verification before delivery.
 
 <details markdown="1">
-<summary>Detailed notes · IORT</summary>
+<summary>Detailed study notes</summary>
 
 - Basics of the currently available clinical systems.
 

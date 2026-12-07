@@ -8,7 +8,7 @@
 
 Week of 12/14/26 · Mentors: Mo Saki and Brook Byrd
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure>
+<section class="rotation-notes"><h2>Cylinder geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure></div></section>
 
 [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum)
 
@@ -19,7 +19,7 @@ Week of 12/14/26 · Mentors: Mo Saki and Brook Byrd
 Follow the source from its shielded safe through the drive assembly, transfer tube and applicator to each programmed dwell position.
 
 <details markdown="1">
-<summary>Detailed notes · Remote afterloaders</summary>
+<summary>Detailed study notes</summary>
 
 - Anatomy of an afterloader
 
@@ -52,7 +52,7 @@ Read alongside [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829
 For each TG-59 or MPPG check, record the observable result, the locally approved tolerance and the action taken for a failed check. Separate treatment-day tests from checks after a source change.
 
 <details markdown="1">
-<summary>Detailed notes · Daily QA</summary>
+<summary>Detailed study notes</summary>
 
 - Tests and tolerances
 
@@ -85,7 +85,7 @@ Read alongside [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118
 Compare prescription depth, cylinder diameter, treatment length and contact on the two library plans.
 
 <details markdown="1">
-<summary>Detailed notes · Vaginal cylinders</summary>
+<summary>Detailed study notes</summary>
 
 - Anatomy and clinical background
 
