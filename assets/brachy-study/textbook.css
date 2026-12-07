@@ -1,0 +1,11 @@
+.md-typeset {font-family:Georgia,"Times New Roman",serif; font-size:.86rem; line-height:1.6}
+.md-typeset h1,.md-typeset h2,.md-typeset h3 {font-family:Georgia,"Times New Roman",serif;line-height:1.22;color:var(--md-default-fg-color)}
+.md-typeset h1 {font-weight:600;letter-spacing:-.025em}
+.md-typeset h2 {border-bottom:1px solid var(--md-default-fg-color--lightest);padding-bottom:.28em;margin-top:1.7em}
+.md-typeset h3 {font-weight:600}
+.md-typeset p,.md-typeset li {max-width:76ch}
+.md-typeset li p {margin:.3em 0}
+.md-typeset .source-table {margin:1.5em 0;padding:1em 0;border-block:1px solid var(--md-default-fg-color--lightest);text-align:left}
+.md-typeset .source-table figcaption {margin:0 0 .65em;text-align:left;max-width:76ch;font-style:normal}
+.md-typeset .source-table img {display:block;width:auto;max-width:100%;max-height:45rem;background:white}
+.md-typeset .source-table p {margin:.6em 0 0;font-size:.75rem}

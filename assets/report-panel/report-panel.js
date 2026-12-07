@@ -20,7 +20,7 @@ panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask Birdie, the AI assistant</h2><button type="button" data-close aria-label="Close">×</button></header>
-  <p>Search Eye View and shared reports. Personal files and history stay on this device.</p>
+  <p>Shared answers cite your supplied TG reports and CFR documents.</p>
   <p data-library role="status">Checking this browser for a saved library…</p>
   <details data-manage-library hidden>
     <summary>Private report library</summary>
@@ -30,11 +30,14 @@ panel.innerHTML = `
     <button type="button" data-forget hidden>Forget saved library</button>
   </details>
   <details data-publish hidden><summary>Publish shared reports</summary>
-    <label>Choose reports for everyone <input type="file" multiple data-public-files></label>
+    <label>Choose reports for everyone <input type="file" accept=".pdf" multiple data-public-files></label>
     <p data-publish-status role="status"></p>
     <a href="https://github.com/brookbyrd/brookbyrd.github.io/upload/main/public-library" target="_blank" rel="noopener noreferrer">Publish shared.json on GitHub</a>
   </details>
   <form data-question-form>
+    <label data-scope-label hidden>Search library
+      <select data-scope><option value="shared">Shared TG and CFR reports</option><option value="private">My private files</option></select>
+    </label>
     <label for="reports-question">Question or citation</label>
     <input id="reports-question" required maxlength="500" placeholder="10 CFR 35.41 written directives">
     <div class="report-actions"><button type="submit">Search</button><button type="submit" value="ai">Ask Birdie</button></div>
@@ -63,6 +66,9 @@ const clearHistory = panel.querySelector("[data-clear-history]");
 const historyChannel = typeof BroadcastChannel === "function" ? new BroadcastChannel("dr-byrd-report-history") : null;
 historyChannel?.addEventListener("message", () => { if (panel.open) void refreshHistory(); });
 const buttons = [...form.querySelectorAll("button")];
+const scope = form.querySelector("[data-scope]");
+function activeRecords() { return signedIn && scope.value === "private" ? records : sharedRecords; }
+scope.addEventListener("change", () => { clearResults(); busy(false); });
 let launcher;
 document.querySelectorAll("[data-report-panel]").forEach(button => {
   button.addEventListener("click", async () => {
@@ -102,6 +108,16 @@ async function importLibrary(file) {
     throw new Error("Choose a Dr. Byrd report library export.");
   }
   return data.passages;
+}
+
+// Owner-added shared sources must be original report PDFs with page citations.
+function sharedReportRow(row) {
+  if (!Array.isArray(row) || row.length !== 4) return false;
+  const [title, locator, url] = row;
+  return typeof title === "string" && /\.pdf$/i.test(title)
+    && /\b(?:TG[\s_‐‑–-]*\d+|Task Group[ -]+\d+|\d+\s+CFR\b)/i.test(title)
+    && !/flashcard|quiz|lecture|worksheet|study notes|questions and answers/i.test(title)
+    && /^(?:PDF )?Page \d+$/i.test(locator) && url === "";
 }
 
 function indexRows(rows) {
@@ -229,11 +245,14 @@ function busy(value) {
   clearHistory.disabled = value;
   bundleInput.disabled = value;
   forgetButton.disabled = value;
-  ready(!value && (records.length > 0 || sharedRecords.length > 0));
+  scope.disabled = value;
+  ready(!value && activeRecords().length > 0);
 }
 
 function libraryMessage() {
   libraryControls.hidden = !signedIn;
+  form.querySelector("[data-scope-label]").hidden = !signedIn || !records.length;
+  if (!records.length || !signedIn) scope.value = "shared";
   libraryControls.open = !records.length;
   forgetButton.hidden = !savedOnDevice && !records.length;
   if (!records.length) return sharedRecords.length ? "Shared library ready." : "No library loaded.";
@@ -253,12 +272,16 @@ async function restoreLibrary() {
   busy(true);
   libraryStatus.textContent = "Checking this browser for a saved library…";
   const sharedErrors = [];
-  for (const [name,url] of [["Eye View pages",new URL("./site-passages.json",import.meta.url)],["Shared reports",publicUrl]]) {
-    try {
-      const data = await fetchJson(url);
-      sharedRecords = sharedRecords.concat(indexRows(Array.isArray(data) ? data : data.passages));
-    } catch { sharedErrors.push(name + " unavailable."); }
-  }
+  try {
+    const response = await fetch(new URL("./shared-reports.json.gz", import.meta.url));
+    if (!response.ok) throw new Error();
+    const data = await new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).json();
+    sharedRecords = indexRows(data.passages);
+  } catch { sharedErrors.push("The TG and CFR report collection could not be loaded."); }
+  try {
+    const data = await fetchJson(publicUrl);
+    sharedRecords = sharedRecords.concat(indexRows(data.passages.filter(sharedReportRow)));
+  } catch { sharedErrors.push("Additional shared reports unavailable."); }
   try {
     if (!signedIn) { libraryStatus.textContent = libraryMessage(); return; }
     const file = await libraryStorage("readonly", store => store.get("current"));
@@ -346,7 +369,7 @@ function retrieve(question) {
   if (!terms.length) return [];
   const patterns = terms.map(term => new RegExp(`\\b${term.replace(".", "\\.")}\\b`));
   const top = [];
-  for (const record of [...records, ...sharedRecords]) {
+  for (const record of activeRecords()) {
     let score = 0, matched = 0;
     for (const pattern of patterns) {
       const titleMatch = pattern.test(record.lowerTitle);
@@ -425,7 +448,7 @@ async function generate(question, results) {
 form.addEventListener("submit", async event => {
   event.preventDefault();
   const question = form.querySelector("input").value.trim();
-  if ((!records.length && !sharedRecords.length) || !question) return;
+  if (!activeRecords().length || !question) return;
   const date = Date.now();
   let results = [];
   let picked;
@@ -473,7 +496,8 @@ panel.querySelector("[data-public-files]").addEventListener("change", async even
     for (const file of files) {
       name = file.name;
       message.textContent = "Preparing " + name;
-      const rows = /\.(json|gz)$/i.test(name) ? await importLibrary(file) : await extract(file);
+      const rows = await extract(file);
+      if (!rows.length || !rows.every(sharedReportRow)) throw new Error("Choose an original TG or CFR report PDF.");
       indexRows(rows);
       for (const row of rows) {
         const key = JSON.stringify(row);
