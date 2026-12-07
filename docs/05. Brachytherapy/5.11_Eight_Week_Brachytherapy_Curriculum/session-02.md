@@ -44,6 +44,10 @@
 
 ### TG-43U1
 
+<figure class="chapter-figure" id="figure-r5-86"><a href="/assets/brachy-study/slide-figures/r5-086.png" aria-label="Enlarge Sealed-source construction"><img src="/assets/brachy-study/slide-figures/r5-086.png" loading="lazy" alt="Sealed-source construction"></a><figcaption><strong>Sealed-source construction.</strong> Compare the active material, capsule and end welds across the source models. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 86</a>. </small></figcaption></figure>
+
+<figure class="chapter-figure" id="figure-r5-93"><a href="/assets/brachy-study/slide-figures/r5-093.png" aria-label="Enlarge Radial dose functions"><img src="/assets/brachy-study/slide-figures/r5-093.png" loading="lazy" alt="Radial dose functions"></a><figcaption><strong>Radial dose functions.</strong> Compare the curves at the same distance from the source. The radial dose function describes attenuation and scatter after the geometry term is accounted for. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a>. Figure credited on the slide to P. Ramachandran, World Journal of Radiology 9 (2017), pp. 148–154.</small></figcaption></figure>
+
 Use the transverse reference point to locate the calculation point in the TG-43 coordinate system.
 
 <details markdown="1">
@@ -102,6 +106,8 @@ At the transverse reference point the normalized geometry ratio, radial dose fun
 <figure id="fig-tg43u1-t12" class="source-table"><figcaption><strong>Uncertainty in experimental and calculated dosimetry</strong><br>Compare the Type A and Type B columns, and distinguish the TLD measurements from the Monte Carlo calculations.</figcaption><a href="/assets/brachy-study/tg43u1-t12.png" aria-label="Open full-size AAPM TG-43U1 (2004), Table XII"><img loading="lazy" src="/assets/brachy-study/tg43u1-t12.png" alt="Uncertainty in experimental and calculated dosimetry, Table XII from AAPM TG-43U1 (2004)"></a><p>Rivard et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1 (2004)</a>, Table XII, p. 648. <a href="/assets/brachy-study/tg43u1-t12.png">View full size</a></p></figure>
 
 ### MBDCA
+
+<figure class="chapter-figure" id="figure-r5-103"><a href="/assets/brachy-study/slide-figures/r5-103.png" aria-label="Enlarge Materials in a brachytherapy calculation"><img src="/assets/brachy-study/slide-figures/r5-103.png" loading="lazy" alt="Materials in a brachytherapy calculation"></a><figcaption><strong>Materials in a brachytherapy calculation.</strong> Identify the applicator and air on the slide images, then consider which materials the water-based calculation represents as water. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 103</a>. </small></figcaption></figure>
 
 <figure id="fig-mppg13b-fig4" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-fig4.jpg" aria-label="Enlarge Checking a library applicator model"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig4.jpg" alt="Checking a library applicator model"></a><figcaption><strong>Checking a library applicator model.</strong> Follow the modeled source path through the image of the cylinder. Agreement at the body of the cylinder alone cannot establish the location of the most distal dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 4, p. 8</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 

@@ -29,6 +29,8 @@
 
 ### Anatomy of an afterloader
 
+<figure class="chapter-figure" id="figure-r5-16"><a href="/assets/brachy-study/slide-figures/r5-016.png" aria-label="Enlarge Remote afterloader units"><img src="/assets/brachy-study/slide-figures/r5-016.png" loading="lazy" alt="Remote afterloader units"></a><figcaption><strong>Remote afterloader units.</strong> The callout identifies the GammaMedplus iX among the units shown. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 16</a>. </small></figcaption></figure>
+
 Trace the source path from storage to treatment and back.
 
 | Component | What to identify |
@@ -114,6 +116,8 @@ For each TG-59 or MPPG check, record the observable result, the locally approved
 
 ### Anatomy and clinical background
 
+<figure class="chapter-figure" id="figure-r5-23"><a href="/assets/brachy-study/slide-figures/r5-023.png" aria-label="Enlarge Vaginal recurrence estimates by risk group"><img src="/assets/brachy-study/slide-figures/r5-023.png" loading="lazy" alt="Vaginal recurrence estimates by risk group"></a><figcaption><strong>Vaginal recurrence estimates by risk group.</strong> Compare the authors’ estimated recurrence rates with observation and vaginal brachytherapy within each risk group. Harkenrider et al., Gynecologic Oncology 136 (2015), Table 5, pp. 365–372. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 23</a>. </small></figcaption></figure>
+
 After hysterectomy, the vaginal cuff is the treatment target for adjuvant vaginal cylinder brachytherapy. Identify the cuff at the apex, then check how closely the cylinder contacts the vaginal wall along the intended treatment length.
 
 <section class="rotation-notes"><h2>Cylinder geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure id="fig-r5-slide-24" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure></div></section>
@@ -122,6 +126,8 @@ After hysterectomy, the vaginal cuff is the treatment target for adjuvant vagina
 
 ### Template-based planning and manual planning
 
+<figure class="chapter-figure" id="figure-r5-25"><a href="/assets/brachy-study/slide-figures/r5-025.png" aria-label="Enlarge Cylinder template in the planning library"><img src="/assets/brachy-study/slide-figures/r5-025.png" loading="lazy" alt="Cylinder template in the planning library"></a><figcaption><strong>Cylinder template in the planning library.</strong> Read the cylinder diameter and active length separately in the template name. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 25</a>. </small></figcaption></figure>
+
 - **Template-based plan.** Match the library plan to the cylinder model, diameter, channel and prescribed treatment length. Check the fit and dose distribution on the patient images.
 - **Manual plan.** Reconstruct the channel, identify the distal dwell position, and review the dwell positions and times against the prescription. Assess coverage and bladder and rectum dose.
 - **Practicum.** Plan one or two library cases. Compare the two approaches for the same cylinder geometry and prescription.
@@ -129,6 +135,7 @@ After hysterectomy, the vaginal cuff is the treatment target for adjuvant vagina
 <figure id="fig-mppg13b-fig1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-fig1.jpg" aria-label="Enlarge Documenting a multichannel cylinder"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig1.jpg" alt="Documenting a multichannel cylinder"></a><figcaption><strong>Documenting a multichannel cylinder.</strong> Compare the physical channel labels against the documented orientation. A rotated applicator can preserve channel numbering while changing the anatomic direction of each dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 
 ### Dose fractionations and prescription points
+
 
 Read the dose per fraction and number of fractions together with the prescription depth and treated length. On the reference-point figure, identify which points describe dose at the surface and which describe dose at depth. Compare the two library plans at the same depth.
 

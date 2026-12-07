@@ -41,6 +41,12 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-portec4a-cylinder-reference-points-fig1">PORTEC-4a vaginal cylinder reference points</a></li>
 
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#figure-r5-16">Remote afterloader units</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#figure-r5-25">Cylinder template in the planning library</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#figure-r5-23">Vaginal recurrence estimates by risk group</a></li>
+
 </ul></details>
 
 <details><summary>5.2 TG-43U1, MBDCA, source exchange QA and well chambers</summary><ul>
@@ -56,6 +62,12 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13b-fig4">Checking a library applicator model</a></li>
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13a-t8">Commissioning the treatment planning system</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-86">Sealed-source construction</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-93">Radial dose functions</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-103">Materials in a brachytherapy calculation</a></li>
 
 </ul></details>
 
@@ -73,6 +85,10 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13b-t2">GYN implant techniques</a></li>
 
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#figure-r5-31">Cervical anatomy and reference geometry</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#figure-r5-39">Kelowna interstitial template</a></li>
+
 </ul></details>
 
 <details><summary>5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA</summary><ul>
@@ -89,6 +105,10 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-mppg13b-t6">HDR prostate imaging workflows</a></li>
 
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#figure-r5-61">Loose and stranded seeds during edema</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#figure-r5-51">Ultrasound reverberation artifacts</a></li>
+
 </ul></details>
 
 <details><summary>5.5 APBI and IORT</summary><ul>
@@ -99,6 +119,8 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#fig-mppg13b-t3">Breast applicator techniques</a></li>
 
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#figure-r5-76">Balloon applicator and source channel</a></li>
+
 </ul></details>
 
 <details><summary>5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques</summary><ul>
@@ -108,6 +130,10 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-tg129-fig2">COMS plaque in cross section</a></li>
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-mppg13b-t4">Skin brachytherapy techniques</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#figure-r5-112">Fundus map and ocular geometry</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#figure-r5-116">Plaque dose distributions in water and heterogeneous media</a></li>
 
 </ul></details>
 
@@ -131,6 +157,8 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg59-t16">HDR pretreatment safety checks</a></li>
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-liu-jones-hdr-fmea-t4">Scored failure modes in gynecologic HDR</a></li>
+
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#figure-r5-128">Primary and secondary barrier terminology</a></li>
 
 </ul></details>
 
