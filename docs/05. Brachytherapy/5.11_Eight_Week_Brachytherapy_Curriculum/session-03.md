@@ -1,5 +1,7 @@
 # 5.3 Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2
 
+<link rel="stylesheet" href="/assets/brachy-study/textbook.css">
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
@@ -136,9 +138,13 @@ Assess artifact and distortion near each source channel and identify how reconst
 
 Read alongside [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 
+<figure class="source-table"><figcaption><strong>Imaging and planning tool validation</strong><br>Locate the imaging or registration test that applies to the reconstruction workflow.</figcaption><a href="/assets/brachy-study/mppg13a-t6.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 6"><img loading="lazy" src="/assets/brachy-study/mppg13a-t6.png" alt="Imaging and planning tool validation, Table 6 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 6, p. 13. <a href="/assets/brachy-study/mppg13a-t6.png">View full size</a></p></figure>
+
 ### Applicator Commissioning
 
 Compare physical measurements, images and the planning-system library. Verify channel numbering, source-path length, offsets and usable dwell positions before accepting the model.
+
+<figure class="source-table"><figcaption><strong>Applicator and transfer guide tube tests</strong><br>Follow one applicator check across the test, frequency and tolerance columns.</figcaption><a href="/assets/brachy-study/mppg13a-t5.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 5"><img loading="lazy" src="/assets/brachy-study/mppg13a-t5.png" alt="Applicator and transfer guide tube tests, Table 5 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 5, p. 11. <a href="/assets/brachy-study/mppg13a-t5.png">View full size</a></p></figure>
 
 ### Medically Inoperable endometrial cancer
 

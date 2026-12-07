@@ -1,5 +1,7 @@
 # 5.2 TG-43U1, MBDCA, source exchange QA and well chambers
 
+<link rel="stylesheet" href="/assets/brachy-study/textbook.css">
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
@@ -81,6 +83,8 @@ At the transverse reference point the normalized geometry ratio, radial dose fun
 
 - Model-based comparison: Keep the same dwell configuration when comparing algorithms. Identify air, shielding, finite scatter, material assignment, and dose reporting convention as potential contributors to differences.
 
+<figure class="source-table"><figcaption><strong>Uncertainty in experimental and calculated dosimetry</strong><br>Compare the Type A and Type B columns, and distinguish the TLD measurements from the Monte Carlo calculations.</figcaption><a href="/assets/brachy-study/tg43u1-t12.png" aria-label="Open full-size AAPM TG-43U1 (2004), Table XII"><img loading="lazy" src="/assets/brachy-study/tg43u1-t12.png" alt="Uncertainty in experimental and calculated dosimetry, Table XII from AAPM TG-43U1 (2004)"></a><p>Rivard et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1 (2004)</a>, Table XII, p. 648. <a href="/assets/brachy-study/tg43u1-t12.png">View full size</a></p></figure>
+
 ### MBDCA
 
 - Magnitude of differences between TG 43 and MBDCA
@@ -89,7 +93,11 @@ At the transverse reference point the normalized geometry ratio, radial dose fun
 
 TG-43 assumes a water medium and reference scatter conditions. A model-based algorithm can use patient materials, applicator shielding and finite scatter. The size and direction of the difference depend on geometry and reporting medium. Commission against benchmark cases, then compare paired clinical calculations with identical dwell positions and times.
 
+<figure class="source-table"><figcaption><strong>TPS source validation and dose calculation</strong><br>Distinguish checks performed at commissioning from those repeated after source exchange.</figcaption><a href="/assets/brachy-study/mppg13a-t7.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 7"><img loading="lazy" src="/assets/brachy-study/mppg13a-t7.png" alt="TPS source validation and dose calculation, Table 7 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 7, p. 14. <a href="/assets/brachy-study/mppg13a-t7.png">View full size</a></p></figure>
+
 ### Source exchange QA
+
+[Review the source-exchange rows in MPPG 13.a Table 4](session-01.md#daily-qa).
 
 - Tests and tolerances
 

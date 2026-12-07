@@ -1,5 +1,7 @@
 # 5.1 Remote afterloaders, daily QA and vaginal cylinders
 
+<link rel="stylesheet" href="/assets/brachy-study/textbook.css">
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
@@ -77,6 +79,8 @@ For each TG-59 or MPPG check, record the observable result, the locally approved
 - A source should be handled only by trained authorized personnel using the specified emergency tools and method.
 
 Read alongside [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+
+<figure class="source-table"><figcaption><strong>Afterloader QA</strong><br>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 ### Vaginal cylinders
 

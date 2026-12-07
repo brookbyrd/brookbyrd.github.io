@@ -1,5 +1,7 @@
 # 5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA
 
+<link rel="stylesheet" href="/assets/brachy-study/textbook.css">
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
@@ -89,6 +91,8 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 - The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.
 
 Read alongside [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.org/pubs/reports/detail.asp?docid=117)
+
+<figure class="source-table"><figcaption><strong>Prostate brachytherapy ultrasound QA</strong><br>Compare the minimum frequency and action level for each phantom measurement.</figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
 
 ## Radiation safety summary
 
