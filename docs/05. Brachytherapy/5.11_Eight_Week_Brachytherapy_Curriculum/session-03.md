@@ -8,13 +8,19 @@
 
 Week of 12/28/26 · Mentors: Lucas Sapienza and Brook Byrd
 
-<section class="rotation-notes"><h2>GYN applicators</h2><div class="notes-spread"><table><thead><tr><th scope="col">Geometry</th><th scope="col">Where the source can dwell</th></tr></thead><tbody><tr><th scope="row">Intracavitary</th><td>In the tandem and ring or ovoids. The applicator defines the available source paths.</td></tr><tr><th scope="row">Hybrid</th><td>In the intracavitary applicator and supplementary needles extending into tissue.</td></tr><tr><th scope="row">Interstitial</th><td>In implanted needles or catheters arranged around the target.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a><figcaption><strong>Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>Brook Byrd, R5 Reading Notes, slide 40.</small></figcaption></figure></div></section>
+<section class="rotation-notes"><h2>GYN applicators</h2><div class="notes-spread"><table><thead><tr><th scope="col">Geometry</th><th scope="col">Where the source can dwell</th></tr></thead><tbody><tr><th scope="row">Intracavitary</th><td>In the tandem and ring or ovoids. The applicator defines the available source paths.</td></tr><tr><th scope="row">Hybrid</th><td>In the intracavitary applicator and supplementary needles extending into tissue.</td></tr><tr><th scope="row">Interstitial</th><td>In implanted needles or catheters arranged around the target.</td></tr></tbody></table><figure id="fig-r5-slide-40" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a><figcaption><strong>Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>Brook Byrd, R5 Reading Notes, slide 40.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.3-questions) · [Flashcards](../Flashcards/index.md#5.3-cards)
+[Report guide](#report-guide) · [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.3-questions) · [Flashcards](../Flashcards/index.md#5.3-cards)
+
+## What to know from each report { #report-guide }
+
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=226">TG-303</a></th><td>Assess an MR-based applicator reconstruction using the commissioned sequence, applicator geometry and known source path.</td><td><details><summary>Practice task</summary>On a tandem or ring image, identify the landmarks used to establish channel direction and first dwell. Compare them with the reference reconstruction and describe how distortion or a signal void could bias a dwell position.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.13829">MPPG 13.a A</a></th><td>Relate transfer-tube length and applicator reconstruction to the physical source path.</td><td><details><summary>Practice task</summary>Identify which measurements verify the applicator and which verify imaging or registration. See Table 5–6.</details></td></tr></tbody></table>
 
 ## Study notes
 
 ### Cervical brachytherapy: T&R, T&O, Vienna (Hybrid IC/IS)
+
+<figure id="fig-r5-slide35-manchester-points-ab" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/r5-slide35-manchester-points-ab.png" aria-label="Enlarge Manchester points A and B"><img loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png" alt="Manchester points A and B"></a><figcaption><strong>Manchester points A and B.</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 35, “Point A and Point B”</a></small></figcaption></figure>
 
 Identify Point A and B on a reconstruction, then compare what the point doses and volume metrics describe. Record the prescription and organ-at-risk limits used for the case.
 
@@ -93,15 +99,35 @@ Identify Point A and B on a reconstruction, then compare what the point doses an
 
 </details>
 
-Read alongside [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
-Read alongside [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+[ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 
-Read alongside [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [ICRU online publications](https://www.icru.org/)
+</details>
 
-Read alongside [ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
-Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+[ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+
+</details>
+
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [ICRU online publications](https://www.icru.org/)
+
+</details>
+
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[ABS GYN consensus statements, including hybrid IC/IS guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+
+</details>
+
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+
+</details>
 
 ### MRI in GYN brachy
 
@@ -128,22 +154,27 @@ Assess artifact and distortion near each source channel and identify how reconst
 
 </details>
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/tg303-fig1.png" aria-label="Enlarge Tandem and ring on CT and MRI"><img loading="lazy" src="/assets/brachy-study/tg303-fig1.png" alt="Tandem and ring on CT and MRI"></a><figcaption><strong>Tandem and ring on CT and MRI.</strong> Compare the same implant in sagittal views. Look for the tandem, ring and rectal retractor. <small><a href="https://doi.org/10.1002/mp.15713">AAPM TG-303, Figure 1, PDF p. 10</a>.</small></figcaption></figure>
+<figure id="fig-tg303-fig1" class="chapter-figure"><a href="/assets/brachy-study/tg303-fig1.png" aria-label="Enlarge Tandem and ring on CT and MRI"><img loading="lazy" src="/assets/brachy-study/tg303-fig1.png" alt="Tandem and ring on CT and MRI"></a><figcaption><strong>Tandem and ring on CT and MRI.</strong> Compare the same implant in sagittal views. Look for the tandem, ring and rectal retractor. <small><a href="https://doi.org/10.1002/mp.15713">AAPM TG-303, Figure 1, PDF p. 10</a>.</small></figcaption></figure>
 
-Read alongside [AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
-<figure class="source-table"><figcaption><strong>Imaging and planning tool validation</strong><br>Locate the imaging or registration test that applies to the reconstruction workflow.</figcaption><a href="/assets/brachy-study/mppg13a-t6.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 6"><img loading="lazy" src="/assets/brachy-study/mppg13a-t6.png" alt="Imaging and planning tool validation, Table 6 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 6, p. 13. <a href="/assets/brachy-study/mppg13a-t6.png">View full size</a></p></figure>
+[AAPM TG-303, MRI Implementation in HDR Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+
+</details>
+
+<figure id="fig-mppg13a-t6" class="source-table"><figcaption><strong>Imaging and planning tool validation</strong><br>Locate the imaging or registration test that applies to the reconstruction workflow.</figcaption><a href="/assets/brachy-study/mppg13a-t6.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 6"><img loading="lazy" src="/assets/brachy-study/mppg13a-t6.png" alt="Imaging and planning tool validation, Table 6 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 6, p. 13. <a href="/assets/brachy-study/mppg13a-t6.png">View full size</a></p></figure>
 
 ### Applicator Commissioning
 
+<figure id="fig-mppg13b-t2" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-t2.png" aria-label="Enlarge GYN implant techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t2.png" alt="GYN implant techniques"></a><figcaption><strong>GYN implant techniques.</strong> Compare the intracavitary, interstitial and hybrid entries. Identify where the applicator or needles must be localized before the source paths can be reconstructed. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 2, p. 10</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
 Compare physical measurements, images and the planning-system library. Verify channel numbering, source-path length, offsets and usable dwell positions before accepting the model.
 
-<figure class="source-table"><figcaption><strong>Applicator and transfer guide tube tests</strong><br>Follow one applicator check across the test, frequency and tolerance columns.</figcaption><a href="/assets/brachy-study/mppg13a-t5.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 5"><img loading="lazy" src="/assets/brachy-study/mppg13a-t5.png" alt="Applicator and transfer guide tube tests, Table 5 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 5, p. 11. <a href="/assets/brachy-study/mppg13a-t5.png">View full size</a></p></figure>
+<figure id="fig-mppg13a-t5" class="source-table"><figcaption><strong>Applicator and transfer guide tube tests</strong><br>Follow one applicator check across the test, frequency and tolerance columns.</figcaption><a href="/assets/brachy-study/mppg13a-t5.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 5"><img loading="lazy" src="/assets/brachy-study/mppg13a-t5.png" alt="Applicator and transfer guide tube tests, Table 5 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 5, p. 11. <a href="/assets/brachy-study/mppg13a-t5.png">View full size</a></p></figure>
 
 ### Medically Inoperable endometrial cancer
 
 For a medically inoperable patient, disease extent and uterine anatomy guide applicator selection. Review target coverage and the relationship to bladder, rectum and bowel with the treating physician.
-
 
 
 ### ABS EQD2 spreadsheet and how we use it
@@ -171,7 +202,12 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 
 </details>
 
-Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
+
+</details>
+
 
 ## Essential readings
 
@@ -182,7 +218,11 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 - [ABS Consensus guidelines for interstitial vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
 - [Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy](https://doi.org/10.1016/j.radonc.2010.06.004)
 
+<details class="course-sources"><summary>Supplied course files (9)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1h59x03zFRE6cFYYCJlaXpR10ecuKySdV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part I</a><small>Week 2 - ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li><a href="https://drive.google.com/file/d/1DXKtq7ymSVWhVndvPb3m6u2oF6BOmEpV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part II</a><small>Week 2 - ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li><a href="https://drive.google.com/file/d/1yvOoWhopBpwq2PIFNRmVDro3Gx78NZZE/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part III</a><small>Week 2 - ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li><a href="https://drive.google.com/file/d/19gAtBnoy5SmHZPzonJTPsCvmn9_6JdP_/view?usp=drivesdk">ABS · Interstitial brachytherapy for vaginal cancer</a><small>Week 5 - ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li><a href="https://drive.google.com/file/d/1wiYnGahYgD4oSDA_OLMUnBh1b-MGqCh1/view?usp=drivesdk">Equivalent doses in HDR brachytherapy</a><small>Week 5 - A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1IYbZaSCYfPFbQQWVb5WkM98UHJ-XU-ZU/view?usp=drivesdk">Instructions for GYN radiobiology worksheets</a><small>Week 5 - instructions_radiobiology_spreadsheets.pdf</small></li><li><a href="https://drive.google.com/file/d/1gtc9xOZq53grWW4cPeSknX31BfsV9gjf/view?usp=drivesdk">Varian · Ring and tandem treatment planning</a><small>Week 2 - Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li><a href="https://drive.google.com/file/d/1lWhtki_nvWY5N1h5QDFjcQivPhoaxxsr/view?usp=drivesdk">Megan’s notes · Guidelines</a><small>Guidelines.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>Week 7 - MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+
 ## Additional readings
+
+<details markdown="1"><summary>Supplemental reading list</summary>
 
 - [ICRU 38 and ICRU 89](https://www.icru.org/)
 - Perez&Brady, Chapter 22, “Intracavitary Brachytherapy” section (pg452-460)
@@ -190,6 +230,8 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 - [A simple method of obtaining equivalent doses for use in HDR brachytherapy (Nag et al).](https://doi.org/10.1016/S0360-3016%2899%2900330-2)
 - [ABS Consensus for medically inoperable endometrial.](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 - The EMBRACE II study: The outcome and prospect of two decades of evolution within the GEC-ESTRO GYN working group and the EMBRACE studies.
+
+</details>
 
 ## Practicum
 
@@ -200,6 +242,8 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 - Match reconstructed source paths to the applicator and insertion record. Verify MRI conditions and the channel map.
 
 ## Detailed topic resources
+
+[Compare PORTEC-4a vaginal cylinder points](session-01.md#fig-portec4a-cylinder-reference-points-fig1) · [Figure and table index](../index.md#figure-index) · [5.1 Cylinder prescription and reporting points](session-01.md#study-notes)
 
 - [Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
 

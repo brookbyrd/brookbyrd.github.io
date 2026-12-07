@@ -43,8 +43,8 @@ panel.innerHTML = `
   <p data-status role="status"></p>
   <form data-question-form>
     <label for="reports-question">Question or citation</label>
-    <input enterkeyhint="send" id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
-    <small>Press Enter to ask Birdie.</small>
+    <div class="birdie-composer"><input enterkeyhint="send" id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
+    <button type="submit" data-send aria-label="Send message" title="Send message" disabled><span aria-hidden="true">↑</span></button></div>
   </form>
   
   <details data-history>
@@ -64,6 +64,9 @@ const newChat = panel.querySelector("[data-new-chat]");
 newChat.addEventListener("click", () => { clearResults(); questionInput.focus(); });
 const form = panel.querySelector("[data-question-form]");
 const questionInput = form.querySelector("#reports-question");
+const sendButton = form.querySelector("[data-send]");
+function updateSend() { sendButton.disabled = !canSubmit || !questionInput.value.trim(); }
+questionInput.addEventListener("input", updateSend);
 questionInput.addEventListener("keydown", event => {
   if (event.key !== "Tab" || event.shiftKey || event.altKey || event.ctrlKey || event.metaKey ||
       event.isComposing || turns.length || questionInput.value || !questionInput.placeholder) return;
@@ -260,6 +263,7 @@ function busy(value) {
   forgetButton.disabled = value;
   scope.disabled = value;
   canSubmit = !value && activeRecords().length > 0;
+  updateSend();
 }
 
 function libraryMessage() {

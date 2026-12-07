@@ -8,9 +8,13 @@
 
 Week of 12/14/26 · Mentors: Mo Saki and Brook Byrd
 
-<section class="rotation-notes"><h2>Cylinder geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure></div></section>
+<section class="rotation-notes"><h2>Cylinder geometry</h2><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure id="fig-r5-slide-24" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>Brook Byrd, R5 Reading Notes, slide 24.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.1-questions) · [Flashcards](../Flashcards/index.md#5.1-cards)
+[Report guide](#report-guide) · [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.1-questions) · [Flashcards](../Flashcards/index.md#5.1-cards)
+
+## What to know from each report { #report-guide }
+
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>Trace the clinical handoffs from applicator insertion through imaging, planning, delivery and the post-treatment survey. Identify where an independent check can catch a wrong channel.</td><td><details><summary>Practice task</summary>Follow the staffing and workflow example in Figure 2. At the plan-to-afterloader handoff, name the two records you would compare and the mismatch that would stop treatment.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>Connect applicator identification, physical channel length and the planned source positions to the same physical device.</td><td><details><summary>Practice task</summary>For a cylinder library case, annotate the chain from the plan’s applicator and channel designation to the transfer connection. Explain how a length error could shift a correctly timed dwell.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1</a></th><td>Explain why both angle and distance matter near the end of a line source.</td><td><details><summary>Practice task</summary>Use Figure 1 to mark the transverse reference point and an apical point at the same radius. Identify which terms in the two-dimensional formalism can change with angle.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.13829">MPPG 13.a A</a></th><td>Separate treatment-day checks from source-exchange tests.</td><td><details><summary>Practice task</summary>Find the row for the failed check. Read its frequency, tolerance and footnotes before interpreting the result. See Table 4.</details></td></tr></tbody></table>
 
 ## Study notes
 
@@ -43,9 +47,13 @@ Follow the source from its shielded safe through the drive assembly, transfer tu
 
 </details>
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/tg59-fig2.png" aria-label="Enlarge HDR procedure flow"><img loading="lazy" src="/assets/brachy-study/tg59-fig2.png" alt="HDR procedure flow"></a><figcaption><strong>HDR procedure flow.</strong> TG-59 shows how imaging, planning and independent checks fit into one staffing model. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a>.</small></figcaption></figure>
+<figure id="fig-tg59-fig2" class="chapter-figure"><a href="/assets/brachy-study/tg59-fig2.png" aria-label="Enlarge HDR procedure flow"><img loading="lazy" src="/assets/brachy-study/tg59-fig2.png" alt="HDR procedure flow"></a><figcaption><strong>HDR procedure flow.</strong> TG-59 shows how imaging, planning and independent checks fit into one staffing model. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a>.</small></figcaption></figure>
 
-Read alongside [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+
+</details>
 
 ### Daily QA
 
@@ -76,11 +84,19 @@ For each TG-59 or MPPG check, record the observable result, the locally approved
 
 </details>
 
-Read alongside [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
-<figure class="source-table"><figcaption><strong>Afterloader QA</strong><br>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
+[AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+
+</details>
+
+<figure id="fig-mppg13a-t4" class="source-table"><figcaption><strong>Afterloader QA</strong><br>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 ### Vaginal cylinders
+
+<figure id="fig-mppg13b-fig1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-fig1.jpg" aria-label="Enlarge Documenting a multichannel cylinder"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig1.jpg" alt="Documenting a multichannel cylinder"></a><figcaption><strong>Documenting a multichannel cylinder.</strong> Compare the physical channel labels against the documented orientation. A rotated applicator can preserve channel numbering while changing the anatomic direction of each dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+<figure id="fig-portec4a-cylinder-reference-points-fig1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png" aria-label="Enlarge PORTEC-4a vaginal cylinder reference points"><img loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png" alt="PORTEC-4a vaginal cylinder reference points"></a><figcaption><strong>PORTEC-4a vaginal cylinder reference points.</strong> Find A2 halfway along the active dwell positions, 5 mm from the cylinder surface. Compare this prescription point with the apical and lateral reporting points. The red curve shows the prescription isodose. <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 
 Compare prescription depth, cylinder diameter, treatment length and contact on the two library plans.
 
@@ -109,7 +125,12 @@ Compare prescription depth, cylinder diameter, treatment length and contact on t
 
 </details>
 
-Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+
+</details>
+
 
 ## Essential readings
 
@@ -118,10 +139,16 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 - Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
 - [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
 
+<details class="course-sources"><summary>Supplied course files (7)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A</a><small>Week 1 - MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li><a href="https://drive.google.com/file/d/151BGBhAjwZ1pK45VTO49TRE3hgWr8Y3X/view?usp=drivesdk">ABS · Adjuvant vaginal cuff brachytherapy</a><small>Week 1 - ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf</small></li><li><a href="https://drive.google.com/file/d/1btzuhNijidQxPS6md4rSmV-yXVSHBXy5/view?usp=drivesdk">ABS · GYN HDR fractionation compendium</a><small>Week 1 - ABS compendium of fractionation choices for GYN HDR.pdf</small></li><li><a href="https://drive.google.com/file/d/17KaQBG9Mcpk7hP-aYO2JC-DT004tW3Vs/view?usp=drivesdk">AAPM TG-59 · HDR treatment delivery</a><small>Week 4 - TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li><a href="https://drive.google.com/file/d/1jSeGDnhFQYGz6894ysRQpqdW8bfFIxFB/view?usp=drivesdk">AAPM TG-56 · Brachytherapy physics practice</a><small>Week 4 - TG 56_code of practice for brachytherapy physics.pdf</small></li><li><a href="https://drive.google.com/file/d/1XFQva95tBPzcdDOQ6JTyhmf6GFk1avAZ/view?usp=drivesdk">Megan’s notes · LDR vs HDR Brachytherapy</a><small>LDR vs HDR Brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/14XnM-H5-FLiKvcbDgen5sGao-Zxbgz82/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1</a><small>Week 7 - MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
+
 ## Additional readings
+
+<details markdown="1"><summary>Supplemental reading list</summary>
 
 - [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
 - [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](https://pubmed.ncbi.nlm.nih.gov/20206777/)
+
+</details>
 
 ## Practicum
 
@@ -134,6 +161,8 @@ Read alongside [ABS GYN consensus statements](https://www.americanbrachytherapy.
 - Check applicator identity, channel connection, source retraction and the required post-treatment survey.
 
 ## Detailed topic resources
+
+[Compare cylinder reference points with Manchester A and B](session-03.md#fig-r5-slide35-manchester-points-ab) · [Figure and table index](../index.md#figure-index) · [5.3 Applicator geometry and Manchester points](session-03.md#study-notes)
 
 - [Radiation Units](../5.0.%20Radiation%20Units/index.md)
 - [Brachy QA](../5.2.%20Brachy%20QA/index.md)

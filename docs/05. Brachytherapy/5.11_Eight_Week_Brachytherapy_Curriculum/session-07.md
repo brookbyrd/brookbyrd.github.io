@@ -8,9 +8,13 @@
 
 Week of 01/25/27 · Mentors: Perry Johnson and Hardev Grewal
 
-<section class="rotation-notes"><h2>Radiopharmaceutical localization</h2><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>Brook Byrd, R5 Reading Notes, slide 121.</small></figcaption></figure></div></section>
+<section class="rotation-notes"><h2>Radiopharmaceutical localization</h2><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>Brook Byrd, R5 Reading Notes, slide 121.</small></figcaption></figure></div></section>
 
-[Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.7-questions) · [Flashcards](../Flashcards/index.md#5.7-cards)
+[Report guide](#report-guide) · [Study notes](#study-notes) · [Readings](#essential-readings) · [Practicum](#practicum) · [Questions](../Flashcards/index.md#5.7-questions) · [Flashcards](../Flashcards/index.md#5.7-cards)
+
+## What to know from each report { #report-guide }
+
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=137">TG-181</a></th><td>Explain why radionuclide selection, container geometry, fill volume and activity range matter when measuring activity in a radionuclide calibrator.</td><td><details><summary>Practice task</summary>An unchanged sample gives different readings in a vial and syringe. Identify a geometry-dependent test that could explain this observation and distinguish it from the daily constancy check.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Match a medical radiation safety officer’s training, practical experience, authority and resources to the facility’s radioactive-materials program.</td><td><details><summary>Practice task</summary>For a service adding radiopharmaceutical therapy, name an experience or staffing gap to evaluate and identify who can authorize corrective action. Distinguish the report’s professional guidance from the applicable license conditions.</details></td></tr></tbody></table>
 
 ## Study notes
 
@@ -111,14 +115,17 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 </details>
 
-<figure class="chapter-figure"><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a><figcaption><strong>Radionuclide calibrator response.</strong> Follow the change in relative chamber response with photon energy. <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small></figcaption></figure>
+<figure id="fig-tg181-fig1" class="chapter-figure"><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a><figcaption><strong>Radionuclide calibrator response.</strong> Follow the change in relative chamber response with photon energy. <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small></figcaption></figure>
 
-Read alongside [AAPM TG-181, Radionuclide Calibrators in Nuclear Medicine](https://www.aapm.org/pubs/reports/RPT_181.pdf)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[AAPM TG-181, Radionuclide Calibrators in Nuclear Medicine](https://www.aapm.org/pubs/reports/RPT_181.pdf)
+
+</details>
 
 ### Licensing and radiation safety
 
 Identify the license conditions, authorized roles, surveys and records relevant to the observed service.
-
 
 
 ### Medical Use of byproduct material
@@ -152,9 +159,15 @@ Build the medical-event diagram by identifying the type of administration first.
 
 </details>
 
-Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
-### NUREG appendix U
+[10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+
+</details>
+
+### Patient release and NUREG Appendix U
+
+<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a><figcaption><strong>Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small></figcaption></figure>
 
 Distinguish the dose-based release decision from the threshold for giving instructions. Record the assumptions and patient-specific precautions used in the example.
 
@@ -175,7 +188,11 @@ Distinguish the dose-based release decision from the threshold for giving instru
 
 </details>
 
-Read alongside [NRC patient-release guidance and Part 35 FAQs](https://www.nrc.gov/materials/miau/med-use-toolkit/faqs-part35)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[NRC patient-release guidance and Part 35 FAQs](https://www.nrc.gov/materials/miau/med-use-toolkit/faqs-part35)
+
+</details>
 
 ### Shipping regulation, labels etc
 
@@ -198,7 +215,11 @@ Compare package markings, labels, measured radiation levels and transport docume
 
 </details>
 
-Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+<details class="chapter-references" markdown="1"><summary>Topic references</summary>
+
+[10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+
+</details>
 
 ## Essential readings
 
@@ -208,13 +229,19 @@ Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/
 - [NRC 49 CFR 173, Subpart I](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
 - [NUREG appendix U, V9, revision 2](https://scp.nrc.gov/narmtoolbox/nureg1556vol9_rev2_012408.pdf)
 
+<details class="course-sources"><summary>Supplied course files (16)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1I81oNfiy0QAOToGO6MGb6iCPvHayuuWh/view?usp=drivesdk">English et al. · Physics and radiobiology of radiopharmaceutical therapies</a><small>Week 9 - Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</small></li><li><a href="https://drive.google.com/file/d/14NnD1B1ZElCfQF5Z2WDJKWhUfJbvJBCQ/view?usp=drivesdk">ACR–ACNM–ASTRO–SNMMI · Lu-177 practice parameter</a><small>Week 9 - Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</small></li><li><a href="https://drive.google.com/file/d/1Qxv2mQWCp7W0KyMMYdsDyGCT956y5BAw/view?usp=drivesdk">Patient release and instructions for lutetium therapies</a><small>Week 9 - patient_release_and_instructions_for_lutetium.10.pdf</small></li><li><a href="https://drive.google.com/file/d/1rAsfB_Vh65VbGy_6FSzzrMroVXwncD_B/view?usp=drivesdk">Sisson et al. · Radioiodine-131 radiation safety</a><small>Week 9 - sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</small></li><li><a href="https://drive.google.com/file/d/1i4W_mFgmd2PAjuTRaiXRdhG58K-9eKrJ/view?usp=drivesdk">Du et al. · Clinical recommendations for radium-223</a><small>Week 9 - Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwNtOIySzlkYloOC_ui9yp6hbWeaDmP5/view?usp=drivesdk">AAPM TG-181 · Radionuclide calibrators</a><small>Week 4 - TG 181 dose calibrators.pdf</small></li><li><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy</a><small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/1p_fLMMg3GdQFC6QwZn4e5u8Qih3KYvFW/view?usp=drivesdk">10 CFR Part 71 · 2024 course copy</a><small>10 CFR Part 71 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/19v49btMImd0gKNzJWqdopPrylIQoQ0bS/view?usp=drivesdk">49 CFR Part 173 Subpart I · 2023 course copy</a><small>Week 10 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</small></li><li><a href="https://drive.google.com/file/d/1T-d25W5yLUrQu_vBteF7VFmAOl6iB6Q9/view?usp=drivesdk">10 CFR Part 19 · 2024 course copy</a><small>10 CFR Part 19 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://docs.google.com/document/d/18K8sVAJgG7pR8RAAxLOyo1i8BxcAfTfj/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">10 CFR Part 20 · Course copy</a><small>Week 10 - 10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</small></li><li><a href="https://drive.google.com/file/d/1TpYWB6yFX9PTY1RsyWXgZjaSkwkPQPFx/view?usp=drivesdk">AAPM TG-160 · Radiation safety officer qualifications</a><small>Week 10 - TG 160 - RSO qualifications.pdf</small></li><li><a href="https://drive.google.com/file/d/1J7w2V6bIp-pIdyudkYvRT4kdSjHEemYw/view?usp=drivesdk">Megan’s notes · Radiopharmaceuticals</a><small>Radiopharmaceuticals.pdf</small></li><li><a href="https://drive.google.com/file/d/1GK8MfMtAzQMIFv5MWI5Cxd-MS04LU-H7/view?usp=drivesdk">Megan’s notes · Iodine-131 for Thyroid Disease</a><small>Iodine-131 for Thyroid Disease.pdf</small></li><li><a href="https://drive.google.com/file/d/1brhPbeAo6UpAsDbhxKCvCi6C0TXYragQ/view?usp=drivesdk">Megan’s notes · Hepatic Brachytherapy (Y90 Microspheres)</a><small>Hepatic Brachytherapy (Y90 Microspheres).pdf</small></li><li><a href="https://drive.google.com/file/d/1Bl73hLpzIhuQ3LrGe1BzpiYnmObPklak/view?usp=drivesdk">Megan’s notes · NRC Regulations</a><small>NRC Regulations.pdf</small></li></ul></details>
+
 ## Additional readings
+
+<details markdown="1"><summary>Supplemental reading list</summary>
 
 - [TG 160 (RSO qualifications)](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
 - Khan Ch 25 (IVBT – focus on beta emitters)
 - [Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al)](https://doi.org/10.1016/j.prro.2022.04.004)
 - [Sisson et al. Radiation safety in the treatment of patient with thyroid disease by radioiodine 131: practice recommendations from the American thyroid association.](https://doi.org/10.1089/thy.2010.0403)
 - Ra223 Xofigo Training Slide Deck
+
+</details>
 
 ## Practicum
 
@@ -229,6 +256,8 @@ Read alongside [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/
 - Review the written directive, activity assay, license conditions, release assessment and transport documentation for the selected agent.
 
 ## Detailed topic resources
+
+[Read a scored risk analysis](session-08.md#fig-liu-jones-hdr-fmea-t4) · [Figure and table index](../index.md#figure-index) · [5.8 Program safeguards and independent checks](session-08.md#study-notes)
 
 - [Radiopharmaceuticals](../5.9.%20Radiopharmaceuticals/index.md)
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)

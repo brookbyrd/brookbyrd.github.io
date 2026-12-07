@@ -56,3 +56,19 @@
 .md-typeset .brachy-practice summary::before,.md-typeset .brachy-practice summary::after {display:none}
 .brachy-practice .bank-pager {display:flex;gap:.7rem;align-items:center;justify-content:flex-end}
 .bank-pager output {margin-right:auto;font-size:.78rem}
+
+.md-typeset .atlas-figure {max-width:44rem;margin:1.1rem 0 1.6rem}
+.md-typeset .atlas-figure img {max-height:25rem;object-fit:contain}
+.md-typeset .course-sources li small {display:block;color:var(--md-default-fg-color--light);overflow-wrap:anywhere}
+.md-typeset .report-mastery {width:100%;border-collapse:collapse;font:inherit}
+.md-typeset .report-mastery :is(th,td) {text-align:left;vertical-align:top;padding:.55rem;border-bottom:1px solid var(--md-default-fg-color--lightest)}
+.md-typeset .report-mastery th:first-child {min-width:5rem}
+.md-typeset .report-mastery thead {background:var(--md-code-bg-color)}
+@media (max-width:35rem) {
+  .md-typeset .report-mastery {display:block}
+  .md-typeset .report-mastery thead {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+  .md-typeset .report-mastery :is(tbody,tr,td,th) {display:block}
+  .md-typeset .report-mastery tbody tr {padding:.45rem 0;border-bottom:1px solid var(--md-default-fg-color--lightest)}
+  .md-typeset .report-mastery tbody :is(td,th) {border:none;padding:.14rem 0}
+  .md-typeset .report-mastery td:last-child::before {content:"Practice · ";font-weight:600}
+}
