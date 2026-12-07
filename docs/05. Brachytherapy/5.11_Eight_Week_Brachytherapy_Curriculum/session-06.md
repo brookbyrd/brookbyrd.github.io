@@ -1,75 +1,94 @@
-# 6. Eye plaque and intravascular brachytherapy
+# 6. Interstitial implant dosimetry systems, surface brachytherapy and eye plaques
 
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-Week of 01/18/27 · Brook Byrd, PhD
-
-## Meeting topics
-
-- Uveal melanoma and retinoblastoma
-- Plaque geometry, source arrangement, and dosimetry
-- IVBT indications, isotope selection, source-train geometry, and beta dosimetry
+Week of 01/18/27 · Mentors: Twyla/Hardev/Roi Dagan
 
 ## Essential readings
 
-- ABS ocular plaque guidelines
-- TG-129 and TG-221 on ocular plaque dosimetry and QA
-- Khan Ch. 25 on intravascular brachytherapy
-- [ABS plaque brachytherapy consensus for ocular tumors](https://doi.org/10.1016/j.brachy.2013.11.008)
-- [AAPM TG-129 — COMS eye plaque dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
-- [AAPM TG-221 — Ocular plaque physics practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
+- Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
+- Aspects of dosimetry and clinical practice of skin brachytherapy: The ABS working group report.
+- [ABS consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma.](https://doi.org/10.1016/j.brachy.2013.11.008)
+- [TG 129](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
+- [TG 221](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
 
 ## Additional readings
 
-- TG-60 and TG-149 on intravascular brachytherapy
-- TG-167 on innovative brachytherapy devices
-- [AAPM TG-149 — Intravascular dose calculation and dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=129)
-- [AAPM TG-60 — Intravascular brachytherapy physics (historical report)](https://www.aapm.org/pubs/reports/detail.asp?docid=65)
-- [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
-- AAPM TG-60, Intravascular Brachytherapy Physics; TG-149, Dose Calculation Formalisms and Consensus Dosimetry Parameters for Intravascular Brachytherapy.
-- AAPM TG-129, Ocular Plaque Brachytherapy Dosimetry; TG-221, Dosimetry and Quality Assurance of Eye Plaque Brachytherapy; ABS consensus guidelines for plaque brachytherapy.
+- [ICRU 58](https://www.icru.org/)
 
 ## Practicum
 
-- Identify the prescription point on a plaque diagram and an intravascular source-train diagram.
-- Compare how plaque geometry and source-train centering affect dose at the target.
+- Observe an eye proton plan and discuss with mentor the pros and cons of eye plaques vs proton eyeline.
 
 ## Study notes
 
-### Intravascular brachytherapy physics
+### Systems of Interstitial Implant Dosimetry
 
-- Intravascular brachytherapy (IVBT) places a sealed source within a vessel, historically to reduce restenosis after coronary intervention.
-- Source trains or catheter systems may use beta or photon emitters, and the specific geometry determines the dose formalism.
-- The vessel wall lies close to the source, so centering, catheter motion, source length, dwell or pullback behavior, and radial distance are central to dose accuracy.
-- A small change in source-to-wall distance can create a large dose change.
-- A dose calculation must identify the exact source model and calibration convention, prescription point, source position, catheter geometry, and treatment time or dwell pattern.
-- TG-149 gives consensus dosimetry parameters and calculation methods for IVBT; TG-60 provides earlier foundational physics guidance.
-- This is a distinct application from conventional HDR intracavitary treatment and should not be planned with assumptions copied from a GYN or prostate case.
+- Manchester, Quimby, Paris systems
 
-**Read alongside** [AAPM TG-149, Intravascular Brachytherapy Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=129)
+Compare the source distribution assumed by Manchester, the uniform distribution used by Quimby and the parallel, equidistant lines of the Paris system. Identify the dose reference used in each.
 
-### Eye plaque dosimetry
+- The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
+
+- Manchester emphasizes dose at a defined basal point, Quimby uses a more uniform source distribution with a central hot region, and Paris system implants rely on linear, parallel, equidistant sources with a reference isodose prescription.
+
+- Modern image-guided planning adds 3D volumes and explicit source reconstruction.
+
+### Surface Brachy
+
+- Leipzig/Valencia and flap-based applicators
+
+- Clinical workflow, commissioning, dose calc for surface brachy.
+
+Rigid Leipzig and Valencia applicators use fixed treatment geometry. Flexible flaps follow the surface; contour, channel spacing and air gaps affect the dose at depth. Review the commissioned applicator and prescription depth together.
+
+- Surface applicators bring a source close to a superficial lesion.
+
+- A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.
+
+- Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.
+
+- Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.
+
+- Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.
+
+Read alongside [AAPM/GEC-ESTRO TG-253, Surface Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)
+
+### Eye Plaque Brachytherapy
+
+- Fundus diagram
+
+- Typical Rx and clinical workflow
+
+- COMS clinical trial guidance
+
+On the fundus diagram, locate the tumor base relative to the disc and macula. Review plaque diameter, margin, loading, prescription depth and placement verification. Compare these geometric uncertainties with gaze fixation, beam direction and range in the observed eye proton plan. Discuss the applicable COMS cohort and endpoint with the mentor.
 
 - Ocular plaque brachytherapy requires careful plaque selection, source orientation and loading, tumor apex/base geometry, and protection of critical structures such as optic nerve and macula.
+
 - Independent dose verification and applicator/source QA are central.
+
 - TG-129 and TG-221 address ophthalmic plaque dosimetry and interstitial brachytherapy physics; the ABS ocular consensus provides clinical context.
+
 - Prescriptions and source models are case- and protocol-specific.
 
-**Read alongside** [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118) · [AAPM TG-221, Ocular Plaque Brachytherapy Practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196) · [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
-
+Read alongside [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118) · [AAPM TG-221, Ocular Plaque Brachytherapy Practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196) · [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
 
 ## Radiation safety summary
 
-- **Source accountability:** Track receipt, use, inventory, transfer and disposition under applicable license conditions.
+- Check surface contact and prescription depth for a skin applicator. For an eye plaque, confirm laterality, orientation, source loading and accountability.
+
+## Detailed topic resources
+
+- [Surface applicators and commissioning](../5.6%20Surface%20Brachy/index.md)
 
 ## Questions for understanding
 
 <details markdown="1">
-<summary>1. What happens to the vessel-wall dose distribution if the source is off center?</summary>
+<summary>Which localization uncertainties differ between an eye plaque and a proton eyeline?</summary>
 
-- **Answer** The wall is closer on one side and farther away on the other. The near-wall and far-wall doses can differ substantially because dose changes steeply with distance.
+On the fundus diagram, locate the tumor base relative to the disc and macula. Review plaque diameter, margin, loading, prescription depth and placement verification. Compare these geometric uncertainties with gaze fixation, beam direction and range in the observed eye proton plan. Discuss the applicable COMS cohort and endpoint with the mentor.
 
 </details>
-
