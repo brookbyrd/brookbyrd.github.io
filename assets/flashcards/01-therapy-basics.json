@@ -1,26 +1,42 @@
-
 [
   {
-    "id": "TB-FC001",
-    "section": "01. Therapy Physics Basics",
-    "topic": "Basic Interactions",
-    "subtopic": "Compton Scattering",
-    "difficulty": "Easy",
-    "front": "Which interaction predominates for megavoltage photon beams in water and soft tissue?",
-    "back": "Compton scattering.",
-    "tags": ["Photon Interactions", "Compton", "Electron Density"],
-    "references": ["Khan Chapter 5"]
+    "id": "PDD-4-1",
+    "topic": "PDD Basics",
+    "difficulty": "Slide 4",
+    "front": "What is Dmax for 6X, 10X, 15X for a photon PDD?",
+    "back": "~1.5, 2.5, 3",
+    "references": [
+      "PDD Basics, slide 4"
+    ]
   },
   {
-    "id": "TB-FC002",
-    "section": "01. Therapy Physics Basics",
-    "topic": "KERMA, TERMA, and Dose",
-    "subtopic": "Definitions",
-    "difficulty": "Medium",
-    "front": "What does TERMA stand for?",
-    "back": "Total Energy Released per unit MAss.",
-    "tags": ["TERMA", "KERMA", "Dose"],
-    "references": ["Khan Chapter 6"]
+    "id": "PDD-4-2",
+    "topic": "PDD Basics",
+    "difficulty": "Slide 4",
+    "front": "What is the PDD at 10 cm for a 6X photon beam?",
+    "back": "0.67",
+    "references": [
+      "PDD Basics, slide 4"
+    ]
+  },
+  {
+    "id": "PDD-4-3",
+    "topic": "PDD Basics",
+    "difficulty": "Slide 4",
+    "front": "Surface Dose for 6X photon, 18X?",
+    "back": "30% (6X), 20% (18X)",
+    "references": [
+      "PDD Basics, slide 4"
+    ]
+  },
+  {
+    "id": "PDD-4-4",
+    "topic": "PDD Basics",
+    "difficulty": "Slide 4",
+    "front": "Typical penumbra for 6X photon?",
+    "back": "0.7cm",
+    "references": [
+      "PDD Basics, slide 4"
+    ]
   }
 ]
-

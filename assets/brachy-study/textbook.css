@@ -72,3 +72,13 @@
   .md-typeset .report-mastery tbody :is(td,th) {border:none;padding:.14rem 0}
   .md-typeset .report-mastery td:last-child::before {content:"Practice · ";font-weight:600}
 }
+
+.brachy-practice .study-flip { display:block; width:100%; padding:0; border:0; background:transparent; perspective:60rem; text-align:center; }
+.brachy-practice .study-flip[aria-pressed] { color:var(--md-default-fg-color); background:transparent; }
+.study-faces { display:grid; transform-style:preserve-3d; transition:transform .4s ease; }
+.study-flip[aria-pressed="true"] .study-faces { transform:rotateY(180deg); }
+.study-face { grid-area:1/1; display:grid; place-items:center; min-height:10rem; padding:1.4rem; border:1px solid var(--md-default-fg-color--lighter); border-radius:.35rem; background:var(--md-default-bg-color); font-size:1.1rem; backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+.study-face.back { transform:rotateY(180deg); font-size:.95rem; }
+.study-marks { display:flex; flex-wrap:wrap; gap:.45rem; margin:.7rem 0; }
+.card-context,.card-source { font-size:.77rem; }
+@media (prefers-reduced-motion:reduce) { .study-faces { transition:none; } }

@@ -56,3 +56,17 @@
 #private-report-panel .birdie-composer {display:flex;gap:.45rem;align-items:center}
 #private-report-panel .birdie-composer input {min-width:0;flex:1;margin:0;min-height:44px}
 #private-report-panel [data-send] {display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#86dbcb;color:#142827;font:600 24px/1 system-ui;cursor:pointer}
+
+#private-report-panel[open] {display:flex; flex-direction:column; overflow:hidden; padding-bottom:max(.7rem,env(safe-area-inset-bottom))}
+#private-report-panel header, #private-report-panel form {flex:none}
+#private-report-panel .birdie-thread {flex:1; min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:.4rem .15rem}
+#private-report-panel form {border-top:1px solid var(--md-default-fg-color--lighter); padding-top:.3rem}
+#private-report-panel [data-answer] {display:flex;flex-direction:column;gap:.65rem;padding:.35rem .2rem}
+#private-report-panel [data-answer] section {box-sizing:border-box;min-width:0;width:fit-content;max-width:89%;margin:0;padding:.48rem .75rem .55rem;border:0;border-radius:.95rem;overflow-wrap:anywhere}
+#private-report-panel [data-answer] .birdie-user {align-self:flex-end;color:white;background:#195cc9;border-bottom-right-radius:.24rem}
+#private-report-panel [data-answer] .birdie-reply {align-self:flex-start;color:#1c2431;background:#eaedf2;border-bottom-left-radius:.24rem}
+[data-md-color-scheme="slate"] #private-report-panel [data-answer] .birdie-reply {color:#f0f2f6;background:#343945}
+#private-report-panel [data-answer] section > strong {color:inherit;font-size:.65rem;line-height:1.35}
+#private-report-panel [data-answer] section > p {margin:.12rem 0 0;line-height:1.45}
+#private-report-panel [data-answer] details {margin-top:.45rem}
+#private-report-panel [data-answer] section > p {white-space:pre-line}

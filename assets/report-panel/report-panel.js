@@ -1,4 +1,4 @@
-import {followUp, officialSource, directiveReply, composeReply, passageReply, uploadedSource} from "./conversation.js";
+import {matchesPart, quizTurn, followUp, officialSource, directiveReply, composeReply, passageReply} from "./conversation.js";
 import {getMember} from "../member/member.js";
 const MODEL = "Qwen2.5-0.5B-Instruct-q4f32_1-MLC";
 const HISTORY_LIMIT = 50;
@@ -21,6 +21,7 @@ panel.id = "private-report-panel";
 panel.setAttribute("aria-labelledby", "private-report-title");
 panel.innerHTML = `
   <header><h2 id="private-report-title">Ask Birdie, the AI assistant</h2><button type="button" data-close aria-label="Close">×</button></header>
+  <div class="birdie-thread">
   <p>Shared answers cite your supplied TG reports and CFR documents.</p>
   <p data-library role="status">Checking this browser for a saved library…</p>
   <details data-manage-library hidden>
@@ -38,15 +39,6 @@ panel.innerHTML = `
     <p data-publish-status role="status"></p>
     <a href="https://github.com/brookbyrd/brookbyrd.github.io/upload/main/public-library" target="_blank" rel="noopener noreferrer">Publish shared.json on GitHub</a>
   </details>
-  <div data-answer role="log" aria-label="Conversation with Birdie"></div>
-  <button type="button" data-new-chat hidden>New conversation</button>
-  <p data-status role="status"></p>
-  <form data-question-form>
-    <label for="reports-question">Question or citation</label>
-    <div class="birdie-composer"><input enterkeyhint="send" id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
-    <button type="submit" data-send aria-label="Send message" title="Send message" disabled><span aria-hidden="true">↑</span></button></div>
-  </form>
-  
   <details data-history>
     <summary>History</summary>
     <div class="report-history-controls">
@@ -54,12 +46,24 @@ panel.innerHTML = `
       <button type="button" data-clear-history hidden>Clear history</button>
     </div>
     <ol data-history-entries></ol>
-  </details>`;
+  </details>
+  <div data-answer role="log" aria-label="Conversation with Birdie"></div>
+  <button type="button" data-new-chat hidden>New conversation</button>
+  <p data-status role="status"></p>
+
+
+</div>
+  <form data-question-form>
+    <label for="reports-question">Message Birdie</label>
+    <div class="birdie-composer"><input enterkeyhint="send" id="reports-question" aria-description="Press Tab in the empty field to use the example, or type your question. Press Enter to ask Birdie." required maxlength="500" placeholder="10 CFR 35.41 written directives">
+    <button type="submit" data-send aria-label="Send message" title="Send message" disabled><span aria-hidden="true">↑</span></button></div>
+  </form>`;
 document.body.append(panel);
 const libraryStatus = panel.querySelector("[data-library]");
 const status = panel.querySelector("[data-status]");
 const answer = panel.querySelector("[data-answer]");
 const turns = [];
+let quiz;
 const newChat = panel.querySelector("[data-new-chat]");
 newChat.addEventListener("click", () => { clearResults(); questionInput.focus(); });
 const form = panel.querySelector("[data-question-form]");
@@ -279,6 +283,7 @@ function libraryMessage() {
 }
 
 function clearResults() {
+  quiz = undefined;
   turns.length = 0;
   newChat.hidden = true;
   questionInput.placeholder = "10 CFR 35.41 written directives";
@@ -382,9 +387,10 @@ forgetButton.addEventListener("click", async () => {
 });
 
 function retrieve(question) {
-  const terms = [...new Set((question.toLowerCase().match(/[a-z0-9]+(?:\.\d+)?/g) || [])
+  const terms = [...new Set((question.toLowerCase().replace(/(\d+)\s*cfr\s*(?:part\s*)?(\d+)/gi, "$1 cfr $2").match(/[a-z0-9]+(?:\.\d+)?/g) || [])
     .filter(word => !STOP_WORDS.has(word)))].slice(0, 12);
   const directive = /\bwritten[\s-]+directives?\b/i.test(question);
+  const requestedPart = /\b(10|49)\s*cfr\s*(?:part\s*)?(\d+)/i.exec(question);
   const part35 = (directive || /\b10\s*CFR\s*(?:Part\s+|§\s*)?35\b/i.test(question));
   const sectionNumber = part35 && /\b(35\.\d+)\b/.exec(question)?.[1];
   if (directive && (!sectionNumber || sectionNumber === "35.40")
@@ -401,9 +407,11 @@ function retrieve(question) {
   const patterns = terms.map(term => new RegExp(`\\b${term.replace(".", "\\.")}\\b`));
   const top = [];
   for (const record of (part35 ? sharedRecords : activeRecords())) {
+    if (requestedPart && !matchesPart(record.title, requestedPart[1], requestedPart[2])) continue;
     if (part35 && !record.title.startsWith("10 CFR § 35.")) continue;
     if (sectionNumber && record.title !== "10 CFR § " + sectionNumber) continue;
-    let score = 0, matched = 0;
+    const term = record.lowerExcerpt.match(/^([a-z][a-z ()-]{1,65}) means /)?.[1];
+    let score = term && question.toLowerCase().includes(term) ? 45 : 0, matched = 0;
     for (const pattern of patterns) {
       const titleMatch = pattern.test(record.lowerTitle);
       const bodyMatch = pattern.test(record.lowerExcerpt);
@@ -428,13 +436,21 @@ function retrieve(question) {
   }).slice(0, 5);
 }
 
-function displayTurn(question, reply) {
+function message(role, value) {
   const group = document.createElement("section");
-  const prompt = document.createElement("strong");
-  prompt.textContent = question;
+  group.className = role === "You" ? "birdie-user" : "birdie-reply";
+  const label = document.createElement("strong");
+  label.textContent = role;
   const text = document.createElement("p");
-  text.textContent = reply.text;
-  group.append(prompt, text);
+  text.textContent = value;
+  group.append(label, text);
+  answer.append(group);
+  group.scrollIntoView({block:"nearest"});
+  return group;
+}
+
+function displayTurn(reply) {
+  const group = message("Birdie", reply.text);
   for (const source of reply.sources) {
     const details = document.createElement("details");
     const summary = document.createElement("summary");
@@ -451,18 +467,9 @@ function displayTurn(question, reply) {
       link.textContent = source.url?.startsWith(location.origin + "/") ? "Open source" : "Open official source";
       details.append(link);
     }
-    const original = sharedRecords.includes(source) && uploadedSource(source);
-    if (original) {
-      const link = document.createElement("a");
-      link.href = original;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = "Open supplied file";
-      details.append(document.createTextNode(url ? " · " : ""), link);
-    }
     group.append(details);
   }
-  answer.append(group);
+  group.scrollIntoView({block:"start"});
   newChat.hidden = false;
   questionInput.placeholder = "Ask a follow-up";
 }
@@ -471,7 +478,7 @@ async function loadEngine() {
   if (!enginePromise) {
     status.textContent = "Loading the on-device model…";
     enginePromise = import("./webllm-runtime.js").then(({CreateMLCEngine}) =>
-      CreateMLCEngine(MODEL, {initProgressCallback: progress => { status.textContent = progress.text; }})
+      CreateMLCEngine(MODEL, {initProgressCallback: () => {}})
     ).catch(error => { enginePromise = undefined; throw error; });
   }
   return enginePromise;
@@ -488,30 +495,42 @@ form.addEventListener("submit", async event => {
   const topic = related ? previous.topic : question;
   const query = related ? question + " " + topic : question;
   let reply;
+  let modelStatus = "";
+  message("You", question);
   busy(true);
   questionInput.value = "";
   status.textContent = "Checking sources…";
   try {
-    reply = directiveReply(question, query, sharedRecords);
+    const quizResult = quizTurn(question, quiz, activeRecords());
+    quiz = quizResult.state;
+    reply = quizResult.reply || directiveReply(question, query, sharedRecords);
     if (!reply) {
       let results = retrieve(query);
       if (!results.length && related) results = retrieve(topic);
       if (results.length && navigator.gpu) {
         try {
-          const engine = await loadEngine();
-          status.textContent = "Writing a short answer…";
-          reply = await composeReply(engine, question, related ? turns : [], results);
+          status.textContent = "Preparing a source-based reply…";
+          let timer;
+          try {
+            reply = await Promise.race([
+              loadEngine().then(engine => composeReply(engine, question, related ? turns : [], results)),
+              new Promise(resolve => { timer = setTimeout(resolve, 30000); })
+            ]);
+          } finally { clearTimeout(timer); }
         } catch (error) { console.warn("Birdie model unavailable:", error.name); }
       }
-      if (!reply) reply = passageReply(query, results);
+      if (!reply && results.length) {
+        modelStatus = "Source lookup · The on-device model did not return a verified answer.";
+        reply = passageReply(query, results);
+      }
       if (!reply && results.length) {
         reply = {text:"I found a related passage, but couldn’t verify a short answer. Open the citation below to read it.",sources:[results[0]]};
       }
       if (!reply) reply = {text:"I couldn’t find support for that in this library. Which report or section should I check?",sources:[]};
     }
-    displayTurn(question, reply);
+    displayTurn(reply);
     turns.push({question, topic, text:reply.text});
-    status.textContent = "";
+    status.textContent = modelStatus;
     const citations = reply.sources.map(({title,locator,url})=>({title,locator,url}));
     if (signedIn) await rememberQuestion({question,date,quote:reply.text,citations,label:"Birdie"});
   } catch {
