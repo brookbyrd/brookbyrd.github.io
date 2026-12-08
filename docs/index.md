@@ -93,7 +93,7 @@ A teaching repository for medical physics notes, clinical workflows, QA resource
 - 📚 [Graduate Classes](Graduate%20Classes/)  
 - 📖 [TG Reports](TG-reports/)  
 - 🎯 [ABR Exam Prep](ABR%20Part%203%20Review/)  
-- 🔬 [Research Portfolio](https://scholar.google.com/citations?user=aRO_5N0AAAAJ&hl=en)
+- 🔬 [Research Portfolio](/research/)
 
 ---
 
