@@ -8,7 +8,7 @@ function formatChapter() {
   article.classList.add("eyeview-chapter");
   const css = document.createElement("link");
   css.rel = "stylesheet";
-  css.href = "/stylesheets/teaching-chapter.css";
+  css.href = "/stylesheets/teaching-chapter.css?v=2";
   document.head.append(css);
 
   if (!outline) {
@@ -59,13 +59,6 @@ function formatChapter() {
   for (const {heading,order} of groups) {
     if (order < 4) label(heading,labels[order]);
   }
-  const roman = n => {
-    let value = "";
-    for (const [size,symbol] of [[50,"L"],[40,"XL"],[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]) {
-      while (n >= size) { value += symbol; n -= size; }
-    }
-    return value;
-  };
   let major = 0, minor = 0;
   const anchors = [...(outline?.querySelectorAll('a[href^="#"]') || [])];
   for (const link of anchors) {
@@ -76,13 +69,16 @@ function formatChapter() {
     const isMain = target.tagName === "H2";
     let text;
     if (group && group.order < 4) text = labels[group.order];
-    else if (isMain) { text = roman(++major) + ". " + title; minor = 0; }
-    else { if (!major) major = 1; text = String.fromCharCode(97+minor++) + ". " + title; }
+    else if (isMain) { text = ++major + ". " + title; minor = 0; }
+    else { if (!major) major = 1; text = major + "." + ++minor + " " + title; }
     label(link,text);
     if (/^H[2-4]$/.test(target.tagName)) label(target,text);
     else label(target.querySelector("figcaption strong"),text);
     const toc = [...document.querySelectorAll('[data-md-component="toc"] a')].find(a => a.hash === link.hash);
     if (toc) label(toc.querySelector(".md-ellipsis") || toc,text);
+  }
+  for (const heading of article.querySelectorAll("h2, h3, h4")) {
+    if (/\breadings?\b/i.test(clean(heading.textContent))) heading.classList.add("chapter-reading-heading");
   }
   for (const fig of article.querySelectorAll("figure")) {
     const cap = fig.querySelector(":scope > figcaption");

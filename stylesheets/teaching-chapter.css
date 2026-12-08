@@ -25,3 +25,14 @@ article.md-typeset.eyeview-chapter > h2 {
 article.md-typeset.eyeview-chapter > hr:has(+ h2) {
   display: none;
 }
+
+.eyeview-chapter .chapter-reading-heading::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-inline-end: .4em;
+  vertical-align: -.12em;
+  background-color: var(--chapter-divider);
+  mask: url("book-open-outline.svg") center / contain no-repeat;
+}
