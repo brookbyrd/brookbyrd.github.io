@@ -21,3 +21,6 @@ main>section+section{border-top:1px solid var(--line);padding:2.1rem 0 3.1rem}h2
 .tile-face:hover span{text-decoration:underline;text-underline-offset:.2em}.tile-face:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .tile-body{padding:0 1rem .9rem}.tile-body>a{display:block;margin:.45rem 0;font-size:.87rem}
 .tile-body iframe{width:100%;aspect-ratio:16/9;border:0}
+
+#outreach .talks article{width:min(100%,21rem)}
+.outreach-links{font-size:.92rem}
