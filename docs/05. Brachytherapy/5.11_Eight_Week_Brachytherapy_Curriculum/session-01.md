@@ -9,7 +9,9 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [Remote afterloaders](#remote-afterloaders)
     - [Anatomy of an afterloader](#anatomy-of-an-afterloader)
@@ -19,6 +21,24 @@
     - [Anatomy and clinical background](#anatomy-and-clinical-background)
     - [Template-based planning and manual planning](#template-based-planning-and-manual-planning)
     - [Dose fractionations and prescription points](#dose-fractionations-and-prescription-points)
+
+## Required Readings { #essential-readings }
+
+- [TG 59 – HDR treatment delivery](https://drive.google.com/file/d/1DlbzLzBVq2wJBIFyck-NuM1ez8vKjQHO/view?usp=drivesdk)
+- MPPG 13.a, HDR brachytherapy · [Part A](https://drive.google.com/file/d/1VO6flTUtl-sUT-hm7361CnWgY92ioW6s/view?usp=drivesdk) and [Part B](https://drive.google.com/file/d/1gZSoxFE7M2e3z8Xlm8YqnXD3a7smhbzv/view?usp=drivesdk)
+- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
+- [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](https://drive.google.com/file/d/1AQKOw2yOsg9SZj8xdfcrJrPoVTB9juZp/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://drive.google.com/file/d/1k0byLipIY-NUGgHduwNw6FRQ-QGJj4u4/view?usp=drivesdk)
+- [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](https://drive.google.com/file/d/1q2ifqbDcR30RVkX3lh-F2_D9_-6zV536/view?usp=drivesdk)
+
+## Practicum
+
+- Plan 1-2 library vaginal cylinder cases.
+
+- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
 
 <span id="study-notes"></span>
 
@@ -152,11 +172,7 @@ Read the dose per fraction and number of fractions together with the prescriptio
 
 </details>
 
-## Practicum
-
-- Plan 1-2 library vaginal cylinder cases.
-
-- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -193,23 +209,11 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 42�
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
-- MPPG 13.a Parts A/B · [Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) · [Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
-- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
-- [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (7)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A</a><small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li><a href="https://drive.google.com/file/d/151BGBhAjwZ1pK45VTO49TRE3hgWr8Y3X/view?usp=drivesdk">ABS · Adjuvant vaginal cuff brachytherapy</a><small>ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf</small></li><li><a href="https://drive.google.com/file/d/1btzuhNijidQxPS6md4rSmV-yXVSHBXy5/view?usp=drivesdk">ABS · GYN HDR fractionation compendium</a><small>ABS compendium of fractionation choices for GYN HDR.pdf</small></li><li><a href="https://drive.google.com/file/d/17KaQBG9Mcpk7hP-aYO2JC-DT004tW3Vs/view?usp=drivesdk">AAPM TG-59 · HDR treatment delivery</a><small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li><a href="https://drive.google.com/file/d/1jSeGDnhFQYGz6894ysRQpqdW8bfFIxFB/view?usp=drivesdk">AAPM TG-56 · Brachytherapy physics practice</a><small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li><a href="https://drive.google.com/file/d/1XFQva95tBPzcdDOQ6JTyhmf6GFk1avAZ/view?usp=drivesdk">Megan’s notes · LDR vs HDR Brachytherapy</a><small>LDR vs HDR Brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/14XnM-H5-FLiKvcbDgen5sGao-Zxbgz82/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1</a><small>MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
-- [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](https://pubmed.ncbi.nlm.nih.gov/20206777/)
-
-</details>
 
 ### Detailed topic resources
 
@@ -219,9 +223,10 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 42�
 - [Brachy QA](../5.2.%20Brachy%20QA/index.md)
 - [Vaginal Cylinder](../5.4.%20Vaginal%20Cylinder/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.1-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.1-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 

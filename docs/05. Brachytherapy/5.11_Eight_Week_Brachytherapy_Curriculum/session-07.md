@@ -9,13 +9,39 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [Radiopharmaceutical therapy and localization](#radiopharmaceutical-therapy)
 2. [Licensing and radiation safety](#licensing-and-radiation-safety)
 3. [Medical use of byproduct material](#medical-use-of-byproduct-material)
 4. [Patient release](#patient-release-and-nureg-appendix-u)
 5. [Shipping radioactive materials](#shipping-regulation-labels-etc)
+
+## Required Readings { #essential-readings }
+
+- [AAPM Report 144 (Y-90)](https://drive.google.com/file/d/1Ruub_B0KSJeycPvMeoGxhyO6g-ObINrj/view?usp=drivesdk) or [MPPG 14.a](https://drive.google.com/file/d/13ig3qTHKpGsUfk815A3pWgjMUYkUw8fx/view?usp=drivesdk)
+- [NRC 10 CFR 20](https://docs.google.com/document/d/1vAdjXjfYXcFMR-2bkGiFBIezkRVlK5MK/edit?usp=drivesdk&ouid=100627622470360684241&rtpof=true&sd=true)
+- [NRC 10 CFR 35](https://drive.google.com/file/d/1xvT5v8XNhtiltY9t4yowOnrg025VnFOo/view?usp=drivesdk)
+- [DOT 49 CFR 173, Subpart I](https://drive.google.com/file/d/1tgkX7vtSXm-yzwpEtt-vmUXpVSi1Vrxz/view?usp=drivesdk)
+- [NUREG appendix U, V9, revision 2](https://drive.google.com/file/d/1KlWPga185YnpLcufpzBBKD4mrT7JVC-2/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- [TG 160 (RSO qualifications)](https://drive.google.com/file/d/1AX_P0XJrnBC1aEu2wGfGmiAjljRNc70O/view?usp=drivesdk)
+- Khan Ch 25 (IVBT – focus on beta emitters)
+- [Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al)](https://drive.google.com/file/d/12SuFohD-iXctXPXs2AH9Pq8b7wT8ZFF8/view?usp=drivesdk)
+- [Sisson et al. Radiation safety in the treatment of patient with thyroid disease by radioiodine 131: practice recommendations from the American thyroid association.](https://drive.google.com/file/d/13xsbZiotXqYjhoJbVh27lKRYA0B-w3Zw/view?usp=drivesdk)
+- [Ra223 Xofigo Training Slide Deck](https://drive.google.com/file/d/1JMohitDfolRDxhUobzkzL2nHkyETZ7s5/view?usp=drivesdk)
+
+## Practicum
+
+- Observe PET or nuclear medicine workflow if available
+
+- Review a sample written directive, and licensee conditions.
+
+- Create a logic diagram for determining a medical event.
 
 <span id="study-notes"></span>
 
@@ -224,13 +250,7 @@ Compare package markings, labels, measured radiation levels and transport docume
 
 </details>
 
-## Practicum
-
-- Observe PET or nuclear medicine workflow if available
-
-- Review a sample written directive, and licensee conditions.
-
-- Create a logic diagram for determining a medical event.
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -279,27 +299,11 @@ Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radi
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- AAPM Report 144 (Y90s) or MPPG14a · [MPPG 14.a](https://aapm.org/pubs/reports/detail.asp?docid=275)
-- [NRC 10 CFR 20](https://www.ecfr.gov/current/title-10/chapter-I/part-20)
-- [NRC 10 CFR 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35)
-- [NRC 49 CFR 173, Subpart I](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
-- [NUREG appendix U, V9, revision 2](https://scp.nrc.gov/narmtoolbox/nureg1556vol9_rev2_012408.pdf)
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (16)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1I81oNfiy0QAOToGO6MGb6iCPvHayuuWh/view?usp=drivesdk">English et al. · Physics and radiobiology of radiopharmaceutical therapies</a><small>Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</small></li><li><a href="https://drive.google.com/file/d/14NnD1B1ZElCfQF5Z2WDJKWhUfJbvJBCQ/view?usp=drivesdk">ACR–ACNM–ASTRO–SNMMI · Lu-177 practice parameter</a><small>Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</small></li><li><a href="https://drive.google.com/file/d/1Qxv2mQWCp7W0KyMMYdsDyGCT956y5BAw/view?usp=drivesdk">Patient release and instructions for lutetium therapies</a><small>patient_release_and_instructions_for_lutetium.10.pdf</small></li><li><a href="https://drive.google.com/file/d/1rAsfB_Vh65VbGy_6FSzzrMroVXwncD_B/view?usp=drivesdk">Sisson et al. · Radioiodine-131 radiation safety</a><small>sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</small></li><li><a href="https://drive.google.com/file/d/1i4W_mFgmd2PAjuTRaiXRdhG58K-9eKrJ/view?usp=drivesdk">Du et al. · Clinical recommendations for radium-223</a><small>Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwNtOIySzlkYloOC_ui9yp6hbWeaDmP5/view?usp=drivesdk">AAPM TG-181 · Radionuclide calibrators</a><small>TG 181 dose calibrators.pdf</small></li><li><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy</a><small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/1p_fLMMg3GdQFC6QwZn4e5u8Qih3KYvFW/view?usp=drivesdk">10 CFR Part 71 · 2024 course copy</a><small>10 CFR Part 71 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/19v49btMImd0gKNzJWqdopPrylIQoQ0bS/view?usp=drivesdk">49 CFR Part 173 Subpart I · 2023 course copy</a><small>49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</small></li><li><a href="https://drive.google.com/file/d/1T-d25W5yLUrQu_vBteF7VFmAOl6iB6Q9/view?usp=drivesdk">10 CFR Part 19 · 2024 course copy</a><small>10 CFR Part 19 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://docs.google.com/document/d/18K8sVAJgG7pR8RAAxLOyo1i8BxcAfTfj/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">10 CFR Part 20 · Course copy</a><small>10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</small></li><li><a href="https://drive.google.com/file/d/1TpYWB6yFX9PTY1RsyWXgZjaSkwkPQPFx/view?usp=drivesdk">AAPM TG-160 · Radiation safety officer qualifications</a><small>TG 160 - RSO qualifications.pdf</small></li><li><a href="https://drive.google.com/file/d/1J7w2V6bIp-pIdyudkYvRT4kdSjHEemYw/view?usp=drivesdk">Megan’s notes · Radiopharmaceuticals</a><small>Radiopharmaceuticals.pdf</small></li><li><a href="https://drive.google.com/file/d/1GK8MfMtAzQMIFv5MWI5Cxd-MS04LU-H7/view?usp=drivesdk">Megan’s notes · Iodine-131 for Thyroid Disease</a><small>Iodine-131 for Thyroid Disease.pdf</small></li><li><a href="https://drive.google.com/file/d/1brhPbeAo6UpAsDbhxKCvCi6C0TXYragQ/view?usp=drivesdk">Megan’s notes · Hepatic Brachytherapy (Y90 Microspheres)</a><small>Hepatic Brachytherapy (Y90 Microspheres).pdf</small></li><li><a href="https://drive.google.com/file/d/1Bl73hLpzIhuQ3LrGe1BzpiYnmObPklak/view?usp=drivesdk">Megan’s notes · NRC Regulations</a><small>NRC Regulations.pdf</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- [TG 160 (RSO qualifications)](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
-- Khan Ch 25 (IVBT – focus on beta emitters)
-- [Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al)](https://doi.org/10.1016/j.prro.2022.04.004)
-- [Sisson et al. Radiation safety in the treatment of patient with thyroid disease by radioiodine 131: practice recommendations from the American thyroid association.](https://doi.org/10.1089/thy.2010.0403)
-- Ra223 Xofigo Training Slide Deck
-
-</details>
 
 ### Detailed topic resources
 
@@ -308,9 +312,10 @@ Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radi
 - [Radiopharmaceuticals](../5.9.%20Radiopharmaceuticals/index.md)
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.7-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.7-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 

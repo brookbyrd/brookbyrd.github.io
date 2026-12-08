@@ -9,12 +9,35 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [Source dosimetry with TG-43U1](#tg-43u1)
 2. [Model-based dose calculation](#mbdca)
 3. [Source exchange QA](#source-exchange-qa)
 4. [Well-chamber measurements](#well-chambers)
+
+## Required Readings { #essential-readings }
+
+- [TG 43 U1 (2004)](https://drive.google.com/file/d/1xmIA2nzX7L01fXTPKXXF-ipQzm3JT-Ci/view?usp=drivesdk)
+- [TG 43 original (1995) (section III only)](https://drive.google.com/file/d/1mT4Z1zOw-yx5JomQaOHyMWOtvDshxuwV/view?usp=drivesdk)
+- [TG 186 MBDCA](https://drive.google.com/file/d/1s4e_wsgFUIo7pO9UX9PHSsFg0CoLIOmK/view?usp=drivesdk)
+- Khan, Chapter 15.2
+- [TG 40 – Comprehensive QA for Rad Onc (afterloader section only)](https://drive.google.com/file/d/1eyxNge99ifJ2ApykHF6_T4ZrtjKW8o9N/view?usp=drivesdk)
+- [TG 56 – Brachy code of practice](https://drive.google.com/file/d/1PkvCTe33i1Dncs4p38VOqz9bUpW-kerq/view?usp=drivesdk)
+- [TG 59 – HDR treatment delivery](https://drive.google.com/file/d/1DlbzLzBVq2wJBIFyck-NuM1ez8vKjQHO/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- [TG 181 – dose calibrators](https://drive.google.com/file/d/1JdoblKQ314x_LvyiqGBUWGL9b8Ks-B2R/view?usp=drivesdk)
+- [AAPM report: Third‐party brachytherapy source calibrations and physicist responsibilities](https://drive.google.com/file/d/1iZUZ1XVIbqNFRHtLtP6k6wUC_MOuMERu/view?usp=drivesdk)
+
+## Practicum
+
+- Complete TG-43 1D and 2D calculation exercises
+
+- Perform one source exchange when scheduled.
 
 <span id="study-notes"></span>
 
@@ -140,11 +163,7 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 
 - Well chambers vs. nuc med dose calibrators
 
-## Practicum
-
-- Complete TG-43 1D and 2D calculation exercises
-
-- Perform one source exchange when scheduled.
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -189,26 +208,11 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 26�
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- [TG 43 U1 (2004)](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
-- [TG 43 original (1995) (section III only)](https://www.aapm.org/pubs/reports/detail.asp?docid=50)
-- [TG 186 MBDCA](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
-- Khan, Chapter 15.2
-- [TG 40 – Comprehensive QA for Rad Onc (afterloader section only)](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
-- [TG 56 – Brachy code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (11)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/18FoGAzoyCmUy-BUr6LqU8pJ2D9LgQr5p/view?usp=drivesdk">AAPM TG-43U1 · Revised dosimetry protocol</a><small>TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</small></li><li><a href="https://drive.google.com/file/d/1lDElaLJgjv7vNr3Wmd2gvIrL2XapFaxw/view?usp=drivesdk">AAPM TG-43 · Original 1995 protocol</a><small>TG 43 (1995)_dosimetry of interstitial brachytherapy sources.pdf</small></li><li><a href="https://drive.google.com/file/d/1pzeqArHWdwV9s9r0srzdP4VtClDFtSic/view?usp=drivesdk">TG-43U1 Supplement 1 · 2007</a><small>TG 43 (2007)_supplement to 2004 protocol.pdf</small></li><li><a href="https://drive.google.com/file/d/1gnfAf9euE0Z3R52GRRy70K1GBeiKuGea/view?usp=drivesdk">TG-43U1 Supplement 2 · 2017</a><small>TG 43 (2017) U1 supplement 2.pdf</small></li><li><a href="https://drive.google.com/file/d/10ZHRvQcwWZdeQylV_OwurmLyFAWEt15r/view?usp=drivesdk">Pd-103 and I-125 implant dose specification · 2005</a><small>TG 43 (2005)_dose specification for Pd103 and I125.pdf</small></li><li><a href="https://drive.google.com/file/d/1O0u285QnQROvbRlbcD6LLuii4iFrfN9W/view?usp=drivesdk">AAPM TG-186 · Model-based dose calculations</a><small>TG 186_ model-based brachy dose calc.pdf</small></li><li><a href="https://drive.google.com/file/d/1alikJBxhwfcZLqcqAmQ9aJ4f84kYWDgK/view?usp=drivesdk">AAPM TG-138 · Dosimetric uncertainties</a><small>TG 138_dose analysis for photon emitting brachytherapy sources.pdf</small></li><li><a href="https://drive.google.com/file/d/1rFIqf4tlWA_ujpWb9FWh6Ksg6Cokuj_8/view?usp=drivesdk">Third-party source calibrations and physicist responsibilities</a><small>Third‐party brachytherapy source calibrations and physicist responsibilities  Report of.pdf</small></li><li><a href="https://docs.google.com/document/d/1fAq2gMzwBroe_KlhqGWmwyv21JB6UQjb/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">Brachytherapy dose calculation assignment</a><small>Brachy Dose Calc Assignment.docx</small></li><li><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s notes · Brachytherapy Dosimetry</a><small>Brachytherapy Dosimetry.pdf</small></li><li><a href="https://drive.google.com/file/d/14XnM-H5-FLiKvcbDgen5sGao-Zxbgz82/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1</a><small>MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- [TG 181 – dose calibrators](https://www.aapm.org/pubs/reports/RPT_181.pdf)
-- [AAPM report: Third‐party brachytherapy source calibrations and physicist responsibilities](https://doi.org/10.1118/1.2959723)
-
-</details>
 
 ### Detailed topic resources
 
@@ -217,9 +221,10 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 26�
 - [TG-43 Dosimetry Formulism](../5.1.%20TG-43%20Dosimetry%20Formulism/index.md)
 - [Source exchange and independent verification](../5.3.%20Source%20Exchange/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.2-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.2-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 

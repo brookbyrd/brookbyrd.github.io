@@ -6,7 +6,7 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-[Practice questions and flashcards](Flashcards/index.md) · [Figure and table index](#figure-index)
+[Study Resources](#study-resources) · [Figure and table index](#figure-index)
 
 ## Chapters { #topics }
 
@@ -207,9 +207,10 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 ## Study Resources { #study-resources }
 
-- <a href="/05.%20Brachytherapy/Flashcards/">Brachytherapy practice bank</a>
-- [Brachytherapy oral practice](Flashcards/index.md#5.1-questions)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.0-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.0-questions)
 
+### Related reading
 
 - [Radiation quantities and units](5.0.%20Radiation%20Units/index.md)
 - [Source exchange and independent verification](5.3.%20Source%20Exchange/index.md#study-summary)

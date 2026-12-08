@@ -9,12 +9,34 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [HDR shielding](#hdr-shielding)
 2. [HDR program safeguards](#safety-considerations-and-safeguards-for-starting-an-hdr-program)
 3. [Failure modes and brachytherapy events](#fmea-brachytherapy-events-and-program-safety)
 4. [Independent plan checks](#independent-plan-checks-informed-by-fmea)
+
+## Required Readings { #essential-readings }
+
+- [Powerpoint: McGill HDR Shielding_2_final](https://drive.google.com/file/d/1P5lrPjApBlL_Yq_UenPgipW1SvJWL7GB/view?usp=drivesdk)
+- [TG 100](https://drive.google.com/file/d/1pU35T10LerPNkHXt8HScvgkcNN-3saZJ/view?usp=drivesdk)
+- [Brachytherapy events powerpoint](https://docs.google.com/presentation/d/1aekhlBR4kOpRuFN-3dgY4d4MYxxPvKAL/edit?usp=drivesdk&ouid=100627622470360684241&rtpof=true&sd=true)
+- [Brachy events – Fact sheet from US NRC](https://drive.google.com/file/d/11IjraGT8FPtdJMEkQURh2mGuiW7eeqsl/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- [McGinley Shielding Techniques for Rad Onc Facilities (Ch8)](https://drive.google.com/file/d/1FWay9Eb1NVLdwzE-Bi8em_PSYfUg7oVp/view?usp=drivesdk)
+- [NCRP 151](https://drive.google.com/file/d/1RK7t2yvkHC7KwajCMSi-qKEnW8quLcWO/view?usp=drivesdk)
+- NCRP 49
+- [AAPM TG-275 — physics plan and chart review, brachytherapy section](https://drive.google.com/file/d/1RnUuLWjaq7cRK1k1DZ488SUoV90wRAsr/view?usp=drivesdk)
+
+## Practicum
+
+- Complete the problems listed in “Brachy Shielding Problems” powerpoint.
+
+- Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
 
 <span id="study-notes"></span>
 
@@ -102,11 +124,7 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 <figure id="fig-tg59-t16" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/tg59-t16.png" aria-label="Enlarge HDR pretreatment safety checks"><img loading="lazy" src="/assets/brachy-study/tg59-t16.png" alt="HDR pretreatment safety checks"></a><figcaption><strong>HDR pretreatment safety checks.</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small></figcaption></figure>
 
-## Practicum
-
-- Complete the problems listed in “Brachy Shielding Problems” powerpoint.
-
-- Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -147,25 +165,11 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 12�
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- Powerpoint: McGill HDR Shielding_2_final
-- [TG 100](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
-- Brachytherapy events powerpoint
-- Brachy events – Fact sheet from US NRC
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (9)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy</a><small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A</a><small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li><a href="https://drive.google.com/file/d/17KaQBG9Mcpk7hP-aYO2JC-DT004tW3Vs/view?usp=drivesdk">AAPM TG-59 · HDR treatment delivery</a><small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li><a href="https://drive.google.com/file/d/1jSeGDnhFQYGz6894ysRQpqdW8bfFIxFB/view?usp=drivesdk">AAPM TG-56 · Brachytherapy physics practice</a><small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li><a href="https://drive.google.com/file/d/1TpYWB6yFX9PTY1RsyWXgZjaSkwkPQPFx/view?usp=drivesdk">AAPM TG-160 · Radiation safety officer qualifications</a><small>TG 160 - RSO qualifications.pdf</small></li><li><a href="https://drive.google.com/file/d/1Bl73hLpzIhuQ3LrGe1BzpiYnmObPklak/view?usp=drivesdk">Megan’s notes · NRC Regulations</a><small>NRC Regulations.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li><li><a href="https://docs.google.com/presentation/d/1tzAWaP-2uxy3fVay5mdbwjPPUp6gEX5p/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">Mentor presentation · Brachytherapy events</a><small>Brachytherapy Events.pptx</small></li><li><a href="https://docs.google.com/presentation/d/1ralteFeluwYzGHCzKSBeWmv9-o6iFNs7/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">Mentor presentation · Brachytherapy shielding problems</a><small>Brachy shielding problems.pptx</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- McGinley Shielding Techniques for Rad Onc Facilities (Ch8)
-- [NCRP 151](https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_151_Press_Release.pdf)
-- NCRP 49
-- AAPM TG-275 — physics plan and chart review, brachytherapy section
-
-</details>
 
 ### Detailed topic resources
 
@@ -173,9 +177,10 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 12�
 
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.8-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.8-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 

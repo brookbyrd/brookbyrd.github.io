@@ -9,10 +9,29 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [Accelerated partial breast irradiation](#apbi)
 2. [Intraoperative radiotherapy](#iort)
+
+## Required Readings { #essential-readings }
+
+- [ABS guidelines for accelerated partial breast (B. Anderson et al., 2022)](https://drive.google.com/file/d/1d0TRXSaqsifA1PUPfYRfDOZu9YMa25j-/view?usp=drivesdk)
+- [RTOG 0413/NSABP B39 protocol (sections 11-14)](https://drive.google.com/file/d/1I-vbwv3vbQeJks-TqJZ0GP40dxNhmusR/view?usp=drivesdk)
+- [APBI: A review of available techniques (Njeh et al)](https://drive.google.com/file/d/1kO5ucCTqkcNl-Qk9eer5h-YAHBfoXR_7/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- [TG 48 – electron IORT](https://doi.org/10.1016/0360-3016(95)00280-C)
+- [TG 72 – electron IORT](https://drive.google.com/file/d/14V2VuWl36KZJLTpq__PbQJfmuLgvXfah/view?usp=drivesdk)
+- [ABS consensus statement on IORT (MC Tom et al)](https://drive.google.com/file/d/1xCUVfBhxjOkCWQnqygu30z7U06ZI__fH/view?usp=drivesdk)
+- [Present state and issues in IORT physics (Hensley)](https://drive.google.com/file/d/1eLpVgnDG6FPzpfCop9ZcCEvGAvk0JOiB/view?usp=drivesdk)
+
+## Practicum
+
+- Plan one intracavitary breast library case (including contours) if available.
 
 <span id="study-notes"></span>
 
@@ -86,9 +105,7 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 </details>
 
-## Practicum
-
-- Plan one intracavitary breast library case (including contours) if available.
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -125,24 +142,11 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49�
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- [ABS guidelines for accelerated partial breast (B Anderson et all, 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
-- RTOG 0413/NSABP B39 protocol (sections 11-14)
-- APBI: A review of available techniques (Njeh et al)
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1jOVTSrl2CVexoyKWcvFWB_M9zeeVrwi6/view?usp=drivesdk">ABS · Partial breast irradiation consensus</a><small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li><a href="https://drive.google.com/file/d/1jY5hOtrrVWHFlDbNL5TJTxnxj0wJVy1t/view?usp=drivesdk">ABS · Intraoperative radiation therapy consensus</a><small>ABS consessus statement on IORT.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT</a><small>TG 72.pdf</small></li><li><a href="https://drive.google.com/file/d/1N5wNgpSTvtZoOhAinAIb07auruzoG5rp/view?usp=drivesdk">Megan’s notes · Breast</a><small>Breast.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- [TG 48 – electron IORT](https://www.aapm.org/pubs/reports/default.asp?s=Intraoperative)
-- [TG 72 – electron IORT](https://www.aapm.org/pubs/reports/detail.asp?docid=93)
-- [ABS consensus statement on IORT (MC Tom et al)](https://doi.org/10.1016/j.brachy.2019.01.015)
-- Present state and issues in IORT physics (Hensley)
-
-</details>
 
 ### Detailed topic resources
 
@@ -150,9 +154,10 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49�
 
 - [Surface Brachy](../5.6%20Surface%20Brachy/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.5-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.5-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 

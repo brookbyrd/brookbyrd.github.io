@@ -9,11 +9,29 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [Interstitial implant dosimetry systems](#systems-of-interstitial-implant-dosimetry)
 2. [Surface brachytherapy](#surface-brachy)
 3. [Eye plaque brachytherapy](#eye-plaque-brachytherapy)
+
+## Required Readings { #essential-readings }
+
+- Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
+- [Aspects of dosimetry and clinical practice of skin brachytherapy: The ABS working group report.](https://doi.org/10.1016/j.brachy.2015.06.005)
+- [ABS consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma.](https://drive.google.com/file/d/1MxtV6Ly5y54YQtMj9dEd8of7SbZ4rC-m/view?usp=drivesdk)
+- [TG 129](https://drive.google.com/file/d/1o_7vmZI8hZoH1q0lofCwARRn1kKsFK_f/view?usp=drivesdk)
+- [TG 221](https://drive.google.com/file/d/1CLOiZvhzMgKMFkYBZXPCKPny33P3Wth8/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- [ICRU 58](https://drive.google.com/file/d/1Afh59qwhgpINqFw-Y4gFMHg1TB67lCcq/view?usp=drivesdk)
+
+## Practicum
+
+- Observe an eye proton plan and compare eye plaques with ocular proton therapy.
 
 <span id="study-notes"></span>
 
@@ -101,9 +119,7 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 
 <figure class="chapter-figure" id="figure-r5-116"><a href="/assets/brachy-study/slide-figures/r5-116.png" aria-label="Enlarge Plaque dose distributions in water and heterogeneous media"><img src="/assets/brachy-study/slide-figures/r5-116.png" loading="lazy" alt="Plaque dose distributions in water and heterogeneous media"></a><figcaption><strong>Plaque dose distributions in water and heterogeneous media.</strong> Compare the dashed and solid isodose curves, then locate the corresponding differences on the lower map. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 116</a>. Figure credited on the slide to Rivard et al., Medical Physics 38 (2011), pp. 306–316.</small></figcaption></figure>
 
-## Practicum
-
-- Observe an eye proton plan and compare eye plaques with ocular proton therapy.
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -140,23 +156,11 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 42�
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
-- Aspects of dosimetry and clinical practice of skin brachytherapy: The ABS working group report.
-- [ABS consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma.](https://doi.org/10.1016/j.brachy.2013.11.008)
-- [TG 129](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
-- [TG 221](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/19XbdkcIYu5SdUBU7gVIzEtyxtiBHCUef/view?usp=drivesdk">ABS · Ophthalmic plaque brachytherapy consensus</a><small>ABS consensus on plaques brachyhterapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1N2Fxsv29QgP4n9_j7QxAlHH3rzBH8-am/view?usp=drivesdk">AAPM TG-60 · Intravascular brachytherapy</a><small>TG 60_intravascular brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1JsrfbsZM4pUDvIvzhzg2jof_2ZO4zd_u/view?usp=drivesdk">AAPM TG-167 · Innovative brachytherapy devices</a><small>TG 167 Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</small></li><li><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s notes · Brachytherapy Dosimetry</a><small>Brachytherapy Dosimetry.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- [ICRU 58](https://www.icru.org/)
-
-</details>
 
 ### Detailed topic resources
 
@@ -164,9 +168,10 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 42�
 
 - [Surface applicators and commissioning](../5.6%20Surface%20Brachy/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.6-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.6-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 

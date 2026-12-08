@@ -132,9 +132,3 @@
 <a href="../5.11_Eight_Week_Brachytherapy_Curriculum/session-08/">Read chapter 5.8</a></section>
 <div class="bank-pager" data-pager hidden><output data-counter aria-live="polite"></output><button type="button" data-previous>Previous</button><button type="button" data-next>Next</button></div></div>
 <script type="module" src="/assets/brachy-study/practice.js"></script>
-
-## Brook’s four-card Quizlet set
-
-<a href="https://quizlet.com/1239115656/05-brachytherapy-flash-cards/">Open on Quizlet</a>
-
-<iframe loading="lazy" src="https://quizlet.com/1239115656/flashcards/embed" title="Brook’s four brachytherapy flashcards" style="width:100%;height:min(70vh,520px);border:0" allowfullscreen></iframe>

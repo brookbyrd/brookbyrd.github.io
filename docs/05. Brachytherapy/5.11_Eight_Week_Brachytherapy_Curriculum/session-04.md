@@ -9,10 +9,30 @@
 
 [Open assigned readings and files](#assigned-files)
 
-## Chapter sequence { #discussion-topics }
+<span id="discussion-topics"></span>
+
+## Content Outline { #content-outline }
 
 1. [LDR and HDR prostate implants](#prostate-brachytherapy-ldr-and-hdr)
 2. [Ultrasound QA](#ultrasound-qa)
+
+## Required Readings { #essential-readings }
+
+- [TG 64 Permanent prostate seed implants](https://drive.google.com/file/d/1b1EQy4HPql-U1l7_uai_IOlpHLNCcdHr/view?usp=drivesdk)
+- [TG 128 (QA for prostate brachy ultrasound)](https://drive.google.com/file/d/1oNkIdufLMVYCJa2vGFm7hX8j4pEQELhf/view?usp=drivesdk)
+- [ABS consensus guidelines for HDR prostate brachy](https://drive.google.com/file/d/1N-nt3400FQVB1TObaNneHRlKwfqvLwvX/view?usp=drivesdk)
+- [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](https://drive.google.com/file/d/1JNWJZD9nS8eJBEpthLOLHzkbX2cItEFs/view?usp=drivesdk)
+
+## Recommended Readings { #additional-readings }
+
+- Khan Ch 24
+- [NRC Fact Sheet: Failed Prostate LDR Procedures](https://drive.google.com/file/d/11IjraGT8FPtdJMEkQURh2mGuiW7eeqsl/view?usp=drivesdk)
+
+## Practicum
+
+- US Lab with Brook
+
+- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
 
 <span id="study-notes"></span>
 
@@ -113,11 +133,7 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 
 <figure id="fig-tg128-t2" class="source-table"><figcaption><strong>Prostate brachytherapy ultrasound QA</strong><br>Compare the minimum frequency and action level for each phantom measurement.</figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
 
-## Practicum
-
-- US Lab with Brook
-
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
+## Clinical discussion
 
 ### Radiation safety summary
 
@@ -153,23 +169,11 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 33�
 <li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
 </ul>
 
-### Essential readings
-
-- [TG 64 Permanent prostate seed implants](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
-- [TG 128 (QA for prostate brachy ultrasound)](https://aapm.org/pubs/reports/detail.asp?docid=117)
-- [ABS consensus guidelines for HDR prostate brachy](https://cancer.ucsf.edu/node/64981)
-- [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](https://doi.org/10.1016/j.brachy.2011.07.005)
+### Supplied course files
 
 <details class="course-sources"><summary>Supplied course files (7)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1UwJaCy_cLuvMVje4ok3rQ-ei_7S6OZIO/view?usp=drivesdk">ABS · HDR prostate brachytherapy guidelines</a><small>ABS guidelines on HDR prostate brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1GoxqzIYr77ewMHqhJUgAhhThwM0nTHJI/view?usp=drivesdk">ABS · TRUS-guided permanent prostate implants</a><small>ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</small></li><li><a href="https://drive.google.com/file/d/12Fst0Q6uHaHNt0uJobs8BMOUJWbReEza/view?usp=drivesdk">AAPM TG-64 · Permanent prostate seed implants</a><small>TG 64_permanent prostate seed implant brachytherapy.pdf</small></li><li><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA</a><small>TG 128_QA for prostate brachytherapy ultrasound.pdf</small></li><li><a href="https://drive.google.com/file/d/1NaxvaVayid-PT2zyL4pjfYSTmp49jUf0/view?usp=drivesdk">AAPM TG-137 · Permanent prostate implant dose reporting</a><small>TG 137_dose prescriptions for PSI.pdf</small></li><li><a href="https://drive.google.com/file/d/1-BYGOppnFIQr4DkPHheCjgLehZo-mcVL/view?usp=drivesdk">Megan’s notes · Prostate Brachy</a><small>Prostate Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
-### Additional readings
 
-<details markdown="1"><summary>Supplemental reading list</summary>
-
-- Khan Ch 24
-- NRC Fact Sheet: Failed Prostate LDR Procedures
-
-</details>
 
 ### Detailed topic resources
 
@@ -178,9 +182,10 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 33�
 - [Prostate Brachy](../5.7.%20Prostate%20Brachy/index.md)
 - [Ultrasound QA](../5.8.%20Ultrasound%20QA/index.md)
 
-### Study resources
+## Study Resources { #study-resources }
 
-- [🧠 Brachytherapy flashcards on Quizlet](https://quizlet.com/1239115656/05-brachytherapy-flash-cards/?i=3ekvu6&x=1jqt)
+- [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.4-cards)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.4-questions)
 
 ## ABR-style practice questions { #questions-for-understanding }
 
