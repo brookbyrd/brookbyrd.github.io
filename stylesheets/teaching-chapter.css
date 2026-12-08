@@ -7,3 +7,14 @@ article.md-typeset.eyeview-chapter .chapter-outline {padding:0;list-style:none}
 article.md-typeset.eyeview-chapter figure {margin:1rem 0; text-align:left; max-width:100%}
 article.md-typeset.eyeview-chapter figure img {height:auto;max-width:100%;object-fit:contain}
 article.md-typeset.eyeview-chapter figcaption {font:inherit; font-size:.78rem; text-align:left; margin:0 0 .45rem}
+
+
+/* Give each major section a visible boundary in both reading modes. */
+article.md-typeset.eyeview-chapter > h2 {
+  border-bottom: 0;
+  border-top: 1px solid var(--md-default-fg-color--lighter);
+  padding: .85rem 0 0;
+}
+article.md-typeset.eyeview-chapter > hr:has(+ h2) {
+  display: none;
+}
