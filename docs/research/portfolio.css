@@ -29,3 +29,11 @@ main>section+section{border-top:1px solid var(--line);padding:2.1rem 0 3.1rem}h2
 #publications .tile-face small{display:block;padding:0 1rem .9rem;color:var(--muted)}
 .tedx-teaser{padding:1.25rem 1.5rem;margin:0 0 1.4rem;background:var(--panel);border-left:4px solid #d64937}
 .tedx-teaser .field{margin:0 0 .4rem;text-transform:none}
+
+.affiliation{color:var(--muted)}
+.faculty-intro,#research-background>p{max-width:75ch}
+.research-themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:1.25rem 2rem;margin:1.5rem 0 2rem}
+.research-themes dt{font-weight:650;color:var(--accent)}
+.research-themes dd{margin:.25rem 0 0}
+#research-background figcaption{margin-top:.5rem;color:var(--muted)}
+.signature{font-style:normal;margin:1rem 0}
