@@ -14,24 +14,24 @@
 ## Content Outline { #content-outline }
 
 <ol class="chapter-outline" role="list" style="list-style:none">
-<li><a href="#tg-43u1"><strong>1. Source dosimetry with TG-43U1</strong></a><ol role="list" style="list-style:none">
-<li><a href="#figure-r5-86">1.1 Sealed-source construction</a></li>
-<li><a href="#figure-r5-93">1.2 Radial dose functions</a></li>
-<li><a href="#fig-tg43u1-fig1">1.3 Line-source geometry</a></li>
-<li><a href="#fig-tg43u1-t12">1.4 Uncertainty in experimental and calculated dosimetry</a></li>
+<li><a href="#tg-43u1"><strong>I. Source dosimetry with TG-43U1</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-86">a. Sealed-source construction</a></li>
+<li><a href="#figure-r5-93">b. Radial dose functions</a></li>
+<li><a href="#fig-tg43u1-fig1">c. Line-source geometry</a></li>
+<li><a href="#fig-tg43u1-t12">d. Uncertainty in experimental and calculated dosimetry</a></li>
 </ol></li>
-<li><a href="#mbdca"><strong>2. Model-based dose calculation</strong></a><ol role="list" style="list-style:none">
-<li><a href="#figure-r5-103">2.1 Materials in a brachytherapy calculation</a></li>
-<li><a href="#fig-mppg13b-fig4">2.2 Checking a library applicator model</a></li>
-<li><a href="#fig-mppg13a-t7">2.3 TPS source validation and dose calculation</a></li>
-<li><a href="#fig-mppg13a-t8">2.4 Commissioning the treatment planning system</a></li>
+<li><a href="#mbdca"><strong>II. Model-based dose calculation</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-103">a. Materials in a brachytherapy calculation</a></li>
+<li><a href="#fig-mppg13b-fig4">b. Checking a library applicator model</a></li>
+<li><a href="#fig-mppg13a-t7">c. TPS source validation and dose calculation</a></li>
+<li><a href="#fig-mppg13a-t8">d. Commissioning the treatment planning system</a></li>
 </ol></li>
-<li><a href="#source-exchange-qa"><strong>3. Source exchange QA</strong></a><ol role="list" style="list-style:none">
-<li><a href="#source-exchange-qa-topic-1">3.1 Tests and tolerances</a></li>
-<li><a href="#source-exchange-qa-topic-2">3.2 Air Kerma Strength measurement and calibrations for LDR and HDR sources</a></li>
+<li><a href="#source-exchange-qa"><strong>III. Source exchange QA</strong></a><ol role="list" style="list-style:none">
+<li><a href="#source-exchange-qa-topic-1">a. Tests and tolerances</a></li>
+<li><a href="#source-exchange-qa-topic-2">b. Air Kerma Strength measurement and calibrations for LDR and HDR sources</a></li>
 </ol></li>
-<li><a href="#well-chambers"><strong>4. Well-chamber measurements</strong></a><ol role="list" style="list-style:none">
-<li><a href="#fig-r5-slide-70">4.1 Inside a well chamber</a></li>
+<li><a href="#well-chambers"><strong>IV. Well-chamber measurements</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-70">a. Inside a well chamber</a></li>
 </ol></li>
 </ol>
 
@@ -58,7 +58,7 @@
 
 <span id="study-notes"></span>
 
-## 1. Source dosimetry with TG-43U1 { #tg-43u1 }
+## I. Source dosimetry with TG-43U1 { #tg-43u1 }
 
 - All terms in equation, definitions, where/how to find values, units, typical values
 - Where does consensus data come from
@@ -68,9 +68,9 @@
 
 Use the transverse reference point to locate the calculation point in the TG-43 coordinate system.
 
-<figure class="chapter-figure" id="figure-r5-86"><figcaption><strong>1.1 Sealed-source construction.</strong> Compare the active material, capsule and end welds across the source models. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 86</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-086.png" aria-label="Enlarge Sealed-source construction"><img src="/assets/brachy-study/slide-figures/r5-086.png" loading="lazy" alt="Sealed-source construction"></a></figure>
+<figure class="chapter-figure" id="figure-r5-86"><figcaption><strong>a. Sealed-source construction.</strong> Compare the active material, capsule and end welds across the source models. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 86</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-086.png" aria-label="Enlarge Sealed-source construction"><img src="/assets/brachy-study/slide-figures/r5-086.png" loading="lazy" alt="Sealed-source construction"></a></figure>
 
-<figure class="chapter-figure" id="figure-r5-93"><figcaption><strong>1.2 Radial dose functions.</strong> Compare the curves at the same distance from the source. The radial dose function describes attenuation and scatter after the geometry term is accounted for. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a>. Figure credited on the slide to P. Ramachandran, World Journal of Radiology 9 (2017), pp. 148–154.</small></figcaption><a href="/assets/brachy-study/slide-figures/r5-093.png" aria-label="Enlarge Radial dose functions"><img src="/assets/brachy-study/slide-figures/r5-093.png" loading="lazy" alt="Radial dose functions"></a></figure>
+<figure class="chapter-figure" id="figure-r5-93"><figcaption><strong>b. Radial dose functions.</strong> Compare the curves at the same distance from the source. The radial dose function describes attenuation and scatter after the geometry term is accounted for. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a>. Figure credited on the slide to P. Ramachandran, World Journal of Radiology 9 (2017), pp. 148–154.</small></figcaption><a href="/assets/brachy-study/slide-figures/r5-093.png" aria-label="Enlarge Radial dose functions"><img src="/assets/brachy-study/slide-figures/r5-093.png" loading="lazy" alt="Radial dose functions"></a></figure>
 
 
 <details markdown="1">
@@ -113,29 +113,29 @@ At the transverse reference point the normalized geometry ratio, radial dose fun
 
 </details>
 
-<figure id="fig-tg43u1-fig1" class="chapter-figure"><figcaption><strong>1.3 Line-source geometry.</strong> The distance and polar angle specify the calculation point. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">Rivard et al., TG-43U1, Figure 1, p. 637</a>.</small></figcaption><a href="/assets/brachy-study/tg43u1-fig1.png"><img src="/assets/brachy-study/tg43u1-fig1.png" alt="TG-43 line-source coordinate system"></a></figure>
+<figure id="fig-tg43u1-fig1" class="chapter-figure"><figcaption><strong>c. Line-source geometry.</strong> The distance and polar angle specify the calculation point. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">Rivard et al., TG-43U1, Figure 1, p. 637</a>.</small></figcaption><a href="/assets/brachy-study/tg43u1-fig1.png"><img src="/assets/brachy-study/tg43u1-fig1.png" alt="TG-43 line-source coordinate system"></a></figure>
 
-<figure id="fig-tg43u1-t12" class="source-table"><figcaption><strong>1.4 Uncertainty in experimental and calculated dosimetry</strong><br>Compare the Type A and Type B columns, and distinguish the TLD measurements from the Monte Carlo calculations.</figcaption><a href="/assets/brachy-study/tg43u1-t12.png" aria-label="Open full-size AAPM TG-43U1 (2004), Table XII"><img loading="lazy" src="/assets/brachy-study/tg43u1-t12.png" alt="Uncertainty in experimental and calculated dosimetry, Table XII from AAPM TG-43U1 (2004)"></a><p>Rivard et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1 (2004)</a>, Table XII, p. 648. <a href="/assets/brachy-study/tg43u1-t12.png">View full size</a></p></figure>
+<figure id="fig-tg43u1-t12" class="source-table"><figcaption><strong>d. Uncertainty in experimental and calculated dosimetry</strong><br>Compare the Type A and Type B columns, and distinguish the TLD measurements from the Monte Carlo calculations.</figcaption><a href="/assets/brachy-study/tg43u1-t12.png" aria-label="Open full-size AAPM TG-43U1 (2004), Table XII"><img loading="lazy" src="/assets/brachy-study/tg43u1-t12.png" alt="Uncertainty in experimental and calculated dosimetry, Table XII from AAPM TG-43U1 (2004)"></a><p>Rivard et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">AAPM TG-43U1 (2004)</a>, Table XII, p. 648. <a href="/assets/brachy-study/tg43u1-t12.png">View full size</a></p></figure>
 
-## 2. Model-based dose calculation { #mbdca }
+## II. Model-based dose calculation { #mbdca }
 
 - Magnitude of differences between TG 43 and MBDCA
 - How to implement MBDCA in clinic
 
 TG-43 assumes a water medium and reference scatter conditions. A model-based algorithm can use patient materials, applicator shielding and finite scatter. The size and direction of the difference depend on geometry and reporting medium. Commission against benchmark cases, then compare paired clinical calculations with identical dwell positions and times.
 
-<figure class="chapter-figure" id="figure-r5-103"><figcaption><strong>2.1 Materials in a brachytherapy calculation.</strong> Identify the applicator and air on the slide images, then consider which materials the water-based calculation represents as water. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 103</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-103.png" aria-label="Enlarge Materials in a brachytherapy calculation"><img src="/assets/brachy-study/slide-figures/r5-103.png" loading="lazy" alt="Materials in a brachytherapy calculation"></a></figure>
+<figure class="chapter-figure" id="figure-r5-103"><figcaption><strong>a. Materials in a brachytherapy calculation.</strong> Identify the applicator and air on the slide images, then consider which materials the water-based calculation represents as water. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 103</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-103.png" aria-label="Enlarge Materials in a brachytherapy calculation"><img src="/assets/brachy-study/slide-figures/r5-103.png" loading="lazy" alt="Materials in a brachytherapy calculation"></a></figure>
 
-<figure id="fig-mppg13b-fig4" class="chapter-figure atlas-figure"><figcaption><strong>2.2 Checking a library applicator model.</strong> Follow the modeled source path through the image of the cylinder. Agreement at the body of the cylinder alone cannot establish the location of the most distal dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 4, p. 8</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13b-fig4.jpg" aria-label="Enlarge Checking a library applicator model"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig4.jpg" alt="Checking a library applicator model"></a></figure>
+<figure id="fig-mppg13b-fig4" class="chapter-figure atlas-figure"><figcaption><strong>b. Checking a library applicator model.</strong> Follow the modeled source path through the image of the cylinder. Agreement at the body of the cylinder alone cannot establish the location of the most distal dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 4, p. 8</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13b-fig4.jpg" aria-label="Enlarge Checking a library applicator model"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig4.jpg" alt="Checking a library applicator model"></a></figure>
 
-<figure id="fig-mppg13a-t7" class="source-table"><figcaption><strong>2.3 TPS source validation and dose calculation</strong><br>Distinguish checks performed at commissioning from those repeated after source exchange.</figcaption><a href="/assets/brachy-study/mppg13a-t7.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 7"><img loading="lazy" src="/assets/brachy-study/mppg13a-t7.png" alt="TPS source validation and dose calculation, Table 7 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 7, p. 14. <a href="/assets/brachy-study/mppg13a-t7.png">View full size</a></p></figure>
+<figure id="fig-mppg13a-t7" class="source-table"><figcaption><strong>c. TPS source validation and dose calculation</strong><br>Distinguish checks performed at commissioning from those repeated after source exchange.</figcaption><a href="/assets/brachy-study/mppg13a-t7.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 7"><img loading="lazy" src="/assets/brachy-study/mppg13a-t7.png" alt="TPS source validation and dose calculation, Table 7 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 7, p. 14. <a href="/assets/brachy-study/mppg13a-t7.png">View full size</a></p></figure>
 
-<figure id="fig-mppg13a-t8" class="chapter-figure atlas-figure"><figcaption><strong>2.4 Commissioning the treatment planning system.</strong> Locate the tests of applicator geometry, source position and data transfer. Explain why an end-to-end dry run complements isolated component tests. <small><a href="https://doi.org/10.1002/acm2.13829">Richardson et al., AAPM MPPG 13.a, Part A (2023), Table 8, printed p. 15</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13a-t8.png" aria-label="Enlarge Commissioning the treatment planning system"><img loading="lazy" src="/assets/brachy-study/mppg13a-t8.png" alt="Commissioning the treatment planning system"></a></figure>
+<figure id="fig-mppg13a-t8" class="chapter-figure atlas-figure"><figcaption><strong>d. Commissioning the treatment planning system.</strong> Locate the tests of applicator geometry, source position and data transfer. Explain why an end-to-end dry run complements isolated component tests. <small><a href="https://doi.org/10.1002/acm2.13829">Richardson et al., AAPM MPPG 13.a, Part A (2023), Table 8, printed p. 15</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13a-t8.png" aria-label="Enlarge Commissioning the treatment planning system"><img loading="lazy" src="/assets/brachy-study/mppg13a-t8.png" alt="Commissioning the treatment planning system"></a></figure>
 
-## 3. Source exchange QA { #source-exchange-qa }
+## III. Source exchange QA { #source-exchange-qa }
 
-- <span id="source-exchange-qa-topic-1">3.1 Tests and tolerances</span>
-- <span id="source-exchange-qa-topic-2">3.2 Air Kerma Strength measurement and calibrations for LDR and HDR sources</span>
+- <span id="source-exchange-qa-topic-1">a. Tests and tolerances</span>
+- <span id="source-exchange-qa-topic-2">b. Air Kerma Strength measurement and calibrations for LDR and HDR sources</span>
 
 Compare the certificate and well-chamber assay at the same reference time. Record the source model, insert, position of maximum response, chamber calibration and independent check before clinical release. Coordinate the exchange when the source is available.
 
@@ -168,14 +168,14 @@ Compare the certificate and well-chamber assay at the same reference time. Recor
 
 </details>
 
-## 4. Well-chamber measurements { #well-chambers }
+## IV. Well-chamber measurements { #well-chambers }
 
 - HDR 1000 Plus well chamber design and materials
 - Well chambers vs. nuc med dose calibrators
 
 The well surrounds the inserted source with a sensitive gas volume. The insert fixes geometry, and the electrode collects ionization charge. Use the HDR 1000 Plus manual to identify the electrode and wall materials in the specific chamber. A brachytherapy chamber measures source strength using a traceable calibration; a nuclear medicine dose calibrator reports activity for a selected radionuclide and container geometry.
 
-<section class="rotation-notes"><h3>From source assay to dose</h3><div class="notes-spread"><table><thead><tr><th scope="col">Quantity</th><th scope="col">Role in the calculation</th></tr></thead><tbody><tr><th scope="row">Air-kerma strength</th><td>Describes source output. Compare the well-chamber assay and the certificate at the same reference time.</td></tr><tr><th scope="row">TG-43U1</th><td>Calculates dose using source-specific data in a water reference geometry.</td></tr><tr><th scope="row">Model-based calculation</th><td>Accounts for material composition, applicator geometry and scatter conditions.</td></tr></tbody></table><figure id="fig-r5-slide-70" class="chapter-figure"><figcaption><strong>4.1 Inside a well chamber.</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption><a href="/assets/brachy-study/r5-slide-70.png" aria-label="Enlarge Inside a well chamber"><img loading="lazy" src="/assets/brachy-study/r5-slide-70.png" alt="Inside a well chamber"></a></figure></div></section>
+<section class="rotation-notes"><h3>From source assay to dose</h3><div class="notes-spread"><table><thead><tr><th scope="col">Quantity</th><th scope="col">Role in the calculation</th></tr></thead><tbody><tr><th scope="row">Air-kerma strength</th><td>Describes source output. Compare the well-chamber assay and the certificate at the same reference time.</td></tr><tr><th scope="row">TG-43U1</th><td>Calculates dose using source-specific data in a water reference geometry.</td></tr><tr><th scope="row">Model-based calculation</th><td>Accounts for material composition, applicator geometry and scatter conditions.</td></tr></tbody></table><figure id="fig-r5-slide-70" class="chapter-figure"><figcaption><strong>a. Inside a well chamber.</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption><a href="/assets/brachy-study/r5-slide-70.png" aria-label="Enlarge Inside a well chamber"><img loading="lazy" src="/assets/brachy-study/r5-slide-70.png" alt="Inside a well chamber"></a></figure></div></section>
 
 
 - Well chambers vs. nuc med dose calibrators
