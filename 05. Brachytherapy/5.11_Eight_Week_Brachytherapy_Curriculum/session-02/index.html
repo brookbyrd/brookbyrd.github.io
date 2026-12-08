@@ -3557,17 +3557,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#penn-seminar-discussion" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Penn seminar discussion
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -3671,12 +3660,28 @@
 <p><a href="#assigned-files">Open assigned readings and files</a></p>
 <p><span id="discussion-topics"></span></p>
 <h2 id="content-outline">Content Outline</h2>
-<ol>
-<li><a href="#tg-43u1">Source dosimetry with TG-43U1</a></li>
-<li><a href="#mbdca">Model-based dose calculation</a></li>
-<li><a href="#source-exchange-qa">Source exchange QA</a></li>
-<li><a href="#well-chambers">Well-chamber measurements</a></li>
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#tg-43u1"><strong>1. Source dosimetry with TG-43U1</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-86">1.1 Sealed-source construction</a></li>
+<li><a href="#figure-r5-93">1.2 Radial dose functions</a></li>
+<li><a href="#fig-tg43u1-fig1">1.3 Line-source geometry</a></li>
+<li><a href="#fig-tg43u1-t12">1.4 Uncertainty in experimental and calculated dosimetry</a></li>
+</ol></li>
+<li><a href="#mbdca"><strong>2. Model-based dose calculation</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-103">2.1 Materials in a brachytherapy calculation</a></li>
+<li><a href="#fig-mppg13b-fig4">2.2 Checking a library applicator model</a></li>
+<li><a href="#fig-mppg13a-t7">2.3 TPS source validation and dose calculation</a></li>
+<li><a href="#fig-mppg13a-t8">2.4 Commissioning the treatment planning system</a></li>
+</ol></li>
+<li><a href="#source-exchange-qa"><strong>3. Source exchange QA</strong></a><ol role="list" style="list-style:none">
+<li><a href="#source-exchange-qa-topic-1">3.1 Tests and tolerances</a></li>
+<li><a href="#source-exchange-qa-topic-2">3.2 Air Kerma Strength measurement and calibrations for LDR and HDR sources</a></li>
+</ol></li>
+<li><a href="#well-chambers"><strong>4. Well-chamber measurements</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-70">4.1 Inside a well chamber</a></li>
+</ol></li>
 </ol>
+
 <h2 id="essential-readings">Required Readings</h2>
 <ul>
 <li><a href="https://drive.google.com/file/d/1xmIA2nzX7L01fXTPKXXF-ipQzm3JT-Ci/view?usp=drivesdk">TG 43 U1 (2004)</a></li>
@@ -3822,8 +3827,8 @@
 
 <h2 id="source-exchange-qa">3. Source exchange QA</h2>
 <ul>
-<li>Tests and tolerances</li>
-<li>Air Kerma Strength measurement and calibrations for LDR and HDR sources</li>
+<li><span id="source-exchange-qa-topic-1">Tests and tolerances</span></li>
+<li><span id="source-exchange-qa-topic-2">Air Kerma Strength measurement and calibrations for LDR and HDR sources</span></li>
 </ul>
 <p>Compare the certificate and well-chamber assay at the same reference time. Record the source model, insert, position of maximum response, chamber calibration and independent check before clinical release. Coordinate the exchange when the source is available.</p>
 <details>
@@ -3876,9 +3881,6 @@
 <ul>
 <li>Reconcile the certificate, independent source-strength measurement and console entry at a common reference time.</li>
 </ul>
-<h3 id="penn-seminar-discussion">Penn seminar discussion</h3>
-<p>For a shielded applicator, sketch what the TG-43 calculation treats as water. Then identify the source, applicator and patient information a model-based calculation would require.</p>
-<p>Emily Hubley, MPHY 606, <em>Brachytherapy Dose Calculation 1</em>, class 8, slides 26–31 (2023).</p>
 <h2 id="report-guide">What to know from each report</h2>
 <table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=50">TG-43 (1995)</a></th><td>Interpret the geometry, radial dose and anisotropy terms of the original interstitial-source formalism.</td><td><details><summary>Practice task</summary>In §III, trace how the calculation moves from a reference-point dose rate to an off-axis point. Identify which term describes attenuation and scatter after geometry is factored out.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1</a></th><td>Calculate dose rate in water from source strength and the data for a specified source model.</td><td><details><summary>Practice task</summary>Use the reference point in Figure 1 (1 cm, 90°) to simplify the 2D equation to Sₖ × Λ. Then identify the additional inputs at a different radius and angle.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=84">TG-43U1 Supplement 1</a></th><td>Select the consensus dataset for the exact low-energy seed model under review.</td><td><details><summary>Practice task</summary>Locate a source model in the supplement and match its designation, dose-rate constant and radial dose data to the treatment planning system’s source record.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=167">TG-43U1 Supplement 2</a></th><td>Use the updated joint AAPM/GEC-ESTRO consensus data for a source model covered by Supplement 2.</td><td><details><summary>Practice task</summary>Choose a listed seed, record the source-model identifier and recompute a transverse-plane dose rate using its published data. Document the dataset version used.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=123">TG-138</a></th><td>Construct a dosimetric uncertainty budget and distinguish standard uncertainty from an expanded uncertainty.</td><td><details><summary>Practice task</summary>For two independent relative standard uncertainties of 3% and 4%, calculate the combined value (5%). State why correlation would require revisiting that calculation.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=138">TG-186</a></th><td>Explain how source environment, material composition and dose-reporting medium affect a model-based calculation.</td><td><details><summary>Practice task</summary>Compare TG-43 and model-based results for identical dwell positions and times. Inspect a point behind a shield. Identify the assigned applicator material and dose-reporting medium before interpreting the difference.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=45">TG-40</a></th><td>Recognize how a historical afterloader QA program separated checks by frequency and purpose.</td><td><details><summary>Practice task</summary>Use the remote-afterloader QA material to classify source positioning, timer and safety-system tests. Compare the historical schedule with current MPPG 13.a Part A, Table 4, for the department’s equipment.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>Explain how calibration traceability and independent verification enter the source-strength record.</td><td><details><summary>Practice task</summary>Trace a new source from its certificate and local assay to its planning-system entry. Compare like units at a common date and time, and identify the records needed to investigate a disagreement.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>Explain how treatment-specific checks complement machine QA when a service returns an afterloader to use.</td><td><details><summary>Practice task</summary>For a mock first case after source exchange, trace the strength and reference date through the approved plan and delivery console. Identify the independent check before exposure.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=137">TG-181</a></th><td>Distinguish activity measurement in a radionuclide calibrator from HDR air-kerma strength measurement in a calibrated brachytherapy well chamber.</td><td><details><summary>Practice task</summary>For the nuclear medicine calibrator in this supplemental reading, pair a long-lived check source with constancy and a decaying source series with linearity. Explain why a stable daily reading alone cannot demonstrate linearity.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.13829">MPPG 13.a A</a></th><td>Distinguish TPS commissioning from routine source-strength updates.</td><td><details><summary>Practice task</summary>Trace one dwell position from the TPS through data transfer and an end-to-end test. See Table 8.</details></td></tr></tbody></table>
 
