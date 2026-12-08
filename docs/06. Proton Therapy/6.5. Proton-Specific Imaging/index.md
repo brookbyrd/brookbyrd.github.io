@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Planning CT and tissue assignment</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Distinguish a position error that registration can correct from a change in anat
 
 - [AAPM TG-132 — Image registration](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Review two phantom scans with different artifacts. Mark beam paths crossing the affected region and explain how you would check the effect on range.
 

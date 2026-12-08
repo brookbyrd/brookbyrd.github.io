@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Depth-dose behavior to test in a proton beam model</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Compare measured range, spot profiles, and output across energies. Include range
 
 - [AAPM TG-224 — Proton machine QA](https://www.aapm.org/pubs/reports/detail.asp?docid=187)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare analytical and Monte Carlo profiles in a phantom with a lateral lung-equivalent insert. Identify differences near the interface and distal edge.
 

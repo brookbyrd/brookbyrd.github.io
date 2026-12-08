@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Survey instrumentation for peripheral radiation</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Document the risk assessment, monitoring and interrogation arrangements, and esc
 
 - [AAPM TG-34 — Historical guidance on pacemakers](https://www.aapm.org/pubs/reports/detail.asp?docid=44)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Use a synthetic case to prepare a device-dose verification plan and identify what information must come from cardiology.
 

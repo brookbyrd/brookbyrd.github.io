@@ -6,13 +6,13 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Skin brachytherapy techniques</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#surface-brachytherapy">4.1 Surface brachytherapy</a></li>
 <li><a href="#comparing-superficial-and-related-techniques">4.2 Comparing superficial and related techniques</a></li>
 <li><a href="#breast-brachytherapy">5 Breast Brachytherapy</a></li>
 <li><a href="#breast-apbi">5.1 APBI planning and applicators</a></li>
-<li><a href="#breast-practicum">5.2 Breast Practicum</a></li>
+<li><a href="#breast-practicum">5.2 Suggested Breast Practicum:</a></li>
 <li><a href="#breast-readings">5.3 Breast readings</a></li>
 <li><a href="#related-study-pages">6 Related study pages</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
@@ -46,7 +46,7 @@
 1. [AAPM TG-72 — Mobile electron IORT](https://www.aapm.org/pubs/reports/detail.asp?docid=93)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Plan one or two surface brachytherapy library cases using de-identified training data.
 1. Compare a cone-type applicator with a flap or custom mold. Document contact, target depth and channel geometry before reviewing the dose.
 1. For related APBI practice, contour and plan one intracavitary breast training case. The supplemental breast and IORT notes cover this exercise.
@@ -94,7 +94,7 @@
 - **Study comparison:** Match clinical selection, technique and reporting to the study you are reading. Keep electron IORT and low-energy x-ray systems distinct.
 
 
-### 5.2 Breast Practicum { #breast-practicum }
+### 5.2 Suggested Breast Practicum: { #breast-practicum }
 1. Contour and plan one intracavitary breast brachytherapy library case using de-identified training images.
 1. Record the cavity, applicator, target and organs at risk. Review the dose distribution and compare the results with the selected study protocol.
 1. Compare the applicator contact, dose falloff and verification steps with a conceptual IORT setup.

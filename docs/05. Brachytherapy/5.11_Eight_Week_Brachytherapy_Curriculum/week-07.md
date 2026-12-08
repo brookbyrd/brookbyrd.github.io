@@ -8,7 +8,7 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Practice</a></li>
+<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-intravascular-brachytherapy-physics">5.1 Intravascular brachytherapy physics</a></li>
 <li><a href="#5-2-written-directives-and-operating-procedures">5.2 Written directives and operating procedures</a></li>
@@ -68,7 +68,7 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 - AAPM TG-129, Ocular Plaque Brachytherapy Dosimetry; TG-221, Dosimetry and Quality Assurance of Eye Plaque Brachytherapy; ABS consensus guidelines for plaque brachytherapy.
 
 
-## 4 Practice { #practice }
+## 4 Suggested Practicum: { #practice }
 1. Complete the shielding problem set using a hypothetical HDR room. State workload, distance, occupancy, design goal and material assumptions before estimating transmission.
 1. Compare the shielding questions for permanent seeds, historical LDR implants, and reusing CT or PET/CT space.
 1. Classify a hypothetical written-directive or delivery discrepancy using the federal rule and identify where local or Agreement State requirements would apply.
@@ -158,4 +158,4 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 </details>
 
 
-<div data-prompt><p><strong>3. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 124"></a></figure></details></div>
+<div data-prompt><p><strong>3. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from R5 Reading Notes, slide 124"></a></figure></details></div>

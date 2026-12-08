@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Onboard X-ray imaging for image guidance</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -45,7 +45,7 @@ Separate image quality, registration performance, and imaging-to-treatment coord
 - [AAPM TG-198 — Implementation of accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=215)
 - [AAPM TG-111 — CT dosimetry methodology](https://www.aapm.org/pubs/reports/detail.asp?docid=109)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Re-register a teaching scan using bony and soft-tissue match regions. Describe why the shifts differ and how to assess the intended match.
 

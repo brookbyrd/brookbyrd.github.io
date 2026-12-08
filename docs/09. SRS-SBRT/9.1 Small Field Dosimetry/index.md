@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Field width and penumbra on a beam profile</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -41,7 +41,7 @@ Use the applicable detector-specific correction for the clinical and reference f
 - [AAPM TG-106 — Accelerator beam data commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=106)
 - [AAPM Medical Physics Practice Guideline 9.b — SRS–SBRT](https://www.aapm.org/pubs/MPPG/tabular.asp)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare measured profiles and corrected output ratios from two detectors on a teaching dataset.
 

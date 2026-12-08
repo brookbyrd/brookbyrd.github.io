@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Permanent seed implant prescription doses</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#hdr-and-permanent-seed-pathways">4.1 HDR and permanent seed pathways</a></li>
 <li><a href="#postimplant-evaluation-and-reporting">4.2 Postimplant evaluation and reporting</a></li>
@@ -41,7 +41,7 @@
 1. [AAPM TG-192 — Image-guided robotic brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=139)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Observe or plan two to four supervised HDR prostate cases or use de-identified library cases.
 1. Copy one training plan, re-optimize it, and compare the original and revised target and OAR DVHs. Record what changed in the dwell weighting and why.
 
@@ -87,8 +87,8 @@
 
 ## 6 ABR-style practice questions { #chapter-practice }
 
-<div data-prompt><p><strong>1. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 59"></a></figure></details></div>
+<div data-prompt><p><strong>1. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from R5 Reading Notes, slide 59"></a></figure></details></div>
 
-<div data-prompt><p><strong>2. Why does the timing of a postimplant prostate CT matter for dosimetry?</strong></p><details><summary>Show answer and source</summary><p>Needle-related edema changes prostate geometry and resolves over time. The timing of CT determines which anatomy is used to evaluate the implant.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 61</a> · <a href="/assets/brachy-study/review/5-4-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-2.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 61"></a></figure></details></div>
+<div data-prompt><p><strong>2. Why does the timing of a postimplant prostate CT matter for dosimetry?</strong></p><details><summary>Show answer and source</summary><p>Needle-related edema changes prostate geometry and resolves over time. The timing of CT determines which anatomy is used to evaluate the implant.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 61</a> · <a href="/assets/brachy-study/review/5-4-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-2.png" alt="Source excerpt from R5 Reading Notes, slide 61"></a></figure></details></div>
 
 <div data-prompt><p><strong>3. If ultrasound distance measurements pass, which separate TG-128 test checks whether the needle template corresponds to the displayed grid?</strong></p><details><summary>Show answer and source</summary><p>Needle-template/electronic-grid alignment. Correct image scale alone does not establish registration of the physical template to the displayed grid.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-4-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-3.png" alt="Source excerpt from AAPM TG-128 · Prostate ultrasound QA, PDF p. 1"></a></figure></details></div>

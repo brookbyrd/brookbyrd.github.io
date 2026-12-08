@@ -8,7 +8,7 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Practice</a></li>
+<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-accelerated-partial-breast-irradiation">5.1 Accelerated partial breast irradiation</a></li>
 <li><a href="#5-2-intraoperative-radiation-therapy">5.2 Intraoperative radiation therapy</a></li>
@@ -56,7 +56,7 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 - AAPM/GEC-ESTRO TG-253, Surface Brachytherapy; ABS working-group report on skin brachytherapy.
 
 
-## 4 Practice { #practice }
+## 4 Suggested Practicum: { #practice }
 1. Contour and plan one intracavitary breast brachytherapy training case.
 1. Plan one or two surface brachytherapy library cases using de-identified training data.
 1. Compare a cone-type applicator with a flap or custom mold. Document contact, target depth and channel geometry before reviewing the dose.
@@ -132,4 +132,4 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 </details>
 
 
-<div data-prompt><p><strong>3. What functions do the gold backing and Silastic insert serve in a COMS plaque?</strong></p><details><summary>Show answer and source</summary><p>The gold backing provides shielding and structural support. The insert holds the seeds and separates them from the eye.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 108</a> · <a href="/assets/brachy-study/review/5-6-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-6-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-6-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 108"></a></figure></details></div>
+<div data-prompt><p><strong>3. What functions do the gold backing and Silastic insert serve in a COMS plaque?</strong></p><details><summary>Show answer and source</summary><p>The gold backing provides shielding and structural support. The insert holds the seeds and separates them from the eye.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 108</a> · <a href="/assets/brachy-study/review/5-6-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-6-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-6-1.png" alt="Source excerpt from R5 Reading Notes, slide 108"></a></figure></details></div>

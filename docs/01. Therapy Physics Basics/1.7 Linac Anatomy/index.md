@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Accelerating waveguide</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Distinguish the mechanical, radiation, and imaging definitions of isocenter. Jaw
 
 - [AAPM TG-142 — Medical accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=125)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Sketch the path from the electron gun and RF source to the patient. Mark the target, monitor chamber, jaws, MLC, and imaging components.
 

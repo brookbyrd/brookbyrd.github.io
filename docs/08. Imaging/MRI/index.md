@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 MR contrast and target delineation</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -42,7 +42,7 @@ Validate coils and immobilization in treatment position. Include device screenin
 - [AAPM Report 100 — MRI acceptance testing and QA](https://www.aapm.org/pubs/reports/rpt_100.pdf)
 - [AAPM TG-325 — Static magnetic field homogeneity](https://www.aapm.org/pubs/reports/detail.asp?docid=289)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare T1- and T2-weighted images on a teaching dataset, then review distortion near the edge of a phantom’s field of view.
 

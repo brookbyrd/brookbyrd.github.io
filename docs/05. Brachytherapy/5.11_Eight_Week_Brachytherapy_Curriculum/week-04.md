@@ -8,7 +8,7 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Practice</a></li>
+<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-source-exchange-and-independent-verification">5.1 Source exchange and independent verification</a></li>
 <li><a href="#5-2-fmea-and-event-learning">5.2 FMEA and event learning</a></li>
@@ -32,7 +32,7 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 - [AAPM MPPG 13.a Part A — Current HDR afterloader QA, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
@@ -86,7 +86,7 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 - 10 CFR Parts 20 and 35; current state license and local procedures.
 
 
-## 4 Practice { #practice }
+## 4 Suggested Practicum: { #practice }
 1. Work through one source exchange with a qualified supervisor or use a complete simulation.
 1. Reconcile the certificate and independent well-chamber result at the same time point. Record the insert, source position, calibration coefficient, corrections, and result.
 1. Review the planning and console records plus the post-exchange QA checks before the simulated release to clinical use.
@@ -170,4 +170,4 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 </details>
 
 
-<div data-prompt><p><strong>3. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 93"></a></figure></details></div>
+<div data-prompt><p><strong>3. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from R5 Reading Notes, slide 93"></a></figure></details></div>

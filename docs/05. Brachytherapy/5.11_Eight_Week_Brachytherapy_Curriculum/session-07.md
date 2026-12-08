@@ -50,7 +50,7 @@
 - [Sisson et al. Radiation safety in the treatment of patient with thyroid disease by radioiodine 131: practice recommendations from the American thyroid association.](https://drive.google.com/file/d/13xsbZiotXqYjhoJbVh27lKRYA0B-w3Zw/view?usp=drivesdk)
 - [Ra223 Xofigo Training Slide Deck](https://drive.google.com/file/d/1JMohitDfolRDxhUobzkzL2nHkyETZ7s5/view?usp=drivesdk)
 
-## Practicum
+## Suggested Practicum: { #practicum }
 
 - Observe PET or nuclear medicine workflow if available
 
@@ -67,7 +67,7 @@
 
 For each agent, connect localization and emissions to indication, assay geometry, dosimetry and contamination precautions. Measured activity alone does not specify absorbed dose; uptake, retention, target mass and emitted energy also matter.
 
-<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a></figure></div></section>
+<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 121.</a></small></figcaption><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a></figure></div></section>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>

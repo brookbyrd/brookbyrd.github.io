@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 PORTEC-4a vaginal cylinder reference points</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#vaginal-cylinder-anatomy-and-planning">4.1 Vaginal cylinder anatomy and planning</a></li>
 <li><a href="#geometry-and-prescription-reporting">4.2 Geometry and prescription reporting</a></li>
@@ -41,7 +41,7 @@
 1. [MPPG 13.a Part B, Figure 2 — Cylinder setup documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Plan one or two vaginal-cylinder library cases using de-identified training data.
 1. For each, document cylinder diameter, treatment length, active length, prescription depth and channel orientation. Compare a template-based setup with a manually adjusted training plan.
 

@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Dose calculation in heterogeneous media</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Record calculation grid, statistical uncertainty where applicable, and dose repo
 
 - [AAPM TG-119 — IMRT commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=112)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Recalculate the same phantom plan in homogeneous and lung-equivalent media. Compare profiles near the interface and explain the model assumptions.
 

@@ -8,7 +8,7 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Practice</a></li>
+<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-pet-ct-image-formation-and-quantitation">5.1 PET/CT image formation and quantitation</a></li>
 <li><a href="#5-2-activity-measurement-and-dose-calibrators">5.2 Activity measurement and dose calibrators</a></li>
@@ -36,7 +36,7 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 121.</a></small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 - [AAPM MPPG 14.a — Y-90 microsphere radioembolization](https://www.aapm.org/pubs/reports/detail.asp?docid=275)
@@ -69,7 +69,7 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 - NRC 10 CFR Parts 20 and 35; NUREG-1556 Volume 9, current revision, including the patient-release guidance; current state agreement and facility procedures.
 
 
-## 4 Practice { #practice }
+## 4 Suggested Practicum: { #practice }
 1. Build a four-row comparison for I-131, Ra-223, Lu-177 DOTATATE, and Y-90 microspheres.
 1. For each, record isotope and emissions, indication, workflow, dosimetry method, activity assay, and radiation safety considerations.
 1. Use an anonymized teaching example to trace a treatment from activity verification through applicable surveys and release documentation.

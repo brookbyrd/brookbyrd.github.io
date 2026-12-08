@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Inside a well chamber</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#source-exchange-and-independent-verification">4.1 Source exchange and independent verification</a></li>
 <li><a href="#the-independent-well-chamber-comparison">4.2 The independent well-chamber comparison</a></li>
@@ -29,7 +29,7 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Readings { #readings }
 1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
@@ -41,7 +41,7 @@
 1. [10 CFR §35.633 — Full calibration measurements](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.633)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Work through one source exchange with a qualified supervisor or use a complete simulation.
 1. Reconcile the certificate and independent well-chamber result at the same time point. Record the insert, source position, calibration coefficient, corrections, and result.
 1. Review the planning and console records plus the post-exchange QA checks before the simulated release to clinical use.
@@ -84,4 +84,4 @@
 
 <details><summary>Which entry can produce an incorrect calculated treatment time even if the source model and calibration strength are correct?</summary><p>An incorrect reference date or time changes the strength calculated by decay correction.</p></details>
 
-<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a></figure></details></div>
+<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>

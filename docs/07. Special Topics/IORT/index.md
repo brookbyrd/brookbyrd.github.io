@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Electron IORT applicator docking</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Measure output and depth-dose behavior for applicable configurations. Verify tra
 
 - [Breast APBI, IORT, and surface brachytherapy](/05.%20Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-06/)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Sketch a teaching applicator and identify the geometry and dosimetry inputs that require verification in the operating room.
 

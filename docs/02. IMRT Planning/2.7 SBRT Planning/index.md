@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Prescription isodose and target geometry</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Check geometry, small-aperture modeling, and plan transfer. Verify that immobili
 
 - [AAPM TG-155 — Small-field dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=217)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare two teaching plans with similar target coverage and different dose falloff. Identify which dose displays and protocol metrics distinguish them.
 

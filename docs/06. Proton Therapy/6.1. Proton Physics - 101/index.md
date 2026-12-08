@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Depth–dose curves for photons and charged particles</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -41,7 +41,7 @@ Compare water-equivalent thickness with geometric thickness. Two paths of equal 
 
 - **Interactions.** Electronic Coulomb interactions account for most energy loss. Elastic Coulomb scattering by nuclei changes beam direction. Nonelastic nuclear reactions remove primary protons and produce secondary particles.
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Sketch three energy layers and show how the locations of their distal falloffs change with energy and intervening material.
 

@@ -8,7 +8,7 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Practice</a></li>
+<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-hdr-treatment-pathway-and-remote-afterloader">5.1 HDR treatment pathway and remote afterloader</a></li>
 <li><a href="#5-2-daily-qa-and-emergency-readiness">5.2 Daily QA and emergency readiness</a></li>
@@ -65,7 +65,7 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 - AAPM TG-43U1 is the dose-calculation foundation used in conventional clinical planning; see also TG-186 and TG-372 for model-based dose calculation context.
 
 
-## 4 Practice { #practice }
+## 4 Suggested Practicum: { #practice }
 1. Plan one or two vaginal-cylinder library cases using de-identified training data.
 1. For each, document cylinder diameter, treatment length, active length, prescription depth and channel orientation. Compare a template-based setup with a manually adjusted training plan.
 
@@ -148,4 +148,4 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 </details>
 
 
-<div data-prompt><p><strong>3. In the source-exchange workflow shown in the notes, what measurement uses film?</strong></p><details><summary>Show answer and source</summary><p>The positional accuracy check. The workflow uses film to record the source position.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-1-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a></figure></details></div>
+<div data-prompt><p><strong>3. In the source-exchange workflow shown in the notes, what measurement uses film?</strong></p><details><summary>Show answer and source</summary><p>The positional accuracy check. The workflow uses film to record the source position.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-1-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-1.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>

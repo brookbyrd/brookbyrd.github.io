@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Gamma Knife source and patient positioning geometry</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Distinguish reference dose-rate calibration, focal accuracy, positioning, and an
 
 - [AAPM TG-178 — Gamma stereotactic radiosurgery dosimetry and QA](https://www.aapm.org/pubs/reports/detail.asp?docid=212)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Place two shots in a teaching phantom and explain how collimation affects the composite dose and gradient.
 

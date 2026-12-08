@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Ultrasound QA phantom</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#ultrasound-image-formation-and-qa">4.1 Ultrasound image formation and QA</a></li>
 <li><a href="#tg-128-test-groups">4.2 TG-128 test groups</a></li>
@@ -39,7 +39,7 @@
 1. [AAPM TG-192 — Image-guided robotic brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=139)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. For the prostate practicum, review TRUS acquisition and template registration in a supervised or training case.
 1. Use a QA phantom or sample QA record to compare axial and lateral distances, volume, and grid alignment. Include the transfer to the planning system.
 

@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Collecting volume of a cylindrical ion chamber</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -41,7 +41,7 @@ A planar measurement reveals spatial disagreement. Calibration, scanner position
 - [AAPM TG-191 — Luminescence dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=192)
 - [AAPM TG-235 — Radiochromic film dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=206)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Choose detectors for reference dose, penumbra, and a planar gradient measurement. Justify each choice and identify its most likely bias.
 

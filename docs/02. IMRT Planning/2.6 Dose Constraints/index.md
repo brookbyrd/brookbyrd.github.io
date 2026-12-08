@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Reading dose and volume on a cumulative DVH</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -40,7 +40,7 @@ Inspect where target and organ overlap. Report trade-offs and use the applicable
 - [AAPM TG-263 — Standardized radiation oncology nomenclature](https://www.aapm.org/pubs/reports/detail.asp?docid=171)
 - [AAPM TG-101 — Stereotactic body radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=102)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Translate a teaching protocol table into a plan-evaluation checklist with each structure, metric, unit, and priority spelled out.
 

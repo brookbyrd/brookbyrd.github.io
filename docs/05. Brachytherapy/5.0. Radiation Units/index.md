@@ -468,7 +468,7 @@ S_K
 1. [NIST XCOM — Photon cross-section data](https://www.nist.gov/pml/xcom-photon-cross-sections-database)
 1. [AAPM MPPG 13.a Part A — Calibration and units](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 
-## 3. Practicum { #practice }
+## 3. Suggested Practicum: { #practice }
 
 1. Use the schedule’s TG-43 calculation exercise to label the input and output units for a 1D and 2D calculation.
 1. Keep the activity and source-strength values separate. Convert the final dose rate and dwell time to a consistent dose unit.

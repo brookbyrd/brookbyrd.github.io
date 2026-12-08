@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Leaf bank and projected field geometry</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -44,7 +44,7 @@ Include abutting edges, dynamic gaps, and small apertures in beam-model validati
 - Dosimetric leaf gap
 - Tongue-and-groove effect
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare an open-field profile with a sweeping-gap measurement. Explain which model parameters each test probes.
 

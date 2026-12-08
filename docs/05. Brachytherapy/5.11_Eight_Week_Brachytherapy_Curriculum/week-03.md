@@ -8,7 +8,7 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Practice</a></li>
+<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-hdr-and-permanent-seed-pathways">5.1 HDR and permanent seed pathways</a></li>
 <li><a href="#5-2-ultrasound-image-formation-and-qa">5.2 Ultrasound image formation and QA</a></li>
@@ -57,7 +57,7 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 - Khan, 5th ed., Ch. 24.
 
 
-## 4 Practice { #practice }
+## 4 Suggested Practicum: { #practice }
 1. Observe or plan two to four supervised HDR prostate cases or use de-identified library cases.
 1. Copy one training plan, re-optimize it, and compare the original and revised target and OAR DVHs. Record what changed in the dwell weighting and why.
 
@@ -131,4 +131,4 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 </details>
 
 
-<div data-prompt><p><strong>3. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 59"></a></figure></details></div>
+<div data-prompt><p><strong>3. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from R5 Reading Notes, slide 59"></a></figure></details></div>

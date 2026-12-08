@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Energy-dependent photon interactions</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -42,7 +42,7 @@ Spectra, scanner reconstruction, artifacts, and patient or phantom size can affe
 - [Xie et al. — Ex vivo validation of DECT stopping-power calibration](https://pubmed.ncbi.nlm.nih.gov/29513647/)
 - [Ainsley and Yeager — CT scanner calibration for proton therapy](https://doi.org/10.1120/jacmp.v15i3.4721)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare a teaching scanner’s single-energy and dual-energy calibrations on known inserts. Trace how a stopping-power discrepancy changes water-equivalent thickness.
 

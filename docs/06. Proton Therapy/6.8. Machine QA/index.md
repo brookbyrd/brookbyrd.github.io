@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Depth–dose measurements for range constancy</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ An ion chamber supports absolute dose checks, a multilayer ion chamber measures 
 
 - [AAPM TG-290 — Respiratory motion management for particle therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=223)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Build a QA worksheet linking output, range, spot position, and imaging coincidence to a detector and a follow-up test.
 

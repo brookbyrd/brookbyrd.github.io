@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Cumulative dose–volume histograms</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Inspect where coverage was lost and whether the competing organ overlaps the tar
 
 - [AAPM TG-120 — IMRT dosimetry tools](https://www.aapm.org/pubs/reports/detail.asp?docid=113)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Run a paired phantom optimization with one priority changed. Compare the change in overlap-region dose and the rest of the target.
 

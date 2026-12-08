@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 MR image geometry in treatment planning</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Validate detector response and orientation in the magnetic field. Include MR scr
 
 - [AAPM TG-284 — MRI simulation for radiotherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=211)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Sketch electron trajectories at a tissue–air interface with and without a magnetic field. Explain how you would test the effect in a phantom.
 

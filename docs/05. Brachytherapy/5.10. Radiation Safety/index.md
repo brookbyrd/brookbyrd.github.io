@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 HDR pretreatment safety checks</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#written-directives-and-operating-procedures">4.1 Written directives and operating procedures</a></li>
 <li><a href="#source-security-survey-and-transport">4.2 Source security, survey, and transport</a></li>
@@ -58,7 +58,7 @@
 1. [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Complete the shielding problem set using a hypothetical HDR room. State workload, distance, occupancy, design goal and material assumptions before estimating transmission.
 1. Compare the shielding questions for permanent seeds, historical LDR implants, and reusing CT or PET/CT space.
 1. Classify a hypothetical written-directive or delivery discrepancy using the federal rule and identify where local or Agreement State requirements would apply.
@@ -177,7 +177,7 @@
 
 ## 9 ABR-style practice questions { #chapter-practice }
 
-<div data-prompt><p><strong>1. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 124"></a></figure></details></div>
+<div data-prompt><p><strong>1. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from R5 Reading Notes, slide 124"></a></figure></details></div>
 
 <div data-prompt><p><strong>2. After remote afterloading, what must the portable-instrument survey confirm under §35.604(a)?</strong></p><details><summary>Show answer and source</summary><p>Survey both the patient and the remote afterloader to confirm removal of the source from the patient and its return to the shielded position.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 51</a> · <a href="/assets/brachy-study/review/5-8-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-2.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 51"></a></figure></details></div>
 

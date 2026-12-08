@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Robotic linac beam delivery</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -39,7 +39,7 @@ Evaluate imaging, robot positioning, collimation, and tracking with end-to-end m
 
 - [AAPM TG-155 — Small-field dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=217)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare static and moving phantom tests. List what each isolates and which error sources require the moving test.
 

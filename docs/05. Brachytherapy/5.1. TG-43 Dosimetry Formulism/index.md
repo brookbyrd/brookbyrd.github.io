@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Line-source geometry</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#the-line-source-dose-rate-equation">4.1 The line-source dose-rate equation</a></li>
 <li><a href="#interpretation-and-limitations">4.2 Interpretation and limitations</a></li>
@@ -43,7 +43,7 @@
 1. [AAPM TG-138 — Dosimetric uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Complete a 1D and 2D TG-43 calculation for one teaching source using its tabulated dataset.
 1. Identify each parameter in the report and show a unit check at the transverse reference point.
 1. Compare the water-based result with the assumptions of a model-based calculation for an illustrative air gap or shielded applicator.
@@ -93,8 +93,8 @@
 
 ## 6 ABR-style practice questions { #chapter-practice }
 
-<div data-prompt><p><strong>1. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 93"></a></figure></details></div>
+<div data-prompt><p><strong>1. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from R5 Reading Notes, slide 93"></a></figure></details></div>
 
-<div data-prompt><p><strong>2. Why can a TG-43 calculation miss the effects of an applicator or an air cavity?</strong></p><details><summary>Show answer and source</summary><p>Its water-medium assumption omits the different material properties of the applicator and the air cavity.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 103</a> · <a href="/assets/brachy-study/review/5-2-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-2.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 103"></a></figure></details></div>
+<div data-prompt><p><strong>2. Why can a TG-43 calculation miss the effects of an applicator or an air cavity?</strong></p><details><summary>Show answer and source</summary><p>Its water-medium assumption omits the different material properties of the applicator and the air cavity.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 103</a> · <a href="/assets/brachy-study/review/5-2-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-2.png" alt="Source excerpt from R5 Reading Notes, slide 103"></a></figure></details></div>
 
-<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a></figure></details></div>
+<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>

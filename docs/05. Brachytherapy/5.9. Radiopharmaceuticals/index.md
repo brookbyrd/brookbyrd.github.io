@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Effective half-life</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#petct-image-formation-and-quantitation">4.1 PET/CT image formation and quantitation</a></li>
 <li><a href="#activity-measurement-and-dose-calibrators">4.2 Activity measurement and dose calibrators</a></li>
@@ -37,7 +37,7 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 121.</a></small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
 ## 2 Readings { #readings }
 1. [AAPM TG-126 PET/CT QA](https://www.aapm.org/pubs/reports/detail.asp?docid=193)
@@ -53,7 +53,7 @@
 1. [NRC Regulatory Guide 8.39 — Patient-release methods and instructions](https://www.nrc.gov/regulations-legislation/regulatory-guides-by-division/division-8---occupational-health/regulatory-guides-821---840)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Build a four-row comparison for I-131, Ra-223, Lu-177 DOTATATE, and Y-90 microspheres.
 1. For each, record isotope and emissions, indication, workflow, dosimetry method, activity assay, and radiation safety considerations.
 1. Use an anonymized teaching example to trace a treatment from activity verification through applicable surveys and release documentation.

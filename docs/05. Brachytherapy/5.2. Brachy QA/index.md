@@ -6,7 +6,7 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Afterloader QA</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Practicum</a></li>
+<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#hdr-treatment-pathway-and-remote-afterloader">4.1 HDR treatment pathway and remote afterloader</a></li>
 <li><a href="#daily-qa-and-emergency-readiness">4.2 Daily QA and emergency readiness</a></li>
@@ -46,7 +46,7 @@
 1. [10 CFR §35.643 — Periodic spot-checks](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643)
 
 
-## 3 Practicum { #practice }
+## 3 Suggested Practicum: { #practice }
 1. Observe one supervised daily HDR QA session or use an equivalent afterloader simulation.
 1. Repeat the daily QA checklist independently in a supervised or simulated setting. Record what each check measures, the result, and the expected follow-up for a failed check.
 1. Propose two HDR workflow failures. Assign severity, occurrence, and detectability scores in a training FMEA and identify a control for each.
@@ -119,7 +119,7 @@
 
 ## 8 ABR-style practice questions { #chapter-practice }
 
-<div data-prompt><p><strong>1. In the source-exchange workflow shown in the notes, what measurement uses film?</strong></p><details><summary>Show answer and source</summary><p>The positional accuracy check. The workflow uses film to record the source position.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-1-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a></figure></details></div>
+<div data-prompt><p><strong>1. In the source-exchange workflow shown in the notes, what measurement uses film?</strong></p><details><summary>Show answer and source</summary><p>The positional accuracy check. The workflow uses film to record the source position.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-1-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-1.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>
 
 <div data-prompt><p><strong>2. What recommended and required tolerances does MPPG 13.a Table 4 give for source positioning accuracy?</strong></p><details><summary>Show answer and source</summary><p>The recommended tolerance is 1 mm and the required tolerance is 2 mm. The table lists testing on treatment days and at source exchange.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A, PDF p. 11</a> · <a href="/assets/brachy-study/review/5-1-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-2.png" alt="Source excerpt from AAPM MPPG 13.a · HDR brachytherapy, Part A, PDF p. 11"></a></figure></details></div>
 

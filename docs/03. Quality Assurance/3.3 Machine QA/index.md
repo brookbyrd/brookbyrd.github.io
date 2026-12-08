@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 Beam profiles used to evaluate constancy</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -42,7 +42,7 @@ Document the observed discrepancy, investigation, service or recalibration, and 
 - TG-40, TG-142, TG-198, and the AAPM Medical Physics Practice Guidelines for linac QA.
 - TG-179 for CT-based image guidance QA.
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Review a synthetic output trend and identify evidence that distinguishes chamber drift from a machine-wide output change.
 

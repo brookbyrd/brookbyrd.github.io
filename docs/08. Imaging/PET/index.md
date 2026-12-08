@@ -10,7 +10,7 @@
 <li><a href="#source-figure">1.4 FDG PET in radiotherapy planning</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
 <li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
@@ -42,7 +42,7 @@ Check scanner alignment with a suitable phantom and inspect the clinical registr
 - [AAPM TG-174 — FDG-PET in radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=188)
 - [AAPM TG-132 — Registration and fusion](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
 
-## 4. Practicum { #4-practice }
+## 4. Suggested Practicum: { #4-practice }
 
 - Compare a sample PET/CT QA worksheet with TG-126. Identify the tests for calibration, spatial resolution, and PET/CT alignment.
 
