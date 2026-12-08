@@ -13,8 +13,16 @@
 
 ## Content Outline { #content-outline }
 
-1. [Accelerated partial breast irradiation](#apbi)
-2. [Intraoperative radiotherapy](#iort)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#apbi"><strong>1. Accelerated partial breast irradiation</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-77">1.1 Breast applicator designs</a></li>
+<li><a href="#figure-r5-76">1.2 Balloon applicator and source channel</a></li>
+<li><a href="#fig-mppg13b-t3">1.3 Breast applicator techniques</a></li>
+</ol></li>
+<li><a href="#iort"><strong>2. Intraoperative radiotherapy</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-tg72-fig1">2.1 Soft docking for electron IORT</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -110,12 +118,6 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 ### Radiation safety summary
 
 - Verify applicator geometry, treatment depth and the plan-specific checks for the selected breast or IORT technique.
-
-### Penn seminar discussion
-
-Draw the cavity, skin and available source channels. Which dose-shaping choices come from catheter placement, and which are still available through dwell weighting?
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49–53 (2023).
 
 ## What to know from each report { #report-guide }
 

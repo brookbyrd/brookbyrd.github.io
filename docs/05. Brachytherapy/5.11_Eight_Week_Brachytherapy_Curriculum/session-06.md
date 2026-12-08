@@ -13,9 +13,20 @@
 
 ## Content Outline { #content-outline }
 
-1. [Interstitial implant dosimetry systems](#systems-of-interstitial-implant-dosimetry)
-2. [Surface brachytherapy](#surface-brachy)
-3. [Eye plaque brachytherapy](#eye-plaque-brachytherapy)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#systems-of-interstitial-implant-dosimetry"><strong>1. Interstitial implant dosimetry systems</strong></a><ol role="list" style="list-style:none">
+<li><a href="#systems-of-interstitial-implant-dosimetry-topic-1">1.1 Manchester, Quimby, Paris systems</a></li>
+</ol></li>
+<li><a href="#surface-brachy"><strong>2. Surface brachytherapy</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-mppg13b-t4">2.1 Skin brachytherapy techniques</a></li>
+</ol></li>
+<li><a href="#eye-plaque-brachytherapy"><strong>3. Eye plaque brachytherapy</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-108">3.1 COMS eye plaques</a></li>
+<li><a href="#figure-r5-112">3.2 Fundus map and ocular geometry</a></li>
+<li><a href="#fig-tg129-fig2">3.3 COMS plaque in cross section</a></li>
+<li><a href="#figure-r5-116">3.4 Plaque dose distributions in water and heterogeneous media</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -37,7 +48,7 @@
 
 ## 1. Interstitial implant dosimetry systems { #systems-of-interstitial-implant-dosimetry }
 
-- Manchester, Quimby, Paris systems
+- <span id="systems-of-interstitial-implant-dosimetry-topic-1">Manchester, Quimby, Paris systems</span>
 
 Compare the source distribution assumed by Manchester, the uniform distribution used by Quimby and the parallel, equidistant lines of the Paris system. Identify the dose reference used in each.
 
@@ -124,12 +135,6 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 ### Radiation safety summary
 
 - Check surface contact and prescription depth for a skin applicator. For an eye plaque, confirm laterality, orientation, source loading and accountability.
-
-### Penn seminar discussion
-
-Sketch an ocular plaque in cross section. Identify which components govern seed position and which affect attenuation or scatter.
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 42–46 (2023).
 
 ## What to know from each report { #report-guide }
 

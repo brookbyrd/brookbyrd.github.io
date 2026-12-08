@@ -13,11 +13,26 @@
 
 ## Content Outline { #content-outline }
 
-1. [Radiopharmaceutical therapy and localization](#radiopharmaceutical-therapy)
-2. [Licensing and radiation safety](#licensing-and-radiation-safety)
-3. [Medical use of byproduct material](#medical-use-of-byproduct-material)
-4. [Patient release](#patient-release-and-nureg-appendix-u)
-5. [Shipping radioactive materials](#shipping-regulation-labels-etc)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#radiopharmaceutical-therapy"><strong>1. Radiopharmaceutical therapy and localization</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-121">1.1 Effective half-life</a></li>
+<li><a href="#fig-tg181-fig1">1.2 Radionuclide calibrator response</a></li>
+</ol></li>
+<li><a href="#licensing-and-radiation-safety"><strong>2. Licensing and radiation safety</strong></a><ol role="list" style="list-style:none">
+<li><a href="#licensing-and-radiation-safety-overview">2.1 License conditions, authorized roles and records</a></li>
+</ol></li>
+<li><a href="#medical-use-of-byproduct-material"><strong>3. Medical use of byproduct material</strong></a><ol role="list" style="list-style:none">
+<li><a href="#medical-use-of-byproduct-material-topic-1">3.1 Requirements for daily, source change QA</a></li>
+<li><a href="#medical-use-of-byproduct-material-topic-2">3.2 Requirements for written directives</a></li>
+<li><a href="#medical-use-of-byproduct-material-topic-3">3.3 Definition of medical event</a></li>
+</ol></li>
+<li><a href="#patient-release-and-nureg-appendix-u"><strong>4. Patient release</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-underwood-lu177-f1">4.1 Lu-177 DOTATATE retention</a></li>
+</ol></li>
+<li><a href="#shipping-regulation-labels-etc"><strong>5. Shipping radioactive materials</strong></a><ol role="list" style="list-style:none">
+<li><a href="#shipping-regulation-labels-etc-overview">5.1 Package markings, labels and documentation</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -153,13 +168,15 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 ## 2. Licensing and radiation safety { #licensing-and-radiation-safety }
 
+<span id="licensing-and-radiation-safety-overview"></span>
+
 Identify the license conditions, authorized roles, surveys and records relevant to the observed service.
 
 ## 3. Medical use of byproduct material { #medical-use-of-byproduct-material }
 
-- Requirements for daily, source change QA
-- Requirements for written directives
-- Definition of medical event
+- <span id="medical-use-of-byproduct-material-topic-1">Requirements for daily, source change QA</span>
+- <span id="medical-use-of-byproduct-material-topic-2">Requirements for written directives</span>
+- <span id="medical-use-of-byproduct-material-topic-3">Definition of medical event</span>
 
 Build the medical-event diagram by identifying the type of administration first. Check the applicable branch of §35.3045, its conditions and exceptions; permanent implants have separate criteria. Review the completed diagram against the rule with the mentor.
 
@@ -224,6 +241,8 @@ Distinguish the dose-based release decision from the threshold for giving instru
 </details>
 
 ## 5. Shipping radioactive materials { #shipping-regulation-labels-etc }
+
+<span id="shipping-regulation-labels-etc-overview"></span>
 
 Compare package markings, labels, measured radiation levels and transport documentation against the assigned DOT provisions.
 

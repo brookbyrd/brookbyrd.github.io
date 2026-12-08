@@ -13,11 +13,28 @@
 
 ## Content Outline { #content-outline }
 
-1. [Cervical anatomy, applicators and dose reporting](#cervical-brachytherapy-tr-to-vienna-hybrid-icis)
-2. [MRI for GYN brachytherapy](#mri-in-gyn-brachy)
-3. [Applicator commissioning](#applicator-commissioning)
-4. [Medically inoperable endometrial cancer](#medically-inoperable-endometrial-cancer)
-5. [Combining doses with EQD2](#abs-eqd2-spreadsheet-and-how-we-use-it)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#cervical-brachytherapy-tr-to-vienna-hybrid-icis"><strong>1. Cervical anatomy, applicators and dose reporting</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-40">1.1 Hybrid ring applicator</a></li>
+<li><a href="#figure-r5-31">1.2 Cervical anatomy and reference geometry</a></li>
+<li><a href="#fig-r5-slide35-manchester-points-ab">1.3 Manchester points A and B</a></li>
+<li><a href="#fig-mppg13b-t2">1.4 GYN implant techniques</a></li>
+</ol></li>
+<li><a href="#mri-in-gyn-brachy"><strong>2. MRI for GYN brachytherapy</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-tg303-fig1">2.1 Tandem and ring on CT and MRI</a></li>
+<li><a href="#fig-mppg13a-t6">2.2 Imaging and planning tool validation</a></li>
+</ol></li>
+<li><a href="#applicator-commissioning"><strong>3. Applicator commissioning</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-39">3.1 Kelowna interstitial template</a></li>
+<li><a href="#fig-mppg13a-t5">3.2 Applicator and transfer guide tube tests</a></li>
+</ol></li>
+<li><a href="#medically-inoperable-endometrial-cancer"><strong>4. Medically inoperable endometrial cancer</strong></a><ol role="list" style="list-style:none">
+<li><a href="#medically-inoperable-endometrial-cancer-overview">4.1 Disease extent, uterine anatomy and applicator selection</a></li>
+</ol></li>
+<li><a href="#abs-eqd2-spreadsheet-and-how-we-use-it"><strong>5. Combining doses with EQD2</strong></a><ol role="list" style="list-style:none">
+<li><a href="#abs-eqd2-spreadsheet-and-how-we-use-it-overview">5.1 Combining external-beam and brachytherapy doses</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -202,9 +219,13 @@ Compare physical measurements, images and the planning-system library. Verify ch
 
 ## 4. Medically inoperable endometrial cancer { #medically-inoperable-endometrial-cancer }
 
+<span id="medically-inoperable-endometrial-cancer-overview"></span>
+
 For a medically inoperable patient, disease extent and uterine anatomy guide applicator selection. Review target coverage and the relationship to bladder, rectum and bowel with the treating physician.
 
 ## 5. Combining doses with EQD2 { #abs-eqd2-spreadsheet-and-how-we-use-it }
+
+<span id="abs-eqd2-spreadsheet-and-how-we-use-it-overview"></span>
 
 In the ABS worksheet, enter each external-beam and brachytherapy component separately using its fraction size, fraction count and the appropriate tissue α/β. Check target and organ-at-risk totals independently.
 
@@ -240,12 +261,6 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 ### Radiation safety summary
 
 - Match reconstructed source paths to the applicator and insertion record. Verify MRI conditions and the channel map.
-
-### Penn seminar discussion
-
-On one implant, identify Point A and the MRI-defined high-risk target. Explain how a point dose and target coverage could suggest different conclusions about a lateral extension.
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 8–16 (2023).
 
 ## What to know from each report { #report-guide }
 

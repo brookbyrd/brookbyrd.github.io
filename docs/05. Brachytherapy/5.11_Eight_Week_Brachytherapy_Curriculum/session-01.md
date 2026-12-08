@@ -13,14 +13,19 @@
 
 ## Content Outline { #content-outline }
 
-1. [Remote afterloaders](#remote-afterloaders)
-    - [Anatomy of an afterloader](#anatomy-of-an-afterloader)
-2. [Daily QA](#daily-qa)
-    - [Tests and tolerances](#tests-and-tolerances)
-3. [Vaginal cylinders](#vaginal-cylinders)
-    - [Anatomy and clinical background](#anatomy-and-clinical-background)
-    - [Template-based planning and manual planning](#template-based-planning-and-manual-planning)
-    - [Dose fractionations and prescription points](#dose-fractionations-and-prescription-points)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#remote-afterloaders"><strong>1. Remote afterloaders</strong></a><ol role="list" style="list-style:none">
+<li><a href="#anatomy-of-an-afterloader">1.1 Anatomy of an afterloader</a></li>
+</ol></li>
+<li><a href="#daily-qa"><strong>2. Daily QA</strong></a><ol role="list" style="list-style:none">
+<li><a href="#tests-and-tolerances">2.1 Tests and tolerances</a></li>
+</ol></li>
+<li><a href="#vaginal-cylinders"><strong>3. Vaginal cylinders</strong></a><ol role="list" style="list-style:none">
+<li><a href="#anatomy-and-clinical-background">3.1 Anatomy and clinical background</a></li>
+<li><a href="#template-based-planning-and-manual-planning">3.2 Template-based planning and manual planning</a></li>
+<li><a href="#dose-fractionations-and-prescription-points">3.3 Dose fractionations and prescription points</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -38,7 +43,7 @@
 
 - Plan 1-2 library vaginal cylinder cases.
 
-- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
+- Compare TG-59/MPPG 13a Daily QA procedures with a treatment-day QA checklist.
 
 <span id="study-notes"></span>
 
@@ -48,7 +53,7 @@
 
 Trace the source path from storage to treatment and back.
 
-<figure class="chapter-figure" id="figure-r5-16"><a href="/assets/brachy-study/slide-figures/r5-016.png" aria-label="Enlarge Remote afterloader units"><img src="/assets/brachy-study/slide-figures/r5-016.png" loading="lazy" alt="Remote afterloader units"></a><figcaption><strong>Remote afterloader units.</strong> The callout identifies the GammaMedplus iX among the units shown. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 16</a>. </small></figcaption></figure>
+<figure class="chapter-figure" id="figure-r5-16"><a href="/assets/brachy-study/slide-figures/r5-016.png" aria-label="Enlarge Remote afterloader units"><img src="/assets/brachy-study/slide-figures/r5-016.png" loading="lazy" alt="Four HDR remote afterloaders, identified from left to right in the caption."></a><figcaption><strong>Remote afterloader units.</strong> From left to right: <b>Elekta Flexitron</b>, <b>Varian VariSource iX</b>, <b>Varian GammaMedplus iX</b> (arrow), and <b>Varian BRAVOS</b>. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 16</a> · <a href="https://amos3.aapm.org/abstracts/pdf/99-27707-359478-112513-711538877.pdf#page=12">AAPM lecture, VariSource iX photograph</a>. </small></figcaption></figure>
 
 
 | Component | What to identify |
@@ -146,12 +151,7 @@ After hysterectomy, the vaginal cuff is the treatment target for adjuvant vagina
 
 ### Template-based planning and manual planning
 
-- **Template-based plan.** Match the library plan to the cylinder model, diameter, channel and prescribed treatment length. Check the fit and dose distribution on the patient images.
-- **Manual plan.** Reconstruct the channel, identify the distal dwell position, and review the dwell positions and times against the prescription. Assess coverage and bladder and rectum dose.
-- **Practicum.** Plan one or two library cases. Compare the two approaches for the same cylinder geometry and prescription.
-
-<figure class="chapter-figure" id="figure-r5-25"><a href="/assets/brachy-study/slide-figures/r5-025.png" aria-label="Enlarge Cylinder template in the planning library"><img src="/assets/brachy-study/slide-figures/r5-025.png" loading="lazy" alt="Cylinder template in the planning library"></a><figcaption><strong>Cylinder template in the planning library.</strong> Read the cylinder diameter and active length separately in the template name. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 25</a>. </small></figcaption></figure>
-
+A library plan represents a predefined applicator geometry. An individualized plan uses the reconstructed geometry of the patient’s applicator. For either approach, the cylinder diameter, active dwell length and prescription depth describe different aspects of the treatment.
 
 <figure id="fig-mppg13b-fig1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-fig1.jpg" aria-label="Enlarge Documenting a multichannel cylinder"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig1.jpg" alt="Documenting a multichannel cylinder"></a><figcaption><strong>Documenting a multichannel cylinder.</strong> Compare the physical channel labels against the documented orientation. A rotated applicator can preserve channel numbering while changing the anatomic direction of each dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 
@@ -159,7 +159,7 @@ After hysterectomy, the vaginal cuff is the treatment target for adjuvant vagina
 
 The example on slide 23 of the supplied R5 Reading Notes prescribes **7 Gy per fraction for three fractions at 5 mm depth**. Use the PORTEC reference-point figure below to distinguish the prescription depth from the locations used to report dose.
 
-Read the dose per fraction and number of fractions together with the prescription depth and treated length. On the reference-point figure, identify which points describe dose at the surface and which describe dose at depth. Compare the two library plans at the same depth.
+Read the dose per fraction and number of fractions together with the prescription depth and treated length. On the reference-point figure, identify which points describe dose at the surface and which describe dose at depth.
 
 [ABS fractionation compendium](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
 
@@ -177,12 +177,6 @@ Read the dose per fraction and number of fractions together with the prescriptio
 ### Radiation safety summary
 
 - Check applicator identity, channel connection, source retraction and the required post-treatment survey.
-
-### Penn seminar discussion
-
-If two fractions have the same prescription, what evidence tells you the applicator is in the same position? Explain what an independent dose calculation checks and what requires a new placement assessment.
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 42–44 (2023).
 
 ## What to know from each report { #report-guide }
 
@@ -234,4 +228,4 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 42�
 
 <div data-prompt><p><strong>2. What recommended and required tolerances does MPPG 13.a Table 4 give for source positioning accuracy?</strong></p><details><summary>Show answer and source</summary><p>The recommended tolerance is 1 mm and the required tolerance is 2 mm. The table lists testing on treatment days and at source exchange.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-1-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-2.png" alt="Source excerpt from AAPM MPPG 13.a · HDR brachytherapy, Part A, PDF p. 11"></a><figcaption><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A, PDF p. 11</a> · <a href="/assets/brachy-study/review/5-1-2.png">Enlarge excerpt</a></figcaption></figure></details></div>
 
-<div data-prompt><p><strong>3. In the supplied cylinder library, what does the template name 3.0cmCYL2.5cm tell you?</strong></p><details><summary>Show answer and source</summary><p>It denotes a 3.0 cm cylinder diameter and a 2.5 cm active length.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-1-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 25"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 25</a> · <a href="/assets/brachy-study/review/5-1-3.png">Enlarge excerpt</a></figcaption></figure></details></div>
+<div data-prompt><p><strong>3. How does cylinder diameter differ from active dwell length?</strong></p><details><summary>Show answer and source</summary><p>Diameter describes the width of the applicator. Active dwell length describes the span of programmed source positions along its channel.</p><p><a href="/05.%20Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#anatomy-and-clinical-background">Review cylinder geometry and the ABS vaginal cuff recommendations</a></p></details></div>

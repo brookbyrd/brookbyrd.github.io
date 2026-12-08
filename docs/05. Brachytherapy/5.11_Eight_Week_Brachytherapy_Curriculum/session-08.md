@@ -13,10 +13,22 @@
 
 ## Content Outline { #content-outline }
 
-1. [HDR shielding](#hdr-shielding)
-2. [HDR program safeguards](#safety-considerations-and-safeguards-for-starting-an-hdr-program)
-3. [Failure modes and brachytherapy events](#fmea-brachytherapy-events-and-program-safety)
-4. [Independent plan checks](#independent-plan-checks-informed-by-fmea)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#hdr-shielding"><strong>1. HDR shielding</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-128">1.1 Primary and secondary barrier terminology</a></li>
+</ol></li>
+<li><a href="#safety-considerations-and-safeguards-for-starting-an-hdr-program"><strong>2. HDR program safeguards</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-mppg13b-t1">2.1 Imaging at each stage of HDR treatment</a></li>
+</ol></li>
+<li><a href="#fmea-brachytherapy-events-and-program-safety"><strong>3. Failure modes and brachytherapy events</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-124">3.1 Ranking failure modes</a></li>
+<li><a href="#fig-liu-jones-hdr-fmea-t4">3.2 Scored failure modes in gynecologic HDR</a></li>
+<li><a href="#fig-tg100-fig1">3.3 Reading a fault tree</a></li>
+</ol></li>
+<li><a href="#independent-plan-checks-informed-by-fmea"><strong>4. Independent plan checks</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-tg59-t16">4.1 HDR pretreatment safety checks</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -129,12 +141,6 @@ For each failure mode, specify an independent input, a check, the point in the w
 ### Radiation safety summary
 
 - Connect each safeguard to a failure mode and an independent check. Record the assumptions supporting the shielding design and survey.
-
-### Penn seminar discussion
-
-Place patient identification, independent plan review and the post-treatment survey on a timeline. Name a different failure that each check can detect.
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 12–13 (2023).
 
 ## What to know from each report { #report-guide }
 

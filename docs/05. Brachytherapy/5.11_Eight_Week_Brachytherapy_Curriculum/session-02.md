@@ -13,10 +13,27 @@
 
 ## Content Outline { #content-outline }
 
-1. [Source dosimetry with TG-43U1](#tg-43u1)
-2. [Model-based dose calculation](#mbdca)
-3. [Source exchange QA](#source-exchange-qa)
-4. [Well-chamber measurements](#well-chambers)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#tg-43u1"><strong>1. Source dosimetry with TG-43U1</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-86">1.1 Sealed-source construction</a></li>
+<li><a href="#figure-r5-93">1.2 Radial dose functions</a></li>
+<li><a href="#fig-tg43u1-fig1">1.3 Line-source geometry</a></li>
+<li><a href="#fig-tg43u1-t12">1.4 Uncertainty in experimental and calculated dosimetry</a></li>
+</ol></li>
+<li><a href="#mbdca"><strong>2. Model-based dose calculation</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-103">2.1 Materials in a brachytherapy calculation</a></li>
+<li><a href="#fig-mppg13b-fig4">2.2 Checking a library applicator model</a></li>
+<li><a href="#fig-mppg13a-t7">2.3 TPS source validation and dose calculation</a></li>
+<li><a href="#fig-mppg13a-t8">2.4 Commissioning the treatment planning system</a></li>
+</ol></li>
+<li><a href="#source-exchange-qa"><strong>3. Source exchange QA</strong></a><ol role="list" style="list-style:none">
+<li><a href="#source-exchange-qa-topic-1">3.1 Tests and tolerances</a></li>
+<li><a href="#source-exchange-qa-topic-2">3.2 Air Kerma Strength measurement and calibrations for LDR and HDR sources</a></li>
+</ol></li>
+<li><a href="#well-chambers"><strong>4. Well-chamber measurements</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-70">4.1 Inside a well chamber</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -117,8 +134,8 @@ TG-43 assumes a water medium and reference scatter conditions. A model-based alg
 
 ## 3. Source exchange QA { #source-exchange-qa }
 
-- Tests and tolerances
-- Air Kerma Strength measurement and calibrations for LDR and HDR sources
+- <span id="source-exchange-qa-topic-1">Tests and tolerances</span>
+- <span id="source-exchange-qa-topic-2">Air Kerma Strength measurement and calibrations for LDR and HDR sources</span>
 
 Compare the certificate and well-chamber assay at the same reference time. Record the source model, insert, position of maximum response, chamber calibration and independent check before clinical release. Coordinate the exchange when the source is available.
 
@@ -168,12 +185,6 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 ### Radiation safety summary
 
 - Reconcile the certificate, independent source-strength measurement and console entry at a common reference time.
-
-### Penn seminar discussion
-
-For a shielded applicator, sketch what the TG-43 calculation treats as water. Then identify the source, applicator and patient information a model-based calculation would require.
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 26–31 (2023).
 
 ## What to know from each report { #report-guide }
 

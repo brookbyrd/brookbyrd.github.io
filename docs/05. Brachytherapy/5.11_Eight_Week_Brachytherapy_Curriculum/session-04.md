@@ -13,8 +13,20 @@
 
 ## Content Outline { #content-outline }
 
-1. [LDR and HDR prostate implants](#prostate-brachytherapy-ldr-and-hdr)
-2. [Ultrasound QA](#ultrasound-qa)
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#prostate-brachytherapy-ldr-and-hdr"><strong>1. LDR and HDR prostate implants</strong></a><ol role="list" style="list-style:none">
+<li><a href="#fig-r5-slide-59">1.1 Peripheral seed loading</a></li>
+<li><a href="#figure-r5-61">1.2 Loose and stranded seeds during edema</a></li>
+<li><a href="#fig-abs-hdr-prostate-t3">1.3 Historical HDR prostate fractionation schedules</a></li>
+<li><a href="#fig-abs-ldr-prostate-t5">1.4 Permanent seed implant prescription doses</a></li>
+<li><a href="#fig-mppg13b-t6">1.5 HDR prostate imaging workflows</a></li>
+</ol></li>
+<li><a href="#ultrasound-qa"><strong>2. Ultrasound QA</strong></a><ol role="list" style="list-style:none">
+<li><a href="#figure-r5-51">2.1 Ultrasound reverberation artifacts</a></li>
+<li><a href="#fig-tg128-fig3">2.2 Ultrasound QA phantom</a></li>
+<li><a href="#fig-tg128-t2">2.3 Prostate brachytherapy ultrasound QA</a></li>
+</ol></li>
+</ol>
 
 ## Required Readings { #essential-readings }
 
@@ -30,9 +42,9 @@
 
 ## Practicum
 
-- US Lab with Brook
+- Complete the prostate ultrasound lab.
 
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
+- Discuss the LDR and HDR implant workflows with a clinical physicist.
 
 <span id="study-notes"></span>
 
@@ -138,12 +150,6 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 ### Radiation safety summary
 
 - Review ultrasound geometry and needle-grid alignment before relying on image-guided placement.
-
-### Penn seminar discussion
-
-Compare two postimplant scans acquired at different times. Explain how edema can change the prostate contour and the interpretation of a dose–volume metric.
-
-Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 33–35 (2023).
 
 ## What to know from each report { #report-guide }
 

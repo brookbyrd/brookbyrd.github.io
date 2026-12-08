@@ -41,7 +41,6 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-r5-slide-24">Cylinder reference points</a></li>
 
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#figure-r5-25">Cylinder template in the planning library</a></li>
 
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-mppg13b-fig1">Documenting a multichannel cylinder</a></li>
 
