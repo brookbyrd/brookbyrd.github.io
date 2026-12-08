@@ -31,15 +31,15 @@
 
 <a download href="/assets/chapter-references/5-1-remote-afterloaders-daily-qa-and-vaginal-cylinders-1ab921.ris">Download reference library (.ris)</a>
 
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- [AAPM TG-59 — HDR brachytherapy treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 - MPPG 13.a, HDR brachytherapy · [Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [Part B](https://doi.org/10.1002/acm2.70118)
-- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
-- ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy
+- [Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B](https://search.worldcat.org/isbn/9781451182453)
+- [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf)
 
 ## Recommended Readings { #additional-readings }
 
 - [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://doi.org/10.1016/j.brachy.2019.02.008)
-- PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)
+- [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf)
 
 ## Suggested Practicum: { #practicum }
 
@@ -187,15 +187,15 @@ Read the dose per fraction and number of fractions together with the prescriptio
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 1**
 
 <ul>
-<li>ABS · Adjuvant vaginal cuff brachytherapy after hysterectomy <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1016/j.brachy.2019.02.008" title="Week 1 - ABS compendium of fractionation choices for GYN HDR.pdf">ABS · GYN HDR fractionation compendium</a> <small>(PDF)</small></li>
-<li>MPPG 13.a · HDR brachytherapy, Part A <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1002/acm2.70118" title="Week 1 - MPPG13 a  HDR brachytherapy  part B.pdf">MPPG 13.a · HDR brachytherapy, Part B</a> <small>(PDF)</small></li>
-<li>Nout et al. · PORTEC-2 trial <small>(PDF)</small></li>
-<li>TG-59 · HDR treatment delivery <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-1-abs-compendium-of-fractionation-choices-for-gyn-hdr.pdf">Week 1 - ABS compendium of fractionation choices for GYN HDR.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf">Week 1 - ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf">Week 1 - MPPG13 a  HDR brachytherapy  part A.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-b.pdf">Week 1 - MPPG13 a  HDR brachytherapy  part B.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf">Week 1 - PORTEC2 Nout et al_Lancet_2010.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf">Week 1 - TG 59_HDR brachytherapy treatment delivery.pdf</a></li>
 </ul>
 
 **Supporting files**
@@ -208,7 +208,7 @@ Read the dose per fraction and number of fractions together with the prescriptio
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (7)</summary><p></p><ul><li>AAPM MPPG 13.a · HDR brachytherapy, Part A<small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li>ABS · Adjuvant vaginal cuff brachytherapy<small>ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf</small></li><li>ABS · GYN HDR fractionation compendium<small>ABS compendium of fractionation choices for GYN HDR.pdf</small></li><li>AAPM TG-59 · HDR treatment delivery<small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li>AAPM TG-56 · Brachytherapy physics practice<small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li>Megan’s notes · LDR vs HDR Brachytherapy<small>LDR vs HDR Brachytherapy.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1<small>MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (7)</summary><p></p><ul><li>AAPM MPPG 13.a · HDR brachytherapy, Part A<small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li>ABS · Adjuvant vaginal cuff brachytherapy<small>ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf</small></li><li>ABS · GYN HDR fractionation compendium<small>ABS compendium of fractionation choices for GYN HDR.pdf</small></li><li>AAPM TG-59 · HDR treatment delivery<small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li>AAPM TG-56 · Brachytherapy physics practice<small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li>Megan’s notes · LDR vs HDR Brachytherapy<small>LDR vs HDR Brachytherapy.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1<small>MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
 
 
 

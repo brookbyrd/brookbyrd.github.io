@@ -32,15 +32,15 @@
 
 <a download href="/assets/chapter-references/5-6-interstitial-implant-dosimetry-systems-surface-brachytherapy-and-eye-plaques-bf10dc.ris">Download reference library (.ris)</a>
 
-- Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
+- [Khan, section 15.4](https://search.worldcat.org/isbn/9781451182453) or [Perez & Brady, chapter 22, “Interstitial Implantation”](https://www.ncbi.nlm.nih.gov/nlmcatalog/101311092) (Manchester, Quimby and Paris systems).
 - [Aspects of dosimetry and clinical practice of skin brachytherapy: The ABS working group report.](https://doi.org/10.1016/j.brachy.2015.06.005)
 - [ABS consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma.](https://doi.org/10.1016/j.brachy.2013.11.008)
-- TG 129
-- TG 221
+- [AAPM TG-129 — Dosimetry of iodine-125 and palladium-103 COMS eye plaques](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
+- [AAPM TG-221 — Clinical physics and QA for ocular plaque brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
 
 ## Recommended Readings { #additional-readings }
 
-- ICRU 58
+- [ICRU 58](/assets/brachy-readings/week-6-icru-58-interstitial-reporting.pdf)
 
 ## Suggested Practicum: { #practicum }
 
@@ -147,15 +147,15 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 6**
 
 <ul>
-<li><a href="https://doi.org/10.1016/j.brachy.2013.11.008" title="Week 6 - ABS consensus on plaques brachyhterapy.pdf">ABS · Ophthalmic plaque brachytherapy consensus</a> <small>(PDF)</small></li>
-<li>ICRU Report 58 · Interstitial reporting <small>(PDF)</small></li>
-<li>TG-129 · I-125 and Pd-103 COMS eye plaque dosimetry <small>(PDF)</small></li>
-<li>TG-167 · Innovative brachytherapy devices <small>(PDF)</small></li>
-<li>TG-221 · Medical physics practice for ocular plaque brachytherapy <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1002/mp.14436" title="Week 6 - TG 253 (2020) - Surface brachy, Joint report of the AAPM and the GEC‐ESTRO.pdf">TG-253 · Surface brachytherapy</a> <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-6-abs-consensus-on-plaques-brachyhterapy.pdf">Week 6 - ABS consensus on plaques brachyhterapy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-6-icru-58-interstitial-reporting.pdf">Week 6 - ICRU 58_Interstitial_Reporting.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-6-tg-129-2012-dosimetry-of-125i-and-103pd-coms-eye-plaques-for-intraocular-tumors.pdf">Week 6 - TG 129 (2012) - Dosimetry of 125I and 103Pd COMS eye plaques for intraocular tumors.pdf</a> — Dosimetry of iodine-125 and palladium-103 COMS eye plaques</li>
+<li><a href="/assets/brachy-readings/week-6-tg-167-2016-guidelines-by-the-aapm-and-gec-estro-on-the-use-of-innovative-brachytherapy-devices-and.pdf">Week 6 - TG 167 (2016) - Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</a> — Evaluating innovative brachytherapy devices</li>
+<li><a href="/assets/brachy-readings/week-6-tg-221-2020-aapm-recommendations-on-medical-physics-practices-for-ocular-plaque-brachytherapy.pdf">Week 6 - TG 221 (2020) - AAPM recommendations on medical physics practices for ocular plaque brachytherapy .pdf</a> — Clinical physics and QA for ocular plaque brachytherapy</li>
+<li><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf">Week 6 - TG 253 (2020) - Surface brachy, Joint report of the AAPM and the GEC‐ESTRO.pdf</a> — Surface brachytherapy applicators and dosimetry</li>
 </ul>
 
 **Supporting files**
@@ -168,7 +168,7 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (5)</summary><p></p><ul><li>ABS · Ophthalmic plaque brachytherapy consensus<small>ABS consensus on plaques brachyhterapy.pdf</small></li><li>AAPM TG-60 · Intravascular brachytherapy<small>TG 60_intravascular brachytherapy.pdf</small></li><li>AAPM TG-167 · Innovative brachytherapy devices<small>TG 167 Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</small></li><li>Megan’s notes · Brachytherapy Dosimetry<small>Brachytherapy Dosimetry.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (5)</summary><p></p><ul><li>ABS · Ophthalmic plaque brachytherapy consensus<small>ABS consensus on plaques brachyhterapy.pdf</small></li><li>AAPM TG-60 · Intravascular brachytherapy<small>TG 60_intravascular brachytherapy.pdf</small></li><li>AAPM TG-167 · Innovative brachytherapy devices<small>TG 167 Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</small></li><li>Megan’s notes · Brachytherapy Dosimetry<small>Brachytherapy Dosimetry.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 
 

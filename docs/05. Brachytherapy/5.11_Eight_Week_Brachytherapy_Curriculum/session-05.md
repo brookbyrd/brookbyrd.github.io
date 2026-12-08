@@ -29,13 +29,13 @@
 <a download href="/assets/chapter-references/5-5-apbi-and-iort-9a4bf4.ris">Download reference library (.ris)</a>
 
 - [ABS guidelines for accelerated partial breast (B. Anderson et al., 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
-- RTOG 0413/NSABP B39 protocol (sections 11-14)
+- [RTOG 0413/NSABP B39 protocol (sections 11-14)](/assets/brachy-readings/week-5-rtog-0413-nsab39-protocol.pdf)
 - [APBI: A review of available techniques (Njeh et al)](https://doi.org/10.1186/1748-717X-5-90)
 
 ## Recommended Readings { #additional-readings }
 
-- [TG 48 – electron IORT](https://doi.org/10.1016/0360-3016(95)00280-C)
-- [TG 72 – electron IORT](https://doi.org/10.1118/1.2194447)
+- [AAPM TG-48 — Electron intraoperative radiation therapy](https://doi.org/10.1016/0360-3016(95)00280-C)
+- [AAPM TG-72 — Commissioning and QA of mobile electron IORT systems](https://www.aapm.org/pubs/reports/detail.asp?docid=93)
 - [ABS consensus statement on IORT (MC Tom et al)](https://doi.org/10.1016/j.brachy.2019.01.015)
 - [Present state and issues in IORT physics (Hensley)](https://doi.org/10.1186/s13014-016-0754-z)
 
@@ -130,15 +130,15 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 5**
 
 <ul>
-<li><a href="https://doi.org/10.1016/j.brachy.2019.01.015" title="Week 5 - ABS consessus statement on IORT.pdf">ABS · Intraoperative radiotherapy consensus</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1016/j.brachy.2022.07.004" title="Week 5 - ABS Guidelines for accelerated partial breast.pdf">ABS · Partial breast irradiation guidelines</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1186/s13014-016-0754-z" title="Week 5 - Present state and issues in IORT physics (Hensley).pdf">Hensley · IORT physics</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1186/1748-717X-5-90" title="Week 5 - APBI_A review (Njeh et al).pdf">Njeh et al. · APBI review</a> <small>(PDF)</small></li>
-<li>RTOG 0413 / NSABP B-39 protocol <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.2194447" title="Week 5 - TG 72 IORT.pdf">TG-72 · Electron intraoperative radiotherapy</a> <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-5-abs-consessus-statement-on-iort.pdf">Week 5 - ABS consessus statement on IORT.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-abs-guidelines-for-accelerated-partial-breast.pdf">Week 5 - ABS Guidelines for accelerated partial breast.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-apbi-a-review-njeh-et-al.pdf">Week 5 - APBI_A review (Njeh et al).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-present-state-and-issues-in-iort-physics-hensley.pdf">Week 5 - Present state and issues in IORT physics (Hensley).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-rtog-0413-nsab39-protocol.pdf">Week 5 - RTOG 0413:NSAB39_Protocol.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-tg-72-iort.pdf">Week 5 - TG 72 IORT.pdf</a> — Commissioning and QA of mobile electron IORT systems</li>
 </ul>
 
 **Supporting files**
@@ -151,7 +151,7 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (5)</summary><p></p><ul><li>ABS · Partial breast irradiation consensus<small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li>ABS · Intraoperative radiation therapy consensus<small>ABS consessus statement on IORT.pdf</small></li><li>AAPM TG-72 · Electron IORT<small>TG 72.pdf</small></li><li>Megan’s notes · Breast<small>Breast.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (5)</summary><p></p><ul><li>ABS · Partial breast irradiation consensus<small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li>ABS · Intraoperative radiation therapy consensus<small>ABS consessus statement on IORT.pdf</small></li><li>AAPM TG-72 · Electron IORT<small>TG 72.pdf</small></li><li>Megan’s notes · Breast<small>Breast.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 
 

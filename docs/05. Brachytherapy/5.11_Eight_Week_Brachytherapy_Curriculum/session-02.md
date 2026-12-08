@@ -39,17 +39,17 @@
 
 <a download href="/assets/chapter-references/5-2-tg-43u1-mbdca-source-exchange-qa-and-well-chambers-765e8e.ris">Download reference library (.ris)</a>
 
-- [TG 43 U1 (2004)](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
-- TG 43 original (1995) (section III only)
-- [TG 186 MBDCA](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
-- Khan, Chapter 15.2
-- TG 40 – Comprehensive QA for Rad Onc (afterloader section only)
-- TG 56 – Brachy code of practice
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- [AAPM TG-43U1 — Updated protocol for calculating dose in water](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- [AAPM TG-43 — Dose calculation for interstitial brachytherapy sources (section III)](https://www.aapm.org/pubs/reports/detail.asp?docid=50)
+- [AAPM TG-186 — Model-based brachytherapy dose calculations](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
+- [Khan, Chapter 15.2](https://search.worldcat.org/isbn/9781451182453)
+- [AAPM TG-40 — Comprehensive quality assurance in radiation oncology (afterloader section)](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
+- [AAPM TG-56 — Code of practice for brachytherapy physics](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
+- [AAPM TG-59 — HDR brachytherapy treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
 ## Recommended Readings { #additional-readings }
 
-- TG 181 – dose calibrators
+- [AAPM TG-181 — Selecting, calibrating and testing radionuclide calibrators](https://www.aapm.org/pubs/reports/detail.asp?docid=137)
 - [AAPM report: Third‐party brachytherapy source calibrations and physicist responsibilities](https://doi.org/10.1118/1.2959723)
 
 ## Suggested Practicum: { #practicum }
@@ -196,23 +196,23 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 2**
 
 <ul>
-<li>Brachytherapy dose calculation assignment <small>(DOCX)</small></li>
-<li>Dose calculation for photon-emitting sources above 50 keV <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.3533720" title="Week 2 - TG 138_dose analysis for photon emitting brachytherapy sources.pdf">TG-138 · Dosimetric uncertainty for photon-emitting sources</a> <small>(PDF)</small></li>
-<li>TG-181 · Radionuclide dose calibrators <small>(PDF)</small></li>
-<li>TG-186 · Model-based brachytherapy dose calculation <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1002/mp.16571" title="Week 2 - TG 372 (2023) MBDCA.pdf">TG-372 · Model-based dose calculation</a> <small>(PDF)</small></li>
-<li>TG-40 · Comprehensive QA for radiation oncology <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.1884925g" title="Week 2 - TG 43 (2005)_dose specification for Pd103 and I125.pdf">TG-43 · Dose specification for Pd-103 and I-125 (2005)</a> <small>(PDF)</small></li>
-<li>TG-43 · Original interstitial source dosimetry protocol (1995) <small>(PDF)</small></li>
-<li>TG-43U1 · Revised dosimetry protocol (2004) <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.2736790" title="Week 2 - TG 43 (2007)_supplement to 2004 protocol.pdf">TG-43U1 · Supplement (2007)</a> <small>(PDF)</small></li>
-<li>TG-43U1 · Supplement 2 (2017) <small>(PDF)</small></li>
-<li>TG-56 · Code of practice for brachytherapy physics <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.2959723" title="Week 2 - Third‐party brachytherapy source calibrations and physicist responsibilities  Report of.pdf">Third-party source calibrations and physicist responsibilities</a> <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-2-brachy-dose-calc-assignment.docx">Week 2 - Brachy Dose Calc Assignment.docx</a></li>
+<li><a href="/assets/brachy-readings/week-2-dose-calc-for-photon-emitting-brachy-sources-over-50kev.pdf">Week 2 - Dose calc for photon-emitting brachy sources over 50keV.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-tg-138-dose-analysis-for-photon-emitting-brachytherapy-sources.pdf">Week 2 - TG 138_dose analysis for photon emitting brachytherapy sources.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-tg-181-dose-calibrators.pdf">Week 2 - TG 181 dose calibrators.pdf</a> — Selecting, calibrating and testing radionuclide calibrators</li>
+<li><a href="/assets/brachy-readings/week-2-tg-186-model-based-brachy-dose-calc.pdf">Week 2 - TG 186_ model-based brachy dose calc.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-tg-372-2023-mbdca.pdf">Week 2 - TG 372 (2023) MBDCA.pdf</a> — Commissioning model-based brachytherapy dose algorithms</li>
+<li><a href="/assets/brachy-readings/week-2-tg-40-comprehensive-qa-for-radiation-oncology.pdf">Week 2 - TG 40 - Comprehensive QA for Radiation Oncology.pdf</a> — Comprehensive quality assurance in radiation oncology</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-1995-dosimetry-of-interstitial-brachytherapy-sources.pdf">Week 2 - TG 43 (1995)_dosimetry of interstitial brachytherapy sources.pdf</a> — Original interstitial-source dose formalism</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2004-revised-protocol-for-brachytherapy-dose-calculations.pdf">Week 2 - TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</a> — Updated TG-43 dose calculation protocol</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2005-dose-specification-for-pd103-and-i125.pdf">Week 2 - TG 43 (2005)_dose specification for Pd103 and I125.pdf</a> — Impact on dose specification for Pd-103 and I-125</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2007-supplement-to-2004-protocol.pdf">Week 2 - TG 43 (2007)_supplement to 2004 protocol.pdf</a> — First supplement of low-energy source datasets</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2017-u1-supplement-2.pdf">Week 2 - TG 43 (2017) U1 supplement 2.pdf</a> — Second supplement of low-energy source datasets</li>
+<li><a href="/assets/brachy-readings/week-2-tg-56-code-of-practice-for-brachytherapy-physics.pdf">Week 2 - TG 56_code of practice for brachytherapy physics.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-third-party-brachytherapy-source-calibrations-and-physicist-responsibilities-report-of.pdf">Week 2 - Third‐party brachytherapy source calibrations and physicist responsibilities  Report of.pdf</a></li>
 </ul>
 
 **Supporting files**
@@ -225,7 +225,7 @@ The well surrounds the inserted source with a sensitive gas volume. The insert f
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (11)</summary><p></p><ul><li>AAPM TG-43U1 · Revised dosimetry protocol<small>TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</small></li><li>AAPM TG-43 · Original 1995 protocol<small>TG 43 (1995)_dosimetry of interstitial brachytherapy sources.pdf</small></li><li>TG-43U1 Supplement 1 · 2007<small>TG 43 (2007)_supplement to 2004 protocol.pdf</small></li><li>TG-43U1 Supplement 2 · 2017<small>TG 43 (2017) U1 supplement 2.pdf</small></li><li>Pd-103 and I-125 implant dose specification · 2005<small>TG 43 (2005)_dose specification for Pd103 and I125.pdf</small></li><li>AAPM TG-186 · Model-based dose calculations<small>TG 186_ model-based brachy dose calc.pdf</small></li><li>AAPM TG-138 · Dosimetric uncertainties<small>TG 138_dose analysis for photon emitting brachytherapy sources.pdf</small></li><li>Third-party source calibrations and physicist responsibilities<small>Third‐party brachytherapy source calibrations and physicist responsibilities  Report of.pdf</small></li><li>Brachytherapy dose calculation assignment<small>Brachy Dose Calc Assignment.docx</small></li><li>Megan’s notes · Brachytherapy Dosimetry<small>Brachytherapy Dosimetry.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1<small>MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (11)</summary><p></p><ul><li>AAPM TG-43U1 · Revised dosimetry protocol<small>TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</small></li><li>AAPM TG-43 · Original 1995 protocol<small>TG 43 (1995)_dosimetry of interstitial brachytherapy sources.pdf</small></li><li>TG-43U1 Supplement 1 · 2007<small>TG 43 (2007)_supplement to 2004 protocol.pdf</small></li><li>TG-43U1 Supplement 2 · 2017<small>TG 43 (2017) U1 supplement 2.pdf</small></li><li>Pd-103 and I-125 implant dose specification · 2005<small>TG 43 (2005)_dose specification for Pd103 and I125.pdf</small></li><li>AAPM TG-186 · Model-based dose calculations<small>TG 186_ model-based brachy dose calc.pdf</small></li><li>AAPM TG-138 · Dosimetric uncertainties<small>TG 138_dose analysis for photon emitting brachytherapy sources.pdf</small></li><li>Third-party source calibrations and physicist responsibilities<small>Third‐party brachytherapy source calibrations and physicist responsibilities  Report of.pdf</small></li><li>Brachytherapy dose calculation assignment<small>Brachy Dose Calc Assignment.docx</small></li><li>Megan’s notes · Brachytherapy Dosimetry<small>Brachytherapy Dosimetry.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1<small>MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
 
 
 

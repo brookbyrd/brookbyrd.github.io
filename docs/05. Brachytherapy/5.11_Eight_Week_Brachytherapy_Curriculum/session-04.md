@@ -32,15 +32,15 @@
 
 <a download href="/assets/chapter-references/5-4-prostate-brachytherapy-ldr-and-hdr-and-ultrasound-qa-135213.ris">Download reference library (.ris)</a>
 
-- TG 64 Permanent prostate seed implants
-- [TG 128 (QA for prostate brachy ultrasound)](https://doi.org/10.1118/1.3006337)
-- ABS consensus guidelines for HDR prostate brachy
-- ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.
+- [AAPM TG-64 — Permanent prostate seed implant physics](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
+- [AAPM TG-128 — QA of prostate brachytherapy ultrasound systems](https://www.aapm.org/pubs/reports/detail.asp?docid=117)
+- [ABS consensus guidelines for HDR prostate brachy](/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf)
+- [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](/assets/brachy-readings/week-4-abs-guidelines-on-trus-guided-permanent-prostate-seed-implants.pdf)
 
 ## Recommended Readings { #additional-readings }
 
-- Khan Ch 24
-- NRC Fact Sheet: Failed Prostate LDR Procedures
+- [Khan Ch 24](https://search.worldcat.org/isbn/9781451182453)
+- [NRC Fact Sheet: Failed Prostate LDR Procedures](/assets/brachy-readings/week-8-brachy-events-fact-sheet-from-us-nrc.pdf)
 
 ## Suggested Practicum: { #practicum }
 
@@ -161,14 +161,14 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 4**
 
 <ul>
-<li>ABS · HDR prostate brachytherapy <small>(PDF)</small></li>
-<li>ABS · Ultrasound-guided permanent prostate seed implants <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.3006337" title="Week 4 - TG 128_QA for prostate brachytherapy ultrasound.pdf">TG-128 · Prostate brachytherapy ultrasound QA</a> <small>(PDF)</small></li>
-<li>TG-137 · Prostate seed implant dose prescription and reporting <small>(PDF)</small></li>
-<li>TG-64 · Permanent prostate seed implants <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf">Week 4 - ABS guidelines on HDR prostate brachy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-abs-guidelines-on-trus-guided-permanent-prostate-seed-implants.pdf">Week 4 - ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf">Week 4 - TG 128_QA for prostate brachytherapy ultrasound.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-tg-137-dose-prescriptions-for-psi.pdf">Week 4 - TG 137_dose prescriptions for PSI.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-tg-64-permanent-prostate-seed-implant-brachytherapy.pdf">Week 4 - TG 64_permanent prostate seed implant brachytherapy.pdf</a></li>
 </ul>
 
 **Supporting files**
@@ -181,7 +181,7 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (7)</summary><p></p><ul><li>ABS · HDR prostate brachytherapy guidelines<small>ABS guidelines on HDR prostate brachy.pdf</small></li><li>ABS · TRUS-guided permanent prostate implants<small>ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</small></li><li>AAPM TG-64 · Permanent prostate seed implants<small>TG 64_permanent prostate seed implant brachytherapy.pdf</small></li><li>AAPM TG-128 · Prostate ultrasound QA<small>TG 128_QA for prostate brachytherapy ultrasound.pdf</small></li><li>AAPM TG-137 · Permanent prostate implant dose reporting<small>TG 137_dose prescriptions for PSI.pdf</small></li><li>Megan’s notes · Prostate Brachy<small>Prostate Brachy.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (7)</summary><p></p><ul><li>ABS · HDR prostate brachytherapy guidelines<small>ABS guidelines on HDR prostate brachy.pdf</small></li><li>ABS · TRUS-guided permanent prostate implants<small>ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</small></li><li>AAPM TG-64 · Permanent prostate seed implants<small>TG 64_permanent prostate seed implant brachytherapy.pdf</small></li><li>AAPM TG-128 · Prostate ultrasound QA<small>TG 128_QA for prostate brachytherapy ultrasound.pdf</small></li><li>AAPM TG-137 · Permanent prostate implant dose reporting<small>TG 137_dose prescriptions for PSI.pdf</small></li><li>Megan’s notes · Prostate Brachy<small>Prostate Brachy.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 
 

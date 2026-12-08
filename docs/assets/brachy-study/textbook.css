@@ -82,3 +82,14 @@
 .study-marks { display:flex; flex-wrap:wrap; gap:.45rem; margin:.7rem 0; }
 .card-context,.card-source { font-size:.77rem; }
 @media (prefers-reduced-motion:reduce) { .study-faces { transition:none; } }
+
+.brachy-topics .chapter-thumb{flex:0 0 auto;width:3.4rem;height:2.7rem;object-fit:contain;background:white;border:.14rem solid var(--thumb-accent,#508b96);border-radius:.28rem}
+.brachy-topics li:nth-child(1){--thumb-accent:#538caf}
+.brachy-topics li:nth-child(2){--thumb-accent:#ba9144}
+.brachy-topics li:nth-child(3){--thumb-accent:#937ab1}
+.brachy-topics li:nth-child(4){--thumb-accent:#41897d}
+.brachy-topics li:nth-child(5){--thumb-accent:#bd748c}
+.brachy-topics li:nth-child(6){--thumb-accent:#bd854b}
+.brachy-topics li:nth-child(7){--thumb-accent:#628598}
+.brachy-topics li:nth-child(8){--thumb-accent:#7979a8}
+@media(max-width:32rem){.brachy-topics .chapter-thumb{width:2.5rem;height:2.25rem}.brachy-topics a{gap:.4rem}}

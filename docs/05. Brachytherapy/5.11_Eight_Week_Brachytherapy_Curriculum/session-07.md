@@ -38,19 +38,19 @@
 
 <a download href="/assets/chapter-references/5-7-radiopharmaceutical-therapy-licensing-medical-use-patient-release-and-shipping-3a1cd1.ris">Download reference library (.ris)</a>
 
-- AAPM Report 144 (Y-90) or [MPPG 14.a](https://doi.org/10.1002/acm2.14157)
+- [AAPM TG-144 — yttrium-90 microsphere dosimetry, imaging and QA](/assets/brachy-readings/week-7-tg-144-y90.pdf) or [MPPG 14.a — medical physics practice for Y-90 microsphere radioembolization](https://doi.org/10.1002/acm2.14157)
 - [NRC 10 CFR 20](https://www.ecfr.gov/current/title-10/part-20)
 - [NRC 10 CFR 35](https://www.ecfr.gov/current/title-10/part-35)
-- [DOT 49 CFR 173, Subpart I](https://www.ecfr.gov/current/title-49/part-173)
-- NUREG appendix U, V9, revision 2
+- [DOT 49 CFR Part 173, Subpart I — radioactive materials transport](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
+- [NUREG appendix U, V9, revision 2](/assets/brachy-readings/week-7-nureg-1556-appendix-u.pdf)
 
 ## Recommended Readings { #additional-readings }
 
-- TG 160 (RSO qualifications)
-- Khan Ch 25 (IVBT – focus on beta emitters)
+- [AAPM TG-160 — Radiation safety officer qualifications](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
+- [Khan Ch 25 (IVBT – focus on beta emitters)](https://search.worldcat.org/isbn/9781451182453)
 - [Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al)](https://doi.org/10.1016/j.prro.2022.04.004)
 - [Sisson et al. Radiation safety in the treatment of patient with thyroid disease by radioiodine 131: practice recommendations from the American thyroid association.](https://doi.org/10.1089/thy.2010.0403)
-- Ra223 Xofigo Training Slide Deck
+- [Ra223 Xofigo Training Slide Deck](/assets/brachy-readings/week-7-ra223-xofigo-training-slide-deck-usa-final-v1-1-2-pdf.pdf)
 
 ## Suggested Practicum: { #practicum }
 
@@ -290,24 +290,24 @@ Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radi
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 7**
 
 <ul>
-<li><a href="https://www.ecfr.gov/current/title-10/part-20" title="Week 7 - 10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx">10 CFR Part 20 · Standards for protection against radiation</a> <small>(DOCX)</small></li>
-<li><a href="https://www.ecfr.gov/current/title-10/part-35" title="Week 7 - 10 CFR PART 35 MEDICAL USE OF BYPRODUCT MATERIAL.docx">10 CFR Part 35 · Medical use of byproduct material</a> <small>(DOCX)</small></li>
-<li><a href="https://www.ecfr.gov/current/title-49/part-173" title="Week 7 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf">49 CFR Part 173, Subpart I · Class 7 radioactive materials (2023 copy)</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1007/s00259-017-3756-7" title="Week 7 - Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf">Du et al. · Practical recommendations for Ra-223 treatment</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1016/j.prro.2022.04.004" title="Week 7 - Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf">English et al. · Physics and radiobiology of radiopharmaceutical therapies</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1097/COC.0000000000000903" title="Week 7 - Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf">Love et al. · Lu-177 practice parameter</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1002/acm2.14157" title="Week 7 - MPPG 14a.pdf">MPPG 14.a · Y-90 microsphere therapy</a> <small>(PDF)</small></li>
-<li>NUREG-1556 · Appendix U <small>(PDF)</small></li>
-<li>Patient release and instructions for lutetium therapies <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1089/thy.2010.0403" title="Week 7 - sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf">Sisson et al. · Radiation safety in I-131 therapy for thyroid disease</a> <small>(PDF)</small></li>
-<li>TG-144 · Y-90 microsphere brachytherapy <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1118/1.2767184" title="Week 7 - TG 149 (IVBT dose calc).pdf">TG-149 · Intravascular brachytherapy dose calculations</a> <small>(PDF)</small></li>
-<li>TG-160 · Radiation safety officer qualifications <small>(PDF)</small></li>
-<li>TG-60 · Intravascular brachytherapy <small>(PDF)</small></li>
-<li>Xofigo · Ra-223 training slides <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-7-10-cfr-part-20-standards-for-protection-against-radiation.docx">Week 7 - 10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</a></li>
+<li><a href="/assets/brachy-readings/week-7-10-cfr-part-35-medical-use-of-byproduct-material.docx">Week 7 - 10 CFR PART 35 MEDICAL USE OF BYPRODUCT MATERIAL.docx</a></li>
+<li><a href="/assets/brachy-readings/week-7-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf">Week 7 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-basic-of-physics-and-radiobiology-of-radiopharmaceutial-therapies-english-et-al.pdf">Week 7 - Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-love-et-al-acr-acnm-astro-snmmi-practice-parameter-for-lu-177.pdf">Week 7 - Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-mppg-14a.pdf">Week 7 - MPPG 14a.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-nureg-1556-appendix-u.pdf">Week 7 - NUREG-1556, Appendix U.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-patient-release-and-instructions-for-lutetium-10.pdf">Week 7 - Patient_release_and_instructions_for_lutetium.10.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-practical-recommendations-for-ra223-treatment-of-metastatic-castration-resistant-prostate-cancer-du-et-al.pdf">Week 7 - Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-ra223-xofigo-training-slide-deck-usa-final-v1-1-2-pdf.pdf">Week 7 - Ra223 Xofigo Training Slide Deck USA Final _V1.1_2_PDF.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf">Week 7 - sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-tg-144-y90.pdf">Week 7 - TG 144 (Y90).pdf</a> — Yttrium-90 liver microsphere dosimetry, imaging and QA</li>
+<li><a href="/assets/brachy-readings/week-7-tg-149-ivbt-dose-calc.pdf">Week 7 - TG 149 (IVBT dose calc).pdf</a> — Dose calculation for intravascular brachytherapy</li>
+<li><a href="/assets/brachy-readings/week-7-tg-160-rso-qualifications.pdf">Week 7 - TG 160 - RSO Qualifications.pdf</a> — Radiation safety officer qualifications</li>
+<li><a href="/assets/brachy-readings/week-7-tg-60-intravascular-brachytherapy.pdf">Week 7 - TG 60_intravascular brachytherapy.pdf</a></li>
 </ul>
 
 **Supporting files**
@@ -323,7 +323,7 @@ Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radi
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (16)</summary><p></p><ul><li>English et al. · Physics and radiobiology of radiopharmaceutical therapies<small>Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</small></li><li>ACR–ACNM–ASTRO–SNMMI · Lu-177 practice parameter<small>Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</small></li><li>Patient release and instructions for lutetium therapies<small>patient_release_and_instructions_for_lutetium.10.pdf</small></li><li>Sisson et al. · Radioiodine-131 radiation safety<small>sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</small></li><li>Du et al. · Clinical recommendations for radium-223<small>Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</small></li><li>AAPM TG-181 · Radionuclide calibrators<small>TG 181 dose calibrators.pdf</small></li><li>10 CFR Part 35 · 2024 course copy<small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li>10 CFR Part 71 · 2024 course copy<small>10 CFR Part 71 (up to date as of 6-14-2024).pdf</small></li><li>49 CFR Part 173 Subpart I · 2023 course copy<small>49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</small></li><li>10 CFR Part 19 · 2024 course copy<small>10 CFR Part 19 (up to date as of 6-14-2024).pdf</small></li><li>10 CFR Part 20 · Course copy<small>10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</small></li><li>AAPM TG-160 · Radiation safety officer qualifications<small>TG 160 - RSO qualifications.pdf</small></li><li>Megan’s notes · Radiopharmaceuticals<small>Radiopharmaceuticals.pdf</small></li><li>Megan’s notes · Iodine-131 for Thyroid Disease<small>Iodine-131 for Thyroid Disease.pdf</small></li><li>Megan’s notes · Hepatic Brachytherapy (Y90 Microspheres)<small>Hepatic Brachytherapy (Y90 Microspheres).pdf</small></li><li>Megan’s notes · NRC Regulations<small>NRC Regulations.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (16)</summary><p></p><ul><li>English et al. · Physics and radiobiology of radiopharmaceutical therapies<small>Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</small></li><li>ACR–ACNM–ASTRO–SNMMI · Lu-177 practice parameter<small>Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</small></li><li>Patient release and instructions for lutetium therapies<small>patient_release_and_instructions_for_lutetium.10.pdf</small></li><li>Sisson et al. · Radioiodine-131 radiation safety<small>sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</small></li><li>Du et al. · Clinical recommendations for radium-223<small>Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</small></li><li>AAPM TG-181 · Radionuclide calibrators<small>TG 181 dose calibrators.pdf</small></li><li>10 CFR Part 35 · 2024 course copy<small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li>10 CFR Part 71 · 2024 course copy<small>10 CFR Part 71 (up to date as of 6-14-2024).pdf</small></li><li>49 CFR Part 173 Subpart I · 2023 course copy<small>49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</small></li><li>10 CFR Part 19 · 2024 course copy<small>10 CFR Part 19 (up to date as of 6-14-2024).pdf</small></li><li>10 CFR Part 20 · Course copy<small>10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</small></li><li>AAPM TG-160 · Radiation safety officer qualifications<small>TG 160 - RSO qualifications.pdf</small></li><li>Megan’s notes · Radiopharmaceuticals<small>Radiopharmaceuticals.pdf</small></li><li>Megan’s notes · Iodine-131 for Thyroid Disease<small>Iodine-131 for Thyroid Disease.pdf</small></li><li>Megan’s notes · Hepatic Brachytherapy (Y90 Microspheres)<small>Hepatic Brachytherapy (Y90 Microspheres).pdf</small></li><li>Megan’s notes · NRC Regulations<small>NRC Regulations.pdf</small></li></ul></details>
 
 
 

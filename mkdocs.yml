@@ -11,6 +11,9 @@ theme:
     - navigation.indexes
     - navigation.footer
 
+hooks:
+  - hooks/report_links.py
+
 extra_javascript:
   - javascripts/theme-switch.js
 

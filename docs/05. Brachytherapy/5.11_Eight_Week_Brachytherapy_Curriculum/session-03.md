@@ -40,19 +40,19 @@
 
 <a download href="/assets/chapter-references/5-3-cervical-brachytherapy-mri-applicator-commissioning-endometrial-cancer-and-eqd2-47e666.ris">Download reference library (.ris)</a>
 
-- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles
-- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR
-- Khan Chapter 15.6-15.7
-- [AAPM TG 303: MRI implementation in HDR brachy](https://doi.org/10.1002/mp.15713)
-- ABS Consensus guidelines for interstitial vaginal cancer
-- Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy
+- [ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles](/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-part1-generalprinciples.pdf)
+- [ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR](/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-partii-hdr.pdf)
+- [Khan Chapter 15.6-15.7](https://search.worldcat.org/isbn/9781451182453)
+- [AAPM TG-303 — MRI implementation in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- [ABS Consensus guidelines for interstitial vaginal cancer](/assets/brachy-readings/week-3-abs-consensus-guidelines-for-interstitial-vaginal-cancer.pdf)
+- [Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy](/assets/brachy-readings/week-3-recommendations-for-gec-estro-working-group.pdf)
 
 ## Recommended Readings { #additional-readings }
 
-- ICRU Report 38 and ICRU Report 89
-- Perez&Brady, Chapter 22, “Intracavitary Brachytherapy” section (pg452-460)
-- Applicator-specific planning manuals
-- A simple method of obtaining equivalent doses for use in HDR brachytherapy (Nag et al).
+- [ICRU Report 38](/assets/brachy-readings/week-3-icru-report-38-dose-and-volume-specification-for-reportng-intracavitary-therapy-in-gynecology-aapm.pdf) and [ICRU Report 89](/assets/brachy-readings/week-3-icru-report-89.pdf)
+- [Perez&Brady, Chapter 22, “Intracavitary Brachytherapy” section (pg452-460)](https://www.ncbi.nlm.nih.gov/nlmcatalog/101311092)
+- [Applicator-specific planning manual — Varian ring and tandem with GammaMed and BrachyVision](/assets/brachy-readings/ring-and-tandem-planning.pdf)
+- [A simple method of obtaining equivalent doses for use in HDR brachytherapy (Nag et al).](/assets/brachy-readings/week-3-a-simple-method-of-obtaining-equivalent-doses-for-use-in-hdr-brachy.pdf)
 - [ABS Consensus for medically inoperable endometrial.](https://doi.org/10.1016/j.brachy.2015.06.002)
 - [The EMBRACE II study: The outcome and prospect of two decades of evolution within the GEC-ESTRO GYN working group and the EMBRACE studies.](https://doi.org/10.1016/j.ctro.2018.01.001)
 
@@ -273,21 +273,21 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 3**
 
 <ul>
-<li>ABS cervix guidelines, Part I · General principles <small>(PDF)</small></li>
-<li>ABS cervix guidelines, Part II · HDR <small>(PDF)</small></li>
-<li>ABS cervix guidelines, Part III · LDR <small>(PDF)</small></li>
-<li>ABS · Interstitial brachytherapy for vaginal cancer <small>(PDF)</small></li>
-<li>EMBRACE-II / ESTRO EQD2 worksheet <small>(XLS)</small></li>
-<li><a href="https://doi.org/10.1016/j.ctro.2018.01.001" title="Week 3 - The Embrace-II Study.pdf">EMBRACE-II study</a> <small>(PDF)</small></li>
-<li>Equivalent doses in HDR brachytherapy <small>(PDF)</small></li>
-<li>GEC-ESTRO working group recommendations <small>(PDF)</small></li>
-<li>ICRU Report 38 · Intracavitary therapy reporting <small>(PDF)</small></li>
-<li>ICRU Report 89 · Cervix brachytherapy reporting <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1002/mp.15713" title="Week 3 - TG 303_MRI implementation in HDR brachy.pdf">TG-303 · MRI implementation in HDR brachytherapy</a> <small>(PDF)</small></li>
-<li><a href="https://doi.org/10.1016/j.brachy.2015.06.002" title="Week 3 - Treatment_of_Medically_Inoperable_Endometrial_Cancer.pdf">Treatment of medically inoperable endometrial cancer</a> <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-3-embrace-ii-estro-eqd2.xls">Week 3 -  EMBRACE-II ESTRO EQD2.xls</a></li>
+<li><a href="/assets/brachy-readings/week-3-a-simple-method-of-obtaining-equivalent-doses-for-use-in-hdr-brachy.pdf">Week 3 - A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-consensus-guidelines-for-interstitial-vaginal-cancer.pdf">Week 3 - ABS Consensus guidelines for interstitial vaginal cancer.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-part1-generalprinciples.pdf">Week 3 - ABS Guidelines_Carcinoma_Cervix_Part1_GeneralPrinciples.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-partii-hdr.pdf">Week 3 - ABS Guidelines_Carcinoma_Cervix_PartII_HDR.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-partiii-ldr.pdf">Week 3 - ABS Guidelines_Carcinoma_Cervix_PartIII_LDR.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-icru-report-38-dose-and-volume-specification-for-reportng-intracavitary-therapy-in-gynecology-aapm.pdf">Week 3 - ICRU_Report_38_Dose_and_Volume_Specification_for_Reportng_Intracavitary_Therapy_in_Gynecology_AAPM.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-icru-report-89.pdf">Week 3 - ICRU_Report_89.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-recommendations-for-gec-estro-working-group.pdf">Week 3 - Recommendations for GEC-ESTRO working group.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-tg-303-mri-implementation-in-hdr-brachy.pdf">Week 3 - TG 303_MRI implementation in HDR brachy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-the-embrace-ii-study.pdf">Week 3 - The Embrace-II Study.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-treatment-of-medically-inoperable-endometrial-cancer.pdf">Week 3 - Treatment_of_Medically_Inoperable_Endometrial_Cancer.pdf</a></li>
 </ul>
 
 **Supporting files**
@@ -300,7 +300,7 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (9)</summary><p></p><ul><li>ABS · Cervical cancer brachytherapy, Part I<small>ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li>ABS · Cervical cancer brachytherapy, Part II<small>ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li>ABS · Cervical cancer brachytherapy, Part III<small>ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li>ABS · Interstitial brachytherapy for vaginal cancer<small>ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li>Equivalent doses in HDR brachytherapy<small>A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li>Instructions for GYN radiobiology worksheets<small>instructions_radiobiology_spreadsheets.pdf</small></li><li>Varian · Ring and tandem treatment planning<small>Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li>Megan’s notes · Guidelines<small>Guidelines.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (9)</summary><p></p><ul><li>ABS · Cervical cancer brachytherapy, Part I<small>ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li>ABS · Cervical cancer brachytherapy, Part II<small>ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li>ABS · Cervical cancer brachytherapy, Part III<small>ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li>ABS · Interstitial brachytherapy for vaginal cancer<small>ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li>Equivalent doses in HDR brachytherapy<small>A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li>Instructions for GYN radiobiology worksheets<small>instructions_radiobiology_spreadsheets.pdf</small></li><li>Varian · Ring and tandem treatment planning<small>Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li>Megan’s notes · Guidelines<small>Guidelines.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 
 

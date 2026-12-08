@@ -34,17 +34,17 @@
 
 <a download href="/assets/chapter-references/5-8-hdr-shielding-program-safeguards-fmea-and-brachytherapy-plan-checks-749470.ris">Download reference library (.ris)</a>
 
-- Powerpoint: McGill HDR Shielding_2_final
-- TG 100
-- Brachytherapy events powerpoint
-- Brachy events – Fact sheet from US NRC
+- [Powerpoint: McGill HDR Shielding_2_final](/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf)
+- [AAPM TG-100 — Risk analysis and failure modes in radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
+- [Brachytherapy events powerpoint](/assets/brachy-readings/week-8-brachytherapy-events.pptx)
+- [Brachy events – Fact sheet from US NRC](/assets/brachy-readings/week-8-brachy-events-fact-sheet-from-us-nrc.pdf)
 
 ## Recommended Readings { #additional-readings }
 
-- McGinley Shielding Techniques for Rad Onc Facilities (Ch8)
-- NCRP 151
-- NCRP 49
-- AAPM TG-275 — physics plan and chart review, brachytherapy section
+- [McGinley Shielding Techniques for Rad Onc Facilities (Ch8)](/assets/brachy-readings/week-8-mcginley-shielding-techniques-for-radiation-oncology-facilitites.pdf)
+- [NCRP 151](/assets/brachy-readings/week-8-ncrp-report-no-151.pdf)
+- [NCRP Report 49 — structural shielding, including brachytherapy (section 7)](https://www.severin.su/wp-content/uploads/2020/01/ncrp-report-no-49-structural-shielding-design-and-evaluation-for-medical-use-of-x-rays-an.pdf)
+- [AAPM TG-275 — Physics plan and chart review](https://www.aapm.org/pubs/reports/detail.asp?docid=198)
 
 ## Suggested Practicum: { #practicum }
 
@@ -152,18 +152,18 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 ### Assigned readings and files { #assigned-files }
 
-**Assigned to this chapter**
+**Supplied course files · Week 8**
 
 <ul>
-<li><a href="https://www.ecfr.gov/current/title-49/part-173" title="Week 8 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf">49 CFR Part 173, Subpart I · Class 7 radioactive materials (2023 copy)</a> <small>(PDF)</small></li>
-<li>Brachytherapy events <small>(PPTX)</small></li>
-<li>Brachytherapy shielding problems <small>(PPTX)</small></li>
-<li>McGinley · Shielding Techniques for Radiation Oncology Facilities <small>(PDF)</small></li>
-<li>NCRP Report 151 · Structural shielding design <small>(PDF)</small></li>
-<li>TG-100 · FMEA guide <small>(PDF)</small></li>
-<li>TG-100 · Risk analysis methods <small>(PDF)</small></li>
-<li>TG-275 · Physics plan and chart review <small>(PDF)</small></li>
-<li>U.S. NRC · Brachytherapy events fact sheet <small>(PDF)</small></li>
+<li><a href="/assets/brachy-readings/week-8-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf">Week 8 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-brachy-events-fact-sheet-from-us-nrc.pdf">Week 8 - Brachy Events - Fact Sheet from US NRC.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-brachy-shielding-problems.pptx">Week 8 - Brachy shielding problems.pptx</a></li>
+<li><a href="/assets/brachy-readings/week-8-brachytherapy-events.pptx">Week 8 - Brachytherapy Events.pptx</a></li>
+<li><a href="/assets/brachy-readings/week-8-mcginley-shielding-techniques-for-radiation-oncology-facilitites.pdf">Week 8 - McGinley - Shielding Techniques for Radiation Oncology Facilitites.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-ncrp-report-no-151.pdf">Week 8 - NCRP Report No. 151.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-tg-100-risk-analysis-methods.pdf">Week 8 - TG-100 Risk Analysis Methods.pdf</a> — Risk analysis and failure modes in radiation therapy</li>
+<li><a href="/assets/brachy-readings/week-8-tg-275-chart-checks.pdf">Week 8 - TG-275 chart checks.pdf</a> — Physics plan and chart review</li>
+<li><a href="/assets/brachy-readings/week-8-tg100-2-fmea-guide.pdf">Week 8 - TG100 - 2-FMEA_Guide.pdf</a> — Implementation guide for failure modes and effects analysis</li>
 </ul>
 
 **Supporting files**
@@ -177,7 +177,7 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (9)</summary><p></p><ul><li>10 CFR Part 35 · 2024 course copy<small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li>AAPM MPPG 13.a · HDR brachytherapy, Part A<small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li>AAPM TG-59 · HDR treatment delivery<small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li>AAPM TG-56 · Brachytherapy physics practice<small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li>AAPM TG-160 · Radiation safety officer qualifications<small>TG 160 - RSO qualifications.pdf</small></li><li>Megan’s notes · NRC Regulations<small>NRC Regulations.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li><li>Mentor presentation · Brachytherapy events<small>Brachytherapy Events.pptx</small></li><li>Mentor presentation · Brachytherapy shielding problems<small>Brachy shielding problems.pptx</small></li></ul></details>
+<details class="course-sources"><summary>Supplemental teaching materials (9)</summary><p></p><ul><li>10 CFR Part 35 · 2024 course copy<small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li>AAPM MPPG 13.a · HDR brachytherapy, Part A<small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li>AAPM TG-59 · HDR treatment delivery<small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li>AAPM TG-56 · Brachytherapy physics practice<small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li>AAPM TG-160 · Radiation safety officer qualifications<small>TG 160 - RSO qualifications.pdf</small></li><li>Megan’s notes · NRC Regulations<small>NRC Regulations.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li><li>Mentor presentation · Brachytherapy events<small>Brachytherapy Events.pptx</small></li><li>Mentor presentation · Brachytherapy shielding problems<small>Brachy shielding problems.pptx</small></li></ul></details>
 
 
 

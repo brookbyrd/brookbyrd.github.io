@@ -6,21 +6,21 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-[Study Resources](#study-resources) · [Figure and table index](#figure-index)
+[Supplied course files](#supplied-course-files) · [Study Resources](#study-resources) · [Figure and table index](#figure-index)
 
 ## Chapters { #topics }
 
 Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Practice units](Flashcards/index.md#5.0-cards)
 
 <ol class="brachy-topics">
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span> <span><b>Remote afterloaders, daily QA and vaginal cylinders</b><small>Tests and tolerances · Cuff anatomy · Template-based and manual planning · Fractionation and prescription points</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/"><span class="chapter-number">5.2</span> <span><b>Source dosimetry</b><small>TG-43U1, MBDCA, source exchange QA and well chambers</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/"><span class="chapter-number">5.3</span> <span><b>GYN brachytherapy</b><small>Cervix, MRI, applicator commissioning, endometrial cancer and EQD2</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/"><span class="chapter-number">5.4</span> <span><b>Prostate brachytherapy</b><small>LDR and HDR implants, ultrasound QA</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/"><span class="chapter-number">5.5</span> <span><b>Breast irradiation</b><small>APBI and IORT</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/"><span class="chapter-number">5.6</span> <span><b>Interstitial, surface and ocular brachytherapy</b><small>Implant dosimetry systems, surface applicators and eye plaques</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/"><span class="chapter-number">5.7</span> <span><b>Radiopharmaceutical therapy</b><small>Licensing, medical use, patient release and shipping</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/"><span class="chapter-number">5.8</span> <span><b>HDR program safety</b><small>Shielding, safeguards, FMEA and plan checks</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-1-thumb.webp" width="68" height="52" alt=""> <span><b>Remote afterloaders, daily QA and vaginal cylinders</b><small>Tests and tolerances · Cuff anatomy · Template-based and manual planning · Fractionation and prescription points</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/"><span class="chapter-number">5.2</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-2-thumb.webp" width="68" height="52" alt=""> <span><b>Source dosimetry</b><small>TG-43U1, MBDCA, source exchange QA and well chambers</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/"><span class="chapter-number">5.3</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-3-thumb.webp" width="68" height="52" alt=""> <span><b>GYN brachytherapy</b><small>Cervix, MRI, applicator commissioning, endometrial cancer and EQD2</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/"><span class="chapter-number">5.4</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-4-thumb.webp" width="68" height="52" alt=""> <span><b>Prostate brachytherapy</b><small>LDR and HDR implants, ultrasound QA</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/"><span class="chapter-number">5.5</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-5-thumb.webp" width="68" height="52" alt=""> <span><b>Breast irradiation</b><small>APBI and IORT</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/"><span class="chapter-number">5.6</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-6-thumb.webp" width="68" height="52" alt=""> <span><b>Interstitial, surface and ocular brachytherapy</b><small>Implant dosimetry systems, surface applicators and eye plaques</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/"><span class="chapter-number">5.7</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-7-thumb.webp" width="68" height="52" alt=""> <span><b>Radiopharmaceutical therapy</b><small>Licensing, medical use, patient release and shipping</small></span></a></li>
+<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/"><span class="chapter-number">5.8</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-8-thumb.webp" width="68" height="52" alt=""> <span><b>HDR program safety</b><small>Shielding, safeguards, FMEA and plan checks</small></span></a></li>
 </ol>
 
 ---
@@ -167,10 +167,10 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 ### 5.0 Radiation Units
 
 - [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure)
-- [AAPM TG-43U1](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- [AAPM TG-43U1 — Updated protocol for calculating dose in water](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 - [10 CFR Part 20 definitions and units](https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A)
 - [AAPM Report 229 — High-energy source dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=148)
-- [AAPM TG-138 — Source-strength and dosimetry uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
+- [AAPM TG-138 — Uncertainty in photon-emitting source dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
 - [NIST XCOM — Photon cross-section data](https://www.nist.gov/pml/xcom-photon-cross-sections-database)
 - [AAPM MPPG 13.a Part A — Calibration and units](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 
@@ -178,79 +178,79 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 ### 5.1 Remote afterloaders, daily QA and vaginal cylinders
 
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- [AAPM TG-59 — HDR brachytherapy treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 - MPPG 13.a, HDR brachytherapy · [Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [Part B](https://doi.org/10.1002/acm2.70118)
-- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
-- ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy
+- [Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B](https://search.worldcat.org/isbn/9781451182453)
+- [ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy](/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf)
 
 <a download href="/assets/chapter-references/5-1-remote-afterloaders-daily-qa-and-vaginal-cylinders-1ab921.ris">Download reference library (.ris)</a>
 
 ### 5.2 Source dosimetry
 
-- [TG 43 U1 (2004)](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
-- TG 43 original (1995) (section III only)
-- [TG 186 MBDCA](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
-- Khan, Chapter 15.2
-- TG 40 – Comprehensive QA for Rad Onc (afterloader section only)
-- TG 56 – Brachy code of practice
-- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- [AAPM TG-43U1 — Updated protocol for calculating dose in water](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- [AAPM TG-43 — Dose calculation for interstitial brachytherapy sources (section III)](https://www.aapm.org/pubs/reports/detail.asp?docid=50)
+- [AAPM TG-186 — Model-based brachytherapy dose calculations](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
+- [Khan, Chapter 15.2](https://search.worldcat.org/isbn/9781451182453)
+- [AAPM TG-40 — Comprehensive quality assurance in radiation oncology (afterloader section)](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
+- [AAPM TG-56 — Code of practice for brachytherapy physics](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
+- [AAPM TG-59 — HDR brachytherapy treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
 <a download href="/assets/chapter-references/5-2-tg-43u1-mbdca-source-exchange-qa-and-well-chambers-765e8e.ris">Download reference library (.ris)</a>
 
 ### 5.3 GYN brachytherapy
 
-- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles
-- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR
-- Khan Chapter 15.6-15.7
-- [AAPM TG 303: MRI implementation in HDR brachy](https://doi.org/10.1002/mp.15713)
-- ABS Consensus guidelines for interstitial vaginal cancer
-- Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy
+- [ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles](/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-part1-generalprinciples.pdf)
+- [ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR](/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-partii-hdr.pdf)
+- [Khan Chapter 15.6-15.7](https://search.worldcat.org/isbn/9781451182453)
+- [AAPM TG-303 — MRI implementation in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
+- [ABS Consensus guidelines for interstitial vaginal cancer](/assets/brachy-readings/week-3-abs-consensus-guidelines-for-interstitial-vaginal-cancer.pdf)
+- [Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy](/assets/brachy-readings/week-3-recommendations-for-gec-estro-working-group.pdf)
 
 <a download href="/assets/chapter-references/5-3-cervical-brachytherapy-mri-applicator-commissioning-endometrial-cancer-and-eqd2-47e666.ris">Download reference library (.ris)</a>
 
 ### 5.4 Prostate brachytherapy
 
-- TG 64 Permanent prostate seed implants
-- [TG 128 (QA for prostate brachy ultrasound)](https://doi.org/10.1118/1.3006337)
-- ABS consensus guidelines for HDR prostate brachy
-- ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.
+- [AAPM TG-64 — Permanent prostate seed implant physics](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
+- [AAPM TG-128 — QA of prostate brachytherapy ultrasound systems](https://www.aapm.org/pubs/reports/detail.asp?docid=117)
+- [ABS consensus guidelines for HDR prostate brachy](/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf)
+- [ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.](/assets/brachy-readings/week-4-abs-guidelines-on-trus-guided-permanent-prostate-seed-implants.pdf)
 
 <a download href="/assets/chapter-references/5-4-prostate-brachytherapy-ldr-and-hdr-and-ultrasound-qa-135213.ris">Download reference library (.ris)</a>
 
 ### 5.5 Breast irradiation
 
 - [ABS guidelines for accelerated partial breast (B. Anderson et al., 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
-- RTOG 0413/NSABP B39 protocol (sections 11-14)
+- [RTOG 0413/NSABP B39 protocol (sections 11-14)](/assets/brachy-readings/week-5-rtog-0413-nsab39-protocol.pdf)
 - [APBI: A review of available techniques (Njeh et al)](https://doi.org/10.1186/1748-717X-5-90)
 
 <a download href="/assets/chapter-references/5-5-apbi-and-iort-9a4bf4.ris">Download reference library (.ris)</a>
 
 ### 5.6 Interstitial, surface and ocular brachytherapy
 
-- Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
+- [Khan, section 15.4](https://search.worldcat.org/isbn/9781451182453) or [Perez & Brady, chapter 22, “Interstitial Implantation”](https://www.ncbi.nlm.nih.gov/nlmcatalog/101311092) (Manchester, Quimby and Paris systems).
 - [Aspects of dosimetry and clinical practice of skin brachytherapy: The ABS working group report.](https://doi.org/10.1016/j.brachy.2015.06.005)
 - [ABS consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma.](https://doi.org/10.1016/j.brachy.2013.11.008)
-- TG 129
-- TG 221
+- [AAPM TG-129 — Dosimetry of iodine-125 and palladium-103 COMS eye plaques](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
+- [AAPM TG-221 — Clinical physics and QA for ocular plaque brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
 
 <a download href="/assets/chapter-references/5-6-interstitial-implant-dosimetry-systems-surface-brachytherapy-and-eye-plaques-bf10dc.ris">Download reference library (.ris)</a>
 
 ### 5.7 Radiopharmaceutical therapy
 
-- AAPM Report 144 (Y-90) or [MPPG 14.a](https://doi.org/10.1002/acm2.14157)
+- [AAPM TG-144 — yttrium-90 microsphere dosimetry, imaging and QA](/assets/brachy-readings/week-7-tg-144-y90.pdf) or [MPPG 14.a — medical physics practice for Y-90 microsphere radioembolization](https://doi.org/10.1002/acm2.14157)
 - [NRC 10 CFR 20](https://www.ecfr.gov/current/title-10/part-20)
 - [NRC 10 CFR 35](https://www.ecfr.gov/current/title-10/part-35)
-- [DOT 49 CFR 173, Subpart I](https://www.ecfr.gov/current/title-49/part-173)
-- NUREG appendix U, V9, revision 2
+- [DOT 49 CFR Part 173, Subpart I — radioactive materials transport](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I)
+- [NUREG appendix U, V9, revision 2](/assets/brachy-readings/week-7-nureg-1556-appendix-u.pdf)
 
 <a download href="/assets/chapter-references/5-7-radiopharmaceutical-therapy-licensing-medical-use-patient-release-and-shipping-3a1cd1.ris">Download reference library (.ris)</a>
 
 ### 5.8 HDR program safety
 
-- Powerpoint: McGill HDR Shielding_2_final
-- TG 100
-- Brachytherapy events powerpoint
-- Brachy events – Fact sheet from US NRC
+- [Powerpoint: McGill HDR Shielding_2_final](/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf)
+- [AAPM TG-100 — Risk analysis and failure modes in radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
+- [Brachytherapy events powerpoint](/assets/brachy-readings/week-8-brachytherapy-events.pptx)
+- [Brachy events – Fact sheet from US NRC](/assets/brachy-readings/week-8-brachy-events-fact-sheet-from-us-nrc.pdf)
 
 <a download href="/assets/chapter-references/5-8-hdr-shielding-program-safeguards-fmea-and-brachytherapy-plan-checks-749470.ris">Download reference library (.ris)</a>
 
@@ -267,11 +267,106 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 ---
 
-### Supplied readings and teaching files
+<span id="supplied-readings-and-teaching-files"></span>
 
-<details class="course-sources"><summary>Supplied course files (3)</summary><p></p><ul><li>AAPM TG-43U1 · Revised dosimetry protocol<small>Week 7 - TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</small></li><li>Megan’s notes · Brachytherapy Dosimetry<small>Brachytherapy Dosimetry.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1<small>Week 7 - MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
+## Supplied course files { #supplied-course-files }
 
-Brook’s R5 reading slides · Brook’s weekly reading notes
+<details class="course-sources"><summary>Week 1 · 6 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-1-abs-compendium-of-fractionation-choices-for-gyn-hdr.pdf">Week 1 - ABS compendium of fractionation choices for GYN HDR.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf">Week 1 - ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf">Week 1 - MPPG13 a  HDR brachytherapy  part A.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-b.pdf">Week 1 - MPPG13 a  HDR brachytherapy  part B.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf">Week 1 - PORTEC2 Nout et al_Lancet_2010.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf">Week 1 - TG 59_HDR brachytherapy treatment delivery.pdf</a></li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 2 · 14 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-2-brachy-dose-calc-assignment.docx">Week 2 - Brachy Dose Calc Assignment.docx</a></li>
+<li><a href="/assets/brachy-readings/week-2-dose-calc-for-photon-emitting-brachy-sources-over-50kev.pdf">Week 2 - Dose calc for photon-emitting brachy sources over 50keV.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-tg-138-dose-analysis-for-photon-emitting-brachytherapy-sources.pdf">Week 2 - TG 138_dose analysis for photon emitting brachytherapy sources.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-tg-181-dose-calibrators.pdf">Week 2 - TG 181 dose calibrators.pdf</a> — Selecting, calibrating and testing radionuclide calibrators</li>
+<li><a href="/assets/brachy-readings/week-2-tg-186-model-based-brachy-dose-calc.pdf">Week 2 - TG 186_ model-based brachy dose calc.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-tg-372-2023-mbdca.pdf">Week 2 - TG 372 (2023) MBDCA.pdf</a> — Commissioning model-based brachytherapy dose algorithms</li>
+<li><a href="/assets/brachy-readings/week-2-tg-40-comprehensive-qa-for-radiation-oncology.pdf">Week 2 - TG 40 - Comprehensive QA for Radiation Oncology.pdf</a> — Comprehensive quality assurance in radiation oncology</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-1995-dosimetry-of-interstitial-brachytherapy-sources.pdf">Week 2 - TG 43 (1995)_dosimetry of interstitial brachytherapy sources.pdf</a> — Original interstitial-source dose formalism</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2004-revised-protocol-for-brachytherapy-dose-calculations.pdf">Week 2 - TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</a> — Updated TG-43 dose calculation protocol</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2005-dose-specification-for-pd103-and-i125.pdf">Week 2 - TG 43 (2005)_dose specification for Pd103 and I125.pdf</a> — Impact on dose specification for Pd-103 and I-125</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2007-supplement-to-2004-protocol.pdf">Week 2 - TG 43 (2007)_supplement to 2004 protocol.pdf</a> — First supplement of low-energy source datasets</li>
+<li><a href="/assets/brachy-readings/week-2-tg-43-2017-u1-supplement-2.pdf">Week 2 - TG 43 (2017) U1 supplement 2.pdf</a> — Second supplement of low-energy source datasets</li>
+<li><a href="/assets/brachy-readings/week-2-tg-56-code-of-practice-for-brachytherapy-physics.pdf">Week 2 - TG 56_code of practice for brachytherapy physics.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-2-third-party-brachytherapy-source-calibrations-and-physicist-responsibilities-report-of.pdf">Week 2 - Third‐party brachytherapy source calibrations and physicist responsibilities  Report of.pdf</a></li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 3 · 12 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-3-embrace-ii-estro-eqd2.xls">Week 3 -  EMBRACE-II ESTRO EQD2.xls</a></li>
+<li><a href="/assets/brachy-readings/week-3-a-simple-method-of-obtaining-equivalent-doses-for-use-in-hdr-brachy.pdf">Week 3 - A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-consensus-guidelines-for-interstitial-vaginal-cancer.pdf">Week 3 - ABS Consensus guidelines for interstitial vaginal cancer.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-part1-generalprinciples.pdf">Week 3 - ABS Guidelines_Carcinoma_Cervix_Part1_GeneralPrinciples.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-partii-hdr.pdf">Week 3 - ABS Guidelines_Carcinoma_Cervix_PartII_HDR.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-abs-guidelines-carcinoma-cervix-partiii-ldr.pdf">Week 3 - ABS Guidelines_Carcinoma_Cervix_PartIII_LDR.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-icru-report-38-dose-and-volume-specification-for-reportng-intracavitary-therapy-in-gynecology-aapm.pdf">Week 3 - ICRU_Report_38_Dose_and_Volume_Specification_for_Reportng_Intracavitary_Therapy_in_Gynecology_AAPM.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-icru-report-89.pdf">Week 3 - ICRU_Report_89.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-recommendations-for-gec-estro-working-group.pdf">Week 3 - Recommendations for GEC-ESTRO working group.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-tg-303-mri-implementation-in-hdr-brachy.pdf">Week 3 - TG 303_MRI implementation in HDR brachy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-the-embrace-ii-study.pdf">Week 3 - The Embrace-II Study.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-3-treatment-of-medically-inoperable-endometrial-cancer.pdf">Week 3 - Treatment_of_Medically_Inoperable_Endometrial_Cancer.pdf</a></li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 4 · 5 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf">Week 4 - ABS guidelines on HDR prostate brachy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-abs-guidelines-on-trus-guided-permanent-prostate-seed-implants.pdf">Week 4 - ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf">Week 4 - TG 128_QA for prostate brachytherapy ultrasound.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-tg-137-dose-prescriptions-for-psi.pdf">Week 4 - TG 137_dose prescriptions for PSI.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-4-tg-64-permanent-prostate-seed-implant-brachytherapy.pdf">Week 4 - TG 64_permanent prostate seed implant brachytherapy.pdf</a></li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 5 · 6 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-5-abs-consessus-statement-on-iort.pdf">Week 5 - ABS consessus statement on IORT.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-abs-guidelines-for-accelerated-partial-breast.pdf">Week 5 - ABS Guidelines for accelerated partial breast.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-apbi-a-review-njeh-et-al.pdf">Week 5 - APBI_A review (Njeh et al).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-present-state-and-issues-in-iort-physics-hensley.pdf">Week 5 - Present state and issues in IORT physics (Hensley).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-rtog-0413-nsab39-protocol.pdf">Week 5 - RTOG 0413:NSAB39_Protocol.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-5-tg-72-iort.pdf">Week 5 - TG 72 IORT.pdf</a> — Commissioning and QA of mobile electron IORT systems</li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 6 · 6 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-6-abs-consensus-on-plaques-brachyhterapy.pdf">Week 6 - ABS consensus on plaques brachyhterapy.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-6-icru-58-interstitial-reporting.pdf">Week 6 - ICRU 58_Interstitial_Reporting.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-6-tg-129-2012-dosimetry-of-125i-and-103pd-coms-eye-plaques-for-intraocular-tumors.pdf">Week 6 - TG 129 (2012) - Dosimetry of 125I and 103Pd COMS eye plaques for intraocular tumors.pdf</a> — Dosimetry of iodine-125 and palladium-103 COMS eye plaques</li>
+<li><a href="/assets/brachy-readings/week-6-tg-167-2016-guidelines-by-the-aapm-and-gec-estro-on-the-use-of-innovative-brachytherapy-devices-and.pdf">Week 6 - TG 167 (2016) - Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf</a> — Evaluating innovative brachytherapy devices</li>
+<li><a href="/assets/brachy-readings/week-6-tg-221-2020-aapm-recommendations-on-medical-physics-practices-for-ocular-plaque-brachytherapy.pdf">Week 6 - TG 221 (2020) - AAPM recommendations on medical physics practices for ocular plaque brachytherapy .pdf</a> — Clinical physics and QA for ocular plaque brachytherapy</li>
+<li><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf">Week 6 - TG 253 (2020) - Surface brachy, Joint report of the AAPM and the GEC‐ESTRO.pdf</a> — Surface brachytherapy applicators and dosimetry</li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 7 · 15 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-7-10-cfr-part-20-standards-for-protection-against-radiation.docx">Week 7 - 10 CFR PART 20 STANDARDS FOR PROTECTION AGAINST RADIATION.docx</a></li>
+<li><a href="/assets/brachy-readings/week-7-10-cfr-part-35-medical-use-of-byproduct-material.docx">Week 7 - 10 CFR PART 35 MEDICAL USE OF BYPRODUCT MATERIAL.docx</a></li>
+<li><a href="/assets/brachy-readings/week-7-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf">Week 7 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-basic-of-physics-and-radiobiology-of-radiopharmaceutial-therapies-english-et-al.pdf">Week 7 - Basic of Physics and Radiobiology of Radiopharmaceutial Therapies (English et al).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-love-et-al-acr-acnm-astro-snmmi-practice-parameter-for-lu-177.pdf">Week 7 - Love et al ACR_ACNM_ASTRO_SNMMI_practice parameter for Lu-177.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-mppg-14a.pdf">Week 7 - MPPG 14a.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-nureg-1556-appendix-u.pdf">Week 7 - NUREG-1556, Appendix U.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-patient-release-and-instructions-for-lutetium-10.pdf">Week 7 - Patient_release_and_instructions_for_lutetium.10.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-practical-recommendations-for-ra223-treatment-of-metastatic-castration-resistant-prostate-cancer-du-et-al.pdf">Week 7 - Practical recommendations for Ra223 treatment of metastatic castration-resistant prostate cancer Du et al.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-ra223-xofigo-training-slide-deck-usa-final-v1-1-2-pdf.pdf">Week 7 - Ra223 Xofigo Training Slide Deck USA Final _V1.1_2_PDF.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf">Week 7 - sisson-et-al-2011-radiation-safety-in-the-treatment-of-patients-with-thyroid-diseases-by-radioiodine-131i-practice.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-7-tg-144-y90.pdf">Week 7 - TG 144 (Y90).pdf</a> — Yttrium-90 liver microsphere dosimetry, imaging and QA</li>
+<li><a href="/assets/brachy-readings/week-7-tg-149-ivbt-dose-calc.pdf">Week 7 - TG 149 (IVBT dose calc).pdf</a> — Dose calculation for intravascular brachytherapy</li>
+<li><a href="/assets/brachy-readings/week-7-tg-160-rso-qualifications.pdf">Week 7 - TG 160 - RSO Qualifications.pdf</a> — Radiation safety officer qualifications</li>
+<li><a href="/assets/brachy-readings/week-7-tg-60-intravascular-brachytherapy.pdf">Week 7 - TG 60_intravascular brachytherapy.pdf</a></li>
+</ul></details>
+
+<details class="course-sources"><summary>Week 8 · 9 assigned files</summary><ul>
+<li><a href="/assets/brachy-readings/week-8-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf">Week 8 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-brachy-events-fact-sheet-from-us-nrc.pdf">Week 8 - Brachy Events - Fact Sheet from US NRC.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-brachy-shielding-problems.pptx">Week 8 - Brachy shielding problems.pptx</a></li>
+<li><a href="/assets/brachy-readings/week-8-brachytherapy-events.pptx">Week 8 - Brachytherapy Events.pptx</a></li>
+<li><a href="/assets/brachy-readings/week-8-mcginley-shielding-techniques-for-radiation-oncology-facilitites.pdf">Week 8 - McGinley - Shielding Techniques for Radiation Oncology Facilitites.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-ncrp-report-no-151.pdf">Week 8 - NCRP Report No. 151.pdf</a></li>
+<li><a href="/assets/brachy-readings/week-8-tg-100-risk-analysis-methods.pdf">Week 8 - TG-100 Risk Analysis Methods.pdf</a> — Risk analysis and failure modes in radiation therapy</li>
+<li><a href="/assets/brachy-readings/week-8-tg-275-chart-checks.pdf">Week 8 - TG-275 chart checks.pdf</a> — Physics plan and chart review</li>
+<li><a href="/assets/brachy-readings/week-8-tg100-2-fmea-guide.pdf">Week 8 - TG100 - 2-FMEA_Guide.pdf</a> — Implementation guide for failure modes and effects analysis</li>
+</ul></details>
 
 ## Helpful External Links: { #helpful-external-links }
 
@@ -297,9 +392,9 @@ Brook’s R5 reading slides · Brook’s weekly reading notes
 
 ### Related reading
 
-- [Radiation quantities and units](5.0.%20Radiation%20Units/index.md)
-- [Source exchange and independent verification](5.3.%20Source%20Exchange/index.md#study-summary)
-- [Gynecologic applicators, MRI, and EQD2](5.5.%20Gyn%20Brachy/index.md#study-summary)
+- [5.0 Radiation quantities and units](5.0.%20Radiation%20Units/index.md)
+- [5.2 Source exchange and independent verification](5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md)
+- [5.3 Gynecologic applicators, MRI, and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md)
 
 ---
 
