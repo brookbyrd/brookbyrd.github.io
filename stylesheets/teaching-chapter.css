@@ -10,9 +10,16 @@ article.md-typeset.eyeview-chapter figcaption {font:inherit; font-size:.78rem; t
 
 
 /* Give each major section a visible boundary in both reading modes. */
+article.eyeview-chapter { --chapter-divider: #427c78; }
+[data-md-color-scheme="slate"] article.eyeview-chapter { --chapter-divider: #76aba7; }
+article.md-typeset.eyeview-chapter hr {
+  height: 0;
+  border: 0;
+  border-top: 1px solid var(--chapter-divider);
+}
 article.md-typeset.eyeview-chapter > h2 {
   border-bottom: 0;
-  border-top: 1px solid var(--md-default-fg-color--lighter);
+  border-top: 1px solid var(--chapter-divider);
   padding: .85rem 0 0;
 }
 article.md-typeset.eyeview-chapter > hr:has(+ h2) {
