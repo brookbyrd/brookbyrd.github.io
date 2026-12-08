@@ -22,10 +22,6 @@
 
 
 ## 1 Topic { #topic }
-- Compare temporary HDR implants and permanent LDR seeds by delivery method and dose evaluation.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a></figure>
 
@@ -46,35 +42,14 @@
 
 
 ### 4.1 HDR and permanent seed pathways { #hdr-and-permanent-seed-pathways }
-- HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.
-- The patient is positioned, the prostate and nearby structures are imaged, catheters are inserted through a template or freehand approach, and the applicator geometry is reconstructed for planning.
-- The physicist checks catheter identity, tip locations, dwell positions, channel assignments, target/OAR contours, optimization, and delivery parameters.
-- Each insertion and image set creates a geometry-specific plan; if the applicators are repositioned, the prior plan cannot simply be reused without verifying the geometry.
-- Permanent seed implants use many low-activity sources left in the prostate.
-- Isotope choice affects half-life, photon energy, dose-rate history, implant workflow, and follow-up.
-- Common sources include I-125, Pd-103, and Cs-131.
-- Source strength and dosimetry parameters must match the seed model and calibration convention.
-- Post-implant imaging and dosimetry assess the delivered implant; ultrasound-based intraoperative planning and CT-based post-implant analysis answer different questions.
-- HDR and LDR prescriptions, margins, and constraints are guideline- and protocol-specific.
-- Avoid transplanting a numeric constraint from one regimen to another.
-- Review the physician’s written prescription, risk group, prior treatment, target definition, urethra, rectum, bladder, and any relevant treatment history.
 
-- **Read alongside** [ABS prostate consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/) · [AAPM TG-64, Permanent Prostate Seed Implant Brachytherapy](https://www.aapm.org/pubs/reports/default.asp?s=Prostate+Seed) · [AAPM TG-137, Dose Prescription and Reporting for Permanent Prostate Implants](https://aapm.org/pubs/reports/default.asp?s=Dose+Prescription)
+In permanent prostate brachytherapy, implanted radioactive seeds deliver dose as they decay. TG-64 covers source selection, implant planning and evaluation of the implant after placement. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+In HDR planning the source travels through implanted catheters. Varying dwell times changes target coverage and the dose to adjacent organs. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.2 Postimplant evaluation and reporting { #postimplant-evaluation-and-reporting }
-| Metric | Meaning in a named structure |
-| --- | --- |
-| D90 | Dose received by 90% of the volume |
-| V100 | Volume or percentage receiving at least the prescription dose |
-| V150 | Volume or percentage receiving at least 150% of prescription |
 
-- **HDR:** Review catheter and dwell reconstruction, estimate how geometry changes would affect the plan, and compare dose-volume measures after re-optimization.
-- **Permanent seeds:** Use TG-137 to understand imaging modality, timing, contouring, seed localization and reporting. Edema and seed localization can change apparent coverage between studies.
-- **Reporting discipline:** State the structure, dose units, whether volume is relative or absolute, and the imaging time point when comparing plans.
-
----
-
+D90 is the dose received by 90% of the prostate volume. V100 is the fraction of the prostate receiving at least the prescription dose. One reports dose and the other reports volume. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -83,4 +58,7 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-4-tg-64-permanent-prostate-seed-implant-brachytherapy.pdf#page=1">AAPM TG-64, permanent prostate seed implants, PDF p. 1</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf#page=7">ABS, HDR prostate brachytherapy, PDF p. 7</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-4-tg-137-dose-prescriptions-for-psi.pdf#page=5">AAPM TG-137, postimplant evaluation, PDF p. 5</a></li>
 </ol>

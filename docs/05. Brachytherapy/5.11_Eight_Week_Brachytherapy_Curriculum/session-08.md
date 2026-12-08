@@ -57,21 +57,9 @@
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Shielding design starts with the room layout, source travel range, workload, treatment time, occupancy, distance to occupied locations, neighboring area classification, and the applicable dose-design goals.
+In the supplied HDR example, required barrier transmission is proportional to the design goal and the square of the source-to-point distance, and inversely proportional to weekly workload and occupancy. The workload depends on source activity and treatment time. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
-- Unlike a fixed radiotherapy beam, an HDR source may travel through a variety of dwell positions, so the design must evaluate the credible positions and directions that could send radiation toward each barrier.
-
-- Include primary radiation, leakage, scatter, penetrations, and the source’s decay over the workload period.
-
-- Barrier transmission and material data should follow the selected shielding methodology and current report.
-
-- A simplified inverse-square relationship helps explain why distance matters: unshielded dose rate falls approximately as 1/r² for a point source in free space.
-
-- Barrier attenuation then reduces transmission according to the material and beam quality.
-
-- This relation is not a room-design calculation by itself.
-
-- Use NCRP shielding methodology and a qualified shielding designer; verify the completed installation with a radiation survey and document assumptions and occupancy.
+The lecture example uses a 10 Ci iridium-192 source and 250 minutes of treatment per week. With a weekly workload of 19.2 cGy at 1 m, a point 2 m away, full occupancy and a design goal of 0.04 cGy per week, the required transmission is approximately 0.008. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 </details>
 
@@ -84,39 +72,27 @@
 ## 2. HDR program safeguards { #safety-considerations-and-safeguards-for-starting-an-hdr-program }
 
 
-<figure id="fig-mppg13b-t1" class="chapter-figure atlas-figure"><figcaption><strong>2.1 Imaging at each stage of HDR treatment.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t1.png" aria-label="Enlarge Imaging at each stage of HDR treatment"><img loading="lazy" src="/assets/brachy-study/mppg13b-t1.png" alt="Imaging at each stage of HDR treatment"></a></figure>
+<figure id="fig-mppg13b-t1" class="chapter-figure atlas-figure"><figcaption><strong>2.1 Imaging at each stage of HDR treatment.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t1.png" aria-label="Enlarge Imaging at each stage of HDR treatment"><img loading="lazy" src="/assets/brachy-study/mppg13b-t1.png" alt="Imaging at each stage of HDR treatment"></a></figure>
 
 ## 3. Failure modes and brachytherapy events { #fmea-brachytherapy-events-and-program-safety }
 
-In failure modes and effects analysis, the risk priority number is the product of occurrence, severity and detectability scores. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
+In failure modes and effects analysis, the risk priority number is the product of occurrence, severity and detectability scores. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
-<section class="rotation-notes"><h3>Risk analysis</h3><div class="notes-spread"><table><thead><tr><th scope="col">FMEA factor</th><th scope="col">Question to ask</th></tr></thead><tbody><tr><th scope="row">Occurrence</th><td>How often might the failure happen?</td></tr><tr><th scope="row">Severity</th><td>What would the consequence be if the failure reached the patient?</td></tr><tr><th scope="row">Detectability</th><td>How likely is the failure to escape the existing checks?</td></tr></tbody></table><figure id="fig-r5-slide-124" class="chapter-figure"><figcaption><strong>3.1 Ranking failure modes.</strong> Huq et al., TG-100, Table II, p. 4222.  <small>R5 Reading Notes, slide 124.</small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-124.png" aria-label="Enlarge Ranking failure modes"><img loading="lazy" src="/assets/brachy-study/r5-slide-124.png" alt="Ranking failure modes"></a></figure></div></section>
+<section class="rotation-notes"><h3>Risk analysis</h3><div class="notes-spread"><table><thead><tr><th scope="col">FMEA factor</th><th scope="col">Question to ask</th></tr></thead><tbody><tr><th scope="row">Occurrence</th><td>How often might the failure happen? <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></td></tr><tr><th scope="row">Severity</th><td>What would the consequence be if the failure reached the patient? <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></td></tr><tr><th scope="row">Detectability</th><td>How likely is the failure to escape the existing checks? <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></td></tr></tbody></table><figure class="chapter-figure" id="fig-r5-slide-124"><figcaption><strong>3.1 Ranking failure modes.</strong> Huq et al., TG-100, Table II, p. 4222.  <small>R5 Reading Notes, slide 124.</small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a aria-label="Enlarge Ranking failure modes" href="/assets/brachy-study/r5-slide-124.png"><img alt="Ranking failure modes" loading="lazy" src="/assets/brachy-study/r5-slide-124.png"/></a></figure></div></section>
 
-<figure id="fig-liu-jones-hdr-fmea-t4" class="chapter-figure atlas-figure"><figcaption><strong>3.2 Scored failure modes in gynecologic HDR.</strong> <small><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" aria-label="Enlarge Scored failure modes in gynecologic HDR"><img loading="lazy" src="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" alt="Scored failure modes in gynecologic HDR"></a></figure>
+<figure id="fig-liu-jones-hdr-fmea-t4" class="chapter-figure atlas-figure"><figcaption><strong>3.2 Scored failure modes in gynecologic HDR.</strong> <small><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></small> <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></figcaption><a href="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" aria-label="Enlarge Scored failure modes in gynecologic HDR"><img loading="lazy" src="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" alt="Scored failure modes in gynecologic HDR"></a></figure>
 
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- AAPM TG-100 frames quality management around the actual clinical process.
+The risk priority number is the product of occurrence, severity and detectability scores. TG-100 describes it as a relative ranking of the risk associated with an undetected failure mode. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
-- Start with a process map; list failure modes at each step; identify causes and effects; review existing controls; and prioritize additional actions by risk.
-
-- A traditional risk priority number combines occurrence, severity, and detectability, but the number is a discussion aid rather than a substitute for clinical judgment.
-
-- A low-frequency catastrophic failure can still deserve strong controls.
-
-- Useful HDR failure-mode examples include wrong patient or treatment site, incorrect applicator or source channel, stale source strength, inaccurate reconstruction, mismatched plan-to-console transfer, incomplete source retraction, and failure to recognize a radiation monitor alarm.
-
-- For each, ask: where could the failure begin, which independent check can detect it, and what system change would prevent recurrence?
-
-- Near misses and good catches should be reviewed for process learning, not simply assigned blame.
-
-- Regulatory reporting is separate from internal quality improvement and must be evaluated under current requirements.
+The supplied regulation sets separate medical-event criteria for permanent implant brachytherapy. For other administrations, the applicable dose and deviation criteria must be read together with the type of event. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
 </details>
 
-<figure id="fig-tg100-fig1" class="chapter-figure"><figcaption><strong>3.3 Reading a fault tree.</strong> <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a></figure>
+<figure id="fig-tg100-fig1" class="chapter-figure"><figcaption><strong>3.3 Reading a fault tree.</strong> <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small> <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup></figcaption><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -126,19 +102,19 @@ In failure modes and effects analysis, the risk priority number is the product o
 
 ## 4. Independent plan checks { #independent-plan-checks-informed-by-fmea }
 
-TG-275 uses risk analysis to prioritize checks during physics plan and chart review. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
+TG-275 uses risk analysis to prioritize checks during physics plan and chart review. <sup><a href="#source-10" aria-label="Reference 10">[10]</a></sup>
 
-<figure id="fig-tg59-t16" class="chapter-figure atlas-figure"><figcaption><strong>4.1 HDR pretreatment safety checks.</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></figcaption><a href="/assets/brachy-study/tg59-t16.png" aria-label="Enlarge HDR pretreatment safety checks"><img loading="lazy" src="/assets/brachy-study/tg59-t16.png" alt="HDR pretreatment safety checks"></a></figure>
+<figure id="fig-tg59-t16" class="chapter-figure atlas-figure"><figcaption><strong>4.1 HDR pretreatment safety checks.</strong> Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-11" aria-label="Reference 11">[11]</a></sup></figcaption><a href="/assets/brachy-study/tg59-t16.png" aria-label="Enlarge HDR pretreatment safety checks"><img loading="lazy" src="/assets/brachy-study/tg59-t16.png" alt="HDR pretreatment safety checks"></a></figure>
 
 ## Clinical discussion
 
 ### Radiation safety summary
 
-- Connect each safeguard to a failure mode and an independent check. Record the assumptions supporting the shielding design and survey.
+The supplied regulation sets separate medical-event criteria for permanent implant brachytherapy. For other administrations, the applicable dose and deviation criteria must be read together with the type of event. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>Organize brachytherapy QA around source strength, applicator geometry, treatment planning and the transfer of information into delivery.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>Connect the written prescription, reconstruction, source-path connections, treatment delivery and post-treatment checks in an HDR workflow.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156">TG-100</a></th><td>Use a process map to identify failure modes, then distinguish their causes, effects, likelihood and ability to escape detection.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=198">TG-275</a></th><td>Use the report’s gynecologic HDR review to prioritize checks that can detect high-risk errors before treatment.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Describe the radiation safety officer’s authority and responsibilities in a medical program’s incident response.</td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Identify when imaging verifies an implant during an HDR course.</td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>TG-56 organizes quality assurance around program goals, equipment and clinical practice, including patient and staff safety. <sup><a href="#source-12" aria-label="Reference 12">[12]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-13" aria-label="Reference 13">[13]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156">TG-100</a></th><td>The risk priority number is the product of occurrence, severity and detectability scores. TG-100 describes it as a relative ranking of the risk associated with an undetected failure mode. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=198">TG-275</a></th><td>TG-275 applies risk analysis to physics plan and chart review. Its brachytherapy analysis specifically addresses gynecologic HDR treatments, alongside separate photon and proton external-beam analyses. <sup><a href="#source-14" aria-label="Reference 14">[14]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>The report discusses the training and experience of the radiation safety officer responsible for a medical radiation protection program. <sup><a href="#source-15" aria-label="Reference 15">[15]</a></sup></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Table 1 distinguishes imaging recommendations by treatment site and by the purpose of imaging the applicator. <sup><a href="#source-16" aria-label="Reference 16">[16]</a></sup></td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
@@ -186,10 +162,19 @@ TG-275 uses risk analysis to prioritize checks during physics plan and chart rev
 
 <ol class="chapter-references-list">
 <li id="source-1">R5 Reading Notes, slide 128</li>
-<li id="source-2"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a></li>
-<li id="source-3">R5 Reading Notes, slide 124</li>
-<li id="source-4"><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a></li>
-<li id="source-5"><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a></li>
-<li id="source-6"><a href="/assets/brachy-readings/week-8-tg-275-chart-checks.pdf#page=2">AAPM TG-275, strategies for effective physics plan and chart review</a></li>
-<li id="source-7"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=59">McGill, Radiation Oncology Shielding, HDR brachytherapy, PDF pp. 59–60</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=62">McGill, Radiation Oncology Shielding, HDR worked example, PDF pp. 62–64</a></li>
+<li id="source-4"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a></li>
+<li id="source-5">R5 Reading Notes, slide 124</li>
+<li id="source-6"><a href="/assets/brachy-readings/week-8-tg-100-risk-analysis-methods.pdf#page=13">AAPM TG-100, risk priority number, PDF p. 13</a></li>
+<li id="source-7"><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a></li>
+<li id="source-8"><a href="https://www.ecfr.gov/current/title-10/section-35.3045">10 CFR § 35.3045</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 72</li>
+<li id="source-9"><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a></li>
+<li id="source-10"><a href="/assets/brachy-readings/week-8-tg-275-chart-checks.pdf#page=2">AAPM TG-275, strategies for effective physics plan and chart review</a></li>
+<li id="source-11"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+<li id="source-12"><a href="/assets/brachy-readings/week-2-tg-56-code-of-practice-for-brachytherapy-physics.pdf#page=1">AAPM TG-56, code of practice for brachytherapy physics, PDF pp. 1–2</a></li>
+<li id="source-13"><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf#page=19">AAPM TG-59, post-treatment quality assurance, PDF p. 19</a></li>
+<li id="source-14"><a href="/assets/brachy-readings/week-8-tg-275-chart-checks.pdf#page=1">AAPM TG-275, plan and chart review, PDF pp. 1–2</a></li>
+<li id="source-15"><a href="/assets/brachy-readings/week-7-tg-160-rso-qualifications.pdf#page=7">AAPM TG-160, radiation safety officer qualifications, PDF p. 7</a></li>
+<li id="source-16"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-b.pdf#page=3">AAPM MPPG 13.a Part B, Table 1, PDF p. 3</a></li>
 </ol>

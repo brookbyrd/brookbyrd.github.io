@@ -26,10 +26,6 @@
 
 
 ## 1 Topic { #topic }
-Explain IVBT source geometry and distinguish dose calculation, source accountability, and regulatory requirements.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
 
@@ -71,64 +67,44 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 ## 5 Study Summary { #study-summary }
 
 ### 5.1 Intravascular brachytherapy physics { #5-1-intravascular-brachytherapy-physics }
-- Intravascular brachytherapy (IVBT) places a sealed source within a vessel, historically to reduce restenosis after coronary intervention.
-- Source trains or catheter systems may use beta or photon emitters, and the specific geometry determines the dose formalism.
-- The vessel wall lies close to the source, so centering, catheter motion, source length, dwell or pullback behavior, and radial distance are central to dose accuracy.
-- A small change in source-to-wall distance can create a large dose change.
-- A dose calculation must identify the exact source model and calibration convention, prescription point, source position, catheter geometry, and treatment time or dwell pattern.
-- TG-149 gives consensus dosimetry parameters and calculation methods for IVBT; TG-60 provides earlier foundational physics guidance.
-- This is a distinct application from conventional HDR intracavitary treatment and should not be planned with assumptions copied from a GYN or prostate case.
+
+For intravascular source trains composed of individual seeds, TG-149 describes summing the dose contributions from the seeds. The geometry, radial dose and anisotropy data belong to the source model. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 **Read alongside** [AAPM TG-149, Intravascular Brachytherapy Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=129)
 
-
 ### 5.2 Written directives and operating procedures { #5-2-written-directives-and-operating-procedures }
-- 10 CFR Part 35 establishes requirements for medical use of byproduct material.
-- For HDR remote afterloading, the written directive includes the radionuclide, treatment site, dose per fraction, number of fractions, and total dose.
-- Required written procedures address patient identity, agreement with the treatment plan and directive, dose calculation checks, transfer of computer-generated calculations to the treatment unit, and evaluation of whether a medical event occurred.
-- Permanent implants have additional pre- and post-implant documentation requirements.
-- The medical-event definition is detailed and conditional.
-- It is not accurately summarized as “more than 20% total or 50% per fraction” alone: dose thresholds and specific wrong-drug, wrong-patient, wrong-mode, leakage, and unintended-organ criteria also apply.
-- Use the current text of 10 CFR 35.3045, consult the RSO and authorized user promptly, and preserve the records needed for evaluation.
-- Internal near-miss review, patient notification, and NRC reporting are related but distinct processes.
+
+For high dose-rate remote afterloading, the written directive specifies the radionuclide, treatment site, dose per fraction, number of fractions and total dose. The supplied regulation also specifies who signs the directive and when. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
+
+The licensee’s written procedures address two separate checks before administration: verifying the individual’s identity and establishing that the administration agrees with the written directive. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 **Read alongside** [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
-
 
 ### 5.3 Source security, survey, and transport { #5-3-source-security-survey-and-transport }
-- Radiation safety controls include inventory and accountability, access control, leak testing where required, trained personnel, calibrated survey instruments, contamination controls, and written emergency response.
-- Shipping and transport requirements apply to radioactive material packages and are governed by the relevant DOT and NRC rules.
-- The resident should know where to find the license, procedures, emergency contact list, package paperwork, and source inventory, but should not perform source handling or regulatory actions without authorization.
-- After each HDR treatment, follow the institutional survey procedure for the treatment area, patient, transfer tubes, applicator, and afterloader as applicable.
-- Survey meters must be appropriate for the radiation field and checked according to procedure.
-- An abnormal reading is treated as a safety event: stop, secure, notify, and follow the emergency plan.
+
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
+
+The transport index is a number used to control exposure during transport. Its definition uses the radiation level at a specified distance from the package. It serves a different purpose from the administered activity of a radiopharmaceutical. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
 **Read alongside** [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
-
 ### 5.4 Carry-forward: interstitial systems and eye plaques { #5-4-carry-forward-interstitial-systems-and-eye-plaques }
-- The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
-- Manchester emphasizes dose at a defined basal point, Quimby uses a more uniform source distribution with a central hot region, and Paris system implants rely on linear, parallel, equidistant sources with a reference isodose prescription.
-- Modern image-guided planning adds 3D volumes and explicit source reconstruction.
-- Ocular plaque brachytherapy requires careful plaque selection, source orientation and loading, tumor apex/base geometry, and protection of critical structures such as optic nerve and macula.
-- Independent dose verification and applicator/source QA are central.
-- TG-129 and TG-221 address ophthalmic plaque dosimetry and interstitial brachytherapy physics; the ABS ocular consensus provides clinical context.
-- Prescriptions and source models are case- and protocol-specific.
+
+The Quimby system uses uniform source loading and produces a higher dose in the center than at the periphery. The Paris system uses parallel, equally spaced linear sources and relates its reference dose to the basal dose. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
+
+Fundus photography or ophthalmoscopy provides information about the tumor base. Ultrasound measures tumor height, which informs the prescription depth. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
 **Read alongside** [AAPM TG-129, COMS Eye Plaque Dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118) · [AAPM TG-221, Ocular Plaque Brachytherapy Practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196) · [ABS ocular plaque consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/eye/)
 
 [← Breast APBI, IORT, and Surface Brachytherapy](week-06.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Radiopharmaceuticals and PET →](week-08.md)
-
 
 ### 5.5 Detailed references and practicum { #detailed-references }
 - [5.10 Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 
 
 ## 6 Radiation Safety Summary { #radiation-safety-summary }
-- **Source accountability:** Track receipt, use, inventory, transfer and disposition under applicable license conditions.
-- **Medical events:** Classify the administration before applying the rule. Permanent implant reporting is addressed separately.
-- **Further reading:** [§35.3045](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-M/section-35.3045) and [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9).
 
+For high dose-rate remote afterloading, the written directive specifies the radionuclide, treatment site, dose per fraction, number of fractions and total dose. The supplied regulation also specifies who signs the directive and when. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -137,4 +113,11 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-7-tg-149-ivbt-dose-calc.pdf#page=1">AAPM TG-149, intravascular brachytherapy dosimetry, PDF p. 1</a></li>
+<li id="source-3"><a href="https://www.ecfr.gov/current/title-10/section-35.40">10 CFR § 35.40</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 18</li>
+<li id="source-4"><a href="https://www.ecfr.gov/current/title-10/section-35.41">10 CFR § 35.41</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 19</li>
+<li id="source-5"><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf#page=19">AAPM TG-59, post-treatment quality assurance, PDF p. 19</a></li>
+<li id="source-6"><a href="/assets/brachy-readings/week-7-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf#page=9">49 CFR §173.403, supplied December 7, 2023 edition, PDF p. 9</a></li>
+<li id="source-7">Brachytherapy Rotation Weekly Readings and Notes, Systems of Interstitial Implant Dosimetry</li>
+<li id="source-8"><a href="/assets/brachy-readings/week-6-tg-221-2020-aapm-recommendations-on-medical-physics-practices-for-ocular-plaque-brachytherapy.pdf#page=17">AAPM TG-221, ocular plaque brachytherapy, PDF p. 17</a></li>
 </ol>

@@ -23,10 +23,6 @@
 
 
 ## 1 Topic { #topic }
-- Explain how TG-43 turns source strength and source-specific data into dose rate in water.
-
-
-
 
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Line-source geometry</strong> The distance and polar angle specify the calculation point. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">Rivard et al., TG-43U1, Figure 1, p. 637</a>.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/brachy-study/tg43u1-fig1.png"><img alt="TG-43 line-source coordinate system" src="/assets/brachy-study/tg43u1-fig1.png"/></a></figure>
 
@@ -48,38 +44,31 @@
 
 
 ### 4.1 The line-source dose-rate equation { #the-line-source-dose-rate-equation }
-**Ḋ(r, θ) = Sₖ Λ × [Gᴸ(r, θ) / Gᴸ(r₀, θ₀)] × gᴸ(r) × F(r, θ)**
 
 | Term | What it represents |
 | --- | --- |
-| Sₖ | Air-kerma strength in U, at the reference time for the calculation. |
-| Λ | Dose-rate constant in cGy/h/U at the reference point in water. |
-| Gᴸ ratio | Relative geometric falloff for the line-source approximation. |
-| gᴸ(r) | Radial dose function accounting for attenuation and scatter in water after removing geometric falloff. |
-| F(r, θ) | Anisotropy function describing angular variation for the source model. |
+| Sₖ | Air-kerma strength in U, at the reference time for the calculation. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup> |
+| Λ | Dose-rate constant in cGy/h/U at the reference point in water. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup> |
+| Gᴸ ratio | Relative geometric falloff for the line-source approximation. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup> |
+| gᴸ(r) | Radial dose function accounting for attenuation and scatter in water after removing geometric falloff. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup> |
+| F(r, θ) | Anisotropy function describing angular variation for the source model. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup> |
 
+The two-dimensional formalism locates a point by its distance from the source center and its angle to the source axis. The reference point is 1 cm from the center on the transverse plane, at 90°. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
+
+Air-kerma strength multiplied by the dose-rate constant gives the dose rate in water at the reference point. Away from that point the normalized geometry factor, radial dose function and anisotropy function account for geometry, attenuation and scatter, and angular variation. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 ### 4.2 Interpretation and limitations { #interpretation-and-limitations }
-- **Reference point:** r₀ = 1 cm and θ₀ = 90° from the source axis. By normalization, the geometry ratio, radial dose function, and 2D anisotropy function equal one there.
-- **Unit check:** At the reference point, Sₖ × Λ gives cGy/h. For an HDR dwell of fixed strength, multiplying dose rate by time in hours gives dose in cGy.
-- **Superposition:** At a point, add the contributions from individual dwell positions or sources.
-- **Model specificity:** Use the dataset for the actual radionuclide and source design. Geometry, encapsulation, and active length influence the tabulated parameters.
-- **Water assumption:** TG-43 calculations use a water reference medium. Model-based methods can account for effects such as air, shielding, and finite patient boundaries, subject to validation and commissioning.
 
+TG-43 uses a water reference geometry. Model-based calculations can account for the composition and geometry of the patient and applicator. Interpreting the reported dose also requires knowing the medium in which dose was scored. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 ### 4.3 One-dimensional and two-dimensional calculations { #one-dimensional-and-two-dimensional-calculations }
+
 | Choice | Geometry | Angular correction |
 | --- | --- | --- |
-| 1D | Use the geometry convention supplied with the dataset. | Use the distance-dependent 1D anisotropy function for that model. |
-| 2D | Use the line-source geometry factor when the dataset is line-source based. | Use F(r, θ) for the calculation point. |
+| 1D | Use the geometry convention supplied with the dataset. | Use the distance-dependent 1D anisotropy function for that model. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup> |
+| 2D | Use the line-source geometry factor when the dataset is line-source based. | Use F(r, θ) for the calculation point. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup> |
 
-- **Worked reference-point check:** For an illustrative Sₖ of 10 U and Λ of 1 cGy/h/U, the reference rate is 10 cGy/h. A fixed-strength dwell of 0.1 h contributes 1 cGy at that point.
-- **Dataset consistency:** Keep Λ, active length, geometry convention, radial dose function, and anisotropy data from the same source model. Verify interpolation and any permitted extrapolation against the applicable report.
-- **High-energy HDR:** AAPM Report 229 supplies TG-43–based recommendations and datasets for high-energy sources, including Ir-192. The original TG-43U1 consensus tables are chiefly low-energy examples.
-- **Model-based comparison:** Keep the same dwell configuration when comparing algorithms. Identify air, shielding, finite scatter, material assignment, and dose reporting convention as potential contributors to differences.
-
----
-
+The two-dimensional calculation retains the polar angle. The one-dimensional formalism uses an angularly averaged anisotropy function that varies with distance. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -88,4 +77,8 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">Rivard et al., TG-43U1, Figure 1, p. 637</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-2-tg-43-2004-revised-protocol-for-brachytherapy-dose-calculations.pdf#page=5">AAPM TG-43U1, §III.A, PDF pp. 5–7</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-2-tg-43-2004-revised-protocol-for-brachytherapy-dose-calculations.pdf#page=5">AAPM TG-43U1, Eq. 1 and Figure 1, PDF p. 5</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-2-tg-186-model-based-brachy-dose-calc.pdf#page=1">AAPM TG-186, model-based dose calculation, PDF p. 1</a></li>
+<li id="source-5"><a href="/assets/brachy-readings/week-2-tg-43-2004-revised-protocol-for-brachytherapy-dose-calculations.pdf#page=7">AAPM TG-43U1, §III.B, PDF pp. 7–8</a></li>
 </ol>

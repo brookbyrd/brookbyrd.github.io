@@ -22,10 +22,6 @@
 
 
 ## 1 Topic { #topic }
-- Explain how TRUS image geometry, volume accuracy, and needle-grid alignment affect prostate planning.
-
-
-
 
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Ultrasound QA phantom" href="/assets/brachy-study/tg128-fig3.png"><img alt="Ultrasound QA phantom" loading="lazy" src="/assets/brachy-study/tg128-fig3.png"/></a></figure>
 
@@ -44,34 +40,14 @@
 
 
 ### 4.1 Ultrasound image formation and QA { #ultrasound-image-formation-and-qa }
-- Ultrasound images result from transmitted pulses and echoes at tissue boundaries.
-- Acoustic impedance is Z = density × speed of sound.
-- Reflection is stronger when adjacent tissues have different impedances.
-- In soft tissue, systems commonly assume a sound speed near 1540 m/s; the assumption can produce range error when actual tissue properties differ.
-- Higher frequency generally improves spatial resolution but reduces penetration.
-- TG-128 describes QA for prostate brachytherapy ultrasound systems.
-- Tests should be performed in the clinical configuration and include image uniformity/grayscale, penetration depth, axial and lateral resolution, distance and area/volume accuracy, probe characterization, grid alignment, and needle visibility.
-- A physical needle or a suitable phantom test can reveal misregistration between the electronic grid and the actual needle path.
-- Artifacts such as reverberation or ringdown around needles can obscure the needle tip or distort apparent anatomy.
-- The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.
 
-- **Read alongside** [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.org/pubs/reports/detail.asp?docid=117)
+TG-128 separates image quality from geometric accuracy. Its test set includes depth of penetration, resolution, distance, area and volume measurements, template-to-grid alignment, and consistency with the treatment planning system. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+Higher-frequency ultrasound is attenuated more strongly in tissue, limiting visibility at depth. Depth of penetration and spatial resolution therefore test different properties of the imaging system. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.2 TG-128 test groups { #tg-128-test-groups }
-| Test group | What to compare |
-| --- | --- |
-| Image quality | Grayscale visibility, penetration depth and axial/lateral resolution |
-| Measurement accuracy | Known phantom distances, areas and volumes versus displayed measurements |
-| Template alignment | Physical needle trajectories versus the electronic grid |
-| Planning-system transfer | Geometry and volume consistency after transfer |
 
-- **TG-128 Table II:** Distinguish periodic probe and grid tests from acceptance checks of the treatment-planning system. Read the test-specific action levels and setup in the original table.
-- **Teaching sequence:** Confirm the probe and phantom configuration, record the baseline and compare measurements, then repeat the test after a suspected setup error.
-- **Failure mode:** A shifted grid can lead to correct-looking contour measurements with incorrect predicted needle coordinates.
-
----
-
+TG-128 separates image quality from geometric accuracy. Its test set includes depth of penetration, resolution, distance, area and volume measurements, template-to-grid alignment, and consistency with the treatment planning system. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -80,4 +56,6 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=1">AAPM TG-128, ultrasound QA for prostate brachytherapy, PDF p. 1</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=3">AAPM TG-128, ultrasound imaging physics, PDF p. 3</a></li>
 </ol>

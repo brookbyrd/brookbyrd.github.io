@@ -26,10 +26,6 @@
 
 
 ## 1 Topic { #topic }
-- Follow the HDR treatment chain and explain what each layer of QA can detect.
-
-
-
 
 <figure class="source-table" id="source-figure"><figcaption><strong>1.1 Afterloader QA</strong> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4" href="/assets/brachy-study/mppg13a-t4.png"><img alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)" loading="lazy" src="/assets/brachy-study/mppg13a-t4.png"/></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
@@ -51,46 +47,20 @@
 
 
 ### 4.1 HDR treatment pathway and remote afterloader { #hdr-treatment-pathway-and-remote-afterloader }
-- HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.
-- In a remote afterloader, the source remains shielded in the unit until a treatment command sends it through a transfer tube into a planned channel.
-- The source advances through programmed dwell positions; dose at each position is proportional to source strength and dwell time, modified by source geometry and attenuation/scatter in the patient and applicator.
-- After the final dwell, the source retracts into the shielded safe.
-- A useful mental model is a chain of linked records and physical components: patient identity and written directive → applicator and channel map → image set and contours → plan and dwell positions → transfer tubes and afterloader channels → delivery record → post-treatment survey and documentation.
-- A mismatch anywhere in that chain can cause a wrong-site, wrong-channel, or wrong-dose event.
-- For Ir-192, the half-life is about 73.8 days, so source strength decreases continuously.
-- The source date and expected activity must agree across the certificate, treatment-planning system, console, and treatment record.
-- Clinical source exchange schedules and strength entries are unit-specific.
 
-- **Read alongside** [AAPM MPPG 13.a Part A (2023)](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+The HDR afterloader stores the source in a shielded safe. A remotely controlled drive advances the cable-mounted source through the catheter during irradiation. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.2 Daily QA and emergency readiness { #daily-qa-and-emergency-readiness }
-- Daily QA is a risk-control layer before the first treatment.
-- The local checklist should verify the correct source and source date, displayed activity or decay information, timer performance, source-position accuracy, channel identification, transfer-tube integrity, applicator compatibility, door and console interlocks, emergency stop/retract functions, audiovisual communication, and radiation monitor operation.
-- Each test has a defined method, frequency, acceptance criterion, and record in the local procedure.
-- Do not substitute a remembered tolerance for the current procedure or the current AAPM practice guideline.
-- A failed check is a stop condition.
-- Secure the room and notify the supervising physicist or RSO according to procedure.
-- For a suspected failure to retract, use the facility’s written emergency procedure: protect staff and patient, call for assistance, use a survey meter from the prescribed location, and follow the approved recovery steps.
-- Never improvise source handling.
-- A source should be handled only by trained authorized personnel using the specified emergency tools and method.
 
-- **Read alongside** [AAPM MPPG 13.a Part B (2025)](https://www.aapm.org/pubs/mppg/detail.asp?docid=304) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+Table 4 distinguishes treatment-day tests from tests at source exchange and after service. Source positioning and timer accuracy are checked on treatment days and at source exchange. Timer linearity is listed after service. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.3 Reading AAPM MPPG 13.a Part A Table 4 { #reading-aapm-mppg-13a-part-a-table-4 }
-| Item | Timing in Table 4 | Published value or comparison |
-| --- | --- | --- |
-| Source positioning accuracy | Source exchange and patient treatment day | 1 mm recommended and 2 mm required |
-| Timer accuracy | Source exchange and patient treatment day | 1 second or 1%, whichever is greater |
-| Decayed source value in the console | Source exchange and patient treatment day | 1% relative to the decay chart |
-| Timer linearity | After service | 1% recommended and 3% required |
 
-- **Different checks:** A timer-accuracy measurement tests elapsed time. Timer linearity tests proportionality across programmed times. Independent clinical plan review addresses the patient and plan.
-- **Independent calculation versus review:** MPPG 13.a Part B distinguishes a secondary independent dose calculation, which it treats as optional, from independent review of the clinical plan.
-- **FMEA:** Map the process, list what can fail, and estimate severity, occurrence and detectability. Use the ratings to support prioritization and revisit the controls after changes.
-- **Applicability:** Use the report’s definitions and notes, the license requirements, and the facility’s approved QA procedure when applying these values.
-
+For source positioning, the table gives 1 mm as the recommended tolerance and 2 mm as the required tolerance. For timer accuracy, the tolerance is 1 second or 1%, whichever is greater. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 ## 5 Related study pages { #related-study-pages }
 - <a href="Daily,%20Monthly,%20and%20Annual%20QA/">Daily, monthly, and annual QA</a>
@@ -114,4 +84,7 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1002/acm2.13829">Richardson et al. AAPM MPPG 13.a, HDR brachytherapy, Part A (2023) , Table 4, p. 10.</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=58">McGill, Radiation Oncology Shielding, PDF p. 58</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf#page=19">AAPM TG-59, post-treatment quality assurance, PDF p. 19</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">AAPM MPPG 13.a Part A, Table 4, PDF p. 11</a></li>
 </ol>

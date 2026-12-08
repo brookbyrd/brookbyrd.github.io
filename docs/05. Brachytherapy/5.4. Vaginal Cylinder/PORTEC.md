@@ -24,12 +24,15 @@
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
 
 ## 2 Study Summary { #2-study-summary }
-- **Comparison:** PORTEC-2 compared vaginal brachytherapy with pelvic external-beam radiotherapy in a specified high-intermediate-risk endometrial cancer population.
-- **Primary endpoint:** Vaginal recurrence. Read pelvic recurrence, side effects and eligibility separately.
-- **Physics connection:** The two techniques cover different anatomy. When studying a cylinder plan, record the intended length, prescription depth and evidence supporting the selected approach.
+
+PORTEC-2 compared vaginal brachytherapy with pelvic external-beam radiotherapy after surgery for high-intermediate-risk endometrial cancer. The primary endpoint was vaginal recurrence. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
+
+Estimated five-year vaginal recurrence was 1.8% after vaginal brachytherapy and 1.6% after pelvic external-beam treatment. These figures describe vaginal recurrence in the trial population. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ## References { #chapter-citations }
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf#page=2">Nout et al., PORTEC-2, trial methods, PDF p. 2</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf#page=5">Nout et al., PORTEC-2, results, PDF p. 5</a></li>
 </ol>

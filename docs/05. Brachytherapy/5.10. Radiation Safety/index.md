@@ -33,10 +33,6 @@
 
 
 ## 1 Topic { #topic }
-- Explain written directives, source accountability, shielding, and the factors used in patient-release assessment.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
 
@@ -63,73 +59,36 @@
 
 
 ### 4.1 Written directives and operating procedures { #written-directives-and-operating-procedures }
-- 10 CFR Part 35 establishes requirements for medical use of byproduct material.
-- For HDR remote afterloading, the written directive includes the radionuclide, treatment site, dose per fraction, number of fractions, and total dose.
-- Required written procedures address patient identity, agreement with the treatment plan and directive, dose calculation checks, transfer of computer-generated calculations to the treatment unit, and evaluation of whether a medical event occurred.
-- Permanent implants have additional pre- and post-implant documentation requirements.
-- The medical-event definition is detailed and conditional.
-- It is not accurately summarized as “more than 20% total or 50% per fraction” alone: dose thresholds and specific wrong-drug, wrong-patient, wrong-mode, leakage, and unintended-organ criteria also apply.
-- Use the current text of 10 CFR 35.3045, consult the RSO and authorized user promptly, and preserve the records needed for evaluation.
-- Internal near-miss review, patient notification, and NRC reporting are related but distinct processes.
 
-- **Read alongside** [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+For high dose-rate remote afterloading, the written directive specifies the radionuclide, treatment site, dose per fraction, number of fractions and total dose. The supplied regulation also specifies who signs the directive and when. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+The licensee’s written procedures address two separate checks before administration: verifying the individual’s identity and establishing that the administration agrees with the written directive. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.2 Source security, survey, and transport { #source-security-survey-and-transport }
-- Radiation safety controls include inventory and accountability, access control, leak testing where required, trained personnel, calibrated survey instruments, contamination controls, and written emergency response.
-- Shipping and transport requirements apply to radioactive material packages and are governed by the relevant DOT and NRC rules.
-- The resident should know where to find the license, procedures, emergency contact list, package paperwork, and source inventory, but should not perform source handling or regulatory actions without authorization.
-- After each HDR treatment, follow the institutional survey procedure for the treatment area, patient, transfer tubes, applicator, and afterloader as applicable.
-- Survey meters must be appropriate for the radiation field and checked according to procedure.
-- An abnormal reading is treated as a safety event: stop, secure, notify, and follow the emergency plan.
 
-- **Read alongside** [10 CFR Part 35](https://www.ecfr.gov/current/title-10/chapter-I/part-35) · [NRC NUREG-1556 Volume 9 medical-use guidance](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
+The transport index is a number used to control exposure during transport. Its definition uses the radiation level at a specified distance from the package. It serves a different purpose from the administered activity of a radiopharmaceutical. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
 ### 4.3 Patient release and written instructions { #patient-release-and-written-instructions }
-- Under 10 CFR 35.75, release is based on whether the projected dose to another individual is likely to exceed the regulatory threshold; when the applicable instruction threshold is reached, the licensee provides written instructions to maintain doses ALARA.
-- Patient release is a patient-specific regulatory determination, not a universal activity cutoff or a simple “wait ten half-lives” rule.
-- Consider the radionuclide, administered or retained activity, physical half-life, exposure geometry, likely contact and occupancy, caregiver circumstances, breastfeeding, and contamination pathways.
-- Use current NRC guidance and the facility’s approved procedure.
-- The authorized user and RSO retain their defined roles.
 
-- **Read alongside** [NRC patient-release guidance and Part 35 FAQs](https://www.nrc.gov/materials/miau/med-use-toolkit/faqs-part35)
-
+In the supplied June 2024 edition, release is permitted if the total effective dose equivalent to any other individual is unlikely to exceed 5 mSv. Written instructions are required when that dose is likely to exceed 1 mSv. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
 ### 4.4 Regulatory distinctions and shielding assumptions { #regulatory-distinctions-and-shielding-assumptions }
-| Concept | Where to read |
-| --- | --- |
-| Written directive | §§35.40–35.41 |
-| Release after unsealed material or a permanent implant | §35.75 |
-| Reportable medical events | §35.3045 |
-| Package transport | 10 CFR Part 71 and applicable DOT requirements in 49 CFR Part 173 |
 
-- **Reportability:** Read the applicable subsection before interpreting a percentage. The permanent-implant criteria in §35.3045(a)(2) differ from the criteria for other administrations in §35.3045(a)(1).
-- **Release:** The general §35.75(a) limit is a projected TEDE to another individual unlikely to exceed 5 mSv. Subsection (b) requires instructions, including written instructions, when that dose is likely to exceed 1 mSv. Read the full rule for additional conditions.
-- **Shielding practice:** State the source position and energy, workload, distance to the point of interest, occupancy, design goal and material data before using a transmission estimate. Include relevant paths such as walls, doors, floor and ceiling in the design review.
-- **Event analysis:** Separate the verified facts, the failure mode, contributing controls and the applicable reporting rule. Use older events to study causes and verify present-day requirements against the current rule.
+The supplied regulation sets separate medical-event criteria for permanent implant brachytherapy. For other administrations, the applicable dose and deviation criteria must be read together with the type of event. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
 
-
+In the supplied HDR example, required barrier transmission is proportional to the design goal and the square of the source-to-point distance, and inversely proportional to weekly workload and occupancy. The workload depends on source activity and treatment time. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
 ## 5 HDR Shielding { #hdr-shielding }
 
 ### 5.1 Design inputs { #shielding-design-inputs }
-| Input | What needs to be specified |
-| --- | --- |
-| Source | Radionuclide, source strength and possible dwell or source-out positions |
-| Workload | Source-out time or equivalent unshielded workload at a stated reference distance |
-| Geometry | Source-to-point distance and relevant paths through walls, floor, ceiling, door or maze |
-| Occupancy | Who may be present and how much of the relevant time they occupy that location |
-| Design goal | Applicable dose design goal for the occupied location and time interval |
-| Attenuation | Material, density, energy and appropriate transmission or TVL data |
 
+In the supplied HDR example, required barrier transmission is proportional to the design goal and the square of the source-to-point distance, and inversely proportional to weekly workload and occupancy. The workload depends on source activity and treatment time. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
 ### 5.2 Worked transmission example { #shielding-worked-example }
-- **Training inputs:** Assume an unshielded workload of 20 cGy per week at 1 m, a point 2 m from the source, full occupancy and an illustrative goal of 0.04 cGy per week in the same quantity.
-- **Unshielded value at 2 m:** 20 × (1 m / 2 m)² = 5 cGy per week.
-- **Required transmission:** 0.04 / 5 = 0.008. This corresponds to about 2.10 ideal attenuation decades.
-- **Interpretation:** The example ends at transmission. Material thickness requires the appropriate shielding data and assessment of the complete clinical installation.
 
+The lecture example uses a 10 Ci iridium-192 source and 250 minutes of treatment per week. With a weekly workload of 19.2 cGy at 1 m, a point 2 m away, full occupancy and a design goal of 0.04 cGy per week, the required transmission is approximately 0.008. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup>
 
 ### 5.3 Shielding readings { #shielding-readings }
 1. [AAPM MPPG 13.a Part A — HDR facility design and shielding](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
@@ -171,4 +130,12 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+<li id="source-2"><a href="https://www.ecfr.gov/current/title-10/section-35.40">10 CFR § 35.40</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 18</li>
+<li id="source-3"><a href="https://www.ecfr.gov/current/title-10/section-35.41">10 CFR § 35.41</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 19</li>
+<li id="source-4"><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf#page=19">AAPM TG-59, post-treatment quality assurance, PDF p. 19</a></li>
+<li id="source-5"><a href="/assets/brachy-readings/week-7-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf#page=9">49 CFR §173.403, supplied December 7, 2023 edition, PDF p. 9</a></li>
+<li id="source-6"><a href="https://www.ecfr.gov/current/title-10/section-35.75">10 CFR § 35.75</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 30</li>
+<li id="source-7"><a href="https://www.ecfr.gov/current/title-10/section-35.3045">10 CFR § 35.3045</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 72</li>
+<li id="source-8"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=59">McGill, Radiation Oncology Shielding, HDR brachytherapy, PDF pp. 59–60</a></li>
+<li id="source-9"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=62">McGill, Radiation Oncology Shielding, HDR worked example, PDF pp. 62–64</a></li>
 </ol>

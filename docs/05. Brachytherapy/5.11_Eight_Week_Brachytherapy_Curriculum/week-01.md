@@ -25,10 +25,6 @@
 
 
 ## 1 Topic { #topic }
-Trace the HDR source from the afterloader to the applicator and explain how the plan, QA checks, and physical setup agree.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
 
@@ -68,46 +64,30 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 ## 5 Study Summary { #study-summary }
 
 ### 5.1 HDR treatment pathway and remote afterloader { #5-1-hdr-treatment-pathway-and-remote-afterloader }
-- HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.
-- In a remote afterloader, the source remains shielded in the unit until a treatment command sends it through a transfer tube into a planned channel.
-- The source advances through programmed dwell positions; dose at each position is proportional to source strength and dwell time, modified by source geometry and attenuation/scatter in the patient and applicator.
-- After the final dwell, the source retracts into the shielded safe.
-- A useful mental model is a chain of linked records and physical components: patient identity and written directive → applicator and channel map → image set and contours → plan and dwell positions → transfer tubes and afterloader channels → delivery record → post-treatment survey and documentation.
-- A mismatch anywhere in that chain can cause a wrong-site, wrong-channel, or wrong-dose event.
-- For Ir-192, the half-life is about 73.8 days, so source strength decreases continuously.
-- The source date and expected activity must agree across the certificate, treatment-planning system, console, and treatment record.
-- Clinical source exchange schedules and strength entries are unit-specific.
+
+The HDR afterloader stores the source in a shielded safe. A remotely controlled drive advances the cable-mounted source through the catheter during irradiation. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
+
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 **Read alongside** [AAPM MPPG 13.a Part A (2023)](https://doi.org/10.1002/acm2.13829) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 
-
 ### 5.2 Daily QA and emergency readiness { #5-2-daily-qa-and-emergency-readiness }
-- Daily QA is a risk-control layer before the first treatment.
-- The local checklist should verify the correct source and source date, displayed activity or decay information, timer performance, source-position accuracy, channel identification, transfer-tube integrity, applicator compatibility, door and console interlocks, emergency stop/retract functions, audiovisual communication, and radiation monitor operation.
-- Each test has a defined method, frequency, acceptance criterion, and record in the local procedure.
-- Do not substitute a remembered tolerance for the current procedure or the current AAPM practice guideline.
-- A failed check is a stop condition.
-- Secure the room and notify the supervising physicist or RSO according to procedure.
-- For a suspected failure to retract, use the facility’s written emergency procedure: protect staff and patient, call for assistance, use a survey meter from the prescribed location, and follow the approved recovery steps.
-- Never improvise source handling.
-- A source should be handled only by trained authorized personnel using the specified emergency tools and method.
+
+Table 4 distinguishes treatment-day tests from tests at source exchange and after service. Source positioning and timer accuracy are checked on treatment days and at source exchange. Timer linearity is listed after service. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
+
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 **Read alongside** [AAPM MPPG 13.a Part B (2025)](https://doi.org/10.1002/acm2.70118) · [AAPM TG-59, HDR Brachytherapy Treatment Delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 
-
 ### 5.3 Vaginal cylinder anatomy and planning { #5-3-vaginal-cylinder-anatomy-and-planning }
-- A vaginal cylinder is most often used to treat the vaginal cuff or a superficial vaginal target.
-- Cylinder diameter and seating are chosen to obtain stable, close contact without unacceptable discomfort or trauma.
-- The treatment length, active length, prescription depth, and source path must be distinguished: the active source positions are the dwell region, while the clinical treatment length describes the intended treated segment.
-- A common planning concept is to prescribe at a defined depth from the applicator surface, but the exact depth and fractionation are diagnosis- and protocol-specific.
-- Planning checks include cylinder model and diameter, channel orientation, distal end and active length, applicator reconstruction, dwell positions and times, prescription point or surface, target coverage, bladder/rectum dose, prior radiation, and any gap or air pocket that could alter geometry.
-- Compare the written directive, image set, applicator record, plan, and treatment console before delivery.
-- Template plans are useful starting points; they must be checked against the actual applicator and patient anatomy.
+
+In postoperative vaginal cuff treatment, applicator choice depends on the patient’s anatomy and the target. The ABS recommends reporting dose both at the vaginal surface and at 5 mm depth, even when only one depth is prescribed. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
+
+Vaginal cylinders are available in different diameters and lengths. The diameter describes the applicator itself. Prescription depth is measured outward from its surface. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
 **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 
 [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Cervical and Advanced GYN Brachytherapy →](week-02.md)
-
 
 ### 5.4 Detailed references and practicum { #detailed-references }
 - [5.0 Radiation Units](../5.0.%20Radiation%20Units/index.md)
@@ -116,10 +96,8 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 
 ## 6 Radiation Safety Summary { #radiation-safety-summary }
-- **Afterloader:** Separate the treatment-day machine QA, patient-plan review and room setup checks.
-- **Channel integrity:** Verify the planned channel, device orientation and transfer path. Confirm source retraction and the appropriate post-treatment survey.
-- **Further reading:** [MPPG 13.a Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/) and [§35.643](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643).
 
+The area monitor indicates whether radiation is present in the room. TG-59 describes a separate survey of the patient and room with a portable detector to confirm that the source has returned to shielded storage. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -128,4 +106,9 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=58">McGill, Radiation Oncology Shielding, PDF p. 58</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf#page=19">AAPM TG-59, post-treatment quality assurance, PDF p. 19</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">AAPM MPPG 13.a Part A, Table 4, PDF p. 11</a></li>
+<li id="source-5"><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf#page=1">ABS, adjuvant vaginal cuff brachytherapy, PDF p. 1</a></li>
+<li id="source-6"><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf#page=5">ABS, adjuvant vaginal cuff brachytherapy, PDF p. 5</a></li>
 </ol>

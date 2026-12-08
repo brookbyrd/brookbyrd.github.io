@@ -56,103 +56,25 @@
 
 ## 1. Radiopharmaceutical therapy and localization { #radiopharmaceutical-therapy }
 
-- I131, Ra223, Lu177, Y-90 liver radioembolization
-- Clinical indication, workflow, dose calc equation, rad safety considerations, assay
 
 In hepatic radioembolization, the microspheres reach the liver through the arterial circulation. Their distribution determines where the radionuclide deposits energy. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
-<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a></figure></div></section>
+<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></td></tr></tbody></table><figure class="chapter-figure" id="fig-r5-slide-121"><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small> <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure></div></section>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- A radionuclide calibrator, often called a dose calibrator, measures activity in a geometry-dependent ionization chamber.
+Thyroid tissue takes up iodine to produce thyroid hormone. This uptake is the basis for concentrating radioiodine in iodine-avid tissue. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
-- Correct radionuclide setting, container type, volume, position, and calibration factors matter.
+Lutetium-177 DOTATATE targets somatostatin receptor–positive disease. The practice parameter describes its use in patients with receptor-positive gastroenteropancreatic neuroendocrine tumors. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
-- Constancy, accuracy, linearity, and geometry dependence are core QA concepts.
+Radium-223 is an alpha-emitting radiopharmaceutical. The supplied review describes its use for symptomatic bone metastases in castration-resistant prostate cancer. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
 
-- Record the measured activity and assay time, apply decay correction only with the correct reference time and radionuclide half-life, and reconcile the assay with the prescribed activity and written directive.
-
-- AAPM TG-181 concerns radionuclide calibrators used in nuclear medicine.
-
-- It is not the same device or calibration procedure as a brachytherapy source well chamber used to measure source strength.
-
-- This distinction matters because the instruments, geometries, source models, and calibration conventions differ.
-
-**Iodine-131**
-
-- **Targeting.** Thyroid tissue takes up iodide. Beta radiation contributes most of the local absorbed dose.
-
-- **Photon emissions.** Escaping photons support imaging and contribute to external exposure to others.
-
-- **Physics record.** Verify the radionuclide, dosage form, prescribed and measured activity, assay time, and applicable written directive.
-
-- **Release considerations.** Consider the likely contact pattern, effective clearance, breastfeeding when applicable, and contamination pathways. Use the release rule and current NRC guidance.
-
-**References**
-
-- [ATA practice recommendations for I-131 radiation safety](https://doi.org/10.1089/thy.2010.0403)
-
-- [10 CFR §35.75 — Release and instructions](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75)
-
-- [NRC Regulatory Guide 8.39](https://www.nrc.gov/regulations-legislation/regulatory-guides-by-division/division-8---occupational-health/regulatory-guides-821---840)
-
-**Lutetium-177 DOTATATE**
-
-- **Targeting.** DOTATATE binds somatostatin receptors on appropriate tumors. Lu-177 beta radiation deposits energy in tissue.
-
-- **Photon emissions.** Photons permit post-therapy imaging under an appropriate acquisition and calibration method.
-
-- **Physics record.** Verify the product and activity, record assay and administration times, and account for residual activity as required by the local procedure.
-
-- **Radiation protection.** Evaluate both external exposure and contamination. Account for excretion and expected contacts in patient-specific instructions.
-
-**References**
-
-- [ACR–ACNM–ASTRO–SNMMI joint practice parameter](https://doi.org/10.1097/COC.0000000000000903)
-
-- [SNMMI–EANM procedure standard for Lu-177 DOTATATE](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2024/Somatostatin%20Receptor-Based%20Peptide%20Receptor%20Radionuclide%20Therapy%20with%20177LU%20DOTATATE.pdf)
-
-- [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
-
-**Radium-223**
-
-- **Targeting.** Ra-223 behaves as a calcium analogue and localizes to areas of increased bone turnover.
-
-- Emissions: Alpha particles have a short range and high linear energy transfer. The decay chain is relevant to detection and handling.
-
-- **Physics record.** Verify the authorized product, computed and assayed activity, administration time and applicable documentation.
-
-- **Radiation protection.** Pay particular attention to excretion and contamination. Use the facility’s procedures for spills, waste and handling.
-
-**References**
-
-- [Practical recommendations for Ra-223 therapy](https://doi.org/10.1007/s00259-017-3756-7)
-
-- [Physics and radiobiology of radiopharmaceutical therapies](https://doi.org/10.1016/j.prro.2022.04.004)
-
-- [10 CFR Part 35 — Medical use](https://www.ecfr.gov/current/title-10/chapter-I/part-35)
-
-- Delivery: Glass and resin microspheres both deliver Y-90 beta radiation through hepatic arterial territories. Their product and assay conventions differ.
-
-- Planning and mapping: Evaluate the vascular treatment territory, mapping distribution, possible extrahepatic deposition, and lung-shunt estimate.
-
-- Dosimetry: Compare the tissue compartments and distribution assumptions in the selected dosimetry method. Stated activity without distribution information cannot establish an absorbed dose.
-
-- Verification: Check the intended activity and product, account for residual activity, and review appropriate post-treatment imaging or other verification.
-
-**References**
-
-- [AAPM MPPG 14.a — Y-90 microsphere radioembolization](https://aapm.org/pubs/reports/detail.asp?docid=275)
-
-- [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
-
-- [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
+Hepatic radioembolization exploits the arterial blood supply of liver tumors. The microspheres follow the arterial circulation, and their spatial distribution determines where energy is deposited. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
 </details>
 
-<figure id="fig-tg181-fig1" class="chapter-figure"><figcaption><strong>1.2 Radionuclide calibrator response.</strong> <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a></figure>
+<figure id="fig-tg181-fig1" class="chapter-figure"><figcaption><strong>1.2 Radionuclide calibrator response.</strong> <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small> <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup></figcaption><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -175,21 +97,9 @@ In hepatic radioembolization, the microspheres reach the liver through the arter
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- 10 CFR Part 35 establishes requirements for medical use of byproduct material.
+For high dose-rate remote afterloading, the written directive specifies the radionuclide, treatment site, dose per fraction, number of fractions and total dose. The supplied regulation also specifies who signs the directive and when. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup>
 
-- For HDR remote afterloading, the written directive includes the radionuclide, treatment site, dose per fraction, number of fractions, and total dose.
-
-- Required written procedures address patient identity, agreement with the treatment plan and directive, dose calculation checks, transfer of computer-generated calculations to the treatment unit, and evaluation of whether a medical event occurred.
-
-- Permanent implants have additional pre- and post-implant documentation requirements.
-
-- The medical-event definition is detailed and conditional.
-
-- It is not accurately summarized as “more than 20% total or 50% per fraction” alone: dose thresholds and specific wrong-drug, wrong-patient, wrong-mode, leakage, and unintended-organ criteria also apply.
-
-- Use the current text of 10 CFR 35.3045, consult the RSO and authorized user promptly, and preserve the records needed for evaluation.
-
-- Internal near-miss review, patient notification, and NRC reporting are related but distinct processes.
+The licensee’s written procedures address two separate checks before administration: verifying the individual’s identity and establishing that the administration agrees with the written directive. <sup><a href="#source-10" aria-label="Reference 10">[10]</a></sup>
 
 </details>
 
@@ -201,27 +111,17 @@ In hepatic radioembolization, the microspheres reach the liver through the arter
 
 ## 4. Patient release { #patient-release-and-nureg-appendix-u }
 
-- Release criteria
 
 [Review the effective half-life figure from slide 121](#fig-r5-slide-121).
 
 
-<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><figcaption><strong>4.1 Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a></figure>
+<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><figcaption><strong>4.1 Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small> <sup><a href="#source-11" aria-label="Reference 11">[11]</a></sup></figcaption><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a></figure>
 
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-
-- Under 10 CFR 35.75, release is based on whether the projected dose to another individual is likely to exceed the regulatory threshold; when the applicable instruction threshold is reached, the licensee provides written instructions to maintain doses ALARA.
-
-- Patient release is a patient-specific regulatory determination, not a universal activity cutoff or a simple “wait ten half-lives” rule.
-
-- Consider the radionuclide, administered or retained activity, physical half-life, exposure geometry, likely contact and occupancy, caregiver circumstances, breastfeeding, and contamination pathways.
-
-- Use current NRC guidance and the facility’s approved procedure.
-
-- The authorized user and RSO retain their defined roles.
+In the supplied June 2024 edition, release is permitted if the total effective dose equivalent to any other individual is unlikely to exceed 5 mSv. Written instructions are required when that dose is likely to exceed 1 mSv. <sup><a href="#source-12" aria-label="Reference 12">[12]</a></sup>
 
 </details>
 
@@ -239,17 +139,7 @@ In hepatic radioembolization, the microspheres reach the liver through the arter
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Radiation safety controls include inventory and accountability, access control, leak testing where required, trained personnel, calibrated survey instruments, contamination controls, and written emergency response.
-
-- Shipping and transport requirements apply to radioactive material packages and are governed by the relevant DOT and NRC rules.
-
-- The resident should know where to find the license, procedures, emergency contact list, package paperwork, and source inventory, but should not perform source handling or regulatory actions without authorization.
-
-- After each HDR treatment, follow the institutional survey procedure for the treatment area, patient, transfer tubes, applicator, and afterloader as applicable.
-
-- Survey meters must be appropriate for the radiation field and checked according to procedure.
-
-- An abnormal reading is treated as a safety event: stop, secure, notify, and follow the emergency plan.
+The transport index is a number used to control exposure during transport. Its definition uses the radiation level at a specified distance from the package. It serves a different purpose from the administered activity of a radiopharmaceutical. <sup><a href="#source-13" aria-label="Reference 13">[13]</a></sup>
 
 </details>
 
@@ -263,16 +153,18 @@ In hepatic radioembolization, the microspheres reach the liver through the arter
 
 ### Radiation safety summary
 
-- Review the written directive, activity assay, license conditions, release assessment and transport documentation for the selected agent.
+In the supplied June 2024 edition, release is permitted if the total effective dose equivalent to any other individual is unlikely to exceed 5 mSv. Written instructions are required when that dose is likely to exceed 1 mSv. <sup><a href="#source-12" aria-label="Reference 12">[12]</a></sup>
 
 ### Comparing microspheres and radioligands
 
 
-Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radiopharmaceuticals*, opening discussions.
+Hepatic radioembolization exploits the arterial blood supply of liver tumors. The microspheres follow the arterial circulation, and their spatial distribution determines where energy is deposited. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
+
+Lutetium-177 DOTATATE targets somatostatin receptor–positive disease. The practice parameter describes its use in patients with receptor-positive gastroenteropancreatic neuroendocrine tumors. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=137">TG-181</a></th><td>Explain why radionuclide selection, container geometry, fill volume and activity range matter when measuring activity in a radionuclide calibrator.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Match a medical radiation safety officer’s training, practical experience, authority and resources to the facility’s radioactive-materials program.</td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=137">TG-181</a></th><td>A radionuclide calibrator measures activity. This is a different quantity from the air-kerma strength measured in a brachytherapy source calibration. <sup><a href="#source-14" aria-label="Reference 14">[14]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>The report discusses the training and experience of the radiation safety officer responsible for a medical radiation protection program. <sup><a href="#source-15" aria-label="Reference 15">[15]</a></sup></td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
@@ -328,7 +220,18 @@ Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radi
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="/assets/brachy-readings/week-7-tg-144-y90.pdf#page=5">AAPM TG-144, microsphere radioembolization dosimetry</a></li>
-<li id="source-2">R5 Reading Notes, slide 121</li>
-<li id="source-3"><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a></li>
-<li id="source-4"><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a></li>
+<li id="source-2">Iodine-131 for Thyroid Disease, supplied notes, PDF p. 1</li>
+<li id="source-3"><a href="/assets/brachy-readings/week-7-love-et-al-acr-acnm-astro-snmmi-practice-parameter-for-lu-177.pdf#page=1">Love et al., practice parameter for lutetium-177 DOTATATE, PDF p. 1</a></li>
+<li id="source-4">Radiopharmaceuticals, supplied notes, PDF p. 3</li>
+<li id="source-5"><a href="/assets/brachy-readings/week-7-tg-144-y90.pdf#page=2">AAPM TG-144, hepatic microsphere brachytherapy, PDF p. 2</a></li>
+<li id="source-6">R5 Reading Notes, slide 121</li>
+<li id="source-7"><a href="/assets/brachy-readings/week-7-practical-recommendations-for-ra223-treatment-of-metastatic-castration-resistant-prostate-cancer-du-et-al.pdf#page=1">Du et al., practical recommendations for radium-223, PDF p. 1</a></li>
+<li id="source-8"><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a></li>
+<li id="source-9"><a href="https://www.ecfr.gov/current/title-10/section-35.40">10 CFR § 35.40</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 18</li>
+<li id="source-10"><a href="https://www.ecfr.gov/current/title-10/section-35.41">10 CFR § 35.41</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 19</li>
+<li id="source-11"><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a></li>
+<li id="source-12"><a href="https://www.ecfr.gov/current/title-10/section-35.75">10 CFR § 35.75</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 30</li>
+<li id="source-13"><a href="/assets/brachy-readings/week-7-49-cfr-part-173-subpart-i-up-to-date-as-of-12-07-2023.pdf#page=9">49 CFR §173.403, supplied December 7, 2023 edition, PDF p. 9</a></li>
+<li id="source-14"><a href="/assets/brachy-readings/week-2-tg-181-dose-calibrators.pdf#page=3">AAPM TG-181, radionuclide calibrators, PDF p. 3</a></li>
+<li id="source-15"><a href="/assets/brachy-readings/week-7-tg-160-rso-qualifications.pdf#page=7">AAPM TG-160, radiation safety officer qualifications, PDF p. 7</a></li>
 </ol>

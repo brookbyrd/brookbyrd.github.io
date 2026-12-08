@@ -52,37 +52,22 @@
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-
-- The Manchester, Quimby, and Paris systems are historical frameworks for specifying interstitial implant geometry and dose.
-
-- Manchester uses loading rules, often with greater peripheral activity, to improve dose uniformity. Quimby uses a more uniform source distribution with a central high-dose region. In the Paris system, dose-rate minima between parallel, equally spaced source lines establish the basal dose rate.
-
-- Modern image-guided planning adds 3D volumes and explicit source reconstruction.
+The Quimby system uses uniform source loading and produces a higher dose in the center than at the periphery. The Paris system uses parallel, equally spaced linear sources and relates its reference dose to the basal dose. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
 </details>
 
 ## 2. Surface brachytherapy { #surface-brachy }
 
-- Leipzig/Valencia and flap-based applicators
-- Clinical workflow, commissioning, dose calc for surface brachy.
 
-Leipzig and Valencia applicators have a fixed geometry. A flexible flap can conform to a curved skin surface. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
+Leipzig and Valencia applicators have a fixed geometry. A flexible flap can conform to a curved skin surface. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
-<figure id="fig-mppg13b-t4" class="chapter-figure atlas-figure"><figcaption><strong>2.1 Skin brachytherapy techniques.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t4.png" aria-label="Enlarge Skin brachytherapy techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t4.png" alt="Skin brachytherapy techniques"></a></figure>
+<figure id="fig-mppg13b-t4" class="chapter-figure atlas-figure"><figcaption><strong>2.1 Skin brachytherapy techniques.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t4.png" aria-label="Enlarge Skin brachytherapy techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t4.png" alt="Skin brachytherapy techniques"></a></figure>
 
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Surface applicators bring a source close to a superficial lesion.
-
-- A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.
-
-- Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.
-
-- Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.
-
-- Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.
+Leipzig and Valencia applicators have a fixed conical geometry. A gap between the applicator end cap and the skin changes the treatment distance and can reduce target dose. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 </details>
 
@@ -94,30 +79,23 @@ Leipzig and Valencia applicators have a fixed geometry. A flexible flap can conf
 
 ## 3. Eye plaque brachytherapy { #eye-plaque-brachytherapy }
 
-- Fundus diagram
-- Typical Rx and clinical workflow
-- COMS clinical trial guidance
 
-A fundus diagram locates the tumor base relative to the optic disc and macula. Tumor size and position inform plaque selection. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
+A fundus diagram locates the tumor base relative to the optic disc and macula. Tumor size and position inform plaque selection. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
-<section class="rotation-notes"><h3>Implant geometry</h3><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system.</td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface.</td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures.</td></tr></tbody></table><figure id="fig-r5-slide-108" class="chapter-figure"><figcaption><strong>3.1 COMS eye plaques.</strong> <small>R5 Reading Notes, slide 108.</small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a></figure></div></section>
+<section class="rotation-notes"><h3>Implant geometry</h3><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></td></tr></tbody></table><figure class="chapter-figure" id="fig-r5-slide-108"><figcaption><strong>3.1 COMS eye plaques.</strong> <small>R5 Reading Notes, slide 108.</small> <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></figcaption><a aria-label="Enlarge COMS eye plaques" href="/assets/brachy-study/r5-slide-108.png"><img alt="COMS eye plaques" loading="lazy" src="/assets/brachy-study/r5-slide-108.png"/></a></figure></div></section>
 
-<figure class="chapter-figure" id="figure-r5-112"><figcaption><strong>3.2 Fundus map and ocular geometry.</strong> <small>R5 Reading Notes, slide 112. Diagrams credited on the slide to Eye Physics.</small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-112.png" aria-label="Enlarge Fundus map and ocular geometry"><img src="/assets/brachy-study/slide-figures/r5-112.png" loading="lazy" alt="Fundus map and ocular geometry"></a></figure>
+<figure class="chapter-figure" id="figure-r5-112"><figcaption><strong>3.2 Fundus map and ocular geometry.</strong> <small>R5 Reading Notes, slide 112. Diagrams credited on the slide to Eye Physics.</small> <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-112.png" aria-label="Enlarge Fundus map and ocular geometry"><img src="/assets/brachy-study/slide-figures/r5-112.png" loading="lazy" alt="Fundus map and ocular geometry"></a></figure>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Ocular plaque brachytherapy requires careful plaque selection, source orientation and loading, tumor apex/base geometry, and protection of critical structures such as optic nerve and macula.
+Fundus photography or ophthalmoscopy provides information about the tumor base. Ultrasound measures tumor height, which informs the prescription depth. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
-- Independent dose verification and applicator/source QA are central.
-
-- TG-129 covers COMS plaque dosimetry. TG-221 addresses ocular plaque commissioning, quality management and clinical physics practice. The ABS ocular consensus provides clinical context.
-
-- Prescriptions and source models are case- and protocol-specific.
+A homogeneous-water calculation assumes full scatter. The plaque backing and insert perturb the dose distribution, so a water-based calculation and a calculation that models the plaque materials can give different results. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup>
 
 </details>
 
-<figure id="fig-tg129-fig2" class="chapter-figure"><figcaption><strong>3.3 COMS plaque in cross section.</strong> <small><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a>.</small> <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></figcaption><a href="/assets/brachy-study/tg129-fig2.png" aria-label="Enlarge COMS plaque in cross section"><img loading="lazy" src="/assets/brachy-study/tg129-fig2.png" alt="COMS plaque in cross section"></a></figure>
+<figure id="fig-tg129-fig2" class="chapter-figure"><figcaption><strong>3.3 COMS plaque in cross section.</strong> <small><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a>.</small> <sup><a href="#source-10" aria-label="Reference 10">[10]</a></sup></figcaption><a href="/assets/brachy-study/tg129-fig2.png" aria-label="Enlarge COMS plaque in cross section"><img loading="lazy" src="/assets/brachy-study/tg129-fig2.png" alt="COMS plaque in cross section"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -125,17 +103,17 @@ A fundus diagram locates the tumor base relative to the optic disc and macula. T
 
 </details>
 
-<figure class="chapter-figure" id="figure-r5-116"><figcaption><strong>3.4 Plaque dose distributions in water and heterogeneous media.</strong> <small>R5 Reading Notes, slide 116. Figure credited on the slide to Rivard et al., Medical Physics 38 (2011), pp. 306–316.</small> <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-116.png" aria-label="Enlarge Plaque dose distributions in water and heterogeneous media"><img src="/assets/brachy-study/slide-figures/r5-116.png" loading="lazy" alt="Plaque dose distributions in water and heterogeneous media"></a></figure>
+<figure class="chapter-figure" id="figure-r5-116"><figcaption><strong>3.4 Plaque dose distributions in water and heterogeneous media.</strong> <small>R5 Reading Notes, slide 116. Figure credited on the slide to Rivard et al., Medical Physics 38 (2011), pp. 306–316.</small> <sup><a href="#source-11" aria-label="Reference 11">[11]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-116.png" aria-label="Enlarge Plaque dose distributions in water and heterogeneous media"><img src="/assets/brachy-study/slide-figures/r5-116.png" loading="lazy" alt="Plaque dose distributions in water and heterogeneous media"></a></figure>
 
 ## Clinical discussion
 
 ### Radiation safety summary
 
-- Check surface contact and prescription depth for a skin applicator. For an eye plaque, confirm laterality, orientation, source loading and accountability.
+The licensee’s written procedures address two separate checks before administration: verifying the individual’s identity and establishing that the administration agrees with the written directive. <sup><a href="#source-12" aria-label="Reference 12">[12]</a></sup>
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1118/1.598496">TG-60</a></th><td>Distinguish longitudinal coverage of a vessel segment from radial dose falloff around an intravascular source.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=118">TG-129</a></th><td>Explain how the gold-alloy backing, seed carrier and seed model affect dose from an iodine-125 or palladium-103 COMS plaque.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=196">TG-221</a></th><td>Trace the clinical physics checks that connect plaque commissioning, source calibration, loading verification and implant documentation.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=205">TG-253</a></th><td>Relate skin lesion extent, target depth, source-to-skin spacing and surface conformity to the commissioning and use of a surface applicator.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=158">TG-167</a></th><td>Describe the evidence needed to introduce a new brachytherapy device, including source calibration traceability, dose verification and the clinical team’s readiness.</td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Identify the applicator geometry and prescription depth in a skin treatment.</td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1118/1.598496">TG-60</a></th><td>At vascular treatment distances, the radial dose distribution depends on the radiation type and energy. The report compares distributions for photons and electrons. <sup><a href="#source-13" aria-label="Reference 13">[13]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=118">TG-129</a></th><td>A homogeneous-water calculation assumes full scatter. The plaque backing and insert perturb the dose distribution, so a water-based calculation and a calculation that models the plaque materials can give different results. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=196">TG-221</a></th><td>Fundus photography or ophthalmoscopy provides information about the tumor base. Ultrasound measures tumor height, which informs the prescription depth. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=205">TG-253</a></th><td>Leipzig and Valencia applicators have a fixed conical geometry. A gap between the applicator end cap and the skin changes the treatment distance and can reduce target dose. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=158">TG-167</a></th><td>The report addresses dosimetry, calibration and regulatory considerations for introducing new brachytherapy devices. <sup><a href="#source-14" aria-label="Reference 14">[14]</a></sup></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Table 1 distinguishes imaging recommendations by treatment site and by the purpose of imaging the applicator. <sup><a href="#source-15" aria-label="Reference 15">[15]</a></sup></td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
@@ -178,11 +156,19 @@ A fundus diagram locates the tumor base relative to the optic disc and macula. T
 ## References { #chapter-citations }
 
 <ol class="chapter-references-list">
-<li id="source-1"><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf#page=7">AAPM/GEC-ESTRO TG-253, surface brachytherapy applicators</a></li>
-<li id="source-2"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a></li>
-<li id="source-3">R5 Reading Notes, slides 111–113</li>
-<li id="source-4">R5 Reading Notes, slide 108</li>
-<li id="source-5">R5 Reading Notes, slide 112</li>
-<li id="source-6"><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a></li>
-<li id="source-7">R5 Reading Notes, slide 116</li>
+<li id="source-1">Brachytherapy Rotation Weekly Readings and Notes, Systems of Interstitial Implant Dosimetry</li>
+<li id="source-2"><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf#page=7">AAPM/GEC-ESTRO TG-253, surface brachytherapy applicators</a></li>
+<li id="source-3"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf#page=7">AAPM/GEC-ESTRO TG-253, conical applicators, PDF pp. 7–9</a></li>
+<li id="source-5">R5 Reading Notes, slides 111–113</li>
+<li id="source-6"><a href="/assets/brachy-readings/week-6-tg-221-2020-aapm-recommendations-on-medical-physics-practices-for-ocular-plaque-brachytherapy.pdf#page=17">AAPM TG-221, ocular plaque brachytherapy, PDF p. 17</a></li>
+<li id="source-7">R5 Reading Notes, slide 108</li>
+<li id="source-8">R5 Reading Notes, slide 112</li>
+<li id="source-9"><a href="/assets/brachy-readings/week-6-tg-129-2012-dosimetry-of-125i-and-103pd-coms-eye-plaques-for-intraocular-tumors.pdf#page=1">AAPM/ABS TG-129, COMS plaque dosimetry, PDF pp. 1–2</a></li>
+<li id="source-10"><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a></li>
+<li id="source-11">R5 Reading Notes, slide 116</li>
+<li id="source-12"><a href="https://www.ecfr.gov/current/title-10/section-35.41">10 CFR § 35.41</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 19</li>
+<li id="source-13"><a href="/assets/brachy-readings/week-7-tg-60-intravascular-brachytherapy.pdf#page=8">AAPM TG-60, intravascular brachytherapy, PDF p. 8</a></li>
+<li id="source-14"><a href="/assets/brachy-readings/week-6-tg-167-2016-guidelines-by-the-aapm-and-gec-estro-on-the-use-of-innovative-brachytherapy-devices-and.pdf#page=1">AAPM/GEC-ESTRO TG-167, innovative brachytherapy devices, PDF pp. 1–2</a></li>
+<li id="source-15"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-b.pdf#page=3">AAPM MPPG 13.a Part B, Table 1, PDF p. 3</a></li>
 </ol>

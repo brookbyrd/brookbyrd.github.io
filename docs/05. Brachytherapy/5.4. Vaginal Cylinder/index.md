@@ -23,10 +23,6 @@
 
 
 ## 1 Topic { #topic }
-- Use cylinder geometry to explain the relationship between treatment length, dwell positions, and prescription depth.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
 
@@ -46,30 +42,16 @@
 
 
 ### 4.1 Vaginal cylinder anatomy and planning { #vaginal-cylinder-anatomy-and-planning }
-- A vaginal cylinder is most often used to treat the vaginal cuff or a superficial vaginal target.
-- Cylinder diameter and seating are chosen to obtain stable, close contact without unacceptable discomfort or trauma.
-- The treatment length, active length, prescription depth, and source path must be distinguished: the active source positions are the dwell region, while the clinical treatment length describes the intended treated segment.
-- A common planning concept is to prescribe at a defined depth from the applicator surface, but the exact depth and fractionation are diagnosis- and protocol-specific.
-- Planning checks include cylinder model and diameter, channel orientation, distal end and active length, applicator reconstruction, dwell positions and times, prescription point or surface, target coverage, bladder/rectum dose, prior radiation, and any gap or air pocket that could alter geometry.
-- Compare the written directive, image set, applicator record, plan, and treatment console before delivery.
-- Template plans are useful starting points; they must be checked against the actual applicator and patient anatomy.
 
-- **Read alongside** [ABS GYN consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/) · [AAPM TG-43U1 brachytherapy dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+In postoperative vaginal cuff treatment, applicator choice depends on the patient’s anatomy and the target. The ABS recommends reporting dose both at the vaginal surface and at 5 mm depth, even when only one depth is prescribed. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+Vaginal cylinders are available in different diameters and lengths. The diameter describes the applicator itself. Prescription depth is measured outward from its surface. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.2 Geometry and prescription reporting { #geometry-and-prescription-reporting }
-| Term | What to record |
-| --- | --- |
-| Cylinder diameter | Applicator model, selected diameter and relationship to tissue contact |
-| Treatment length | Intended anatomical extent along the vaginal cuff or wall |
-| Active length | Extent of programmed dwell positions along the channel |
-| Prescription depth | Named reference surface or distance from the applicator surface |
-| Multichannel orientation | Indexed applicator orientation and one-to-one channel mapping |
 
-- **Template use:** Confirm geometry and orientation before applying a template. A match in nominal length alone leaves source-path and depth errors undetected.
-- **Air gaps:** A gap changes the separation between the source and tissue and may also violate assumptions of the dose calculation. Verify contact and geometry on the study image.
-- **Reading the fractionation compendium:** Compare schedules only with their stated prescription depths, indications and whether external beam treatment is part of the course.
+In postoperative vaginal cuff treatment, applicator choice depends on the patient’s anatomy and the target. The ABS recommends reporting dose both at the vaginal surface and at 5 mm depth, even when only one depth is prescribed. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+PORTEC-2 compared vaginal brachytherapy with pelvic external-beam radiotherapy after surgery for high-intermediate-risk endometrial cancer. The primary endpoint was vaginal recurrence. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 ## 5 Related study pages { #related-study-pages }
 - <a href="PORTEC/">PORTEC</a>
@@ -84,4 +66,7 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf#page=1">ABS, adjuvant vaginal cuff brachytherapy, PDF p. 1</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf#page=5">ABS, adjuvant vaginal cuff brachytherapy, PDF p. 5</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf#page=2">Nout et al., PORTEC-2, trial methods, PDF p. 2</a></li>
 </ol>

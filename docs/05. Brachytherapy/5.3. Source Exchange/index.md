@@ -22,10 +22,6 @@
 
 
 ## 1 Topic { #topic }
-- Connect independent source-strength measurement to the certificate, treatment planning system, and afterloader.
-
-
-
 
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> <small>R5 Reading Notes, slide 70.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
@@ -46,27 +42,16 @@
 
 
 ### 4.1 Source exchange and independent verification { #source-exchange-and-independent-verification }
-- A source exchange changes the physical source and the source data used by the planning and delivery systems.
-- The source certificate, radionuclide, source model, serial or lot identifier, calibration date, reference date/time, and stated strength must be reconciled with the unit configuration and written records.
-- Decay correction should be independently checked using the correct half-life and reference time.
-- The exchange procedure also tests source-position accuracy, timer behavior, transfer path, applicator/connector fit, safety interlocks, and radiation survey response according to the current manufacturer and institutional procedures.
-- Well-chamber measurements depend on the chamber, insert, electrometer, setup geometry, calibration coefficient, environmental corrections when applicable, and correct reference position.
-- A well chamber used for brachytherapy source measurements should not be conflated with a radionuclide dose calibrator used to assay nuclear-medicine doses.
-- Independent measurements and review help identify transcription, timing, geometry, and equipment errors.
-- The applicable acceptance limits are the current guideline and local procedure, not a generic value from an old checklist.
 
-- **Read alongside** [AAPM TG-40, Comprehensive QA for Radiation Oncology](https://www.aapm.org/pubs/reports/detail.asp?docid=45) · [AAPM TG-56, Code of Practice for Brachytherapy Physics](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
+A new HDR source has a manufacturer’s air-kerma strength and a calibration reference time. The physicist independently measures the source strength. Values measured at different times must refer to the same time for comparison. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
+Table 4 distinguishes treatment-day tests from tests at source exchange and after service. Source positioning and timer accuracy are checked on treatment days and at source exchange. Timer linearity is listed after service. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.2 The independent well-chamber comparison { #the-independent-well-chamber-comparison }
-- **Measurement chain:** Check the source model and chamber calibration, use the appropriate insert, find the maximum-response position, and apply corrections specified for that system.
-- **Time alignment:** Compare the measured value and certificate value at the same instant, then verify the planning and delivery entries use the correct reference date and strength units.
-- **MPPG 13.a Part A Table 4:** Source strength is measured at source exchange. The guideline lists 3% recommended and 5% required agreement.
-- **Report 98 scope:** The third-party calibration report concerns low-energy sources. It is useful context for responsibility and traceability alongside the HDR-specific guideline.
-- **Instrument distinction:** An HDR source well chamber measures calibrated source strength. The nuclear medicine radionuclide calibrator in TG-181 measures activity for a radionuclide and assay geometry.
 
----
+A well chamber and source holder have a position of maximum response, often called the sweet spot. The position is specific to the chamber and holder combination. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
+A new HDR source has a manufacturer’s air-kerma strength and a calibration reference time. The physicist independently measures the source strength. Values measured at different times must refer to the same time for comparison. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -75,4 +60,7 @@
 
 <ol class="chapter-references-list">
 <li id="source-1">R5 Reading Notes, slide 70</li>
+<li id="source-2"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">AAPM MPPG 13.a Part A, §7.2, PDF pp. 11–12</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">AAPM MPPG 13.a Part A, Table 4, PDF p. 11</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=12">AAPM MPPG 13.a Part A, §7.2, PDF p. 12</a></li>
 </ol>

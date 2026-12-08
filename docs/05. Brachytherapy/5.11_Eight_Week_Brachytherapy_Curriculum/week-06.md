@@ -25,10 +25,6 @@
 
 
 ## 1 Topic { #topic }
-Compare APBI, IORT, and surface techniques by target depth, applicator contact, dose distribution, and commissioning needs.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
 
@@ -59,38 +55,24 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 ## 5 Study Summary { #study-summary }
 
 ### 5.1 Accelerated partial breast irradiation { #5-1-accelerated-partial-breast-irradiation }
-- APBI treats the portion of the breast at greatest risk of recurrence after breast-conserving surgery.
-- Patient selection depends on pathology, age, tumor size and biology, nodal status, margin status, and other protocol-specific factors.
-- The current ABS consensus and the clinical protocol define eligibility; a physicist should not infer eligibility from one isolated feature.
-- Brachytherapy options include multi-catheter interstitial implants and intracavitary devices.
-- Geometry, cavity definition, clip locations, catheter spacing, dose falloff, skin distance, and heart/lung exposure determine plan quality.
-- Review the operative note, post-operative imaging, cavity and target contours, and the protocol’s dose and reporting metrics.
-- Avoid accepting a good-looking dose distribution when the target volume, cavity, or implant geometry is uncertain.
+
+Partial breast irradiation treats the region surrounding the surgical cavity. Delivery methods in the review include multicatheter interstitial implants, intracavitary balloon applicators, external beams and intraoperative irradiation. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 **Read alongside** [ABS breast consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/breast/)
 
-
 ### 5.2 Intraoperative radiation therapy { #5-2-intraoperative-radiation-therapy }
-- IORT delivers radiation during surgery using either an electron beam or a low-energy x-ray source.
-- These systems differ in source geometry, depth-dose, applicator selection, shielding, and dosimetry.
-- Physics responsibilities may include output calibration, applicator verification, treatment-time or monitor-unit calculation, cone or applicator integrity, room and patient protection, and treatment documentation.
-- The clinical team must confirm that the applicator is seated, the target tissue is positioned as intended, and the surgical field meets the approved treatment conditions.
-- Use the relevant device commissioning and protocol materials; do not transfer an HDR source model or QA method to an IORT system.
+
+In electron intraoperative radiotherapy, an applicator defines the electron field at the exposed surgical site. The treatment geometry is established in the operating room. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 **Read alongside** [ABS breast consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/breast/) · [AAPM TG-48, Intraoperative Electron Beam Radiation Therapy](https://www.aapm.org/pubs/reports/default.asp?s=Intraoperative)
 
-
 ### 5.3 Surface brachytherapy { #5-3-surface-brachytherapy }
-- Surface applicators bring a source close to a superficial lesion.
-- A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.
-- Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.
-- Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.
-- Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.
+
+Leipzig and Valencia applicators have a fixed conical geometry. A gap between the applicator end cap and the skin changes the treatment distance and can reduce target dose. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 **Read alongside** [AAPM/GEC-ESTRO TG-253, Surface Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)
 
 [← Interstitial GYN, MRI, and EQD2](week-05.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Intravascular Brachytherapy, Licensing, and Source Safety →](week-07.md)
-
 
 ### 5.4 Detailed references and practicum { #detailed-references }
 - [5.6 Surface Brachy](../5.6%20Surface%20Brachy/index.md)
@@ -98,10 +80,8 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 
 ## 6 Radiation Safety Summary { #radiation-safety-summary }
-- **Surface and breast applicators:** Check the selected model, orientation, contact and relevant air gaps or cavity geometry.
-- **IORT:** Identify the source modality, commissioned configuration, applicable shielding and verification requirements for the system used.
-- **Further reading:** [TG-253](https://www.aapm.org/pubs/reports/detail.asp?docid=205) and [TG-72](https://www.aapm.org/pubs/reports/detail.asp?docid=93).
 
+The licensee’s written procedures address two separate checks before administration: verifying the individual’s identity and establishing that the administration agrees with the written directive. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
@@ -110,4 +90,8 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-5-apbi-a-review-njeh-et-al.pdf#page=1">Njeh et al., accelerated partial breast irradiation, PDF p. 1</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-5-tg-72-iort.pdf#page=2">AAPM TG-72, mobile electron IORT, PDF p. 2</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf#page=7">AAPM/GEC-ESTRO TG-253, conical applicators, PDF pp. 7–9</a></li>
+<li id="source-5"><a href="https://www.ecfr.gov/current/title-10/section-35.41">10 CFR § 35.41</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 19</li>
 </ol>

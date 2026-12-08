@@ -26,10 +26,6 @@
 
 
 ## 1 Topic { #topic }
-- Explain how applicator contact, curvature, and target depth affect superficial dose.
-
-
-
 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
 
@@ -52,42 +48,20 @@
 
 
 ### 4.1 Surface brachytherapy { #surface-brachytherapy }
-- Surface applicators bring a source close to a superficial lesion.
-- A reliable plan depends on the applicator’s commissioned geometry and dose distribution, lesion depth and lateral extent, applicator contact, air gaps, dwell positions, source path, and any bolus or shielding.
-- Small applicator geometry can produce steep gradients, so a minor shift or gap may change surface and depth dose substantially.
-- Verify the selected applicator, orientation, source-to-surface distance or reference geometry, active dwell area, treatment length, and dose at the prescribed reference depth.
-- Document applicator-specific commissioning and QA rather than assuming the treatment planning system’s generic source model captures every applicator effect.
 
-- **Read alongside** [AAPM/GEC-ESTRO TG-253, Surface Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)
-
+Leipzig and Valencia applicators have a fixed conical geometry. A gap between the applicator end cap and the skin changes the treatment distance and can reduce target dose. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 ### 4.2 Comparing superficial and related techniques { #comparing-superficial-and-related-techniques }
-| Technique | Geometry to inspect |
-| --- | --- |
-| Shielded cone | Applicator diameter, source-to-surface geometry, cap and contact |
-| Flap or custom mold | Curvature, conformity, catheter spacing, reconstruction and air gaps |
-| Breast APBI | Cavity geometry, target coverage and nearby skin, ribs or chest wall |
-| Electron IORT | Applicator orientation, output and the depth-dose characteristics of the system |
 
-- **TG-253 context:** Compare how dose calculation and commissioning differ among radionuclide applicators and electronic sources. Treat manufacturer data as part of a locally validated workflow.
-- **TG-72 scope:** The report covers mobile electron IORT. Electronic surface brachytherapy and low-energy x-ray IORT require their own commissioning context.
-- **Technique choice:** Start with the anatomy, depth and geometry. Compare the applicable report and local commissioning data before interpreting a dose distribution.
+Leipzig and Valencia applicators have a fixed conical geometry. A gap between the applicator end cap and the skin changes the treatment distance and can reduce target dose. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
-
+Partial breast irradiation treats the region surrounding the surgical cavity. Delivery methods in the review include multicatheter interstitial implants, intracavitary balloon applicators, external beams and intraoperative irradiation. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ## 5 Breast Brachytherapy { #breast-brachytherapy }
 
 ### 5.1 APBI planning and applicators { #breast-apbi }
-| Technique | What to compare in a teaching case |
-| --- | --- |
-| Intracavitary balloon or strut device | Cavity conformance, device orientation, active channels and proximity to skin or chest wall |
-| Multicatheter interstitial implant | Catheter layout, tumor-bed coverage, intercatheter spacing and high-dose regions |
-| Breast IORT | Applicator geometry, tissue contact, depth-dose shape and commissioning for the specific system |
 
-- **Imaging and contours:** Identify the lumpectomy cavity, target definition, skin, ribs and chest wall as relevant to the study protocol.
-- **Plan review:** Record how applicator geometry affects the target DVH, skin and chest-wall dose, and dose homogeneity.
-- **Study comparison:** Match clinical selection, technique and reporting to the study you are reading. Keep electron IORT and low-energy x-ray systems distinct.
-
+Partial breast irradiation treats the region surrounding the surgical cavity. Delivery methods in the review include multicatheter interstitial implants, intracavitary balloon applicators, external beams and intraoperative irradiation. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 5.3 Breast readings { #breast-readings }
 1. [ABS 2022 consensus update — Partial breast irradiation](https://doi.org/10.1016/j.brachy.2022.07.004)
@@ -110,4 +84,6 @@
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-6-tg-253-2020-surface-brachy-joint-report-of-the-aapm-and-the-gec-estro.pdf#page=7">AAPM/GEC-ESTRO TG-253, conical applicators, PDF pp. 7–9</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-5-apbi-a-review-njeh-et-al.pdf#page=1">Njeh et al., accelerated partial breast irradiation, PDF p. 1</a></li>
 </ol>

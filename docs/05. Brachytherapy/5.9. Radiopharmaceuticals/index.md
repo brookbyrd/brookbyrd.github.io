@@ -30,10 +30,6 @@
 
 
 ## 1 Topic { #topic }
-- Distinguish PET/CT image QA, radionuclide activity assay, and therapy verification.
-
-
-
 
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
@@ -58,96 +54,38 @@
 
 
 ### 4.1 PET/CT image formation and quantitation { #petct-image-formation-and-quantitation }
-- A positron-emitting radionuclide emits a positron that travels a short distance before annihilating with an electron, producing two photons of approximately 511 keV traveling in nearly opposite directions.
-- PET detectors record coincidence events.
-- The scanner uses timing and geometry to estimate the line of response; time-of-flight information narrows the likely location along that line.
-- Image reconstruction must account for attenuation, scatter, random coincidences, detector normalization, dead time, and patient motion.
-- CT data are commonly used for attenuation correction and anatomical localization; registration error between CT and PET can create misleading uptake localization or quantification.
-- SUV is a normalized measure of tracer uptake, not a direct measurement of absorbed dose or tumor biology.
-- It depends on acquisition timing, injected activity, body-size normalization, uptake conditions, reconstruction, scanner calibration, and region-of-interest definition.
-- Quantitative comparison requires a standardized protocol and harmonized scanner performance.
-- AAPM TG-126 recommends a PET/CT QA program with acceptance testing to establish baseline performance and periodic tests of resolution, alignment, sensitivity, count-rate behavior, correction accuracy, contrast, and uniformity.
-- PET and CT subsystems each need suitable QA, and the registration between them must be assessed.
 
-- **Read alongside** [AAPM TG-126, PET/CT Acceptance Testing and QA](https://aapm.org/pubs/reports/detail.asp?docid=193) · [EANM FDG PET/CT Tumour Imaging Guideline, Version 3.0](https://doi.org/10.1016/J.EANMJ.2025.100006)
-
+SUVmax describes the highest standardized uptake value in the measured lesion. A maximum and an average summarize different features of the PET activity distribution. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 ### 4.2 Activity measurement and dose calibrators { #activity-measurement-and-dose-calibrators }
-- A radionuclide calibrator, often called a dose calibrator, measures activity in a geometry-dependent ionization chamber.
-- Correct radionuclide setting, container type, volume, position, and calibration factors matter.
-- Constancy, accuracy, linearity, and geometry dependence are core QA concepts.
-- Record the measured activity and assay time, apply decay correction only with the correct reference time and radionuclide half-life, and reconcile the assay with the prescribed activity and written directive.
-- AAPM TG-181 concerns radionuclide calibrators used in nuclear medicine.
-- It is not the same device or calibration procedure as a brachytherapy source well chamber used to measure source strength.
-- This distinction matters because the instruments, geometries, source models, and calibration conventions differ.
 
-- **Read alongside** [AAPM TG-181, Radionuclide Calibrators in Nuclear Medicine](https://www.aapm.org/pubs/reports/RPT_181.pdf)
-
+A radionuclide calibrator measures activity. This is a different quantity from the air-kerma strength measured in a brachytherapy source calibration. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
 ### 4.3 I-131 Sodium Iodide { #iodine-131 }
-- **Targeting:** Thyroid tissue takes up iodide. Beta radiation contributes most of the local absorbed dose.
-- **Photon emissions:** Escaping photons support imaging and contribute to external exposure to others.
-- **Physics record:** Verify the radionuclide, dosage form, prescribed and measured activity, assay time, and applicable written directive.
-- **Release considerations:** Consider the likely contact pattern, effective clearance, breastfeeding when applicable, and contamination pathways. Use the release rule and current NRC guidance.
-- **Resources**
-    1. [ATA practice recommendations for I-131 radiation safety](https://doi.org/10.1089/thy.2010.0403)
-    1. [10 CFR §35.75 — Release and instructions](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75)
-    1. [NRC Regulatory Guide 8.39](https://www.nrc.gov/regulations-legislation/regulatory-guides-by-division/division-8---occupational-health/regulatory-guides-821---840)
 
+Thyroid tissue takes up iodine to produce thyroid hormone. This uptake is the basis for concentrating radioiodine in iodine-avid tissue. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 ### 4.4 Lu-177 DOTATATE { #lutetium-177 }
-- **Targeting:** DOTATATE binds somatostatin receptors on appropriate tumors. Lu-177 beta radiation deposits energy in tissue.
-- **Photon emissions:** Photons permit post-therapy imaging under an appropriate acquisition and calibration method.
-- **Physics record:** Verify the product and activity, record assay and administration times, and account for residual activity as required by the local procedure.
-- **Radiation protection:** Evaluate both external exposure and contamination. Account for excretion and expected contacts in patient-specific instructions.
-- **Resources**
-    1. [ACR–ACNM–ASTRO–SNMMI joint practice parameter](https://doi.org/10.1097/COC.0000000000000903)
-    1. [SNMMI–EANM procedure standard for Lu-177 DOTATATE](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2024/Somatostatin%20Receptor-Based%20Peptide%20Receptor%20Radionuclide%20Therapy%20with%20177LU%20DOTATATE.pdf)
-    1. [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
+Lutetium-177 DOTATATE targets somatostatin receptor–positive disease. The practice parameter describes its use in patients with receptor-positive gastroenteropancreatic neuroendocrine tumors. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup>
 
 ### 4.5 Ra-223 Dichloride { #radium-223 }
-- **Targeting:** Ra-223 behaves as a calcium analogue and localizes to areas of increased bone turnover.
-- **Emissions:** Alpha particles have a short range and high linear energy transfer. The decay chain is relevant to detection and handling.
-- **Physics record:** Verify the authorized product, computed and assayed activity, administration time and applicable documentation.
-- **Radiation protection:** Pay particular attention to excretion and contamination. Use the facility’s procedures for spills, waste and handling.
-- **Resources**
-    1. [Practical recommendations for Ra-223 therapy](https://doi.org/10.1007/s00259-017-3756-7)
-    1. [Physics and radiobiology of radiopharmaceutical therapies](https://doi.org/10.1016/j.prro.2022.04.004)
-    1. [10 CFR Part 35 — Medical use](https://www.ecfr.gov/current/title-10/chapter-I/part-35)
 
+Radium-223 is an alpha-emitting radiopharmaceutical. The supplied review describes its use for symptomatic bone metastases in castration-resistant prostate cancer. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
 ### 4.6 Y-90 Microsphere Radioembolization { #yttrium-90 }
-- **Delivery:** Glass and resin microspheres both deliver Y-90 beta radiation through hepatic arterial territories. Their product and assay conventions differ.
-- **Planning and mapping:** Evaluate the vascular treatment territory, mapping distribution, possible extrahepatic deposition, and lung-shunt estimate.
-- **Dosimetry:** Compare the tissue compartments and distribution assumptions in the selected dosimetry method. Stated activity without distribution information cannot establish an absorbed dose.
-- **Verification:** Check the intended activity and product, account for residual activity, and review appropriate post-treatment imaging or other verification.
-- **Resources**
-    1. [AAPM MPPG 14.a — Y-90 microsphere radioembolization](https://aapm.org/pubs/reports/detail.asp?docid=275)
-    1. [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
-    1. [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 
+Hepatic radioembolization exploits the arterial blood supply of liver tumors. The microspheres follow the arterial circulation, and their spatial distribution determines where energy is deposited. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
 
 ### 4.7 Compare the therapy and assay workflows { #compare-the-therapy-and-assay-workflows }
-| Example | Study emphasis |
-| --- | --- |
-| I-131 sodium iodide | Uptake, beta and photon emissions, contamination pathways and release instructions |
-| Lu-177 DOTATATE | Product and activity verification, accompanying photons and radiation protection |
-| Ra-223 dichloride | Alpha emissions, excretion pathways and handling controls |
-| Y-90 microspheres | Mapping, lung-shunt evaluation, product-specific dosimetry, activity verification and post-treatment assessment |
 
-- **Megan’s Y-90 notes:** Resin and glass products have different source and assay conventions. Use the applicable product documentation and MPPG 14.a when comparing dosimetry.
-- **Activity versus dose:** Record radionuclide, product, assay geometry, assay time, measured activity and the reference time. Absorbed-dose estimation uses additional distribution and tissue information.
-- **Release:** Under §35.75, the general federal release criterion concerns projected dose to another person. Consult the current rule and applicable instructions and documentation requirements.
+A radionuclide calibrator measures activity. This is a different quantity from the air-kerma strength measured in a brachytherapy source calibration. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
-
-
+Radiopharmaceutical therapy delivers radiation through a radionuclide distributed in the body. The carrier and the radionuclide’s emissions both matter to how and where energy is deposited. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
 ### 4.8 Patient release and documentation { #patient-release }
-- **Binding rule:** [10 CFR §35.75](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75) sets the federal third-party dose criterion and the trigger for instructions, including written instructions.
-- **Implementation guidance:** [NRC Regulatory Guide 8.39](https://www.nrc.gov/regulations-legislation/regulatory-guides-by-division/division-8---occupational-health/regulatory-guides-821---840) discusses release assessments and instructions. [NUREG-1556 Volume 9 Revision 3](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9) covers medical-use licensing and procedures.
-- **Historical note:** Your rotation reading identified Appendix U of Revision 2. The [historical Revision 2 text](https://scp.nrc.gov/narmtoolbox/nureg1556vol9_rev2_012408.pdf) can be useful for comparison alongside current NRC guidance.
 
+In the supplied June 2024 edition, release is permitted if the total effective dose equivalent to any other individual is unlikely to exceed 5 mSv. Written instructions are required when that dose is likely to exceed 1 mSv. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup>
 
 ## 5 10 CFR source excerpts { #cfr-source-excerpts }
 
@@ -166,4 +104,12 @@
 
 <ol class="chapter-references-list">
 <li id="source-1">R5 Reading Notes, slide 121</li>
+<li id="source-2"><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/08_PET-Guided_ART_Huixiao%20Chen.pdf#page=5">Chen, PET-Guided Adaptive Radiation Therapy, slide 5</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-2-tg-181-dose-calibrators.pdf#page=3">AAPM TG-181, radionuclide calibrators, PDF p. 3</a></li>
+<li id="source-4">Iodine-131 for Thyroid Disease, supplied notes, PDF p. 1</li>
+<li id="source-5"><a href="/assets/brachy-readings/week-7-love-et-al-acr-acnm-astro-snmmi-practice-parameter-for-lu-177.pdf#page=1">Love et al., practice parameter for lutetium-177 DOTATATE, PDF p. 1</a></li>
+<li id="source-6"><a href="/assets/brachy-readings/week-7-practical-recommendations-for-ra223-treatment-of-metastatic-castration-resistant-prostate-cancer-du-et-al.pdf#page=1">Du et al., practical recommendations for radium-223, PDF p. 1</a></li>
+<li id="source-7"><a href="/assets/brachy-readings/week-7-tg-144-y90.pdf#page=2">AAPM TG-144, hepatic microsphere brachytherapy, PDF p. 2</a></li>
+<li id="source-8"><a href="/assets/brachy-readings/week-7-basic-of-physics-and-radiobiology-of-radiopharmaceutial-therapies-english-et-al.pdf#page=1">English et al., physics and radiobiology of radiopharmaceutical therapies, PDF p. 1</a></li>
+<li id="source-9"><a href="https://www.ecfr.gov/current/title-10/section-35.75">10 CFR § 35.75</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 30</li>
 </ol>

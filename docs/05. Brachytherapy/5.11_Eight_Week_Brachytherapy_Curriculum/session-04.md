@@ -46,46 +46,26 @@
 
 ## 1. LDR and HDR prostate implants { #prostate-brachytherapy-ldr-and-hdr }
 
-- Anatomy and clinical background for prostate brachy
-- LDR & HDR (workflows, prescriptions, isotopes, pros and cons)
 
 In an LDR prostate implant, the seeds remain in the prostate. In HDR, a temporary source travels through implanted catheters during treatment. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
-<section class="rotation-notes"><h3>Prostate implants</h3><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled.</td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery.</td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid.</td></tr></tbody></table><figure id="fig-r5-slide-59" class="chapter-figure"><figcaption><strong>1.1 Peripheral seed loading.</strong> <small>R5 Reading Notes, slide 59.</small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a></figure></div></section>
+<section class="rotation-notes"><h3>Prostate implants</h3><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></td></tr></tbody></table><figure class="chapter-figure" id="fig-r5-slide-59"><figcaption><strong>1.1 Peripheral seed loading.</strong> <small>R5 Reading Notes, slide 59.</small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a aria-label="Enlarge Peripheral seed loading" href="/assets/brachy-study/r5-slide-59.png"><img alt="Peripheral seed loading" loading="lazy" src="/assets/brachy-study/r5-slide-59.png"/></a></figure></div></section>
 
-<figure class="chapter-figure" id="figure-r5-61"><figcaption><strong>1.2 Loose and stranded seeds during edema.</strong> <small>R5 Reading Notes, slide 61. </small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-061.png" aria-label="Enlarge Loose and stranded seeds during edema"><img src="/assets/brachy-study/slide-figures/r5-061.png" loading="lazy" alt="Loose and stranded seeds during edema"></a></figure>
+<figure class="chapter-figure" id="figure-r5-61"><figcaption><strong>1.2 Loose and stranded seeds during edema.</strong> <small>R5 Reading Notes, slide 61. </small> <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-061.png" aria-label="Enlarge Loose and stranded seeds during edema"><img src="/assets/brachy-study/slide-figures/r5-061.png" loading="lazy" alt="Loose and stranded seeds during edema"></a></figure>
 
-<figure id="fig-abs-hdr-prostate-t3" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Historical HDR prostate fractionation schedules.</strong> <small><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/abs-hdr-prostate-t3.png" aria-label="Enlarge Historical HDR prostate fractionation schedules"><img loading="lazy" src="/assets/brachy-study/abs-hdr-prostate-t3.png" alt="Historical HDR prostate fractionation schedules"></a></figure>
+<figure id="fig-abs-hdr-prostate-t3" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Historical HDR prostate fractionation schedules.</strong> <small><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></small> <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></figcaption><a href="/assets/brachy-study/abs-hdr-prostate-t3.png" aria-label="Enlarge Historical HDR prostate fractionation schedules"><img loading="lazy" src="/assets/brachy-study/abs-hdr-prostate-t3.png" alt="Historical HDR prostate fractionation schedules"></a></figure>
 
-<figure id="fig-abs-ldr-prostate-t5" class="chapter-figure atlas-figure"><figcaption><strong>1.4 Permanent seed implant prescription doses.</strong> <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/abs-ldr-prostate-t5.png" aria-label="Enlarge Permanent seed implant prescription doses"><img loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png" alt="Permanent seed implant prescription doses"></a></figure>
+<figure id="fig-abs-ldr-prostate-t5" class="chapter-figure atlas-figure"><figcaption><strong>1.4 Permanent seed implant prescription doses.</strong> <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small> <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup></figcaption><a href="/assets/brachy-study/abs-ldr-prostate-t5.png" aria-label="Enlarge Permanent seed implant prescription doses"><img loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png" alt="Permanent seed implant prescription doses"></a></figure>
 
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.
+In permanent prostate brachytherapy, implanted radioactive seeds deliver dose as they decay. TG-64 covers source selection, implant planning and evaluation of the implant after placement. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
-- The patient is positioned, the prostate and nearby structures are imaged, catheters are inserted through a template or freehand approach, and the applicator geometry is reconstructed for planning.
+In HDR planning the source travels through implanted catheters. Varying dwell times changes target coverage and the dose to adjacent organs. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
-- The physicist checks catheter identity, tip locations, dwell positions, channel assignments, target/OAR contours, optimization, and delivery parameters.
-
-- Each insertion and image set creates a geometry-specific plan; if the applicators are repositioned, the prior plan cannot simply be reused without verifying the geometry.
-
-- Permanent seed implants use many low-activity sources left in the prostate.
-
-- Isotope choice affects half-life, photon energy, dose-rate history, implant workflow, and follow-up.
-
-- Common sources include I-125, Pd-103, and Cs-131.
-
-- Source strength and dosimetry parameters must match the seed model and calibration convention.
-
-- Post-implant imaging and dosimetry assess the delivered implant; ultrasound-based intraoperative planning and CT-based post-implant analysis answer different questions.
-
-- HDR and LDR prescriptions, margins, and constraints are guideline- and protocol-specific.
-
-- Avoid transplanting a numeric constraint from one regimen to another.
-
-- Review the physician’s written prescription, risk group, prior treatment, target definition, urethra, rectum, bladder, and any relevant treatment history.
+D90 is the dose received by 90% of the prostate volume. V100 is the fraction of the prostate receiving at least the prescription dose. One reports dose and the other reports volume. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup>
 
 </details>
 
@@ -95,43 +75,25 @@ In an LDR prostate implant, the seeds remain in the prostate. In HDR, a temporar
 
 </details>
 
-<figure id="fig-mppg13b-t6" class="chapter-figure atlas-figure"><figcaption><strong>1.5 HDR prostate imaging workflows.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t6.png" aria-label="Enlarge HDR prostate imaging workflows"><img loading="lazy" src="/assets/brachy-study/mppg13b-t6.png" alt="HDR prostate imaging workflows"></a></figure>
+<figure id="fig-mppg13b-t6" class="chapter-figure atlas-figure"><figcaption><strong>1.5 HDR prostate imaging workflows.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-10" aria-label="Reference 10">[10]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t6.png" aria-label="Enlarge HDR prostate imaging workflows"><img loading="lazy" src="/assets/brachy-study/mppg13b-t6.png" alt="HDR prostate imaging workflows"></a></figure>
 
 ## 2. Ultrasound QA { #ultrasound-qa }
 
-- US Fundamentals
-- TG-128 Tests and tolerances
 
-Ultrasound QA includes checks of image resolution, depth of penetration and geometric accuracy. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
+Ultrasound QA includes checks of image resolution, depth of penetration and geometric accuracy. <sup><a href="#source-11" aria-label="Reference 11">[11]</a></sup>
 
-<figure class="chapter-figure" id="figure-r5-51"><figcaption><strong>2.1 Ultrasound reverberation artifacts.</strong> <small>R5 Reading Notes, slide 51. </small> <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-051.png" aria-label="Enlarge Ultrasound reverberation artifacts"><img src="/assets/brachy-study/slide-figures/r5-051.png" loading="lazy" alt="Ultrasound reverberation artifacts"></a></figure>
+<figure class="chapter-figure" id="figure-r5-51"><figcaption><strong>2.1 Ultrasound reverberation artifacts.</strong> <small>R5 Reading Notes, slide 51. </small> <sup><a href="#source-12" aria-label="Reference 12">[12]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-051.png" aria-label="Enlarge Ultrasound reverberation artifacts"><img src="/assets/brachy-study/slide-figures/r5-051.png" loading="lazy" alt="Ultrasound reverberation artifacts"></a></figure>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
 
-- Ultrasound images result from transmitted pulses and echoes at tissue boundaries.
+TG-128 separates image quality from geometric accuracy. Its test set includes depth of penetration, resolution, distance, area and volume measurements, template-to-grid alignment, and consistency with the treatment planning system. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
-- Acoustic impedance is Z = density × speed of sound.
-
-- Reflection is stronger when adjacent tissues have different impedances.
-
-- In soft tissue, systems commonly assume a sound speed near 1540 m/s; the assumption can produce range error when actual tissue properties differ.
-
-- Higher frequency generally improves spatial resolution but reduces penetration.
-
-- TG-128 describes QA for prostate brachytherapy ultrasound systems.
-
-- Tests should be performed in the clinical configuration and include image uniformity/grayscale, penetration depth, axial and lateral resolution, distance and area/volume accuracy, probe characterization, grid alignment, and needle visibility.
-
-- A physical needle or a suitable phantom test can reveal misregistration between the electronic grid and the actual needle path.
-
-- Artifacts such as reverberation or ringdown around needles can obscure the needle tip or distort apparent anatomy.
-
-- The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.
+Higher-frequency ultrasound is attenuated more strongly in tissue, limiting visibility at depth. Depth of penetration and spatial resolution therefore test different properties of the imaging system. <sup><a href="#source-13" aria-label="Reference 13">[13]</a></sup>
 
 </details>
 
-<figure id="fig-tg128-fig3" class="chapter-figure"><figcaption><strong>2.2 Ultrasound QA phantom.</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small> <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup></figcaption><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a></figure>
+<figure id="fig-tg128-fig3" class="chapter-figure"><figcaption><strong>2.2 Ultrasound QA phantom.</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small> <sup><a href="#source-14" aria-label="Reference 14">[14]</a></sup></figcaption><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -139,17 +101,17 @@ Ultrasound QA includes checks of image resolution, depth of penetration and geom
 
 </details>
 
-<figure id="fig-tg128-t2" class="source-table"><figcaption><strong>2.3 Prostate brachytherapy ultrasound QA</strong> </figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
+<figure id="fig-tg128-t2" class="source-table"><figcaption><strong>2.3 Prostate brachytherapy ultrasound QA</strong> Table II lists ultrasound quality-control tests, their recommended frequencies and their action limits. <sup><a href="#source-18" aria-label="Reference 18">[18]</a></sup></figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
 
 ## Clinical discussion
 
 ### Radiation safety summary
 
-- Review ultrasound geometry and needle-grid alignment before relying on image-guided placement.
+The licensee’s written procedures address two separate checks before administration: verifying the individual’s identity and establishing that the administration agrees with the written directive. <sup><a href="#source-15" aria-label="Reference 15">[15]</a></sup>
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=67">TG-64</a></th><td>Follow the permanent seed implant from image-based planning and seed inventory to postimplant localization and dose evaluation.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">TG-128</a></th><td>Separate ultrasound image scale, spatial resolution and physical-template to electronic-grid alignment.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=122">TG-137</a></th><td>Interpret D90 and V100 together and account for postimplant scan timing when comparing permanent prostate implants.</td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Trace the imaging workflow for an HDR prostate implant.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1</a></th><td>Relate source strength, geometry and dwell duration to dose in water.</td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=67">TG-64</a></th><td>In permanent prostate brachytherapy, implanted radioactive seeds deliver dose as they decay. TG-64 covers source selection, implant planning and evaluation of the implant after placement. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">TG-128</a></th><td>TG-128 separates image quality from geometric accuracy. Its test set includes depth of penetration, resolution, distance, area and volume measurements, template-to-grid alignment, and consistency with the treatment planning system. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=122">TG-137</a></th><td>D90 is the dose received by 90% of the prostate volume. V100 is the fraction of the prostate receiving at least the prescription dose. One reports dose and the other reports volume. <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Table 1 distinguishes imaging recommendations by treatment site and by the purpose of imaging the applicator. <sup><a href="#source-16" aria-label="Reference 16">[16]</a></sup></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1</a></th><td>Air-kerma strength multiplied by the dose-rate constant gives the dose rate in water at the reference point. Away from that point the normalized geometry factor, radial dose function and anisotropy function account for geometry, attenuation and scatter, and angular variation. <sup><a href="#source-17" aria-label="Reference 17">[17]</a></sup></td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
@@ -192,12 +154,21 @@ Ultrasound QA includes checks of image resolution, depth of penetration and geom
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf">ABS guidelines for HDR prostate brachytherapy</a></li>
-<li id="source-2">R5 Reading Notes, slide 59</li>
-<li id="source-3">R5 Reading Notes, slide 61</li>
-<li id="source-4"><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></li>
-<li id="source-5"><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></li>
-<li id="source-6"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a></li>
-<li id="source-7">R5 Reading Notes, slides 48–52</li>
-<li id="source-8">R5 Reading Notes, slide 51</li>
-<li id="source-9"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-4-tg-64-permanent-prostate-seed-implant-brachytherapy.pdf#page=1">AAPM TG-64, permanent prostate seed implants, PDF p. 1</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf#page=7">ABS, HDR prostate brachytherapy, PDF p. 7</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=1">AAPM TG-128, ultrasound QA for prostate brachytherapy, PDF p. 1</a></li>
+<li id="source-5">R5 Reading Notes, slide 59</li>
+<li id="source-6">R5 Reading Notes, slide 61</li>
+<li id="source-7"><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></li>
+<li id="source-8"><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></li>
+<li id="source-9"><a href="/assets/brachy-readings/week-4-tg-137-dose-prescriptions-for-psi.pdf#page=5">AAPM TG-137, postimplant evaluation, PDF p. 5</a></li>
+<li id="source-10"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a></li>
+<li id="source-11">R5 Reading Notes, slides 48–52</li>
+<li id="source-12">R5 Reading Notes, slide 51</li>
+<li id="source-13"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=3">AAPM TG-128, ultrasound imaging physics, PDF p. 3</a></li>
+<li id="source-14"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a></li>
+<li id="source-15"><a href="https://www.ecfr.gov/current/title-10/section-35.41">10 CFR § 35.41</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 19</li>
+<li id="source-16"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-b.pdf#page=3">AAPM MPPG 13.a Part B, Table 1, PDF p. 3</a></li>
+<li id="source-17"><a href="/assets/brachy-readings/week-2-tg-43-2004-revised-protocol-for-brachytherapy-dose-calculations.pdf#page=5">AAPM TG-43U1, §III.A, PDF pp. 5–7</a></li>
+<li id="source-18"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=5">AAPM TG-128, Table II, PDF p. 5</a></li>
 </ol>
