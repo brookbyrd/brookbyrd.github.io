@@ -2931,53 +2931,75 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-
-
-
-
-
-
+  
+  
+  
+    
+  
+  
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-
+      
+        <li class="md-nav__item">
+  <a href="#content-outline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Content Outline
+      
+    </span>
+  </a>
+  
+</li>
+      
         <li class="md-nav__item">
   <a href="#1-readings" class="md-nav__link">
     <span class="md-ellipsis">
-
-        1. Readings
-
+      
+        1 Readings
+      
     </span>
   </a>
-
+  
 </li>
-
+      
         <li class="md-nav__item">
   <a href="#2-practicum" class="md-nav__link">
     <span class="md-ellipsis">
-
-        2. Practicum
-
+      
+        2 Practicum
+      
     </span>
   </a>
-
+  
 </li>
-
+      
         <li class="md-nav__item">
   <a href="#3-study-summary" class="md-nav__link">
     <span class="md-ellipsis">
-
-        3. Study Summary
-
+      
+        3 Study Summary
+      
     </span>
   </a>
-
+  
 </li>
-
+      
+        <li class="md-nav__item">
+  <a href="#chapter-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 ABR-style practice questions
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
-
+  
 </nav>
                   </div>
                 </div>
@@ -2988,30 +3010,47 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-
-
+                
+                  
 
 
 
 <h1 id="planning-chart-check">Planning Chart Check</h1>
-<h2 id="1-readings">1. Readings</h2>
+<h2 id="content-outline">Content Outline</h2>
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#1-readings">1 Readings</a></li>
+<li><a href="#source-figure">1.1 Imaging at each stage of HDR treatment</a></li>
+<li><a href="#2-practicum">2 Practicum</a></li>
+<li><a href="#3-study-summary">3 Study Summary</a></li>
+<li><a href="#chapter-practice">4 ABR-style practice questions</a></li>
+</ol>
+
+<h2 id="1-readings">1 Readings</h2>
 <ol>
 <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/">AAPM MPPG 11.a — Plan and chart review</a></li>
 <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/">AAPM MPPG 13.a Part B — HDR plan checks</a></li>
 <li><a href="https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.41">10 CFR §35.41 — Written directive procedures</a></li>
 </ol>
-<h2 id="2-practicum">2. Practicum</h2>
+<figure class="chapter-figure atlas-figure" id="source-figure"><a aria-label="Enlarge Imaging at each stage of HDR treatment" href="/assets/brachy-study/mppg13b-t1.png"><img alt="Imaging at each stage of HDR treatment" loading="lazy" src="/assets/brachy-study/mppg13b-t1.png"/></a><figcaption><strong>1.1 Imaging at each stage of HDR treatment</strong> Trace a treatment site across the table from placement to verification. Decide which transition could introduce a displacement that earlier images would miss. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+<h2 id="2-practicum">2 Practicum</h2>
 <ol>
 <li>Compare a de-identified HDR plan with its simulation record and mock written directive.</li>
 <li>Trace each channel from its image reconstruction through plan export to the proposed afterloader connection.</li>
 </ol>
-<h2 id="3-study-summary">3. Study Summary</h2>
+<h2 id="3-study-summary">3 Study Summary</h2>
 <ul>
 <li><strong>Identity and intended treatment:</strong> Reconcile the correct patient, site, fraction, prescription and signed directive.</li>
 <li><strong>Geometry:</strong> Match applicator model, laterality and orientation. Check channel direction, first dwell positions, offsets and transfer paths.</li>
 <li><strong>Dose review:</strong> Check dose metrics, source-strength inputs and proposed dwell pattern. Review the plan and verify transfer to the correct delivery system.</li>
 <li><strong>Different safeguards:</strong> A secondary dose calculation evaluates calculated dose or time. Independent plan review also addresses the clinical record and physical setup.</li>
 </ul>
+<h2 id="chapter-practice">4 ABR-style practice questions</h2>
+<details><summary>A second calculation agrees with the plan. Which transfer error could still reach the patient?</summary><p>A channel could be connected differently from its reconstruction. Trace the correspondence through export and the intended connection.</p></details>
+
+<details><summary>Which documents establish whether the approved fraction corresponds to the intended treatment?</summary><p>Reconcile the clinical record and signed directive with the patient, site, fraction, and prescription in the plan.</p></details>
+
+<details><summary>Why review first dwell position and channel direction together?</summary><p>Both determine where planned dwell coordinates fall along the physical applicator.</p></details>
 
 
 
@@ -3024,7 +3063,7 @@
 
 
 
-
+                
               </article>
             </div>
           

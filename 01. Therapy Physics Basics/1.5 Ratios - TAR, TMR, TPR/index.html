@@ -3013,10 +3013,49 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content-outline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Content Outline
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#summary-of-photon-beam-dose-ratios" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Summary of Photon Beam Dose Ratios:
+        1 Summary of Photon Beam Dose Ratios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 Summary of Photon Beam Dose Ratios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#high-yield-relationships" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 High-Yield Relationships
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 ABR-style practice questions
       
     </span>
   </a>
@@ -3041,6 +3080,14 @@
 
 
 <h1 id="pdd-tar-tpr-tmr-bsf-definitions">PDD, TAR, TPR, TMR,  BSF Definitions:</h1>
+<h2 id="content-outline">Content Outline</h2>
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#summary-of-photon-beam-dose-ratios">1 Summary of Photon Beam Dose Ratios</a></li>
+<li><a href="#high-yield-relationships">1.1 High-Yield Relationships</a></li>
+<li><a href="#source-figure">1.2 Tissue–phantom ratio measurement geometry</a></li>
+<li><a href="#chapter-practice">2 ABR-style practice questions</a></li>
+</ol>
+
 <hr />
 <ul>
 <li><strong>PDD</strong>: Percent depth dose<ul>
@@ -3048,22 +3095,22 @@
 </ul>
 </li>
 </ul>
-<div class="arithmatex">\[ PDD = \frac{D(d)}{D(d_{\max})} \times 100 \]</div>
+<p>$$ PDD = \frac{D(d)}{D(d_{\max})} \times 100 $$</p>
 <ul>
 <li><strong>TMR</strong>: Tissue Maximum Ratio<ul>
 <li>For isocentric (SAD) setups, we use TMR:</li>
 </ul>
 </li>
 </ul>
-<div class="arithmatex">\[ TMR = \frac{D_{\text{tissue}}(d)}{D_{\text{tissue}}(d_{\max})} \]</div>
+<p>$$ TMR = \frac{D_{\text{tissue}}(d)}{D_{\text{tissue}}(d_{\max})} $$</p>
 <ul>
 <li><strong>Converting PDD-to-TMR</strong>: </li>
 </ul>
-<div class="arithmatex">\[  
-TMR = \frac{PDD}{100}  
-\left(\frac{f+d}{f+d_0}\right)^2  
-\frac{S_p(d_0)}{S_p(d)}  
-\]</div>
+<p>$$<br />
+TMR = \frac{PDD}{100}<br />
+\left(\frac{f+d}{f+d_0}\right)^2<br />
+\frac{S_p(d_0)}{S_p(d)}<br />
+$$</p>
 <ul>
 <li>
 <p><strong>TAR</strong>: Tissue Air Ratio</p>
@@ -3086,22 +3133,22 @@ $$</li>
 </li>
 <li><strong>Mayneord F-Factor</strong>: <ul>
 <li>Can allow for us to switch between PDDs, put the reference depth and reference SSD on top, then switch it for the Dmax term, and square both.</li>
-<li>PDD<span class="arithmatex">\(_2\)</span>  = F x PDD<span class="arithmatex">\(_1\)</span></li>
+<li>PDD$_2$  = F x PDD$_1$</li>
 </ul>
 </li>
 </ul>
-<div class="arithmatex">\[F=\left(\frac{f_2+d_m}{f_1+d_m}\right)^2\left(\frac{f_1+d}{f_2+d}\right)^2\]</div>
+<p>$$F=\left(\frac{f_2+d_m}{f_1+d_m}\right)^2\left(\frac{f_1+d}{f_2+d}\right)^2$$</p>
 <ul>
 <li><strong>Magnification Factor</strong>: <ul>
 <li>Need to use for calculating appropriate FS to use for Sc look up.</li>
 </ul>
 </li>
 </ul>
-<div class="arithmatex">\[  
-r_d = r \frac{f+d}{f}  
-\]</div>
+<p>$$<br />
+r_d = r \frac{f+d}{f}<br />
+$$</p>
 <hr />
-<h3 id="summary-of-photon-beam-dose-ratios">Summary of Photon Beam Dose Ratios:</h3>
+<h2 id="summary-of-photon-beam-dose-ratios">1 Summary of Photon Beam Dose Ratios</h2>
 <table>
 <thead>
 <tr>
@@ -3119,7 +3166,7 @@ r_d = r \frac{f+d}{f}
 <td>PDD</td>
 <td>Percentage Depth Dose</td>
 <td>Dose at depth (d)</td>
-<td>Dose at <span class="arithmatex">\({d_{\max}}\)</span></td>
+<td>Dose at ${d_{\max}}$</td>
 <td>SSD</td>
 <td>Yes</td>
 <td>Most common SSD quantity</td>
@@ -3137,7 +3184,7 @@ r_d = r \frac{f+d}{f}
 <td>TMR</td>
 <td>Tissue Maximum Ratio</td>
 <td>Dose in tissue at depth (d)</td>
-<td>Dose in tissue at <span class="arithmatex">\({d_{\max}}\)</span></td>
+<td>Dose in tissue at ${d_{\max}}$</td>
 <td>SAD</td>
 <td>No</td>
 <td>Tissue compared to maximum dose depth</td>
@@ -3154,7 +3201,7 @@ r_d = r \frac{f+d}{f}
 <tr>
 <td>BSF</td>
 <td>Backscatter Factor</td>
-<td>Dose in tissue at <span class="arithmatex">\({d_{\max}}\)</span></td>
+<td>Dose in tissue at ${d_{\max}}$</td>
 <td>Dose in air at same point</td>
 <td>SAD</td>
 <td>No</td>
@@ -3169,17 +3216,9 @@ r_d = r \frac{f+d}{f}
 <td></td>
 <td></td>
 </tr>
-<tr>
-<td>### High-Yield Relationships</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
 </tbody>
 </table>
+<h3 id="high-yield-relationships">1.1 High-Yield Relationships</h3>
 <ul>
 <li>
 <p>BSF = TAR evaluated at (d_{\max})</p>
@@ -3191,6 +3230,14 @@ r_d = r \frac{f+d}{f}
 <p>TAR = TMR × BSF</p>
 </li>
 </ul>
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-82.webp"><img src="/assets/chapter-figures/figure-82.webp" loading="lazy" alt="Tissue–phantom ratio measurement geometry"></a><figcaption><strong>1.2 Tissue–phantom ratio measurement geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a></figcaption></figure>
+
+<h2 id="chapter-practice">2 ABR-style practice questions</h2>
+<details><summary>What reference depth makes a TPR a TMR?</summary><p>The depth of maximum dose for the reference conditions.</p></details>
+
+<details><summary>What distance is fixed between the two dose measurements defining TPR?</summary><p>The source-to-measurement-point distance.</p></details>
+
+<details><summary>Which ratio uses an in-air reference with appropriate buildup at the same point?</summary><p>The tissue–air ratio.</p></details>
 
 
 

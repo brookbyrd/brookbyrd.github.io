@@ -2999,6 +2999,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -3007,10 +3009,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#content-outline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Content Outline
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#relativity-primer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Relativity Primer
+        1 Relativity Primer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 ABR-style practice questions
       
     </span>
   </a>
@@ -3034,51 +3058,65 @@
 
 
 
-  <h1>Appendix A - Relativity for MV</h1>
+<h1 id="appendix-a-relativity-for-mv">Appendix A - Relativity for MV</h1>
+<h2 id="content-outline">Content Outline</h2>
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#relativity-primer">1 Relativity Primer</a></li>
+<li><a href="#source-figure">1.1 Electron acceleration in a betatron</a></li>
+<li><a href="#chapter-practice">2 ABR-style practice questions</a></li>
+</ol>
 
-<h2 id="relativity-primer">Relativity Primer</h2>
+<h2 id="relativity-primer">1 Relativity Primer</h2>
 <p>Define:</p>
-<div class="arithmatex">\[
+<p>$$
 \beta = \frac{v}{c}
-\]</div>
+$$</p>
 <p>The exact time dilation equation is:</p>
-<div class="arithmatex">\[
+<p>$$
 t' = t\sqrt{1-\beta^2}
-\]</div>
+$$</p>
 <p>The moving clock falls behind by:</p>
-<div class="arithmatex">\[
+<p>$$
 \Delta t = t - t'
-\]</div>
+$$</p>
 <p>Substitute:</p>
-<div class="arithmatex">\[
+<p>$$
 \Delta t = t - t\sqrt{1-\beta^2}
-\]</div>
-<p>Factor out <span class="arithmatex">\(t\)</span>:</p>
-<div class="arithmatex">\[
+$$</p>
+<p>Factor out (t):</p>
+<p>$$
 \Delta t = t\left(1-\sqrt{1-\beta^2}\right)
-\]</div>
-<p>For <span class="arithmatex">\(\beta \ll 1\)</span>, use the binomial approximation:</p>
-<div class="arithmatex">\[
+$$</p>
+<p>For (\beta \ll 1), use the binomial approximation:</p>
+<p>$$
 \sqrt{1-\beta^2}
 \approx
 1-\frac{\beta^2}{2}
-\]</div>
+$$</p>
 <p>Therefore:</p>
-<div class="arithmatex">\[
+<p>$$
 \Delta t
 \approx
 t\left(1-\left(1-\frac{\beta^2}{2}\right)\right)
-\]</div>
-<div class="arithmatex">\[
+$$</p>
+<p>$$
 \boxed{
 \Delta t \approx \frac{1}{2}\beta^2 t
 }
-\]</div>
+$$</p>
 <p>So the moving clock loses approximately:</p>
-<div class="arithmatex">\[
+<p>$$
 \frac{\Delta t}{t}   = \frac{1}{2}\beta^2
-\]</div>
+$$</p>
 <p>of its elapsed time relative with the stationary clock.</p>
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-50.webp"><img src="/assets/chapter-figures/figure-50.webp" loading="lazy" alt="Electron acceleration in a betatron"></a><figcaption><strong>1.1 Electron acceleration in a betatron</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=173">IAEA, Radiation Oncology Physics, FIG. 5.3, PDF p. 173</a></figcaption></figure>
+
+<h2 id="chapter-practice">2 ABR-style practice questions</h2>
+<details><summary>What does beta equal for an electron moving at 0.8 times the speed of light?</summary><p>Beta is the speed divided by the speed of light, so it is 0.8.</p></details>
+
+<details><summary>For beta equal to 0.8, what is the Lorentz factor?</summary><p>One divided by the square root of one minus beta squared gives about 1.67.</p></details>
+
+<details><summary>What proper time elapses on this moving clock during a 10 ns lab interval?</summary><p>The proper interval is the lab interval divided by the Lorentz factor, or 6 ns.</p></details>
 
 
 

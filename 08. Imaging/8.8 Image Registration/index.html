@@ -3061,87 +3061,148 @@
                     
 
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-
-
-
-
-
-
+  
+  
+  
+    
+  
+  
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-
+      
+        <li class="md-nav__item">
+  <a href="#content-outline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Content Outline
+      
+    </span>
+  </a>
+  
+</li>
+      
         <li class="md-nav__item">
   <a href="#1-topic" class="md-nav__link">
     <span class="md-ellipsis">
-
-        1. Topic
-
+      
+        1. Image Registration
+      
     </span>
   </a>
-
+  
+    <nav class="md-nav" aria-label="1. Image Registration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concept-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Imaging metrics
+      
+    </span>
+  </a>
+  
 </li>
-
+        
+          <li class="md-nav__item">
+  <a href="#concept-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Rigid and deformable registration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#concept-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Validation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
         <li class="md-nav__item">
   <a href="#2-essential-readings" class="md-nav__link">
     <span class="md-ellipsis">
-
-        2. Essential Readings
-
+      
+        2. Required Readings
+      
     </span>
   </a>
-
+  
 </li>
-
+      
         <li class="md-nav__item">
   <a href="#3-additional-readings" class="md-nav__link">
     <span class="md-ellipsis">
-
-        3. Additional Readings
-
+      
+        3. Recommended Readings
+      
     </span>
   </a>
-
+  
 </li>
-
+      
         <li class="md-nav__item">
   <a href="#4-practice" class="md-nav__link">
     <span class="md-ellipsis">
-
-        4. Practice
-
+      
+        4. Practicum
+      
     </span>
   </a>
-
+  
 </li>
-
+      
         <li class="md-nav__item">
   <a href="#5-study-resources" class="md-nav__link">
     <span class="md-ellipsis">
-
+      
         5. Study Resources
-
+      
     </span>
   </a>
-
+  
     <nav class="md-nav" aria-label="5. Study Resources">
       <ul class="md-nav__list">
-
+        
           <li class="md-nav__item">
   <a href="#flashcards" class="md-nav__link">
     <span class="md-ellipsis">
-
+      
         🧠 Flashcards
-
+      
     </span>
   </a>
-
+  
 </li>
-
+        
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-questions-for-understanding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. ABR-style practice questions
+      
+    </span>
+  </a>
   
 </li>
       
@@ -3157,23 +3218,40 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-
-
+                
+                  
 
 
 
 <h1 id="88-image-registration">8.8 Image Registration</h1>
-<h2 id="1-topic">1. Topic</h2>
-<ul>
-<li><strong>Imaging metrics.</strong> Contrast describes signal separation, resolution describes spatial detail, MTF describes transfer of contrast by spatial frequency, and DQE describes preservation of signal-to-noise performance.</li>
-<li><strong>Rigid and deformable registration.</strong> A rigid transform uses translations and rotations. A deformable mapping allows local changes. Similarity metrics and constraints determine which transformations are favored.</li>
-<li><strong>Validation.</strong> Check landmarks, target-region alignment, and deformation plausibility. Commission with known transformations and use evaluation criteria matched to the intended task.</li>
-</ul>
-<h2 id="2-essential-readings">2. Essential Readings</h2>
+<h2 id="content-outline">Content Outline</h2>
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#1-topic">1. Image Registration</a></li>
+<li><a href="#concept-1">1.1 Imaging metrics</a></li>
+<li><a href="#concept-2">1.2 Rigid and deformable registration</a></li>
+<li><a href="#concept-3">1.3 Validation</a></li>
+<li><a href="#source-figure">1.4 Image geometry and contour propagation</a></li>
+<li><a href="#2-essential-readings">2. Required Readings</a></li>
+<li><a href="#3-additional-readings">3. Recommended Readings</a></li>
+<li><a href="#4-practice">4. Practicum</a></li>
+<li><a href="#5-study-resources">5. Study Resources</a></li>
+<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+</ol>
+
+<h2 id="1-topic">1. Image Registration</h2>
+<h3 id="concept-1">1.1 Imaging metrics</h3>
+<p>Contrast describes signal separation, resolution describes spatial detail, MTF describes transfer of contrast by spatial frequency, and DQE describes preservation of signal-to-noise performance.</p>
+<h3 id="concept-2">1.2 Rigid and deformable registration</h3>
+<p>A rigid transform uses translations and rotations. A deformable mapping allows local changes. Similarity metrics and constraints determine which transformations are favored.</p>
+<h3 id="concept-3">1.3 Validation</h3>
+<p>Check landmarks, target-region alignment, and deformation plausibility. Commission with known transformations and use evaluation criteria matched to the intended task.</p>
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Image geometry and contour propagation"></a><figcaption><strong>1.4 Image geometry and contour propagation</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></figcaption></figure>
+
+<h2 id="2-essential-readings">2. Required Readings</h2>
 <ul>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=164">AAPM TG-132 — Image registration</a></li>
 </ul>
-<h2 id="3-additional-readings">3. Additional Readings</h2>
+<h2 id="3-additional-readings">3. Recommended Readings</h2>
 <ul>
 <li>
 <p><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=136">AAPM TG-179 — CT-based image guidance QA</a></p>
@@ -3184,7 +3262,7 @@
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=213">AAPM TG-201 — External beam therapy data transfer</a></li>
 <li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=211">AAPM TG-284 — MRI simulation</a></li>
 </ul>
-<h2 id="4-practice">4. Practice</h2>
+<h2 id="4-practice">4. Practicum</h2>
 <ul>
 <li>Estimate an MTF from a teaching edge profile. Perform a CT–MR or CT–PET fusion and compare landmarks used by the optimizer with landmarks near the target.</li>
 </ul>
@@ -3215,12 +3293,15 @@
 <p>A global similarity score can look good even when the clinically relevant local anatomy is misaligned.</p>
 </details>
 
-<h2 id="6-questions-for-understanding">6. ❓ Questions for Understanding</h2>
+<h2 id="6-questions-for-understanding">6. ABR-style practice questions</h2>
 <details>
 <summary>Why can a high similarity score fail to detect a clinically meaningful mismatch?</summary>
 <p>A global score can be dominated by anatomy outside the target region.</p>
 </details>
 
+<details><summary>How do contrast and spatial resolution describe different characteristics of an image?</summary><p>Contrast describes signal separation, resolution describes spatial detail, MTF describes transfer of contrast by spatial frequency, and DQE describes preservation of signal-to-noise performance.</p></details>
+
+<details><summary>Which anatomical changes exceed the capabilities of a rigid transformation?</summary><p>A rigid transform uses translations and rotations. A deformable mapping allows local changes. Similarity metrics and constraints determine which transformations are favored.</p></details>
 
 
 
@@ -3233,6 +3314,7 @@
 
 
 
+                
               </article>
             </div>
           
