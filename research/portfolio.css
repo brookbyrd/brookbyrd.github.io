@@ -62,3 +62,5 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 #research-background>h2 {text-align:center;text-wrap:balance;margin-inline:auto}
 #research-background>.faculty-intro {text-align:center;max-width:62ch;margin:1rem auto 2rem;text-wrap:pretty}
 #research-background .research-themes {margin-inline:auto;max-width:58rem}
+
+.event-wordmark{display:grid;place-items:center;aspect-ratio:16/9;background:#231717;color:#ff6456;font:800 clamp(2rem,5vw,4rem)/1 system-ui,sans-serif;letter-spacing:-.06em}.event-card h3{font:600 1rem/1.35 system-ui,sans-serif;margin:.8rem 1rem .3rem}.event-card p{margin:0 1rem 1rem;color:var(--muted)}
