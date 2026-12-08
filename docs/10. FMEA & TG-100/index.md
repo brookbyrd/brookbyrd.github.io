@@ -20,7 +20,7 @@ Identify the steps, handoffs, and checks in the local workflow. Tie each potenti
 
 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Reading a fault tree</strong> Follow the inputs through their quality checks to see how failures can reach the process output. <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small></figcaption><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Reading a fault tree</strong> <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a></figure>
 
 ## 2 Score failure modes { #score-failure-modes }
 Evaluate severity, occurrence, and detectability. Use the product of the three scores to prioritize review, then examine the individual scores to identify high-consequence failures.
@@ -30,3 +30,9 @@ Evaluate severity, occurrence, and detectability. Use the product of the three s
 Trace contributing events in a fault tree. After implementing a safeguard, reassess the failure mode and the remaining risk.
 
 [Application to HDR brachytherapy](/05.%20Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg100-fig1)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a></li>
+</ol>

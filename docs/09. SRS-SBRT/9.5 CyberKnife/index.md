@@ -27,7 +27,7 @@ Choose a tracking method with a validated anatomical or surrogate target. Consid
 
 Evaluate imaging, robot positioning, collimation, and tracking with end-to-end measurements representative of clinical configurations.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Robotic linac beam delivery</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=550">IAEA, Radiation Oncology Physics, FIG. 15.3, PDF p. 550</a></figcaption><a href="/assets/chapter-figures/figure-194.webp"><img src="/assets/chapter-figures/figure-194.webp" loading="lazy" alt="Robotic linac beam delivery"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Robotic linac beam delivery</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=550">IAEA, Radiation Oncology Physics, FIG. 15.3, PDF p. 550</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-194.webp"><img src="/assets/chapter-figures/figure-194.webp" loading="lazy" alt="Robotic linac beam delivery"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Evaluate imaging, robot positioning, collimation, and tracking with end-to-end m
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=550">IAEA, Radiation Oncology Physics, FIG. 15.3, PDF p. 550</a></li>
+</ol>

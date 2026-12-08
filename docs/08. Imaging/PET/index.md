@@ -26,7 +26,7 @@ Review uptake time, calibration, reconstruction, and partial-volume effects when
 
 Check scanner alignment with a suitable phantom and inspect the clinical registration where respiratory phase or patient position differs.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 FDG PET in radiotherapy planning</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=295">Basic Clinical Radiobiology, Figure 20.5, PDF p. 295</a></figcaption><a href="/assets/chapter-figures/figure-479.webp"><img src="/assets/chapter-figures/figure-479.webp" loading="lazy" alt="FDG PET in radiotherapy planning"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 FDG PET in radiotherapy planning</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=295">Basic Clinical Radiobiology, Figure 20.5, PDF p. 295</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-479.webp"><img src="/assets/chapter-figures/figure-479.webp" loading="lazy" alt="FDG PET in radiotherapy planning"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -41,5 +41,8 @@ Check scanner alignment with a suitable phantom and inspect the clinical registr
 - [AAPM TG-174 — FDG-PET in radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=188)
 - [AAPM TG-132 — Registration and fusion](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
 
+## References { #chapter-citations }
 
-
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=295">Basic Clinical Radiobiology, Figure 20.5, PDF p. 295</a></li>
+</ol>

@@ -6,7 +6,6 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Afterloader QA</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#hdr-treatment-pathway-and-remote-afterloader">4.1 HDR treatment pathway and remote afterloader</a></li>
 <li><a href="#daily-qa-and-emergency-readiness">4.2 Daily QA and emergency readiness</a></li>
@@ -32,7 +31,7 @@
 
 
 
-<figure class="source-table" id="source-figure"><figcaption><strong>1.1 Afterloader QA</strong><br/>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4" href="/assets/brachy-study/mppg13a-t4.png"><img alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)" loading="lazy" src="/assets/brachy-study/mppg13a-t4.png"/></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
+<figure class="source-table" id="source-figure"><figcaption><strong>1.1 Afterloader QA</strong> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4" href="/assets/brachy-study/mppg13a-t4.png"><img alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)" loading="lazy" src="/assets/brachy-study/mppg13a-t4.png"/></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 ## 2 Readings { #readings }
 
@@ -46,13 +45,6 @@
 1. [AAPM MPPG 11.a — Plan and chart review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/)
 1. [10 CFR §35.643 — Periodic spot-checks](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.643)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- Plan 1-2 library vaginal cylinder cases.
-- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [MPPG 13.a Part A, Table 4 and §7.1](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and the workflow in [Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
@@ -117,3 +109,9 @@
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1002/acm2.13829">Richardson et al. AAPM MPPG 13.a, HDR brachytherapy, Part A (2023) , Table 4, p. 10.</a></li>
+</ol>

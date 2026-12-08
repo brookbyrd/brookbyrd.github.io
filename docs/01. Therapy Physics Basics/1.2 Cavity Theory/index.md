@@ -119,7 +119,7 @@ Kerma ≈ Dose
 
 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Gas cavity and collecting electrode</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></figcaption><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Gas cavity and collecting electrode"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Gas cavity and collecting electrode</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Gas cavity and collecting electrode"></a></figure>
 
 ## 2 Physical Meaning { #physical-meaning }
 For every electron leaving a volume:
@@ -545,3 +545,9 @@ Applications include:
 Cavity theory provides the mathematical bridge between ionization measured inside a detector cavity and absorbed dose in the surrounding medium. Modern clinical dosimetry, including TG-51, relies primarily on **Spencer-Attix cavity theory**, which extends the original Bragg-Gray framework to better describe real electron transport.
 
 *Further reading: [IAEA Radiation Oncology Physics handbook, Chapters 1–2](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf).*
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></li>
+</ol>

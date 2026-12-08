@@ -11,7 +11,6 @@
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Objective Functions { #1-topic }
@@ -28,7 +27,7 @@ A penalty changes the optimizer’s preference when goals conflict. Clinical eva
 
 Inspect where coverage was lost and whether the competing organ overlaps the target. Reassess geometry or the relationship between goals before increasing weights.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Cumulative dose–volume histograms</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=298">IAEA, Radiation Oncology Physics, FIG. 7.27, PDF p. 298</a></figcaption><a href="/assets/chapter-figures/figure-125.webp"><img src="/assets/chapter-figures/figure-125.webp" loading="lazy" alt="Cumulative dose–volume histograms"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Cumulative dose–volume histograms</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=298">IAEA, Radiation Oncology Physics, FIG. 7.27, PDF p. 298</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-125.webp"><img src="/assets/chapter-figures/figure-125.webp" loading="lazy" alt="Cumulative dose–volume histograms"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -47,6 +46,8 @@ Inspect where coverage was lost and whether the competing organ overlaps the tar
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. Source questions and exercises { #6-questions-for-understanding }
+## References { #chapter-citations }
 
-[Optimization Quiz](/02.%20IMRT%20Planning/QUIZZES/Optimization%20Quiz.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=298">IAEA, Radiation Oncology Physics, FIG. 7.27, PDF p. 298</a></li>
+</ol>

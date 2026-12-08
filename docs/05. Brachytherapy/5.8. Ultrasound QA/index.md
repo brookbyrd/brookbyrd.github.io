@@ -6,7 +6,6 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Ultrasound QA phantom</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#ultrasound-image-formation-and-qa">4.1 Ultrasound image formation and QA</a></li>
 <li><a href="#tg-128-test-groups">4.2 TG-128 test groups</a></li>
@@ -28,7 +27,7 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small></figcaption><a aria-label="Enlarge Ultrasound QA phantom" href="/assets/brachy-study/tg128-fig3.png"><img alt="Ultrasound QA phantom" loading="lazy" src="/assets/brachy-study/tg128-fig3.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Ultrasound QA phantom" href="/assets/brachy-study/tg128-fig3.png"><img alt="Ultrasound QA phantom" loading="lazy" src="/assets/brachy-study/tg128-fig3.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -39,13 +38,6 @@
 1. [AAPM TG-137 — Postimplant dosimetry and reporting](https://www.aapm.org/pubs/reports/detail.asp?docid=122)
 1. [AAPM TG-192 — Image-guided robotic brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=139)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- US Lab
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare the published [TG-128 phantom and setup Figures 2–3, measurement Figures 8–12, and Table II](https://www.aapm.org/pubs/reports/detail.asp?docid=117).
@@ -83,3 +75,9 @@
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a></li>
+</ol>

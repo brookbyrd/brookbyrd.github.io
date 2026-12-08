@@ -8,7 +8,6 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-accelerated-partial-breast-irradiation">5.1 Accelerated partial breast irradiation</a></li>
 <li><a href="#5-2-intraoperative-radiation-therapy">5.2 Intraoperative radiation therapy</a></li>
@@ -16,7 +15,6 @@
 <li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -32,7 +30,7 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 
@@ -57,12 +55,6 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 - ABS IORT consensus statement; AAPM TG-48, Intraoperative Electron Beam Radiation Therapy; applicable device commissioning and clinical protocol.
 - AAPM/GEC-ESTRO TG-253, Surface Brachytherapy; ABS working-group report on skin brachytherapy.
 
-
-## 4 Suggested Practicum: { #practice }
-
-- Plan 1 intracavitary breast library cases (including contours) if available.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -115,6 +107,8 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-<div data-prompt><p class="card-context">Accelerated Partial Breast Irradiation</p><h3>Why?</h3><details><summary>Show answer</summary><p>Most local recurrences are in or very close to the tumor bed</p></details><p class="card-source"><small>R5 Reading Notes, slide 74</small></p></div>
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a></li>
+</ol>

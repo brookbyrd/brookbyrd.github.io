@@ -27,7 +27,7 @@ Plan how to estimate or measure dose to the device. Out-of-field calculation acc
 
 Document the risk assessment, monitoring and interrogation arrangements, and escalation contacts with the clinical team.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Survey instrumentation for peripheral radiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=142">IAEA, Radiation Oncology Physics, FIG. 4.2, PDF p. 142</a></figcaption><a href="/assets/chapter-figures/figure-40.webp"><img src="/assets/chapter-figures/figure-40.webp" loading="lazy" alt="Survey instrumentation for peripheral radiation"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Survey instrumentation for peripheral radiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=142">IAEA, Radiation Oncology Physics, FIG. 4.2, PDF p. 142</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-40.webp"><img src="/assets/chapter-figures/figure-40.webp" loading="lazy" alt="Survey instrumentation for peripheral radiation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Document the risk assessment, monitoring and interrogation arrangements, and esc
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=142">IAEA, Radiation Oncology Physics, FIG. 4.2, PDF p. 142</a></li>
+</ol>

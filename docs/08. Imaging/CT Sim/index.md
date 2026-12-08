@@ -26,7 +26,7 @@ Evaluate geometric accuracy, lasers and couch, CT-number accuracy, uniformity, n
 
 Use tissue-equivalent inserts to support density calibration and a moving phantom to test 4D sorting and motion characterization. Review individual phases for duplication or gaps before relying on a projection image.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 CT simulator geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=272">IAEA, Radiation Oncology Physics, FIG. 7.9, PDF p. 272</a></figcaption><a href="/assets/chapter-figures/figure-102.webp"><img src="/assets/chapter-figures/figure-102.webp" loading="lazy" alt="CT simulator geometry"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 CT simulator geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=272">IAEA, Radiation Oncology Physics, FIG. 7.9, PDF p. 272</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-102.webp"><img src="/assets/chapter-figures/figure-102.webp" loading="lazy" alt="CT simulator geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,5 +45,8 @@ Use tissue-equivalent inserts to support density calibration and a moving phanto
 - [AAPM TG-126 — PET/CT acceptance and QA](https://www.aapm.org/pubs/reports/detail.asp?docid=193)
 - [AAPM TG-198 — Implementation of accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=215)
 
+## References { #chapter-citations }
 
-
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=272">IAEA, Radiation Oncology Physics, FIG. 7.9, PDF p. 272</a></li>
+</ol>

@@ -27,7 +27,7 @@ Metal, truncation, and motion can change apparent densities. Examine whether the
 
 Distinguish a position error that registration can correct from a change in anatomy that persists after alignment.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Planning CT and tissue assignment</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=270">IAEA, Radiation Oncology Physics, FIG. 7.7, PDF p. 270</a></figcaption><a href="/assets/chapter-figures/figure-99.webp"><img src="/assets/chapter-figures/figure-99.webp" loading="lazy" alt="Planning CT and tissue assignment"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Planning CT and tissue assignment</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=270">IAEA, Radiation Oncology Physics, FIG. 7.7, PDF p. 270</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-99.webp"><img src="/assets/chapter-figures/figure-99.webp" loading="lazy" alt="Planning CT and tissue assignment"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Distinguish a position error that registration can correct from a change in anat
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=270">IAEA, Radiation Oncology Physics, FIG. 7.7, PDF p. 270</a></li>
+</ol>

@@ -8,7 +8,6 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-source-exchange-and-independent-verification">5.1 Source exchange and independent verification</a></li>
 <li><a href="#5-2-fmea-and-event-learning">5.2 FMEA and event learning</a></li>
@@ -16,7 +15,6 @@
 <li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -32,7 +30,7 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> <small>R5 Reading Notes, slide 70.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 
@@ -87,13 +85,6 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 - NCRP Reports 49 and 151; McGinley, Shielding Techniques for Radiation Oncology Facilities.
 - 10 CFR Parts 20 and 35; current state license and local procedures.
 
-
-## 4 Suggested Practicum: { #practice }
-
-- Complete TG-43 1D and 2D calculation exercises
-- Perform one source exchange (this will happen at some point during the rotation, not necessarily this week)
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -154,11 +145,8 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-<div data-prompt><p class="card-context">From exposure to TG-43</p><h3>What was wrong with the old way?</h3><details><summary>Show answer</summary><p>The old way is based on exposure (measured in air) What we care about is dose (in tissue)</p></details><p class="card-source"><small>R5 Reading Notes, slide 85</small></p></div>
-<div data-prompt><p class="card-context">TG 43 – Geometry Function, G</p><h3>Why is this separate from g or F?</h3><details><summary>Show answer</summary><p>So we can interpolate more accurately</p></details><p class="card-source"><small>R5 Reading Notes, slide 96</small></p></div>
-<div data-prompt><p class="card-context">TG 43</p><h3>When do you use 1D vs 2D?</h3><details><summary>Show answer</summary><p>2D when you know the source orientation during the delivery of the dose (in HDR, the source has a fixed orientation during the entire dose delivery) 1D when you don’t know the source orientation. (In prostate seed implants, the seed orientation at time of placement is known, but the seeds move around over the delivery time (months))</p></details><p class="card-source"><small>R5 Reading Notes, slide 101</small></p></div>
-<div data-prompt><p class="card-context">TG 43: Consensus data</p><h3>What is consensus data?</h3><details><summary>Show answer</summary><p>Averages of measurement and Monte Carlo data published in the literature</p></details><p class="card-source"><small>R5 Reading Notes, slide 102</small></p></div>
-
-[QUIZ 8- TG43_TG186_Dose_Algorithms](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%208-%20TG43_TG186_Dose_Algorithms.pdf)
+<ol class="chapter-references-list">
+<li id="source-1">R5 Reading Notes, slide 70</li>
+</ol>

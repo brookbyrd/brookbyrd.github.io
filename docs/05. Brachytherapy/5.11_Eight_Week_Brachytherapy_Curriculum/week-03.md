@@ -8,7 +8,6 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-hdr-and-permanent-seed-pathways">5.1 HDR and permanent seed pathways</a></li>
 <li><a href="#5-2-ultrasound-image-formation-and-qa">5.2 Ultrasound image formation and QA</a></li>
@@ -30,7 +29,7 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> Read down the isotope column, then across the monotherapy and boost columns. For combined treatment, the implant prescription is one component of the course. <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small></figcaption><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 
@@ -57,13 +56,6 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 - AAPM TG-128, Quality Assurance Tests for Prostate Brachytherapy Ultrasound Systems; TG-64, Permanent Prostate Seed Implant Brachytherapy; TG-137, Dose Prescription for Permanent Interstitial Prostate Brachytherapy.
 - Khan, 5th ed., Ch. 24.
 
-
-## 4 Suggested Practicum: { #practice }
-
-- US Lab
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -114,3 +106,9 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></li>
+</ol>

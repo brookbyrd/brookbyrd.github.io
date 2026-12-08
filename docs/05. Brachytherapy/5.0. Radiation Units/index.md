@@ -474,7 +474,7 @@ S_K
 
 ## 4. Study Summary { #study-summary }
 
-- **Related references** See [TG-43U1, source-strength definition and Appendix E](https://www.aapm.org/pubs/reports/detail.asp?docid=85) and [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure).
+- **Related references** See [TG-43U1, source-strength definition and Appendix E](https://www.aapm.org/pubs/reports/detail.asp?docid=85) and [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure). <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup><sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup>
 
 ### 4.1 Quantities and units { #quantities-and-units }
 
@@ -505,3 +505,10 @@ S_K
 ## 5. Study Resources { #study-resources }
 
 - <a href="/05.%20Brachytherapy/Flashcards/#5.0-cards">Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1, air kerma strength and Appendix E</a></li>
+<li id="source-2"><a href="https://www.bipm.org/en/publications/si-brochure">BIPM, The International System of Units (SI)</a></li>
+</ol>

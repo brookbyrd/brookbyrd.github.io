@@ -21,9 +21,15 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Tandem and ring on CT and MRI</strong> Compare the same implant in sagittal views. Look for the tandem, ring and rectal retractor. <small><a href="https://doi.org/10.1002/mp.15713">AAPM TG-303, Figure 1, PDF p. 10</a>.</small></figcaption><a aria-label="Enlarge Tandem and ring on CT and MRI" href="/assets/brachy-study/tg303-fig1.png"><img alt="Tandem and ring on CT and MRI" loading="lazy" src="/assets/brachy-study/tg303-fig1.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Tandem and ring on CT and MRI</strong> <small><a href="https://doi.org/10.1002/mp.15713">AAPM TG-303, Figure 1, PDF p. 10</a>.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Tandem and ring on CT and MRI" href="/assets/brachy-study/tg303-fig1.png"><img alt="Tandem and ring on CT and MRI" loading="lazy" src="/assets/brachy-study/tg303-fig1.png"/></a></figure>
 
 ## 2 Study Summary { #2-study-summary }
 - **Study design:** EMBRACE-I evaluated MRI-guided adaptive brachytherapy in a prospective multicenter cohort with locally advanced cervical cancer.
 - **Physics connection:** MRI supports target and organ-at-risk delineation. Applicator reconstruction, geometric accuracy and relevant dose metrics still require verification.
 - **Reading exercise:** Identify the treatment approach, reported endpoint and follow-up in the study. Separate local control from organ-specific morbidity when interpreting results.
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1002/mp.15713">AAPM TG-303, Figure 1, PDF p. 10</a></li>
+</ol>

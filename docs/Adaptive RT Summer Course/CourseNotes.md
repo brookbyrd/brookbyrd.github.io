@@ -100,7 +100,7 @@ Challenges:
 
 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Online adaptive radiotherapy workflow</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></figcaption><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Online adaptive radiotherapy workflow"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Online adaptive radiotherapy workflow</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Online adaptive radiotherapy workflow"></a></figure>
 
 ## 2 CBCT-based Workflow (Ethos) { #cbct-based-workflow-ethos }
 
@@ -650,3 +650,9 @@ Local anatomical deformation.
 
 Target that needs to be anatomically boosted. 
 - Biological target volume (BTV)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></li>
+</ol>

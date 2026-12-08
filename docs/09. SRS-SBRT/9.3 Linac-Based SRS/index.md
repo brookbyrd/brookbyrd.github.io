@@ -74,7 +74,7 @@ tags:
 
 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Linac stereotactic irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=549">IAEA, Radiation Oncology Physics, FIG. 15.2, PDF p. 549</a></figcaption><a href="/assets/chapter-figures/figure-193.webp"><img src="/assets/chapter-figures/figure-193.webp" loading="lazy" alt="Linac stereotactic irradiation"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Linac stereotactic irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=549">IAEA, Radiation Oncology Physics, FIG. 15.2, PDF p. 549</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-193.webp"><img src="/assets/chapter-figures/figure-193.webp" loading="lazy" alt="Linac stereotactic irradiation"></a></figure>
 
 ## 2 Overview { #overview }
 SRS and SBRT are highly conformal treatment techniques that deliver large doses per fraction with steep dose gradients and tight geometric tolerances.
@@ -253,3 +253,9 @@ AAPM TG-101.
 
 ## 15 Last Updated { #last-updated }
 June 2026
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=549">IAEA, Radiation Oncology Physics, FIG. 15.2, PDF p. 549</a></li>
+</ol>

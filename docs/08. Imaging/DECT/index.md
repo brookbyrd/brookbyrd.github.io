@@ -26,7 +26,7 @@ Relative stopping power depends on material properties. Validate the conversion 
 
 Spectra, scanner reconstruction, artifacts, and patient or phantom size can affect the result. Check which image series is exported for calculation.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Energy-dependent photon interactions</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a></figcaption><a href="/assets/chapter-figures/figure-14.webp"><img src="/assets/chapter-figures/figure-14.webp" loading="lazy" alt="Energy-dependent photon interactions"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Energy-dependent photon interactions</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-14.webp"><img src="/assets/chapter-figures/figure-14.webp" loading="lazy" alt="Energy-dependent photon interactions"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -41,5 +41,8 @@ Spectra, scanner reconstruction, artifacts, and patient or phantom size can affe
 - [Xie et al. — Ex vivo validation of DECT stopping-power calibration](https://pubmed.ncbi.nlm.nih.gov/29513647/)
 - [Ainsley and Yeager — CT scanner calibration for proton therapy](https://doi.org/10.1120/jacmp.v15i3.4721)
 
+## References { #chapter-citations }
 
-
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a></li>
+</ol>

@@ -8,7 +8,6 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-pet-ct-image-formation-and-quantitation">5.1 PET/CT image formation and quantitation</a></li>
 <li><a href="#5-2-activity-measurement-and-dose-calibrators">5.2 Activity measurement and dose calibrators</a></li>
@@ -35,7 +34,7 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 
@@ -69,14 +68,6 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 - AAPM MPPG 14.a, Yttrium-90 Microsphere Radioembolization; current SNMMI/EANM Lu-177 DOTATATE procedure standard; American Thyroid Association guidance on I-131 radiation safety; Ra-223 treatment recommendations.
 - NRC 10 CFR Parts 20 and 35; NUREG-1556 Volume 9, current revision, including the patient-release guidance; current state agreement and facility procedures.
 
-
-## 4 Suggested Practicum: { #practice }
-
-- Observe PET or nuclear medicine workflow if available
-- Review a sample written directive, and licensee conditions.
-- Create a logic diagram for determining a medical event.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -175,3 +166,9 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1">R5 Reading Notes, slide 121</li>
+</ol>

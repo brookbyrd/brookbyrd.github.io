@@ -11,7 +11,6 @@
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Multileaf Collimators { #1-topic }
@@ -28,7 +27,7 @@ Separate leakage between leaves from transmission through leaves. Tongue-and-gro
 
 Include abutting edges, dynamic gaps, and small apertures in beam-model validation. A static open field can agree even when a modulated plan exposes modeling errors.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Leaf bank and projected field geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=571">IAEA, Radiation Oncology Physics, FIG. 15.9, PDF p. 571</a></figcaption><a href="/assets/chapter-figures/figure-200.webp"><img src="/assets/chapter-figures/figure-200.webp" loading="lazy" alt="Leaf bank and projected field geometry"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Leaf bank and projected field geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=571">IAEA, Radiation Oncology Physics, FIG. 15.9, PDF p. 571</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-200.webp"><img src="/assets/chapter-figures/figure-200.webp" loading="lazy" alt="Leaf bank and projected field geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -52,6 +51,8 @@ Include abutting edges, dynamic gaps, and small apertures in beam-model validati
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. Source questions and exercises { #6-questions-for-understanding }
+## References { #chapter-citations }
 
-[Xia and Galvin Quiz](/02.%20IMRT%20Planning/QUIZZES/Xia%20and%20Galvin%20Quiz.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=571">IAEA, Radiation Oncology Physics, FIG. 15.9, PDF p. 571</a></li>
+</ol>

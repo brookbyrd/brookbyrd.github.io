@@ -46,21 +46,12 @@
 - [NCRP Report 49 — structural shielding, including brachytherapy (section 7)](https://www.severin.su/wp-content/uploads/2020/01/ncrp-report-no-49-structural-shielding-design-and-evaluation-for-medical-use-of-x-rays-an.pdf)
 - [AAPM TG-275 — Physics plan and chart review](https://www.aapm.org/pubs/reports/detail.asp?docid=198)
 
-## Suggested Practicum: { #practicum }
-
-- Complete the problems listed in “Brachy Shielding Problems” powerpoint.
-- Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
-
-
 <span id="study-notes"></span>
 
 ## 1. HDR shielding { #hdr-shielding }
 
-State workload, source position, distance, occupancy, barrier material and design goal for each occupied location in the assigned problems.
 
-<figure class="chapter-figure" id="figure-r5-128"><figcaption><strong>1.1 Primary and secondary barrier terminology.</strong> Read the classification of primary radiation, leakage and scatter before working through the shielding exercise. <small>R5 Reading Notes, slide 128. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-128.png" aria-label="Enlarge Primary and secondary barrier terminology"><img src="/assets/brachy-study/slide-figures/r5-128.png" loading="lazy" alt="Primary and secondary barrier terminology"></a></figure>
+<figure class="chapter-figure" id="figure-r5-128"><figcaption><strong>1.1 Primary and secondary barrier terminology.</strong> <small>R5 Reading Notes, slide 128. </small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-128.png" aria-label="Enlarge Primary and secondary barrier terminology"><img src="/assets/brachy-study/slide-figures/r5-128.png" loading="lazy" alt="Primary and secondary barrier terminology"></a></figure>
 
 
 <details markdown="1">
@@ -92,17 +83,16 @@ State workload, source position, distance, occupancy, barrier material and desig
 
 ## 2. HDR program safeguards { #safety-considerations-and-safeguards-for-starting-an-hdr-program }
 
-Trace normal and interrupted treatments through access controls, source monitoring, surveys and the local emergency procedure. Identify who checks each safeguard before the program starts.
 
-<figure id="fig-mppg13b-t1" class="chapter-figure atlas-figure"><figcaption><strong>2.1 Imaging at each stage of HDR treatment.</strong> Trace a treatment site across the table from placement to verification. Decide which transition could introduce a displacement that earlier images would miss. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13b-t1.png" aria-label="Enlarge Imaging at each stage of HDR treatment"><img loading="lazy" src="/assets/brachy-study/mppg13b-t1.png" alt="Imaging at each stage of HDR treatment"></a></figure>
+<figure id="fig-mppg13b-t1" class="chapter-figure atlas-figure"><figcaption><strong>2.1 Imaging at each stage of HDR treatment.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t1.png" aria-label="Enlarge Imaging at each stage of HDR treatment"><img loading="lazy" src="/assets/brachy-study/mppg13b-t1.png" alt="Imaging at each stage of HDR treatment"></a></figure>
 
 ## 3. Failure modes and brachytherapy events { #fmea-brachytherapy-events-and-program-safety }
 
-Score severity, occurrence and detectability for each of two workflow failures. Calculate RPN as their product and explain which control changes which score.
+In failure modes and effects analysis, the risk priority number is the product of occurrence, severity and detectability scores. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup>
 
-<section class="rotation-notes"><h3>Risk analysis</h3><div class="notes-spread"><table><thead><tr><th scope="col">FMEA factor</th><th scope="col">Question to ask</th></tr></thead><tbody><tr><th scope="row">Occurrence</th><td>How often might the failure happen?</td></tr><tr><th scope="row">Severity</th><td>What would the consequence be if the failure reached the patient?</td></tr><tr><th scope="row">Detectability</th><td>How likely is the failure to escape the existing checks?</td></tr></tbody></table><figure id="fig-r5-slide-124" class="chapter-figure"><figcaption><strong>3.1 Ranking failure modes.</strong> Compare the occurrence, severity and detectability scales. Huq et al., TG-100, Table II, p. 4222. <small>R5 Reading Notes, slide 124.</small></figcaption><a href="/assets/brachy-study/r5-slide-124.png" aria-label="Enlarge Ranking failure modes"><img loading="lazy" src="/assets/brachy-study/r5-slide-124.png" alt="Ranking failure modes"></a></figure></div></section>
+<section class="rotation-notes"><h3>Risk analysis</h3><div class="notes-spread"><table><thead><tr><th scope="col">FMEA factor</th><th scope="col">Question to ask</th></tr></thead><tbody><tr><th scope="row">Occurrence</th><td>How often might the failure happen?</td></tr><tr><th scope="row">Severity</th><td>What would the consequence be if the failure reached the patient?</td></tr><tr><th scope="row">Detectability</th><td>How likely is the failure to escape the existing checks?</td></tr></tbody></table><figure id="fig-r5-slide-124" class="chapter-figure"><figcaption><strong>3.1 Ranking failure modes.</strong> Huq et al., TG-100, Table II, p. 4222.  <small>R5 Reading Notes, slide 124.</small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-124.png" aria-label="Enlarge Ranking failure modes"><img loading="lazy" src="/assets/brachy-study/r5-slide-124.png" alt="Ranking failure modes"></a></figure></div></section>
 
-<figure id="fig-liu-jones-hdr-fmea-t4" class="chapter-figure atlas-figure"><figcaption><strong>3.2 Scored failure modes in gynecologic HDR.</strong> Compare the source-stuck and organ-at-risk change rows. The former had a higher severity score but a lower risk priority number in this program. Explain why a team reviews severity separately when selecting controls. <small><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></small></figcaption><a href="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" aria-label="Enlarge Scored failure modes in gynecologic HDR"><img loading="lazy" src="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" alt="Scored failure modes in gynecologic HDR"></a></figure>
+<figure id="fig-liu-jones-hdr-fmea-t4" class="chapter-figure atlas-figure"><figcaption><strong>3.2 Scored failure modes in gynecologic HDR.</strong> <small><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" aria-label="Enlarge Scored failure modes in gynecologic HDR"><img loading="lazy" src="/assets/brachy-study/liu-jones-hdr-fmea-t4.png" alt="Scored failure modes in gynecologic HDR"></a></figure>
 
 
 <details markdown="1">
@@ -126,7 +116,7 @@ Score severity, occurrence and detectability for each of two workflow failures. 
 
 </details>
 
-<figure id="fig-tg100-fig1" class="chapter-figure"><figcaption><strong>3.3 Reading a fault tree.</strong> Follow the inputs through their quality checks to see how failures can reach the process output. <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small></figcaption><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a></figure>
+<figure id="fig-tg100-fig1" class="chapter-figure"><figcaption><strong>3.3 Reading a fault tree.</strong> <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -136,9 +126,9 @@ Score severity, occurrence and detectability for each of two workflow failures. 
 
 ## 4. Independent plan checks { #independent-plan-checks-informed-by-fmea }
 
-For each failure mode, specify an independent input, a check, the point in the workflow and the action if the check fails. Examples include reconstructing the channel map from the insertion record and reconciling treatment parameters with the written directive.
+TG-275 uses risk analysis to prioritize checks during physics plan and chart review. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
-<figure id="fig-tg59-t16" class="chapter-figure atlas-figure"><figcaption><strong>4.1 HDR pretreatment safety checks.</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small></figcaption><a href="/assets/brachy-study/tg59-t16.png" aria-label="Enlarge HDR pretreatment safety checks"><img loading="lazy" src="/assets/brachy-study/tg59-t16.png" alt="HDR pretreatment safety checks"></a></figure>
+<figure id="fig-tg59-t16" class="chapter-figure atlas-figure"><figcaption><strong>4.1 HDR pretreatment safety checks.</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></figcaption><a href="/assets/brachy-study/tg59-t16.png" aria-label="Enlarge HDR pretreatment safety checks"><img loading="lazy" src="/assets/brachy-study/tg59-t16.png" alt="HDR pretreatment safety checks"></a></figure>
 
 ## Clinical discussion
 
@@ -192,6 +182,14 @@ For each failure mode, specify an independent input, a check, the point in the w
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.8-cards)
 - [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.8-questions)
 
-## Source questions and exercises { #questions-for-understanding }
+## References { #chapter-citations }
 
-Brachytherapy shielding problems — original exercises
+<ol class="chapter-references-list">
+<li id="source-1">R5 Reading Notes, slide 128</li>
+<li id="source-2"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a></li>
+<li id="source-3">R5 Reading Notes, slide 124</li>
+<li id="source-4"><a href="https://doi.org/10.5114/jcb.2024.136295">Liu and Jones, Journal of Contemporary Brachytherapy (2024), Table 4, p. 39 (cropped)</a></li>
+<li id="source-5"><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a></li>
+<li id="source-6"><a href="/assets/brachy-readings/week-8-tg-275-chart-checks.pdf#page=2">AAPM TG-275, strategies for effective physics plan and chart review</a></li>
+<li id="source-7"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+</ol>

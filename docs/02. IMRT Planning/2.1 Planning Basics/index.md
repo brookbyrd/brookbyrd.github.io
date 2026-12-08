@@ -11,7 +11,6 @@
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Planning Basics { #1-topic }
@@ -28,7 +27,7 @@ Evaluate beam paths through sensitive organs, immobilization devices, and variab
 
 Compare DVHs with the spatial dose distribution in three planes. Check conformity, target coverage, hotspots, and whether the plan remains deliverable.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Beam arrangement and isodose distribution</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=291">IAEA, Radiation Oncology Physics, FIG. 7.22, PDF p. 291</a></figcaption><a href="/assets/chapter-figures/figure-120.webp"><img src="/assets/chapter-figures/figure-120.webp" loading="lazy" alt="Beam arrangement and isodose distribution"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Beam arrangement and isodose distribution</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=291">IAEA, Radiation Oncology Physics, FIG. 7.22, PDF p. 291</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-120.webp"><img src="/assets/chapter-figures/figure-120.webp" loading="lazy" alt="Beam arrangement and isodose distribution"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -47,6 +46,8 @@ Compare DVHs with the spatial dose distribution in three planes. Check conformit
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. Source questions and exercises { #6-questions-for-understanding }
+## References { #chapter-citations }
 
-[QUIZ 3-ICRU 50-62 & Isodose Lines](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%203-ICRU%2050-62%20%26%20Isodose%20Lines.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=291">IAEA, Radiation Oncology Physics, FIG. 7.22, PDF p. 291</a></li>
+</ol>

@@ -27,7 +27,7 @@ Compare phase-specific dose with delivery simulations that include sequencing wh
 
 Separate positioning, detector response, beam delivery, and calculation hypotheses. Use an independent check to isolate the cause.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Range changes along a proton beam path</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Range changes along a proton beam path"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Range changes along a proton beam path</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Range changes along a proton beam path"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Separate positioning, detector response, beam delivery, and calculation hypothes
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></li>
+</ol>

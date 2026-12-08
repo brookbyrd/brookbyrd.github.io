@@ -6,7 +6,6 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Permanent seed implant prescription doses</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#hdr-and-permanent-seed-pathways">4.1 HDR and permanent seed pathways</a></li>
 <li><a href="#postimplant-evaluation-and-reporting">4.2 Postimplant evaluation and reporting</a></li>
@@ -28,7 +27,7 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> Read down the isotope column, then across the monotherapy and boost columns. For combined treatment, the implant prescription is one component of the course. <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small></figcaption><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -41,13 +40,6 @@
 1. [AAPM TG-128 — Prostate ultrasound QA](https://www.aapm.org/pubs/reports/detail.asp?docid=117)
 1. [AAPM TG-192 — Image-guided robotic brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=139)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- US Lab
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [TG-128, Figures 1–3 for probe and test setup](https://www.aapm.org/pubs/reports/detail.asp?docid=117) and [TG-137 for permanent implant reporting](https://www.aapm.org/pubs/reports/detail.asp?docid=122).
@@ -86,3 +78,9 @@
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></li>
+</ol>

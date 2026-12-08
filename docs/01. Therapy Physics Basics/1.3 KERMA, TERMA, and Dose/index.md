@@ -12,7 +12,6 @@
 <li><a href="#kerma-kinetic-energy-released-per-unit-mass">2 KERMA (Kinetic Energy Released per Unit MAss)</a></li>
 <li><a href="#dose">3 Dose</a></li>
 <li><a href="#summary">4 Summary</a></li>
-<li><a href="#chapter-practice">5 Source questions and exercises</a></li>
 </ol>
 
 
@@ -35,7 +34,7 @@
 
 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Collision kerma and absorbed dose with depth</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=97">IAEA, Radiation Oncology Physics, FIG. 2.3, PDF p. 97</a></figcaption><a href="/assets/chapter-figures/figure-24.webp"><img src="/assets/chapter-figures/figure-24.webp" loading="lazy" alt="Collision kerma and absorbed dose with depth"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Collision kerma and absorbed dose with depth</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=97">IAEA, Radiation Oncology Physics, FIG. 2.3, PDF p. 97</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-24.webp"><img src="/assets/chapter-figures/figure-24.webp" loading="lazy" alt="Collision kerma and absorbed dose with depth"></a></figure>
 
 ## 2 KERMA (Kinetic Energy Released per Unit MAss) { #kerma-kinetic-energy-released-per-unit-mass }
 <p><strong>Definition:</strong> KERMA is the kinetic energy transferred from indirectly ionizing radiation to charged particles per unit mass.</p>
@@ -142,6 +141,8 @@ K_{\mathrm{col}}
 <p>TERMA &gt; Total KERMA &gt; Collisional KERMA ≈ Dose (under CPE).---</p>
 </div>
 
-## 5 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-[QUIZ 1- PDD Basics](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%201-%20PDD%20Basics.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=97">IAEA, Radiation Oncology Physics, FIG. 2.3, PDF p. 97</a></li>
+</ol>

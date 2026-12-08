@@ -9,7 +9,6 @@
 <li><a href="#basic-concepts-for-photon-fields">1.1 Basic concepts for photon fields</a></li>
 <li><a href="#factors-affecting-dose-distribution">1.2 Factors affecting dose distribution</a></li>
 <li><a href="#source-figure">1.3 Photon depth–dose curves</a></li>
-<li><a href="#chapter-practice">2 Source questions and exercises</a></li>
 </ol>
 
 
@@ -86,8 +85,10 @@ ____
 
 - Wedge or beam attenuators
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Photon depth–dose curves</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a></figcaption><a href="/assets/chapter-figures/figure-74.webp"><img src="/assets/chapter-figures/figure-74.webp" loading="lazy" alt="Photon depth–dose curves"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Photon depth–dose curves</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-74.webp"><img src="/assets/chapter-figures/figure-74.webp" loading="lazy" alt="Photon depth–dose curves"></a></figure>
 
-## 2 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-[QUIZ 1- PDD Basics](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%201-%20PDD%20Basics.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a></li>
+</ol>

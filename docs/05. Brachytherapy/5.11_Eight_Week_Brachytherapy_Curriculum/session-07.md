@@ -52,15 +52,6 @@
 - [Sisson et al. Radiation safety in the treatment of patient with thyroid disease by radioiodine 131: practice recommendations from the American thyroid association.](https://doi.org/10.1089/thy.2010.0403)
 - [Ra223 Xofigo Training Slide Deck](/assets/brachy-readings/week-7-ra223-xofigo-training-slide-deck-usa-final-v1-1-2-pdf.pdf)
 
-## Suggested Practicum: { #practicum }
-
-- Observe PET or nuclear medicine workflow if available
-- Review a sample written directive, and licensee conditions.
-- Create a logic diagram for determining a medical event.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
-
-
 <span id="study-notes"></span>
 
 ## 1. Radiopharmaceutical therapy and localization { #radiopharmaceutical-therapy }
@@ -68,9 +59,9 @@
 - I131, Ra223, Lu177, Y-90 liver radioembolization
 - Clinical indication, workflow, dose calc equation, rad safety considerations, assay
 
-For each agent, connect localization and emissions to indication, assay geometry, dosimetry and contamination precautions. Measured activity alone does not specify absorbed dose; uptake, retention, target mass and emitted energy also matter.
+In hepatic radioembolization, the microspheres reach the liver through the arterial circulation. Their distribution determines where the radionuclide deposits energy. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
-<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small></figcaption><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a></figure></div></section>
+<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a></figure></div></section>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -161,7 +152,7 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 </details>
 
-<figure id="fig-tg181-fig1" class="chapter-figure"><figcaption><strong>1.2 Radionuclide calibrator response.</strong> Follow the change in relative chamber response with photon energy. <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small></figcaption><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a></figure>
+<figure id="fig-tg181-fig1" class="chapter-figure"><figcaption><strong>1.2 Radionuclide calibrator response.</strong> <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -173,7 +164,6 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 ### 2.1 License conditions, authorized roles and records { #licensing-and-radiation-safety-overview }
 
-Identify the license conditions, authorized roles, surveys and records relevant to the observed service.
 
 ## 3. Medical use of byproduct material { #medical-use-of-byproduct-material }
 
@@ -181,7 +171,6 @@ Identify the license conditions, authorized roles, surveys and records relevant 
 - <span id="medical-use-of-byproduct-material-topic-2">3.2 Requirements for written directives</span>
 - <span id="medical-use-of-byproduct-material-topic-3">3.3 Definition of medical event</span>
 
-Build the medical-event diagram by identifying the type of administration first. Check the applicable branch of §35.3045, its conditions and exceptions; permanent implants have separate criteria. Review the completed diagram against the rule with the mentor.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -216,9 +205,8 @@ Build the medical-event diagram by identifying the type of administration first.
 
 [Review the effective half-life figure from slide 121](#fig-r5-slide-121).
 
-Distinguish the dose-based release decision from the threshold for giving instructions. Record the assumptions and patient-specific precautions used in the example.
 
-<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><figcaption><strong>4.1 Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small></figcaption><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a></figure>
+<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><figcaption><strong>4.1 Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a></figure>
 
 
 <details markdown="1">
@@ -247,7 +235,6 @@ Distinguish the dose-based release decision from the threshold for giving instru
 
 ### 5.1 Package markings, labels and documentation { #shipping-regulation-labels-etc-overview }
 
-Compare package markings, labels, measured radiation levels and transport documentation against the assigned DOT provisions.
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -280,7 +267,6 @@ Compare package markings, labels, measured radiation levels and transport docume
 
 ### Comparing microspheres and radioligands
 
-Trace the path to the treatment site for each therapy. Arterial perfusion and microsphere deposition shape the distribution of hepatic Y-90 microspheres. For a circulating radioligand, consider molecular target binding and biological clearance when explaining the activity distribution over time.
 
 Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radiopharmaceuticals*, opening discussions.
 
@@ -337,3 +323,12 @@ Rotation reading: Megan’s *Hepatic Brachytherapy (Y90 Microspheres)* and *Radi
 ## Study Resources { #study-resources }
 
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.7-cards)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/assets/brachy-readings/week-7-tg-144-y90.pdf#page=5">AAPM TG-144, microsphere radioembolization dosimetry</a></li>
+<li id="source-2">R5 Reading Notes, slide 121</li>
+<li id="source-3"><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a></li>
+<li id="source-4"><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a></li>
+</ol>

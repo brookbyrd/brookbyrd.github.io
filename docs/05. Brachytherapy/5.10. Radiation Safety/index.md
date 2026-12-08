@@ -6,7 +6,6 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 HDR pretreatment safety checks</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#written-directives-and-operating-procedures">4.1 Written directives and operating procedures</a></li>
 <li><a href="#source-security-survey-and-transport">4.2 Source security, survey, and transport</a></li>
@@ -22,7 +21,6 @@
 <li><a href="#cfr-35-3045">7.2 §35.3045 Definition and criteria for medical events</a></li>
 <li><a href="#cfr-35-75">7.3 §35.75 Patient release and written instructions</a></li>
 <li><a href="#study-resources">8 Study Resources</a></li>
-<li><a href="#chapter-practice">9 Source questions and exercises</a></li>
 </ol>
 
 
@@ -40,7 +38,7 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -59,13 +57,6 @@
 1. [AAPM TG-160 — RSO qualifications](https://www.aapm.org/pubs/reports/detail.asp?docid=133)
 1. [NRC Medical Uses Licensee Toolkit](https://www.nrc.gov/materials/miau/med-use-toolkit)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- Complete the problems listed in “Brachy Shielding Problems” powerpoint.
-- Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [MPPG 13.a Part A, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [10 CFR Part 35, Subpart H](https://www.ecfr.gov/current/title-10/chapter-I/part-35/subpart-H).
@@ -177,6 +168,8 @@
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="#chapter-practice">Source questions and exercises</a>
 
-## 9 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-Brachytherapy shielding problems — original exercises
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+</ol>

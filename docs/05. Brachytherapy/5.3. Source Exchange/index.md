@@ -6,12 +6,10 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Inside a well chamber</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#source-exchange-and-independent-verification">4.1 Source exchange and independent verification</a></li>
 <li><a href="#the-independent-well-chamber-comparison">4.2 The independent well-chamber comparison</a></li>
 <li><a href="#study-resources">5 Study Resources</a></li>
-<li><a href="#chapter-practice">6 Source questions and exercises</a></li>
 </ol>
 
 
@@ -29,7 +27,7 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> <small>R5 Reading Notes, slide 70.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -42,13 +40,6 @@
 1. [AAPM Report 98 — Third-party source calibration and physicist responsibilities](https://doi.org/10.1118/1.2959723)
 1. [10 CFR §35.633 — Full calibration measurements](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.633)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- Complete TG-43 1D and 2D calculation exercises
-- Perform one source exchange (this will happen at some point during the rotation, not necessarily this week)
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [MPPG 13.a Part A, Table 4 and §7.1.2](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [TG-138, air-kerma-strength calibration chain](https://www.aapm.org/pubs/reports/detail.asp?docid=123).
@@ -81,11 +72,8 @@
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="#chapter-practice">Source questions and exercises</a>
 
-## 6 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-<div data-prompt><p class="card-context">From exposure to TG-43</p><h3>What was wrong with the old way?</h3><details><summary>Show answer</summary><p>The old way is based on exposure (measured in air) What we care about is dose (in tissue)</p></details><p class="card-source"><small>R5 Reading Notes, slide 85</small></p></div>
-<div data-prompt><p class="card-context">TG 43 – Geometry Function, G</p><h3>Why is this separate from g or F?</h3><details><summary>Show answer</summary><p>So we can interpolate more accurately</p></details><p class="card-source"><small>R5 Reading Notes, slide 96</small></p></div>
-<div data-prompt><p class="card-context">TG 43</p><h3>When do you use 1D vs 2D?</h3><details><summary>Show answer</summary><p>2D when you know the source orientation during the delivery of the dose (in HDR, the source has a fixed orientation during the entire dose delivery) 1D when you don’t know the source orientation. (In prostate seed implants, the seed orientation at time of placement is known, but the seeds move around over the delivery time (months))</p></details><p class="card-source"><small>R5 Reading Notes, slide 101</small></p></div>
-<div data-prompt><p class="card-context">TG 43: Consensus data</p><h3>What is consensus data?</h3><details><summary>Show answer</summary><p>Averages of measurement and Monte Carlo data published in the literature</p></details><p class="card-source"><small>R5 Reading Notes, slide 102</small></p></div>
-
-[QUIZ 8- TG43_TG186_Dose_Algorithms](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%208-%20TG43_TG186_Dose_Algorithms.pdf)
+<ol class="chapter-references-list">
+<li id="source-1">R5 Reading Notes, slide 70</li>
+</ol>

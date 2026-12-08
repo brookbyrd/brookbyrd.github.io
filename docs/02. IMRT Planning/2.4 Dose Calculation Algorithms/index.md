@@ -11,7 +11,6 @@
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Dose Calculation Algorithms { #1-topic }
@@ -28,7 +27,7 @@ Monte Carlo samples particle histories. Deterministic transport solves a discret
 
 Record calculation grid, statistical uncertainty where applicable, and dose reporting medium. Dose-to-water and dose-to-medium conventions affect comparisons.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Dose calculation in heterogeneous media</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=287">IAEA, Radiation Oncology Physics, FIG. 7.20, PDF p. 287</a></figcaption><a href="/assets/chapter-figures/figure-118.webp"><img src="/assets/chapter-figures/figure-118.webp" loading="lazy" alt="Dose calculation in heterogeneous media"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Dose calculation in heterogeneous media</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=287">IAEA, Radiation Oncology Physics, FIG. 7.20, PDF p. 287</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-118.webp"><img src="/assets/chapter-figures/figure-118.webp" loading="lazy" alt="Dose calculation in heterogeneous media"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -47,6 +46,8 @@ Record calculation grid, statistical uncertainty where applicable, and dose repo
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. Source questions and exercises { #6-questions-for-understanding }
+## References { #chapter-citations }
 
-[QUIZ 4- Hip Prostethesis (TG-63) and Inhomogeneity Dose Algorithms (TG-65)](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%204-%20Hip%20Prostethesis%20%28TG-63%29%20and%20Inhomogeneity%20Dose%20Algorithms%20%28TG-65%29.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=287">IAEA, Radiation Oncology Physics, FIG. 7.20, PDF p. 287</a></li>
+</ol>

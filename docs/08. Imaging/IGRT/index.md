@@ -26,7 +26,7 @@ Scatter, metal, and truncation can change contrast and CT numbers. Review whethe
 
 Separate image quality, registration performance, and imaging-to-treatment coordinate coincidence. Each can fail independently.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Onboard X-ray imaging for image guidance</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=578">IAEA, Radiation Oncology Physics, FIG. 15.10, PDF p. 578</a></figcaption><a href="/assets/chapter-figures/figure-201.webp"><img src="/assets/chapter-figures/figure-201.webp" loading="lazy" alt="Onboard X-ray imaging for image guidance"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Onboard X-ray imaging for image guidance</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=578">IAEA, Radiation Oncology Physics, FIG. 15.10, PDF p. 578</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-201.webp"><img src="/assets/chapter-figures/figure-201.webp" loading="lazy" alt="Onboard X-ray imaging for image guidance"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -44,5 +44,8 @@ Separate image quality, registration performance, and imaging-to-treatment coord
 - [AAPM TG-198 — Implementation of accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=215)
 - [AAPM TG-111 — CT dosimetry methodology](https://www.aapm.org/pubs/reports/detail.asp?docid=109)
 
+## References { #chapter-citations }
 
-
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=578">IAEA, Radiation Oncology Physics, FIG. 15.10, PDF p. 578</a></li>
+</ol>

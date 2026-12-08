@@ -27,7 +27,7 @@ Evaluate head leakage and patient scatter with their own geometries and workload
 
 Consider maze scatter and door geometry. Where relevant to beam energy and equipment, account for neutron and capture-gamma contributions. Compare post-installation measurements with the design assumptions.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Vault layout and barrier geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=639">IAEA, Radiation Oncology Physics, FIG. 16.2, PDF p. 639</a></figcaption><a href="/assets/chapter-figures/figure-208.webp"><img src="/assets/chapter-figures/figure-208.webp" loading="lazy" alt="Vault layout and barrier geometry"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Vault layout and barrier geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=639">IAEA, Radiation Oncology Physics, FIG. 16.2, PDF p. 639</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-208.webp"><img src="/assets/chapter-figures/figure-208.webp" loading="lazy" alt="Vault layout and barrier geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Consider maze scatter and door geometry. Where relevant to beam energy and equip
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=639">IAEA, Radiation Oncology Physics, FIG. 16.2, PDF p. 639</a></li>
+</ol>

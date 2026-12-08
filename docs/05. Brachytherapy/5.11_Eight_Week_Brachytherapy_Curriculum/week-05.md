@@ -8,7 +8,6 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-when-interstitial-geometry-is-useful">5.1 When interstitial geometry is useful</a></li>
 <li><a href="#5-2-mri-implementation-and-geometric-accuracy">5.2 MRI implementation and geometric accuracy</a></li>
@@ -31,7 +30,7 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small>R5 Reading Notes, slide 35, “Point A and Point B”</small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small>R5 Reading Notes, slide 35, “Point A and Point B”</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 
@@ -59,12 +58,6 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 - AAPM TG-303, MRI Implementation in HDR Brachytherapy: Considerations from Simulation to Treatment; AAPM TG-284 for MRI simulation QA context.
 - ICRU Report 89; GEC-ESTRO/EMBRACE target and OAR contouring/reporting resources.
 
-
-## 4 Suggested Practicum: { #practice }
-
-- Plan 2 Syed or Kelowna library cases
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -121,3 +114,9 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1">R5 Reading Notes, slide 35,</li>
+</ol>

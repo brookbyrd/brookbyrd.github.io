@@ -6,7 +6,6 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 PORTEC-4a vaginal cylinder reference points</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#vaginal-cylinder-anatomy-and-planning">4.1 Vaginal cylinder anatomy and planning</a></li>
 <li><a href="#geometry-and-prescription-reporting">4.2 Geometry and prescription reporting</a></li>
@@ -29,7 +28,7 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> Find A2 halfway along the active dwell positions, 5 mm from the cylinder surface. Compare this prescription point with the apical and lateral reporting points. The red curve shows the prescription isodose. <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -41,13 +40,6 @@
 1. [MPPG 13.a Part B, Figure 1 — Multichannel cylinder documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001)
 1. [MPPG 13.a Part B, Figure 2 — Cylinder setup documentation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- Plan 1-2 library vaginal cylinder cases.
-- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Open the published [multichannel cylinder documentation, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001) and [setup photograph, Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002).
@@ -87,3 +79,9 @@
 
 ## 6 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a></li>
+</ol>

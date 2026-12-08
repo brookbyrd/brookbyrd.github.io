@@ -11,7 +11,6 @@
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Total Body Irradiation { #1-topic }
@@ -28,7 +27,7 @@ Varying body thickness affects dose. Evaluate compensators and any organ shieldi
 
 Use an end-to-end rehearsal to confirm positioning, field coverage, shielding alignment, and the interpretation of in-vivo measurements.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Stationary total-body irradiation geometries</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=556">IAEA, Radiation Oncology Physics, FIG. 15.4, PDF p. 556</a></figcaption><a href="/assets/chapter-figures/figure-195.webp"><img src="/assets/chapter-figures/figure-195.webp" loading="lazy" alt="Stationary total-body irradiation geometries"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Stationary total-body irradiation geometries</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=556">IAEA, Radiation Oncology Physics, FIG. 15.4, PDF p. 556</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-195.webp"><img src="/assets/chapter-figures/figure-195.webp" loading="lazy" alt="Stationary total-body irradiation geometries"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -47,6 +46,8 @@ Use an end-to-end rehearsal to confirm positioning, field coverage, shielding al
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. Source questions and exercises { #6-questions-for-understanding }
+## References { #chapter-citations }
 
-[QUIZ 9-TG-29 (TBI) and TG-30 (TSET) quiz](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%209-TG-29%20%28TBI%29%20and%20TG-30%20%28TSET%29%20quiz.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=556">IAEA, Radiation Oncology Physics, FIG. 15.4, PDF p. 556</a></li>
+</ol>

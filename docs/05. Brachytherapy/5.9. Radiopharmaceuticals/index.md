@@ -6,7 +6,6 @@
 <li><a href="#topic">1 Topic</a></li>
 <li><a href="#source-figure">1.1 Effective half-life</a></li>
 <li><a href="#readings">2 Readings</a></li>
-<li><a href="#practice">3 Suggested Practicum:</a></li>
 <li><a href="#study-summary">4 Study Summary</a></li>
 <li><a href="#petct-image-formation-and-quantitation">4.1 PET/CT image formation and quantitation</a></li>
 <li><a href="#activity-measurement-and-dose-calibrators">4.2 Activity measurement and dose calibrators</a></li>
@@ -36,7 +35,7 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -53,14 +52,6 @@
 1. [NUREG-1556 Volume 9 Revision 3 — Medical-use licensing](https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/consolidated-guidance-about-materials-licenses-nureg-1556/v9)
 1. [NRC Regulatory Guide 8.39 — Patient-release methods and instructions](https://www.nrc.gov/regulations-legislation/regulatory-guides-by-division/division-8---occupational-health/regulatory-guides-821---840)
 
-
-## 3 Suggested Practicum: { #practice }
-
-- Observe PET or nuclear medicine workflow if available
-- Review a sample written directive, and licensee conditions.
-- Create a logic diagram for determining a medical event.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** See [TG-126 for PET/CT testing](https://www.aapm.org/pubs/reports/detail.asp?docid=193) and [TG-181 for activity assays](https://www.aapm.org/pubs/reports/detail.asp?docid=137).
@@ -170,3 +161,9 @@
 
 ## 6 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1">R5 Reading Notes, slide 121</li>
+</ol>

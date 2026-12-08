@@ -27,7 +27,7 @@ Include selected uncertainty scenarios in the objective calculation. Document ho
 
 Recompute complete scenario doses. Distinguish a voxelwise worst-case map from the dose distribution of any one physically coherent scenario.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Distal falloff and range displacement</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Distal falloff and range displacement"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Distal falloff and range displacement</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Distal falloff and range displacement"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Recompute complete scenario doses. Distinguish a voxelwise worst-case map from t
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></li>
+</ol>

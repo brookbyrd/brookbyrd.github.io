@@ -41,23 +41,15 @@
 - [Compendium of fractionation choices for gynecologic HDR brachytherapy-An ABS Task Group Report.](https://doi.org/10.1016/j.brachy.2019.02.008)
 - [PORTEC-2: Nout et al., Lancet 2010; 375:816–823 (vaginal brachytherapy versus pelvic EBRT)](/assets/brachy-readings/week-1-portec2-nout-et-al-lancet-2010.pdf)
 
-## Suggested Practicum: { #practicum }
-
-- Plan 1-2 library vaginal cylinder cases.
-- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
-
-
 <span id="study-notes"></span>
 
 ## 1. Remote afterloaders { #remote-afterloaders }
 
 ### 1.1 Anatomy of an afterloader { #anatomy-of-an-afterloader }
 
-Trace the source path from storage to treatment and back.
+The afterloader stores the source behind shielding between treatments. During delivery, the source travels along the transfer tube into the applicator and returns to storage after the final dwell. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
-<figure class="chapter-figure" id="figure-r5-16"><figcaption><strong>Remote afterloader units.</strong> From left to right: <b>Elekta Flexitron</b>, <b>Varian VariSource iX</b>, <b>Varian GammaMedplus iX</b> (arrow), and <b>Varian BRAVOS</b>. <small>R5 Reading Notes, slide 16 · <a href="https://amos3.aapm.org/abstracts/pdf/99-27707-359478-112513-711538877.pdf#page=12">AAPM lecture, VariSource iX photograph</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-016.png" aria-label="Enlarge Remote afterloader units"><img src="/assets/brachy-study/slide-figures/r5-016.png" loading="lazy" alt="Four HDR remote afterloaders, identified from left to right in the caption."></a></figure>
+<figure class="chapter-figure" id="figure-r5-16"><figcaption><strong>Remote afterloader units.</strong> From left to right: <b>Elekta Flexitron</b>, <b>Varian VariSource iX</b>, <b>Varian GammaMedplus iX</b> (arrow), and <b>Varian BRAVOS</b>. <small>R5 Reading Notes, slide 16 · <a href="https://amos3.aapm.org/abstracts/pdf/99-27707-359478-112513-711538877.pdf#page=12">AAPM lecture, VariSource iX photograph</a>. </small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup><sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-016.png" aria-label="Enlarge Remote afterloader units"><img src="/assets/brachy-study/slide-figures/r5-016.png" loading="lazy" alt="Four HDR remote afterloaders, identified from left to right in the caption."></a></figure>
 
 
 | Component | What to identify |
@@ -92,7 +84,7 @@ Trace the source path from storage to treatment and back.
 
 </details>
 
-<figure id="fig-tg59-fig2" class="chapter-figure"><figcaption><strong>HDR procedure flow.</strong> TG-59 shows how imaging, planning and independent checks fit into one staffing model. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a>.</small></figcaption><a href="/assets/brachy-study/tg59-fig2.png" aria-label="Enlarge HDR procedure flow"><img loading="lazy" src="/assets/brachy-study/tg59-fig2.png" alt="HDR procedure flow"></a></figure>
+<figure id="fig-tg59-fig2" class="chapter-figure"><figcaption><strong>HDR procedure flow.</strong> TG-59 shows how imaging, planning and independent checks fit into one staffing model. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a>.</small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/tg59-fig2.png" aria-label="Enlarge HDR procedure flow"><img loading="lazy" src="/assets/brachy-study/tg59-fig2.png" alt="HDR procedure flow"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -105,10 +97,10 @@ Trace the source path from storage to treatment and back.
 ### 2.1 Tests and tolerances { #tests-and-tolerances }
 
 
-<figure id="fig-mppg13a-t4" class="source-table"><figcaption><strong>Afterloader QA</strong><br>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
+<figure id="fig-mppg13a-t4" class="source-table"><figcaption><strong>Afterloader QA</strong> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 
-For each TG-59 or MPPG check, record the observable result, the locally approved tolerance and the action taken for a failed check. Separate treatment-day tests from checks after a source change.
+MPPG 13.a lists the frequency, tolerance and test method for afterloader checks. Its frequency column distinguishes treatment-day checks from checks after a source exchange or service. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -143,30 +135,29 @@ For each TG-59 or MPPG check, record the observable result, the locally approved
 
 ### 3.1 Anatomy and clinical background { #anatomy-and-clinical-background }
 
-After hysterectomy, the vaginal cuff is the treatment target for adjuvant vaginal cylinder brachytherapy. Identify the cuff at the apex, then check how closely the cylinder contacts the vaginal wall along the intended treatment length.
+In adjuvant vaginal cuff brachytherapy, the cylinder positions the source near the upper vagina after hysterectomy. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
 
-<figure class="chapter-figure" id="figure-r5-23"><figcaption><strong>Vaginal recurrence estimates by risk group.</strong> Compare the authors’ estimated recurrence rates with observation and vaginal brachytherapy within each risk group. Harkenrider et al., Gynecologic Oncology 136 (2015), Table 5, pp. 365–372. <small>R5 Reading Notes, slide 23. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-023.png" aria-label="Enlarge Vaginal recurrence estimates by risk group"><img src="/assets/brachy-study/slide-figures/r5-023.png" loading="lazy" alt="Vaginal recurrence estimates by risk group"></a></figure>
+<figure class="chapter-figure" id="figure-r5-23"><figcaption><strong>Vaginal recurrence estimates by risk group.</strong> Harkenrider et al., Gynecologic Oncology 136 (2015), Table 5, pp. 365–372.  <small>R5 Reading Notes, slide 23. </small> <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-023.png" aria-label="Enlarge Vaginal recurrence estimates by risk group"><img src="/assets/brachy-study/slide-figures/r5-023.png" loading="lazy" alt="Vaginal recurrence estimates by risk group"></a></figure>
 
 
-<section class="rotation-notes"><h4>Cylinder geometry</h4><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure id="fig-r5-slide-24" class="chapter-figure"><figcaption><strong>Cylinder reference points.</strong> Trace the central source channel, then locate the points at the tip and along the cylinder wall. <small>R5 Reading Notes, slide 24.</small></figcaption><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a></figure></div></section>
+<section class="rotation-notes"><h4>Cylinder geometry</h4><div class="notes-spread"><table><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th></tr></thead><tbody><tr><th scope="row">Cylinder diameter</th><td>Applicator size and its contact with the vaginal wall.</td></tr><tr><th scope="row">Active length</th><td>Span of the programmed dwell positions along the source channel.</td></tr><tr><th scope="row">Prescription depth</th><td>Distance from the reference surface at which the prescribed dose is specified.</td></tr></tbody></table><figure id="fig-r5-slide-24" class="chapter-figure"><figcaption><strong>Cylinder reference points.</strong> <small>R5 Reading Notes, slide 24.</small> <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-24.png" aria-label="Enlarge Cylinder reference points"><img loading="lazy" src="/assets/brachy-study/r5-slide-24.png" alt="Cylinder reference points"></a></figure></div></section>
 
 [Read the ABS vaginal cuff recommendations](https://www.sciencedirect.com/science/article/pii/S1538472111003874) · [Review the clinical comparison in PORTEC-2](https://pubmed.ncbi.nlm.nih.gov/20206777/)
 
 ### 3.2 Template-based planning and manual planning { #template-based-planning-and-manual-planning }
 
-A library plan represents a predefined applicator geometry. An individualized plan uses the reconstructed geometry of the patient’s applicator. For either approach, the cylinder diameter, active dwell length and prescription depth describe different aspects of the treatment.
+A cylinder library plan specifies an applicator diameter and active length. <sup><a href="#source-10" aria-label="Reference 10">[10]</a></sup>
 
-<figure id="fig-mppg13b-fig1" class="chapter-figure atlas-figure"><figcaption><strong>Documenting a multichannel cylinder.</strong> Compare the physical channel labels against the documented orientation. A rotated applicator can preserve channel numbering while changing the anatomic direction of each dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13b-fig1.jpg" aria-label="Enlarge Documenting a multichannel cylinder"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig1.jpg" alt="Documenting a multichannel cylinder"></a></figure>
+<figure id="fig-mppg13b-fig1" class="chapter-figure atlas-figure"><figcaption><strong>Documenting a multichannel cylinder.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-11" aria-label="Reference 11">[11]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-fig1.jpg" aria-label="Enlarge Documenting a multichannel cylinder"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig1.jpg" alt="Documenting a multichannel cylinder"></a></figure>
 
 ### 3.3 Dose fractionations and prescription points { #dose-fractionations-and-prescription-points }
 
-The example on slide 23 of the supplied R5 Reading Notes prescribes **7 Gy per fraction for three fractions at 5 mm depth**. Use the PORTEC reference-point figure below to distinguish the prescription depth from the locations used to report dose.
+The course notes give 7 Gy in each of three fractions at 5 mm depth as an example vaginal cylinder prescription. <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup>
 
-Read the dose per fraction and number of fractions together with the prescription depth and treated length. On the reference-point figure, identify which points describe dose at the surface and which describe dose at depth.
 
 [ABS fractionation compendium](https://www.sciencedirect.com/science/article/abs/pii/S1538472118306305)
 
-<figure id="fig-portec4a-cylinder-reference-points-fig1" class="chapter-figure atlas-figure"><figcaption><strong>PORTEC-4a vaginal cylinder reference points.</strong> Find A2 halfway along the active dwell positions, 5 mm from the cylinder surface. Compare this prescription point with the apical and lateral reporting points. The red curve shows the prescription isodose. <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png" aria-label="Enlarge PORTEC-4a vaginal cylinder reference points"><img loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png" alt="PORTEC-4a vaginal cylinder reference points"></a></figure>
+<figure id="fig-portec4a-cylinder-reference-points-fig1" class="chapter-figure atlas-figure"><figcaption><strong>PORTEC-4a vaginal cylinder reference points.</strong> <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-12" aria-label="Reference 12">[12]</a></sup></figcaption><a href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png" aria-label="Enlarge PORTEC-4a vaginal cylinder reference points"><img loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png" alt="PORTEC-4a vaginal cylinder reference points"></a></figure>
 
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
@@ -223,3 +214,20 @@ Read the dose per fraction and number of fractions together with the prescriptio
 ## Study Resources { #study-resources }
 
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.1-cards)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/assets/brachy-readings/week-1-tg-59-hdr-brachytherapy-treatment-delivery.pdf">AAPM TG-59, HDR brachytherapy treatment delivery</a></li>
+<li id="source-2"><a href="https://amos3.aapm.org/abstracts/pdf/99-27707-359478-112513-711538877.pdf#page=12">AAPM lecture, VariSource iX photograph</a></li>
+<li id="source-3">R5 Reading Notes, slide 16</li>
+<li id="source-4"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a></li>
+<li id="source-5"><a href="https://doi.org/10.1002/acm2.13829">Richardson et al. AAPM MPPG 13.a, HDR brachytherapy, Part A (2023) , Table 4, p. 10.</a></li>
+<li id="source-6"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=10">MPPG 13.a Part A, Table 4, p. 10</a></li>
+<li id="source-7"><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf">ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy</a></li>
+<li id="source-8">R5 Reading Notes, slide 23</li>
+<li id="source-9">R5 Reading Notes, slide 24</li>
+<li id="source-10">R5 Reading Notes, slide 25</li>
+<li id="source-11"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a></li>
+<li id="source-12"><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a></li>
+</ol>

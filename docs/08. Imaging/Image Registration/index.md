@@ -26,7 +26,7 @@ A rigid transform uses translations and rotations. A deformable mapping allows l
 
 Check landmarks, target-region alignment, and deformation plausibility. Commission with known transformations and use evaluation criteria matched to the intended task.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Image geometry and contour propagation</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></figcaption><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Image geometry and contour propagation"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Image geometry and contour propagation</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Image geometry and contour propagation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -42,5 +42,8 @@ Check landmarks, target-region alignment, and deformation plausibility. Commissi
 - [AAPM TG-201 — External beam therapy data transfer](https://www.aapm.org/pubs/reports/detail.asp?docid=213)
 - [AAPM TG-284 — MRI simulation](https://www.aapm.org/pubs/reports/detail.asp?docid=211)
 
+## References { #chapter-citations }
 
-
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></li>
+</ol>

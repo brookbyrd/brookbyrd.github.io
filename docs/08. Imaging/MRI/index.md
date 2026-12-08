@@ -26,7 +26,7 @@ Gradient nonlinearity and field inhomogeneity can distort anatomy. Review the sc
 
 Validate coils and immobilization in treatment position. Include device screening, geometry checks, and registration to planning CT when used.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 MR contrast and target delineation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="MR contrast and target delineation"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 MR contrast and target delineation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="MR contrast and target delineation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -41,5 +41,8 @@ Validate coils and immobilization in treatment position. Include device screenin
 - [AAPM Report 100 — MRI acceptance testing and QA](https://www.aapm.org/pubs/reports/rpt_100.pdf)
 - [AAPM TG-325 — Static magnetic field homogeneity](https://www.aapm.org/pubs/reports/detail.asp?docid=289)
 
+## References { #chapter-citations }
 
-
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></li>
+</ol>

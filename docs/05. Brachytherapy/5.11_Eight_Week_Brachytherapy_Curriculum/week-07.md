@@ -8,7 +8,6 @@
 <li><a href="#readings">2 Essential Readings</a></li>
 <li><a href="#additional-readings">3 Additional Readings</a></li>
 <li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
-<li><a href="#practice">4 Suggested Practicum:</a></li>
 <li><a href="#study-summary">5 Study Summary</a></li>
 <li><a href="#5-1-intravascular-brachytherapy-physics">5.1 Intravascular brachytherapy physics</a></li>
 <li><a href="#5-2-written-directives-and-operating-procedures">5.2 Written directives and operating procedures</a></li>
@@ -17,7 +16,6 @@
 <li><a href="#detailed-references">5.5 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -33,7 +31,7 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
 
@@ -69,13 +67,6 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 - NRC 10 CFR Parts 20 and 35, especially §§35.40, 35.41, 35.3045, and 35.75 as applicable; 49 CFR Part 173 Subpart I; current NRC NUREG-1556 Volume 9.
 - AAPM TG-129, Ocular Plaque Brachytherapy Dosimetry; TG-221, Dosimetry and Quality Assurance of Eye Plaque Brachytherapy; ABS consensus guidelines for plaque brachytherapy.
 
-
-## 4 Suggested Practicum: { #practice }
-
-- Complete the problems listed in “Brachy Shielding Problems” powerpoint.
-- Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -143,6 +134,8 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-Brachytherapy shielding problems — original exercises
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></li>
+</ol>

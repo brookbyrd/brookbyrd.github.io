@@ -11,11 +11,9 @@
 <li><a href="#comparing-superficial-and-related-techniques">4.2 Comparing superficial and related techniques</a></li>
 <li><a href="#breast-brachytherapy">5 Breast Brachytherapy</a></li>
 <li><a href="#breast-apbi">5.1 APBI planning and applicators</a></li>
-<li><a href="#breast-practicum">5.2 Suggested Breast Practicum:</a></li>
 <li><a href="#breast-readings">5.3 Breast readings</a></li>
 <li><a href="#related-study-pages">6 Related study pages</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -33,7 +31,7 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
 
 ## 2 Readings { #readings }
 
@@ -91,12 +89,6 @@
 - **Study comparison:** Match clinical selection, technique and reporting to the study you are reading. Keep electron IORT and low-energy x-ray systems distinct.
 
 
-### 5.2 Suggested Breast Practicum: { #breast-practicum }
-
-- Plan 1 intracavitary breast library cases (including contours) if available.
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
-
 ### 5.3 Breast readings { #breast-readings }
 1. [ABS 2022 consensus update — Partial breast irradiation](https://doi.org/10.1016/j.brachy.2022.07.004)
 1. [NSABP B-39/RTOG 0413 trial — Published results](https://pmc.ncbi.nlm.nih.gov/articles/PMC7199428/)
@@ -115,6 +107,8 @@
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
 - <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-<div data-prompt><h3>How big of an improvement is MC?</h3><details><summary>Show answer</summary><p>a) Isodose plots of homogeneous water (dashed lines) compared to MC heterogeneous plaque (solid lines) c) Percent difference between homogeneous and heterogeneous calculations</p></details><p class="card-source"><small>R5 Reading Notes, slide 116</small></p></div>
+<ol class="chapter-references-list">
+<li id="source-1"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a></li>
+</ol>

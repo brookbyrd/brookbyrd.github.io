@@ -9,7 +9,6 @@
 <li><a href="#summary-of-photon-beam-dose-ratios">1 Summary of Photon Beam Dose Ratios</a></li>
 <li><a href="#high-yield-relationships">1.1 High-Yield Relationships</a></li>
 <li><a href="#source-figure">1.2 Tissue–phantom ratio measurement geometry</a></li>
-<li><a href="#chapter-practice">2 Source questions and exercises</a></li>
 </ol>
 
 
@@ -87,8 +86,10 @@ ____
 
 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.2 Tissue–phantom ratio measurement geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a></figcaption><a href="/assets/chapter-figures/figure-82.webp"><img src="/assets/chapter-figures/figure-82.webp" loading="lazy" alt="Tissue–phantom ratio measurement geometry"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.2 Tissue–phantom ratio measurement geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-82.webp"><img src="/assets/chapter-figures/figure-82.webp" loading="lazy" alt="Tissue–phantom ratio measurement geometry"></a></figure>
 
-## 2 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-[QUIZ 1- PDD Basics](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%201-%20PDD%20Basics.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a></li>
+</ol>

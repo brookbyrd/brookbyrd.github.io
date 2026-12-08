@@ -11,7 +11,6 @@
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Total Skin Electron Therapy { #1-topic }
@@ -28,7 +27,7 @@ Select a technique that meets superficial dose objectives and characterize the d
 
 Measure composite output and uniformity with the commissioned geometry. Use surface measurements to investigate regions that tend to receive less dose.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Rotational total-skin electron irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=562">IAEA, Radiation Oncology Physics, FIG. 15.8, PDF p. 562</a></figcaption><a href="/assets/chapter-figures/figure-199.webp"><img src="/assets/chapter-figures/figure-199.webp" loading="lazy" alt="Rotational total-skin electron irradiation"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Rotational total-skin electron irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=562">IAEA, Radiation Oncology Physics, FIG. 15.8, PDF p. 562</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-199.webp"><img src="/assets/chapter-figures/figure-199.webp" loading="lazy" alt="Rotational total-skin electron irradiation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -47,6 +46,8 @@ Measure composite output and uniformity with the commissioned geometry. Use surf
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. Source questions and exercises { #6-questions-for-understanding }
+## References { #chapter-citations }
 
-[QUIZ 9-TG-29 (TBI) and TG-30 (TSET) quiz](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%209-TG-29%20%28TBI%29%20and%20TG-30%20%28TSET%29%20quiz.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=562">IAEA, Radiation Oncology Physics, FIG. 15.8, PDF p. 562</a></li>
+</ol>

@@ -27,7 +27,7 @@ Document the relevant anatomy and assumptions. Select a suitable measurement tec
 
 State the estimated cumulative dose and what contributes to its uncertainty. Clinical counseling depends on the pregnancy context and the care team’s assessment.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Diodes for in vivo dosimetry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=479">IAEA, Radiation Oncology Physics, FIG. 12.4, PDF p. 479</a></figcaption><a href="/assets/chapter-figures/figure-173.webp"><img src="/assets/chapter-figures/figure-173.webp" loading="lazy" alt="Diodes for in vivo dosimetry"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Diodes for in vivo dosimetry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=479">IAEA, Radiation Oncology Physics, FIG. 12.4, PDF p. 479</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-173.webp"><img src="/assets/chapter-figures/figure-173.webp" loading="lazy" alt="Diodes for in vivo dosimetry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ State the estimated cumulative dose and what contributes to its uncertainty. Cli
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=479">IAEA, Radiation Oncology Physics, FIG. 12.4, PDF p. 479</a></li>
+</ol>

@@ -8,7 +8,6 @@
 <li><a href="#table-to-know">1 Table to know</a></li>
 <li><a href="#rules-of-thumb">1.1 Rules of thumb</a></li>
 <li><a href="#source-figure">1.2 Electron depth–dose landmarks</a></li>
-<li><a href="#chapter-practice">2 Source questions and exercises</a></li>
 </ol>
 
 
@@ -30,8 +29,10 @@
 - Bolus
 - 
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.2 Electron depth–dose landmarks</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=316">IAEA, Radiation Oncology Physics, FIG. 8.2, PDF p. 316</a></figcaption><a href="/assets/chapter-figures/figure-135.webp"><img src="/assets/chapter-figures/figure-135.webp" loading="lazy" alt="Electron depth–dose landmarks"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.2 Electron depth–dose landmarks</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=316">IAEA, Radiation Oncology Physics, FIG. 8.2, PDF p. 316</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-135.webp"><img src="/assets/chapter-figures/figure-135.webp" loading="lazy" alt="Electron depth–dose landmarks"></a></figure>
 
-## 2 Source questions and exercises { #chapter-practice }
+## References { #chapter-citations }
 
-[QUIZ 5- TG30_Electrons Quiz](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%205-%20TG30_Electrons%20Quiz.pptx)
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=316">IAEA, Radiation Oncology Physics, FIG. 8.2, PDF p. 316</a></li>
+</ol>

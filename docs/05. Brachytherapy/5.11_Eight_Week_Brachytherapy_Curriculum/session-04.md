@@ -42,14 +42,6 @@
 - [Khan Ch 24](https://search.worldcat.org/isbn/9781451182453)
 - [NRC Fact Sheet: Failed Prostate LDR Procedures](/assets/brachy-readings/week-8-brachy-events-fact-sheet-from-us-nrc.pdf)
 
-## Suggested Practicum: { #practicum }
-
-- US Lab
-- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
-
-<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
-
-
 <span id="study-notes"></span>
 
 ## 1. LDR and HDR prostate implants { #prostate-brachytherapy-ldr-and-hdr }
@@ -57,15 +49,15 @@
 - Anatomy and clinical background for prostate brachy
 - LDR & HDR (workflows, prescriptions, isotopes, pros and cons)
 
-Compare permanent seed placement and postimplant imaging with temporary HDR catheter placement, reconstruction, optimization and removal.
+In an LDR prostate implant, the seeds remain in the prostate. In HDR, a temporary source travels through implanted catheters during treatment. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
-<section class="rotation-notes"><h3>Prostate implants</h3><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled.</td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery.</td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid.</td></tr></tbody></table><figure id="fig-r5-slide-59" class="chapter-figure"><figcaption><strong>1.1 Peripheral seed loading.</strong> Compare the peripheral seed positions with the urethra in the center of this planning illustration. <small>R5 Reading Notes, slide 59.</small></figcaption><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a></figure></div></section>
+<section class="rotation-notes"><h3>Prostate implants</h3><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">What determines the dose distribution</th></tr></thead><tbody><tr><th scope="row">Permanent LDR seeds</th><td>Seed strength and final implant geometry. Postimplant imaging shows where the seeds settled.</td></tr><tr><th scope="row">Temporary HDR catheters</th><td>Reconstructed catheter paths, dwell positions and dwell times. The source retracts after delivery.</td></tr><tr><th scope="row">Ultrasound QA</th><td>Distance accuracy, image resolution and alignment of the needle template with the image grid.</td></tr></tbody></table><figure id="fig-r5-slide-59" class="chapter-figure"><figcaption><strong>1.1 Peripheral seed loading.</strong> <small>R5 Reading Notes, slide 59.</small> <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></figcaption><a href="/assets/brachy-study/r5-slide-59.png" aria-label="Enlarge Peripheral seed loading"><img loading="lazy" src="/assets/brachy-study/r5-slide-59.png" alt="Peripheral seed loading"></a></figure></div></section>
 
-<figure class="chapter-figure" id="figure-r5-61"><figcaption><strong>1.2 Loose and stranded seeds during edema.</strong> Compare the seed spacing across the three illustrated implant geometries as edema changes. <small>R5 Reading Notes, slide 61. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-061.png" aria-label="Enlarge Loose and stranded seeds during edema"><img src="/assets/brachy-study/slide-figures/r5-061.png" loading="lazy" alt="Loose and stranded seeds during edema"></a></figure>
+<figure class="chapter-figure" id="figure-r5-61"><figcaption><strong>1.2 Loose and stranded seeds during edema.</strong> <small>R5 Reading Notes, slide 61. </small> <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-061.png" aria-label="Enlarge Loose and stranded seeds during edema"><img src="/assets/brachy-study/slide-figures/r5-061.png" loading="lazy" alt="Loose and stranded seeds during edema"></a></figure>
 
-<figure id="fig-abs-hdr-prostate-t3" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Historical HDR prostate fractionation schedules.</strong> Read the treatment setting before comparing doses. The institutional examples distinguish monotherapy, an HDR boost with external beam treatment, and salvage. Use the table to interpret the cited series. <small><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></small></figcaption><a href="/assets/brachy-study/abs-hdr-prostate-t3.png" aria-label="Enlarge Historical HDR prostate fractionation schedules"><img loading="lazy" src="/assets/brachy-study/abs-hdr-prostate-t3.png" alt="Historical HDR prostate fractionation schedules"></a></figure>
+<figure id="fig-abs-hdr-prostate-t3" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Historical HDR prostate fractionation schedules.</strong> <small><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/abs-hdr-prostate-t3.png" aria-label="Enlarge Historical HDR prostate fractionation schedules"><img loading="lazy" src="/assets/brachy-study/abs-hdr-prostate-t3.png" alt="Historical HDR prostate fractionation schedules"></a></figure>
 
-<figure id="fig-abs-ldr-prostate-t5" class="chapter-figure atlas-figure"><figcaption><strong>1.4 Permanent seed implant prescription doses.</strong> Read down the isotope column, then across the monotherapy and boost columns. For combined treatment, the implant prescription is one component of the course. <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small></figcaption><a href="/assets/brachy-study/abs-ldr-prostate-t5.png" aria-label="Enlarge Permanent seed implant prescription doses"><img loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png" alt="Permanent seed implant prescription doses"></a></figure>
+<figure id="fig-abs-ldr-prostate-t5" class="chapter-figure atlas-figure"><figcaption><strong>1.4 Permanent seed implant prescription doses.</strong> <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/abs-ldr-prostate-t5.png" aria-label="Enlarge Permanent seed implant prescription doses"><img loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png" alt="Permanent seed implant prescription doses"></a></figure>
 
 
 <details markdown="1">
@@ -103,16 +95,16 @@ Compare permanent seed placement and postimplant imaging with temporary HDR cath
 
 </details>
 
-<figure id="fig-mppg13b-t6" class="chapter-figure atlas-figure"><figcaption><strong>1.5 HDR prostate imaging workflows.</strong> Follow one implant from placement through imaging and planning. Identify which image documents the relationship of the needles to the prostate. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13b-t6.png" aria-label="Enlarge HDR prostate imaging workflows"><img loading="lazy" src="/assets/brachy-study/mppg13b-t6.png" alt="HDR prostate imaging workflows"></a></figure>
+<figure id="fig-mppg13b-t6" class="chapter-figure atlas-figure"><figcaption><strong>1.5 HDR prostate imaging workflows.</strong> <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small> <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></figcaption><a href="/assets/brachy-study/mppg13b-t6.png" aria-label="Enlarge HDR prostate imaging workflows"><img loading="lazy" src="/assets/brachy-study/mppg13b-t6.png" alt="HDR prostate imaging workflows"></a></figure>
 
 ## 2. Ultrasound QA { #ultrasound-qa }
 
 - US Fundamentals
 - TG-128 Tests and tolerances
 
-In the ultrasound lab, relate a phantom measurement to the clinical error it detects. Check scale, resolution, depth of visualization and grid alignment against the TG-128 test and the local baseline.
+Ultrasound QA includes checks of image resolution, depth of penetration and geometric accuracy. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup>
 
-<figure class="chapter-figure" id="figure-r5-51"><figcaption><strong>2.1 Ultrasound reverberation artifacts.</strong> Follow the successive echo paths in the TG-128 Appendix E illustration reproduced on the slide. <small>R5 Reading Notes, slide 51. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-051.png" aria-label="Enlarge Ultrasound reverberation artifacts"><img src="/assets/brachy-study/slide-figures/r5-051.png" loading="lazy" alt="Ultrasound reverberation artifacts"></a></figure>
+<figure class="chapter-figure" id="figure-r5-51"><figcaption><strong>2.1 Ultrasound reverberation artifacts.</strong> <small>R5 Reading Notes, slide 51. </small> <sup><a href="#source-8" aria-label="Reference 8">[8]</a></sup></figcaption><a href="/assets/brachy-study/slide-figures/r5-051.png" aria-label="Enlarge Ultrasound reverberation artifacts"><img src="/assets/brachy-study/slide-figures/r5-051.png" loading="lazy" alt="Ultrasound reverberation artifacts"></a></figure>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -139,7 +131,7 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 
 </details>
 
-<figure id="fig-tg128-fig3" class="chapter-figure"><figcaption><strong>2.2 Ultrasound QA phantom.</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small></figcaption><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a></figure>
+<figure id="fig-tg128-fig3" class="chapter-figure"><figcaption><strong>2.2 Ultrasound QA phantom.</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small> <sup><a href="#source-9" aria-label="Reference 9">[9]</a></sup></figcaption><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -147,7 +139,7 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 
 </details>
 
-<figure id="fig-tg128-t2" class="source-table"><figcaption><strong>2.3 Prostate brachytherapy ultrasound QA</strong><br>Compare the minimum frequency and action level for each phantom measurement.</figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
+<figure id="fig-tg128-t2" class="source-table"><figcaption><strong>2.3 Prostate brachytherapy ultrasound QA</strong> </figcaption><a href="/assets/brachy-study/tg128-t2.png" aria-label="Open full-size AAPM TG-128 (2008), Table II"><img loading="lazy" src="/assets/brachy-study/tg128-t2.png" alt="Prostate brachytherapy ultrasound QA, Table II from AAPM TG-128 (2008)"></a><p>Pfeiffer et al. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128 (2008)</a>, Table II, p. 5475. <a href="/assets/brachy-study/tg128-t2.png">View full size</a></p></figure>
 
 ## Clinical discussion
 
@@ -195,3 +187,17 @@ In the ultrasound lab, relate a phantom measurement to the clinical error it det
 ## Study Resources { #study-resources }
 
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.4-cards)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/assets/brachy-readings/week-4-abs-guidelines-on-hdr-prostate-brachy.pdf">ABS guidelines for HDR prostate brachytherapy</a></li>
+<li id="source-2">R5 Reading Notes, slide 59</li>
+<li id="source-3">R5 Reading Notes, slide 61</li>
+<li id="source-4"><a href="https://pubmed.ncbi.nlm.nih.gov/22265435/">Yamada et al., ABS HDR prostate brachytherapy guidelines (2012), Table 3, p. 27</a></li>
+<li id="source-5"><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></li>
+<li id="source-6"><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 6, p. 12</a></li>
+<li id="source-7">R5 Reading Notes, slides 48–52</li>
+<li id="source-8">R5 Reading Notes, slide 51</li>
+<li id="source-9"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a></li>
+</ol>

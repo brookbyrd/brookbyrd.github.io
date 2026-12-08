@@ -27,7 +27,7 @@ Assess respiratory motion and the changing water-equivalent path across phases. 
 
 Review reproducibility of filling and positioning. Compare beam paths through tissue, bone, and gas.
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Beam arrangement and normal-tissue exposure</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.9, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-275.webp"><img src="/assets/chapter-figures/figure-275.webp" loading="lazy" alt="Beam arrangement and normal-tissue exposure"></a></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Beam arrangement and normal-tissue exposure</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.9, PDF p. 83</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-275.webp"><img src="/assets/chapter-figures/figure-275.webp" loading="lazy" alt="Beam arrangement and normal-tissue exposure"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
@@ -45,3 +45,9 @@ Review reproducibility of filling and positioning. Compare beam paths through ti
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
+
+## References { #chapter-citations }
+
+<ol class="chapter-references-list">
+<li id="source-1"><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.9, PDF p. 83</a></li>
+</ol>
