@@ -1,11 +1,23 @@
 # Dose Distributions (Kahn Ch. 9)
 
+## Content Outline
+
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#pdd-tables-to-know">1 PDD Tables to know</a></li>
+<li><a href="#basic-concepts-for-photon-fields">1.1 Basic concepts for photon fields</a></li>
+<li><a href="#factors-affecting-dose-distribution">1.2 Factors affecting dose distribution</a></li>
+<li><a href="#source-figure">1.3 Photon depth–dose curves</a></li>
+<li><a href="#chapter-practice">2 ABR-style practice questions</a></li>
+</ol>
+
+
+
 
 
 ![PDDs](PDDs.png)
 
-### PDD Tables to know: 
 
+## 1 PDD Tables to know { #pdd-tables-to-know }
 |            |          |               |               |                  |                    |                    |
 | ---------- | -------- | ------------- | ------------- | ---------------- | ------------------ | ------------------ |
 | **Energy** | **Dmax** | **10 cm PDD** | **10 cm TMR** | **Surface Dose** | **Penumbra Width** | **Rules of Thumb** |
@@ -20,8 +32,8 @@
 
 ____
 
-### Basic concepts for photon fields: 
 
+### 1.1 Basic concepts for photon fields { #basic-concepts-for-photon-fields }
 - **Increasing Energy:**
 	- Decreases skin dose
 	- Increases dmax depth
@@ -47,8 +59,8 @@ ____
 
 
 ____
-### Factors affecting dose distribution:
 
+### 1.2 Factors affecting dose distribution { #factors-affecting-dose-distribution }
 - SSD:
 	- Further SSDs reduce absolute dose by inverse square law (1/r^2), and move Dmax to surface due to a reduced difference in 1/r^2.
 
@@ -71,3 +83,13 @@ ____
 	- Build-up cloud makes oblique angles have a more surface level PDD.
 
 - Wedge or beam attenuators
+
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-74.webp"><img src="/assets/chapter-figures/figure-74.webp" loading="lazy" alt="Photon depth–dose curves"></a><figcaption><strong>1.3 Photon depth–dose curves</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a></figcaption></figure>
+
+## 2 ABR-style practice questions { #chapter-practice }
+
+<details><summary>At which depth does a central-axis PDD reach 100%?</summary><p>At the depth of maximum dose for the specified beam and geometry.</p></details>
+
+<details><summary>Why does the entrance region of a megavoltage beam show buildup?</summary><p>Secondary electrons transport energy forward and the electron fluence builds up with depth.</p></details>
+
+<details><summary>Two measured curves use different SSDs. What else must match before interpreting their difference as an energy change?</summary><p>Check field size, normalization depth, phantom medium, and measurement geometry.</p></details>

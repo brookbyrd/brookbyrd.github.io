@@ -1,6 +1,17 @@
 
 #  PDD, TAR, TPR, TMR,  BSF Definitions:
 
+## Content Outline
+
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#summary-of-photon-beam-dose-ratios">1 Summary of Photon Beam Dose Ratios</a></li>
+<li><a href="#high-yield-relationships">1.1 High-Yield Relationships</a></li>
+<li><a href="#source-figure">1.2 Tissue–phantom ratio measurement geometry</a></li>
+<li><a href="#chapter-practice">2 ABR-style practice questions</a></li>
+</ol>
+
+
+
 ---
 
 
@@ -53,8 +64,8 @@ r_d = r \frac{f+d}{f}
 $$
 ___
 
-### Summary of Photon Beam Dose Ratios:
 
+## 1 Summary of Photon Beam Dose Ratios { #summary-of-photon-beam-dose-ratios }
 |Quantity|Stands For|Numerator|Denominator|Geometry|SSD Dependent?|Notes|
 |---|---|---|---|---|---|---|
 |PDD|Percentage Depth Dose|Dose at depth (d)|Dose at ${d_{\max}}$|SSD|Yes|Most common SSD quantity|
@@ -63,8 +74,8 @@ ___
 |TPR|Tissue Phantom Ratio|Dose at depth (d)|Dose at reference depth|SAD|No|Generalized form of TMR|
 |BSF|Backscatter Factor|Dose in tissue at ${d_{\max}}$|Dose in air at same point|SAD|No|Measures phantom scatter contribution|
 ____
-### High-Yield Relationships
 
+### 1.1 High-Yield Relationships { #high-yield-relationships }
 - BSF = TAR evaluated at (d_{\max})
     
 - TMR = TPR when the reference depth is (d_{\max})
@@ -72,3 +83,14 @@ ____
 - TAR = TMR × BSF
 
 
+
+
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-82.webp"><img src="/assets/chapter-figures/figure-82.webp" loading="lazy" alt="Tissue–phantom ratio measurement geometry"></a><figcaption><strong>1.2 Tissue–phantom ratio measurement geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a></figcaption></figure>
+
+## 2 ABR-style practice questions { #chapter-practice }
+
+<details><summary>What reference depth makes a TPR a TMR?</summary><p>The depth of maximum dose for the reference conditions.</p></details>
+
+<details><summary>What distance is fixed between the two dose measurements defining TPR?</summary><p>The source-to-measurement-point distance.</p></details>
+
+<details><summary>Which ratio uses an in-air reference with appropriate buildup at the same point?</summary><p>The tissue–air ratio.</p></details>

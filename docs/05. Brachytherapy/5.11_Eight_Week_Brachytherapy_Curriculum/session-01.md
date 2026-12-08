@@ -49,7 +49,7 @@
 
 ## 1. Remote afterloaders { #remote-afterloaders }
 
-### Anatomy of an afterloader
+### 1.1 Anatomy of an afterloader { #anatomy-of-an-afterloader }
 
 Trace the source path from storage to treatment and back.
 
@@ -98,7 +98,7 @@ Trace the source path from storage to treatment and back.
 
 ## 2. Daily QA { #daily-qa }
 
-### Tests and tolerances
+### 2.1 Tests and tolerances { #tests-and-tolerances }
 
 **Practicum.** Compare the treatment-day checks in MPPG 13.a and TG-59 with the local daily QA checklist.
 
@@ -138,7 +138,7 @@ For each TG-59 or MPPG check, record the observable result, the locally approved
 
 ## 3. Vaginal cylinders { #vaginal-cylinders }
 
-### Anatomy and clinical background
+### 3.1 Anatomy and clinical background { #anatomy-and-clinical-background }
 
 After hysterectomy, the vaginal cuff is the treatment target for adjuvant vaginal cylinder brachytherapy. Identify the cuff at the apex, then check how closely the cylinder contacts the vaginal wall along the intended treatment length.
 
@@ -149,13 +149,13 @@ After hysterectomy, the vaginal cuff is the treatment target for adjuvant vagina
 
 [Read the ABS vaginal cuff recommendations](https://www.sciencedirect.com/science/article/pii/S1538472111003874) · [Review the clinical comparison in PORTEC-2](https://pubmed.ncbi.nlm.nih.gov/20206777/)
 
-### Template-based planning and manual planning
+### 3.2 Template-based planning and manual planning { #template-based-planning-and-manual-planning }
 
 A library plan represents a predefined applicator geometry. An individualized plan uses the reconstructed geometry of the patient’s applicator. For either approach, the cylinder diameter, active dwell length and prescription depth describe different aspects of the treatment.
 
 <figure id="fig-mppg13b-fig1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-fig1.jpg" aria-label="Enlarge Documenting a multichannel cylinder"><img loading="lazy" src="/assets/brachy-study/mppg13b-fig1.jpg" alt="Documenting a multichannel cylinder"></a><figcaption><strong>Documenting a multichannel cylinder.</strong> Compare the physical channel labels against the documented orientation. A rotated applicator can preserve channel numbering while changing the anatomic direction of each dwell. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Figure 1, p. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 
-### Dose fractionations and prescription points
+### 3.3 Dose fractionations and prescription points { #dose-fractionations-and-prescription-points }
 
 The example on slide 23 of the supplied R5 Reading Notes prescribes **7 Gy per fraction for three fractions at 5 mm depth**. Use the PORTEC reference-point figure below to distinguish the prescription depth from the locations used to report dose.
 

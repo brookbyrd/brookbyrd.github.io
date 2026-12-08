@@ -48,7 +48,7 @@
 
 ## 1. Interstitial implant dosimetry systems { #systems-of-interstitial-implant-dosimetry }
 
-- <span id="systems-of-interstitial-implant-dosimetry-topic-1">Manchester, Quimby, Paris systems</span>
+- <span id="systems-of-interstitial-implant-dosimetry-topic-1">1.1 Manchester, Quimby, Paris systems</span>
 
 Compare the source distribution assumed by Manchester, the uniform distribution used by Quimby and the parallel, equidistant lines of the Paris system. Identify the dose reference used in each.
 
@@ -71,7 +71,7 @@ Compare the source distribution assumed by Manchester, the uniform distribution 
 
 Rigid Leipzig and Valencia applicators use fixed treatment geometry. Flexible flaps follow the surface; contour, channel spacing and air gaps affect the dose at depth. Review the commissioned applicator and prescription depth together.
 
-<figure id="fig-mppg13b-t4" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-t4.png" aria-label="Enlarge Skin brachytherapy techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t4.png" alt="Skin brachytherapy techniques"></a><figcaption><strong>Skin brachytherapy techniques.</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+<figure id="fig-mppg13b-t4" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/mppg13b-t4.png" aria-label="Enlarge Skin brachytherapy techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t4.png" alt="Skin brachytherapy techniques"></a><figcaption><strong>2.1 Skin brachytherapy techniques.</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
 
 
 <details markdown="1">
@@ -103,9 +103,9 @@ Rigid Leipzig and Valencia applicators use fixed treatment geometry. Flexible fl
 
 On the fundus diagram, locate the tumor base relative to the disc and macula. Review plaque diameter, margin, loading, prescription depth and placement verification. Compare these geometric uncertainties with gaze fixation, beam direction and range in the observed eye proton plan. Discuss the applicable COMS cohort and endpoint with the mentor.
 
-<section class="rotation-notes"><h3>Implant geometry</h3><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system.</td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface.</td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures.</td></tr></tbody></table><figure id="fig-r5-slide-108" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure></div></section>
+<section class="rotation-notes"><h3>Implant geometry</h3><div class="notes-spread"><table><thead><tr><th scope="col">Application</th><th scope="col">What to identify</th></tr></thead><tbody><tr><th scope="row">Interstitial implants</th><td>Source spacing, implant boundaries and the dose reference used by the implant system.</td></tr><tr><th scope="row">Surface applicators</th><td>Applicator contact, air gaps and the reference depth below the treated surface.</td></tr><tr><th scope="row">Eye plaques</th><td>Tumor base and apex, plaque orientation, seed loading and nearby critical structures.</td></tr></tbody></table><figure id="fig-r5-slide-108" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-108.png" aria-label="Enlarge COMS eye plaques"><img loading="lazy" src="/assets/brachy-study/r5-slide-108.png" alt="COMS eye plaques"></a><figcaption><strong>3.1 COMS eye plaques.</strong> Compare the backing and insert sizes before studying the plaque cross section. <small>Brook Byrd, R5 Reading Notes, slide 108.</small></figcaption></figure></div></section>
 
-<figure class="chapter-figure" id="figure-r5-112"><a href="/assets/brachy-study/slide-figures/r5-112.png" aria-label="Enlarge Fundus map and ocular geometry"><img src="/assets/brachy-study/slide-figures/r5-112.png" loading="lazy" alt="Fundus map and ocular geometry"></a><figcaption><strong>Fundus map and ocular geometry.</strong> Compare the fundus diagram with the cross section showing tumor apex, basal diameter and tumor height. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 112</a>. Diagrams credited on the slide to Eye Physics.</small></figcaption></figure>
+<figure class="chapter-figure" id="figure-r5-112"><a href="/assets/brachy-study/slide-figures/r5-112.png" aria-label="Enlarge Fundus map and ocular geometry"><img src="/assets/brachy-study/slide-figures/r5-112.png" loading="lazy" alt="Fundus map and ocular geometry"></a><figcaption><strong>3.2 Fundus map and ocular geometry.</strong> Compare the fundus diagram with the cross section showing tumor apex, basal diameter and tumor height. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 112</a>. Diagrams credited on the slide to Eye Physics.</small></figcaption></figure>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -120,7 +120,7 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 
 </details>
 
-<figure id="fig-tg129-fig2" class="chapter-figure"><a href="/assets/brachy-study/tg129-fig2.png" aria-label="Enlarge COMS plaque in cross section"><img loading="lazy" src="/assets/brachy-study/tg129-fig2.png" alt="COMS plaque in cross section"></a><figcaption><strong>COMS plaque in cross section.</strong> Locate the seed grooves, Silastic insert and gold-alloy backing relative to the eye. <small><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a>.</small></figcaption></figure>
+<figure id="fig-tg129-fig2" class="chapter-figure"><a href="/assets/brachy-study/tg129-fig2.png" aria-label="Enlarge COMS plaque in cross section"><img loading="lazy" src="/assets/brachy-study/tg129-fig2.png" alt="COMS plaque in cross section"></a><figcaption><strong>3.3 COMS plaque in cross section.</strong> Locate the seed grooves, Silastic insert and gold-alloy backing relative to the eye. <small><a href="https://doi.org/10.1118/1.4749933">AAPM TG-129, Figure 2, PDF p. 5</a>.</small></figcaption></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -128,7 +128,7 @@ On the fundus diagram, locate the tumor base relative to the disc and macula. Re
 
 </details>
 
-<figure class="chapter-figure" id="figure-r5-116"><a href="/assets/brachy-study/slide-figures/r5-116.png" aria-label="Enlarge Plaque dose distributions in water and heterogeneous media"><img src="/assets/brachy-study/slide-figures/r5-116.png" loading="lazy" alt="Plaque dose distributions in water and heterogeneous media"></a><figcaption><strong>Plaque dose distributions in water and heterogeneous media.</strong> Compare the dashed and solid isodose curves, then locate the corresponding differences on the lower map. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 116</a>. Figure credited on the slide to Rivard et al., Medical Physics 38 (2011), pp. 306–316.</small></figcaption></figure>
+<figure class="chapter-figure" id="figure-r5-116"><a href="/assets/brachy-study/slide-figures/r5-116.png" aria-label="Enlarge Plaque dose distributions in water and heterogeneous media"><img src="/assets/brachy-study/slide-figures/r5-116.png" loading="lazy" alt="Plaque dose distributions in water and heterogeneous media"></a><figcaption><strong>3.4 Plaque dose distributions in water and heterogeneous media.</strong> Compare the dashed and solid isodose curves, then locate the corresponding differences on the lower map. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 116</a>. Figure credited on the slide to Rivard et al., Medical Physics 38 (2011), pp. 306–316.</small></figcaption></figure>
 
 ## Clinical discussion
 

@@ -1,16 +1,71 @@
 
 # ART AAPM Summer Course 
 
-## Topics  
-- [Fundamentals of ART](#fundamentals-of-art)  
-- [CBCT-based Workflow (Ethos)](#CBCT-based-workflow)
-- [MRgRT](#mrgrt)
-- [Proton Adaptive RT](#proton-adaptive-rt)
-- [Interactive Debates](#interactive-debates)
+## Content Outline
 
-## Fundamentals of ART
-### 8:00: Laura Ceverina - MSK
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#fundamentals-of-art">1 Fundamentals of ART</a></li>
+<li><a href="#8-00-laura-ceverina-msk">1.1 8:00: Laura Ceverina - MSK</a></li>
+<li><a href="#8-15-dandan-university-of-rochester">1.2 8:15: DanDan  - University of Rochester</a></li>
+<li><a href="#8-30-heng-li-jhu">1.3 8:30: Heng Li - JHU</a></li>
+<li><a href="#source-figure">1.4 Online adaptive radiotherapy workflow</a></li>
+<li><a href="#cbct-based-workflow-ethos">2 CBCT-based Workflow (Ethos)</a></li>
+<li><a href="#10-00-dennis-stanley">2.1 10:00 Dennis Stanley</a></li>
+<li><a href="#sim-free-direct-to-unit-dtu">3 Sim-free Direct-to-Unit (DTU)</a></li>
+<li><a href="#2-00-mu-hai-lin-direct-to-unit-sim-free">3.1 2:00 Mu-Hai Lin: Direct-to-Unit (Sim free)</a></li>
+<li><a href="#mrgrt">4 MRgRT</a></li>
+<li><a href="#10-30-mrgrt">4.1 10:30 MRgRT</a></li>
+<li><a href="#mrgrt-overview">4.1.1 MRgRT Overview</a></li>
+<li><a href="#physics-principles">4.1.2 Physics Principles</a></li>
+<li><a href="#electron-return-effect">4.1.2.1 Electron-return effect</a></li>
+<li><a href="#mri-artifacts">4.1.2.2 MRI artifacts</a></li>
+<li><a href="#spatial-distortion">4.1.2.3 Spatial distortion</a></li>
+<li><a href="#mridiean-specific-terminology">4.1.2.4 MRidiean specific terminology</a></li>
+<li><a href="#workflow">4.1.3 Workflow</a></li>
+<li><a href="#key-takeaways">4.1.4 Key Takeaways</a></li>
+<li><a href="#questions">4.1.5 Questions</a></li>
+<li><a href="#proton-adaptive-rt">5 Proton Adaptive RT</a></li>
+<li><a href="#proton-basics">5.1 Proton Basics</a></li>
+<li><a href="#planning-uncertainties">5.2 Planning Uncertainties</a></li>
+<li><a href="#planning-degrees-of-freedom">5.3 Planning Degrees of Freedom</a></li>
+<li><a href="#pet-real-time-adaptive-therapy">6 PET real-time adaptive therapy</a></li>
+<li><a href="#2-30-pet-adaptive-therapy-with-reflexion-yale">6.1 2:30: PET-adaptive therapy with Reflexion (Yale)</a></li>
+<li><a href="#clinical-quantitative-pet-metrics">6.1.1 Clinical Quantitative PET metrics</a></li>
+<li><a href="#reflexion">6.1.2 RefleXion</a></li>
+<li><a href="#workflow-metrics">6.1.3 Workflow metrics</a></li>
+<li><a href="#biological-guided-art">7 Biological-guided ART</a></li>
+<li><a href="#image-registration-and-segmentation-emory-xiaofeng">8 Image Registration and Segmentation - Emory, Xiaofeng</a></li>
+<li><a href="#ai-that-enables-fast-radiotherapy">8.1 AI that enables fast radiotherapy</a></li>
+<li><a href="#art-requires-autosegmentation">8.1.1 ART requires autosegmentation</a></li>
+<li><a href="#segmentation-and-evaluation-of-autocontours">8.1.2 Segmentation and Evaluation of Autocontours</a></li>
+<li><a href="#dose-accumulation-in-adaptive-radiotherapy">9 Dose Accumulation in Adaptive Radiotherapy</a></li>
+<li><a href="#dose-accumulation-mihaela-vcu">9.1 Dose Accumulation, Mihaela, VCU</a></li>
+<li><a href="#what-is-dose-accumulation-trying-to-answer">9.1.1 What is dose accumulation trying to answer?</a></li>
+<li><a href="#cbct-vs-mri">9.1.2 CBCT vs. MRI</a></li>
+<li><a href="#uncertainties-in-deformable-registration">9.1.3 Uncertainties in Deformable Registration</a></li>
+<li><a href="#how-is-real-time-dose-accumulation-used">9.1.4 How is real-time dose accumulation used.</a></li>
+<li><a href="#uncertainty-reporting-template">9.1.5 Uncertainty reporting template</a></li>
+<li><a href="#re-irradiation-rachel-girr-mgh">10 Re-irradiation - Rachel Girr (MGH)</a></li>
+<li><a href="#how-can-art-help-address-reirradiation">10.1 How can ART help address reirradiation?</a></li>
+<li><a href="#steps-for-reirradiation">10.1.1 Steps for Reirradiation</a></li>
+<li><a href="#challenges-in-re-irradiation">10.1.2 Challenges in re-irradiation</a></li>
+<li><a href="#key-take-aways">10.1.3 Key take-aways</a></li>
+<li><a href="#workflow-challenges-maita-utsw">11 [Workflow Challenges:  MaiTa UTSW]()</a></li>
+<li><a href="#synthetic-imaging-with-jess-scholey-ucsf">12 Synthetic Imaging with Jess Scholey - UCSF</a></li>
+<li><a href="#what-are-the-areas-that-require-imaging">12.1 What are the areas that require imaging?</a></li>
+<li><a href="#mri-imaging">12.1.1 MRI Imaging</a></li>
+<li><a href="#interactive-debates">13 Interactive Debates</a></li>
+<li><a href="#jeopardy">14 Jeopardy</a></li>
+<li><a href="#chapter-practice">15 ABR-style practice questions</a></li>
+</ol>
 
+
+
+
+
+## 1 Fundamentals of ART { #fundamentals-of-art }
+
+### 1.1 8:00: Laura Ceverina - MSK { #8-00-laura-ceverina-msk }
 Overview of ART Workflows: 
 - Offline -> Days
 - Online -> Minutes
@@ -37,15 +92,18 @@ Challenges:
 - Training and workforce development
 - Infrastructure.
 
-### 8:15: DanDan  - University of Rochester
+
+### 1.2 8:15: DanDan  - University of Rochester { #8-15-dandan-university-of-rochester }
+
+### 1.3 8:30: Heng Li - JHU { #8-30-heng-li-jhu }
 
 
-### 8:30: Heng Li - JHU
 
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Online adaptive radiotherapy workflow"></a><figcaption><strong>1.4 Online adaptive radiotherapy workflow</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></figcaption></figure>
 
+## 2 CBCT-based Workflow (Ethos) { #cbct-based-workflow-ethos }
 
-## CBCT-based Workflow (Ethos)
-### 10:00 Dennis Stanley: 
+### 2.1 10:00 Dennis Stanley { #10-00-dennis-stanley }
 Real-patient case: 
 - IDENTIFY 
 - CBCT using Pelvis Large and iCBCT Acuros 
@@ -112,9 +170,10 @@ ___
 
 
 
-## Sim-free Direct-to-Unit (DTU)
-### 2:00 Mu-Hai Lin: Direct-to-Unit (Sim free)
 
+## 3 Sim-free Direct-to-Unit (DTU) { #sim-free-direct-to-unit-dtu }
+
+### 3.1 2:00 Mu-Hai Lin: Direct-to-Unit (Sim free) { #2-00-mu-hai-lin-direct-to-unit-sim-free }
 What is direct-to-unit (DTU)? 
 - DTU is sim-free to reduce the workload and shrink the amount of time that the patient is going to be at the hospital. 
 
@@ -122,12 +181,12 @@ Real-time oncouch planning:
 - Require pre-planning
 - CBCT on the couch.
 - Commissioning of DTU workflow is necessary using an E2E phantom. 
-## MRgRT 
 
-### 10:30 MRgRT
+## 4 MRgRT { #mrgrt }
 
-#### MRgRT Overview: 
+### 4.1 10:30 MRgRT { #10-30-mrgrt }
 
+#### 4.1.1 MRgRT Overview { #mrgrt-overview }
 Key notes: 
 - NRG GU-015 requires adaptive for bladder (ARCHER)
 
@@ -162,34 +221,39 @@ MRI-Linacs:
 - Unity: 1.5T field is perpendicular and linac outside B-field.
 - Aurora: 0.5T field parallel to linac.
 
-#### Physics Principles: 
 
-##### Electron-return effect
+#### 4.1.2 Physics Principles { #physics-principles }
+
+##### 4.1.2.1 Electron-return effect { #electron-return-effect }
 - Electron-return effect from perpendicular fields, which is less of a problem for parallel B-fields. 
 $$  F_{Lorentz}  = q v \times  B 
 $$
 - Radius of curvature for MRIdean ~4cm. 
 - LINAC is shielded around magnetic field for MRidean
 
-##### MRI artifacts: 
+
+##### 4.1.2.2 MRI artifacts { #mri-artifacts }
 - RF artifacts
 - Aliasing and Wrap around.
 - Susceptibility
 - Chemical Shift
 - Motion artifacts
 
-##### Spatial distortion: 
+
+##### 4.1.2.3 Spatial distortion { #spatial-distortion }
 - TG-284 has recommendations to account for spatial distortion.
 - 10 cm is 1 mm, 20 cm is 2mm 
 - Improve mag-field with shim, rotational shims, and superconducting shims.
 - B-field isocenter has a walkout 
 
-##### MRidiean specific terminology 
+
+##### 4.1.2.4 MRidiean specific terminology { #mridiean-specific-terminology }
 - ATS - Adapt to shape. 
 - OAR of the day
 
 
-#### Workflow
+
+#### 4.1.3 Workflow { #workflow }
 - Contouring 2-3 within PTV
 - Adaptive reoptimization, MRidean allows full reoptimization control. 
 - Plan quality review is important. 
@@ -200,8 +264,8 @@ $$
 > Full access to optimization objectives sets the MRidean apart.
 > >
 
-#### Key Takeaways
 
+#### 4.1.4 Key Takeaways { #key-takeaways }
 Key Takeaways: 
 - MRgRT started in 2014. 
 - TG-442 is in development for MRgRT
@@ -216,19 +280,22 @@ Key Takeaways:
 > 
 
 
-#### Questions: 
+
+#### 4.1.5 Questions { #questions }
 1) What sequences do we use for: Fast, spatial fidelity, tumor-to-contrast, distortion. 
 
 ___ 
 
-## Proton Adaptive RT
 
-### Proton Basics:
+## 5 Proton Adaptive RT { #proton-adaptive-rt }
+
+### 5.1 Proton Basics { #proton-basics }
 - Inelastic Coloumbic collisions with outer electrons.  $\rightarrow$ Bragg peak
 - Elastic Coloumbic scatter $\rightarrow$ Multiple Columb scattering $\rightarrow$ Lateral scatter
 - Nuetron interaction -> Bremsstrahlung tail
 
-### Planning Uncertainties
+
+### 5.2 Planning Uncertainties { #planning-uncertainties }
 Uncertainties involved: 
 - Anatomy changes
 - Imaging (SPR)
@@ -237,7 +304,8 @@ Uncertainties involved:
 - Expected anatomic changes
 
 
-### Planning Degrees of Freedom
+
+### 5.3 Planning Degrees of Freedom { #planning-degrees-of-freedom }
 - Field angle
 - Beam specific target 
 - Air gap
@@ -249,11 +317,12 @@ Uncertainties involved:
 
 
 ___
-## PET real-time adaptive therapy
 
-### 2:30: PET-adaptive therapy with Reflexion (Yale)
+## 6 PET real-time adaptive therapy { #pet-real-time-adaptive-therapy }
 
-#### Clinical Quantitative PET metrics: 
+### 6.1 2:30: PET-adaptive therapy with Reflexion (Yale) { #2-30-pet-adaptive-therapy-with-reflexion-yale }
+
+#### 6.1.1 Clinical Quantitative PET metrics { #clinical-quantitative-pet-metrics }
 - Diagnostic: 
 	- SUV: Standard Uptake Value
 	- Max SUV: Maximum Standard Uptake Value.
@@ -264,7 +333,8 @@ ___
 	- AS: Activity concentration, 
 	- NTS: Normalized target signal.
 
-#### RefleXion: 
+
+#### 6.1.2 RefleXion { #reflexion }
 - Has PET inside linac bore. 
 - Requires fast moving bore?
 - BgRT workflow: 
@@ -274,7 +344,8 @@ ___
 	4. pre-scan pet
 	5. PET guided beam delivery. 
 
-#### Workflow metrics: 
+
+#### 6.1.3 Workflow metrics { #workflow-metrics }
 - Activity Concentration (AC) & Normalized Target Signal (NTS) are the whats used to figure out where to target the beam. 
 
 $$ NTS = \frac{AC^{target} - AC^{background}}{\sigma_{background}}$$
@@ -283,7 +354,8 @@ $$ NTS = \frac{AC^{target} - AC^{background}}{\sigma_{background}}$$
 - TCR:  target concentration during radiotherapy.
 
 
-## Biological-guided ART
+
+## 7 Biological-guided ART { #biological-guided-art }
 **Bin Cai, PhD**,
 
 Anatomy accounts for: 
@@ -322,12 +394,14 @@ Clinical example:
 **Cons:** Uncertain benefit and incomplete outcome data available. 
 ___
 
-## Image Registration and Segmentation - Emory, Xiaofeng 
 
-#### AI that enables fast radiotherapy 
+## 8 Image Registration and Segmentation - Emory, Xiaofeng { #image-registration-and-segmentation-emory-xiaofeng }
+
+### 8.1 AI that enables fast radiotherapy { #ai-that-enables-fast-radiotherapy }
 - AI-based image segmentation & AI-based image registration.
 
-#### ART requires autosegmentation
+
+#### 8.1.1 ART requires autosegmentation { #art-requires-autosegmentation }
 - Precision should be structure specific based on location and dosimetric impact. 
 - Autosegmentation models: 
 	- Patch-based CNN:
@@ -348,8 +422,8 @@ ___
 	- Voxel count is not clinically important, so volumetric correction is needed. 
 	- Region--based/cascaded networks localize structures, then refein each organ in a targeted ROI. 
 
-#### Segmentation and Evaluation of Autocontours
 
+#### 8.1.2 Segmentation and Evaluation of Autocontours { #segmentation-and-evaluation-of-autocontours }
 - Segmentation Eval and QA
 	- Overlap statics
 		- - <span style="color: yellow;">What exact statistics are you using?</span>
@@ -369,26 +443,32 @@ ___
 	- Hallucinations
 	- Image artifacts
 
-## Dose Accumulation in Adaptive Radiotherapy 
 
-###  Dose Accumulation, Mihaela, VCU 
-#### What is dose accumulation trying to answer?
+## 9 Dose Accumulation in Adaptive Radiotherapy { #dose-accumulation-in-adaptive-radiotherapy }
+
+### 9.1 Dose Accumulation, Mihaela, VCU { #dose-accumulation-mihaela-vcu }
+
+#### 9.1.1 What is dose accumulation trying to answer? { #what-is-dose-accumulation-trying-to-answer }
 - OAR and target coverages over time, i.e. treatment efficacy and toxicity. 
 - We use EQD2 for OAR assessment, not target coverage.
 - <span style="color: yellow;">Will we use EQD2 when combining radiopharmaceuticals + EBRT ?</span>
-#### CBCT vs. MRI 
+
+#### 9.1.2 CBCT vs. MRI { #cbct-vs-mri }
 - Are they solving the same problem for dose accumulation?
 	- Mihaela says yes, I would say no because MRI captures the change throughout the fraction, not just at the start. 
 
-#### Uncertainties in Deformable Registration 
+
+#### 9.1.3 Uncertainties in Deformable Registration { #uncertainties-in-deformable-registration }
 - How to report uncertainties
 - DIR plausability
 - HU/density and accuracy
 
-#### How is real-time dose accumulation used. 
+
+#### 9.1.4 How is real-time dose accumulation used. { #how-is-real-time-dose-accumulation-used }
 - Majority is off-line analysis or just research. 
 
-#### Uncertainty reporting template 
+
+#### 9.1.5 Uncertainty reporting template { #uncertainty-reporting-template }
 - <span style="color: yellow;">How do we characterize uncertainty?</span>
 
 > [!NOTE]
@@ -399,21 +479,24 @@ ___
 
 ____
 
-## Re-irradiation - Rachel Girr (MGH)
 
+## 10 Re-irradiation - Rachel Girr (MGH) { #re-irradiation-rachel-girr-mgh }
 Patients are living longer. 
 By 2030, over 4 million US survivors will have prior RT. 
-#### How can ART help address reirradiation?
+
+### 10.1 How can ART help address reirradiation? { #how-can-art-help-address-reirradiation }
 - Precise dose sculpting
 - Dynamic adaption
 - Safer reirradiation
 
-#### Steps for Reirradiation
+
+#### 10.1.1 Steps for Reirradiation { #steps-for-reirradiation }
 1. Prior data
 2. Adaptive contour
 3. Cumulative risk
 
-#### Challenges in re-irradiation
+
+#### 10.1.2 Challenges in re-irradiation { #challenges-in-re-irradiation }
 - Deformable Image Registration
 - Dose accumulation is inconsistent methods, with interpolation and replanning adding compounding error. 
 	-  <span style="color: yellow;">How do we minimize these inconsistencies?</span>
@@ -422,13 +505,14 @@ By 2030, over 4 million US survivors will have prior RT.
 - Tolerance doses - QUANTEC, HyTEC, TG-101, disease specific re-RT trials. 
 - Lacking clinical trials.
 
-#### Key take-aways: 
+
+#### 10.1.3 Key take-aways { #key-take-aways }
 - Retrieve prior plans with proper registration and dose accumulation.
 - Consider proton-based ART. 
 - Adapt when it matters. 
 - Build the evidence (ReCOG, E2-RADIe/ReCare).
 
-![[Pasted image 20260618093443.png]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618093443.png)
 
 > [!LOOK OUT FOR]
 > - NRG reports on Dose Accumulation - Mihaela ()
@@ -437,19 +521,19 @@ By 2030, over 4 million US survivors will have prior RT.
 ____
 
 
-## [Workflow Challenges:  MaiTa UTSW]()
 
+## 11 [Workflow Challenges:  MaiTa UTSW]() { #workflow-challenges-maita-utsw }
 <u>Major shared challenges:</u>
 - Staffing and MD time
 - Chicken and egg problem with patient enrollment/reimbursement.
-![[Pasted image 20260618101618.png]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618101618.png)
 
 <u>TG-395 Structuring:</u>
 - TG-395 tells us that we need restructure the workflow demands (advanced RT and physics contouring) to be able to scale the adaptive workflow. 
 
-![[Pasted image 20260618101242.png|581]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618101242.png)
 
-![[Pasted image 20260618101900.png|594]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618101900.png)
 
 
 <u>New Workflow demands:</u>
@@ -462,14 +546,14 @@ ____
 - Replan
 	- How many things can you tweek in the optimization?
 
-![[Pasted image 20260618102121.png]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618102121.png)
 
 <u>Build judgement *before* the first patient :</u>
 - Site visits
 - Emulators
 - Retrospective case replays
 - Phantom dry runs and E2E rehearsals. 
-![[Pasted image 20260618102436.png|722]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618102436.png)
 
 <u>Credentialing:</u>
 - Platform-specific trainings.
@@ -477,17 +561,17 @@ ____
 - Same discipline, different priveledges. 
 - Re-train after any changes.
 
-![[Pasted image 20260618102457.png|622]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618102457.png)
 
 <u>Example: Contour training:</u>
 - Sent therapists to class and must learn platform-specific tools. 
-![[Pasted image 20260618102555.png|564]]
-![[Pasted image 20260618102723.png|571]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618102555.png)
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618102723.png)
 ___
-## Synthetic Imaging with Jess Scholey - UCSF
 
+## 12 Synthetic Imaging with Jess Scholey - UCSF { #synthetic-imaging-with-jess-scholey-ucsf }
 
-#### **What are the areas that require imaging?**
+### 12.1 **What are the areas that require imaging?** { #what-are-the-areas-that-require-imaging }
 - Image generation
 - Contour generation
 - Dose reconstruction on new anatomy. 
@@ -498,14 +582,13 @@ ___
 	- 2mm for IMRT. 
 - Motion artifacts
 - Metal & air artifacts
-![[Pasted image 20260618104033.png]]
+![CourseNotes — supplied notes](/assets/chapter-figures/Pasted%20image%2020260618104033.png)
 
 
-#### MRI Imaging: 
 
+#### 12.1.1 MRI Imaging { #mri-imaging }
 
-## Interactive Debates: 
-
+## 13 Interactive Debates { #interactive-debates }
 1) H&N needing adaption. What would you do? 
 	- Progressive external contour/weight loss change causing a need of offline review. 
 	- $\Delta$ Anatomy change timeline may need to be considered for smarter future planning. 
@@ -532,8 +615,8 @@ ___
 	- What is the latency in Cyberknife? $\rightarrow$ tracking and training on 4DCT for CK. 
 
 
-## Jeopardy
 
+## 14 Jeopardy { #jeopardy }
 What is the effect of motion in blurring targets?
 - Partial volume effect.
 
@@ -567,3 +650,10 @@ Local anatomical deformation.
 Target that needs to be anatomically boosted. 
 - Biological target volume (BTV)
 
+## 15 ABR-style practice questions { #chapter-practice }
+
+<details><summary>Why review propagated contours before optimizing an adaptive plan?</summary><p>Registration and contour propagation can misrepresent the anatomy of the day. The optimizer uses those contours to evaluate targets and organs.</p></details>
+
+<details><summary>Which workflow changes a plan while the patient remains in the treatment position?</summary><p>Online adaptation.</p></details>
+
+<details><summary>What risk arises when anatomy changes between adaptive imaging and delivery?</summary><p>The geometry used to optimize and approve the plan may no longer represent the anatomy at delivery.</p></details>

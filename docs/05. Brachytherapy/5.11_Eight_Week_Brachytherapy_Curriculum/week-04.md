@@ -1,23 +1,48 @@
 # Source Exchange, QA, Risk Analysis, and Shielding
 
+## Content Outline
+
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#topic">1 Topic</a></li>
+<li><a href="#source-figure">1.1 Inside a well chamber</a></li>
+<li><a href="#readings">2 Essential Readings</a></li>
+<li><a href="#additional-readings">3 Additional Readings</a></li>
+<li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
+<li><a href="#practice">4 Practice</a></li>
+<li><a href="#study-summary">5 Study Summary</a></li>
+<li><a href="#5-1-source-exchange-and-independent-verification">5.1 Source exchange and independent verification</a></li>
+<li><a href="#5-2-fmea-and-event-learning">5.2 FMEA and event learning</a></li>
+<li><a href="#5-3-hdr-shielding-principles">5.3 HDR shielding principles</a></li>
+<li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
+<li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
+<li><a href="#study-resources">7 Study Resources</a></li>
+<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
+</ol>
+
+
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-## 1. Topic { #topic }
 
+## 1 Topic { #topic }
 Explain how source-strength measurement, workflow failure analysis, and shielding address different safety questions.
 
-## 2. Essential Readings { #readings }
 
+
+
+<figure class="chapter-figure" id="source-figure"><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption></figure>
+
+## 2 Essential Readings { #readings }
 - [AAPM MPPG 13.a Part A — Current HDR afterloader QA, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 - [AAPM TG-56 — Brachytherapy physics code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
 - [AAPM TG-59 — HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
 - [AAPM TG-100 — Risk analysis and FMEA](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
 - McGill HDR shielding lecture — supplied teaching deck
 
-## 3. Additional Readings { #additional-readings }
 
+## 3 Additional Readings { #additional-readings }
 - [AAPM TG-40 — Historical QA framework](https://www.aapm.org/pubs/reports/detail.asp?docid=45)
 - [AAPM TG-181 — Nuclear medicine radionuclide calibrators](https://www.aapm.org/pubs/reports/detail.asp?docid=137)
 - [AAPM Report 98 — Third-party brachytherapy source calibrations](https://doi.org/10.1118/1.2959723)
@@ -36,8 +61,8 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 - [NCRP Report 151 — Structural shielding](https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_151_Press_Release.pdf)
 - Khan, Chapter 15.2 — HDR afterloading
 
-### 3.1 Further reading from the study notes
 
+### 3.1 Further reading from the study notes { #3-1-further-reading-from-the-study-notes }
 - [10 CFR Part 20](https://www.ecfr.gov/current/title-10/chapter-I/part-20)
 - [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 - [10 CFR §35.633 — Full calibration measurements](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.633)
@@ -60,17 +85,17 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 - NCRP Reports 49 and 151; McGinley, Shielding Techniques for Radiation Oncology Facilities.
 - 10 CFR Parts 20 and 35; current state license and local procedures.
 
-## 4. Practice { #practice }
 
+## 4 Practice { #practice }
 1. Work through one source exchange with a qualified supervisor or use a complete simulation.
 1. Reconcile the certificate and independent well-chamber result at the same time point. Record the insert, source position, calibration coefficient, corrections, and result.
 1. Review the planning and console records plus the post-exchange QA checks before the simulated release to clinical use.
 1. Analyze two HDR failure modes and propose controls, then work through the illustrative HDR shielding example.
 
-## 5. Study Summary { #study-summary }
 
-### 5.1 Source exchange and independent verification
+## 5 Study Summary { #study-summary }
 
+### 5.1 Source exchange and independent verification { #5-1-source-exchange-and-independent-verification }
 - A source exchange changes the physical source and the source data used by the planning and delivery systems.
 - The source certificate, radionuclide, source model, serial or lot identifier, calibration date, reference date/time, and stated strength must be reconciled with the unit configuration and written records.
 - Decay correction should be independently checked using the correct half-life and reference time.
@@ -82,8 +107,8 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 **Read alongside** [AAPM TG-40, Comprehensive QA for Radiation Oncology](https://www.aapm.org/pubs/reports/detail.asp?docid=45) · [AAPM TG-56, Code of Practice for Brachytherapy Physics](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
 
-### 5.2 FMEA and event learning
 
+### 5.2 FMEA and event learning { #5-2-fmea-and-event-learning }
 - AAPM TG-100 frames quality management around the actual clinical process.
 - Start with a process map; list failure modes at each step; identify causes and effects; review existing controls; and prioritize additional actions by risk.
 - A traditional risk priority number combines occurrence, severity, and detectability, but the number is a discussion aid rather than a substitute for clinical judgment.
@@ -95,8 +120,8 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 **Read alongside** [AAPM TG-100, Risk Analysis Methods for Radiation Therapy Quality Management](https://www.aapm.org/pubs/reports/detail.asp?docid=156)
 
-### 5.3 HDR shielding principles
 
+### 5.3 HDR shielding principles { #5-3-hdr-shielding-principles }
 - Shielding design starts with the room layout, source travel range, workload, treatment time, occupancy, distance to occupied locations, neighboring area classification, and the applicable dose-design goals.
 - Unlike a fixed radiotherapy beam, an HDR source may travel through a variety of dwell positions, so the design must evaluate the credible positions and directions that could send radiation toward each barrier.
 - Include primary radiation, leakage, scatter, penetrations, and the source’s decay over the workload period.
@@ -110,24 +135,25 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 [← Prostate HDR and LDR and Ultrasound QA](week-03.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Interstitial GYN, MRI, and EQD2 →](week-05.md)
 
-### Detailed references and practicum { #detailed-references }
 
+### 5.4 Detailed references and practicum { #detailed-references }
 - [5.2 Brachy QA](../5.2.%20Brachy%20QA/index.md)
 - [5.3 Source Exchange](../5.3.%20Source%20Exchange/index.md)
 - [5.10 HDR Shielding](../5.10.%20Radiation%20Safety/index.md#hdr-shielding)
 
-## 6. Radiation Safety Summary { #radiation-safety-summary }
 
+## 6 Radiation Safety Summary { #radiation-safety-summary }
 - **Exchange:** Compare source strength at a common reference time and reconcile independent measurements with machine and planning records.
 - **Shielding:** Specify the source positions, workload, distance, occupancy, dose design goal and material before interpreting transmission.
 - **Study example:** [HDR shielding and worked example](../5.10.%20Radiation%20Safety/index.md#hdr-shielding).
 
-## 7. Study Resources { #study-resources }
 
+## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
 
-## 8. Questions for Understanding { #concept-check }
+## 8 ABR-style practice questions { #chapter-practice }
+
 
 <details markdown="1">
 <summary>1. Why compare the certificate and the well-chamber measurement at the same reference time?</summary>
@@ -142,3 +168,6 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 - **Answer** It halves because the projected dose to an occupant is proportional to occupancy and transmission. This result concerns the simple training model, before choosing material thickness.
 
 </details>
+
+
+<div data-prompt><p><strong>3. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 93"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption></figure></details></div>

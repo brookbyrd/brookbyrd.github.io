@@ -1,135 +1,39 @@
----
-title: FMEA & TG-100
-tags:
-  - safety
-  - QA
-  - RPN
-  - 
----
+# FMEA and TG-100
 
-# FMEA & TG-100
+## Content Outline
 
----
-##  Key References: 
-- [[TG-100]]
-- [[ROILS]]
-
-## Helpful External Links:
-- [AAPM Website](https://www.aapm.org)
-- [ASTRO Clinical Guidance](https://www.astro.org)
-- [Medical Physics Journal](https://aapm.onlinelibrary.wiley.com)
----
-
-## Overview
-
-RPN scores
-
-### Key Characteristics
-
-| Risk | Percent | Number |
-|---|---|---|
-| Treatment Site | Intracranial | Extracranial |
-| Fractions | 1-5 | 1-5 |
-| Accuracy Requirement | Sub-mm | ~1 mm |
-| Motion Management | Usually None | Often Required |
-
----
-
-## FMEA Workflow
-
-1. Patient Simulation
-
-
----
-
-## Example FMEA Analyses
-
-### Physics Chart Check
-
-![[frameless_srs_setup.jpg]]
-
-*Figure 1. Example frameless SRS immobilization setup.*
-
-###  Ethos Operations
-
-![[srs_vmat_plan.png]]
-
-*Figure 2. Example VMAT dose distribution demonstrating conformal target coverage.*
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#map-the-treatment-process">1 Map the treatment process</a></li>
+<li><a href="#source-figure">1.1 Reading a fault tree</a></li>
+<li><a href="#score-failure-modes">2 Score failure modes</a></li>
+<li><a href="#select-and-reassess-safeguards">3 Select and reassess safeguards</a></li>
+<li><a href="#chapter-practice">4 ABR-style practice questions</a></li>
+</ol>
 
 
 
 
----
+## 1 Map the treatment process { #map-the-treatment-process }
+Identify the steps, handoffs, and checks in the local workflow. Tie each potential failure mode to the step where it can occur.
 
 
 
----
 
-## Embedded PowerPoint
+<figure id="source-figure" class="chapter-figure"><a href="/assets/brachy-study/tg100-fig1.png" aria-label="Enlarge Reading a fault tree"><img loading="lazy" src="/assets/brachy-study/tg100-fig1.png" alt="Reading a fault tree"></a><figcaption><strong>1.1 Reading a fault tree</strong> Follow the inputs through their quality checks to see how failures can reach the process output. <small><a href="https://doi.org/10.1118/1.4947547">AAPM TG-100, Figure 1, PDF p. 9</a>.</small></figcaption></figure>
 
-![[SRS Commissioning Presentation.pptx]]
-
----
-
-## Embedded PDF
-
-![[AAPM_TG101.pdf]]
-
----
+## 2 Score failure modes { #score-failure-modes }
+Evaluate severity, occurrence, and detectability. Use the product of the three scores to prioritize review, then examine the individual scores to identify high-consequence failures.
 
 
----
+## 3 Select and reassess safeguards { #select-and-reassess-safeguards }
+Trace contributing events in a fault tree. After implementing a safeguard, reassess the failure mode and the remaining risk.
 
-## Frequently Asked Questions
+[Application to HDR brachytherapy](/05.%20Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg100-fig1)
 
-### What is the purpose of a Winston-Lutz test?
+## 4 ABR-style practice questions { #chapter-practice }
 
-To verify coincidence of the radiation isocenter and mechanical isocenter.
+<details><summary>What comes before scoring failure modes in a new treatment workflow?</summary><p>Map the process so that each failure mode is tied to a specific step.</p></details>
 
-### Why are small field measurements challenging?
+<details><summary>How is a conventional risk priority number calculated?</summary><p>Multiply severity, occurrence, and detectability scores using the program’s defined scales.</p></details>
 
-Detector volume averaging and loss of charged particle equilibrium.
-
-### What report should I read first?
-
-AAPM TG-101.
-
----
-
-## Resident Checklist
-
-- [ ] Read TG-101
-- [ ] Review MPPG 9.a
-- [ ] Review MPPG 9.b
-- [ ] Observe Winston-Lutz testing
-- [ ] Perform end-to-end testing
-- [ ] Review SRS treatment planning workflow
-
----
-
-## References
-
-1. AAPM TG-101
-2. MPPG 9.a
-3. MPPG 9.b
-4. TG-142
-5. ASTRO SRS/SBRT Guidance
-
----
-### Related Topics
-- [[docs/03. Quality Assurance/3.3 Machine QA/index]]
-
-___
-
----
-
-## Study Resources
-
-- <a href="/01.%20Therapy%20Physics%20Basics/Flashcards/">Flashcards</a>
-- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
-
----
-
-## Last Updated
-
-June 2026
+<details><summary>Two failure modes have equal risk priority numbers. Why review their individual scores?</summary><p>Different combinations can have the same product. One may have much greater severity and warrant a different safeguard.</p></details>

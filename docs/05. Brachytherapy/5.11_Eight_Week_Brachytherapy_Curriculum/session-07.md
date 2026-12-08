@@ -67,7 +67,7 @@
 
 For each agent, connect localization and emissions to indication, assay geometry, dosimetry and contamination precautions. Measured activity alone does not specify absorbed dose; uptake, retention, target mass and emitted energy also matter.
 
-<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption></figure></div></section>
+<section class="rotation-notes"><h3>Radiopharmaceutical localization</h3><div class="notes-spread"><table><thead><tr><th scope="col">Agent</th><th scope="col">Where it localizes</th></tr></thead><tbody><tr><th scope="row">Iodine-131 iodide</th><td>Iodide-avid thyroid tissue.</td></tr><tr><th scope="row">Lutetium-177 DOTATATE</th><td>Somatostatin receptor–positive tissue.</td></tr><tr><th scope="row">Radium-223 dichloride</th><td>Sites of increased bone turnover.</td></tr><tr><th scope="row">Yttrium-90 microspheres</th><td>Hepatic arterial delivery carries microspheres to the liver microvasculature.</td></tr></tbody></table><figure id="fig-r5-slide-121" class="chapter-figure"><a href="/assets/brachy-study/r5-slide-121.png" aria-label="Enlarge Effective half-life"><img loading="lazy" src="/assets/brachy-study/r5-slide-121.png" alt="Effective half-life"></a><figcaption><strong>1.1 Effective half-life.</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 121.</a></small></figcaption></figure></div></section>
 
 <details markdown="1">
 <summary>Detailed study notes</summary>
@@ -158,7 +158,7 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 </details>
 
-<figure id="fig-tg181-fig1" class="chapter-figure"><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a><figcaption><strong>Radionuclide calibrator response.</strong> Follow the change in relative chamber response with photon energy. <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small></figcaption></figure>
+<figure id="fig-tg181-fig1" class="chapter-figure"><a href="/assets/brachy-study/tg181-fig1.png" aria-label="Enlarge Radionuclide calibrator response"><img loading="lazy" src="/assets/brachy-study/tg181-fig1.png" alt="Radionuclide calibrator response"></a><figcaption><strong>1.2 Radionuclide calibrator response.</strong> Follow the change in relative chamber response with photon energy. <small><a href="https://www.aapm.org/pubs/reports/RPT_181.pdf">AAPM TG-181, Figure 1, PDF p. 18</a>.</small></figcaption></figure>
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -168,15 +168,15 @@ For each agent, connect localization and emissions to indication, assay geometry
 
 ## 2. Licensing and radiation safety { #licensing-and-radiation-safety }
 
-<span id="licensing-and-radiation-safety-overview"></span>
+### 2.1 License conditions, authorized roles and records { #licensing-and-radiation-safety-overview }
 
 Identify the license conditions, authorized roles, surveys and records relevant to the observed service.
 
 ## 3. Medical use of byproduct material { #medical-use-of-byproduct-material }
 
-- <span id="medical-use-of-byproduct-material-topic-1">Requirements for daily, source change QA</span>
-- <span id="medical-use-of-byproduct-material-topic-2">Requirements for written directives</span>
-- <span id="medical-use-of-byproduct-material-topic-3">Definition of medical event</span>
+- <span id="medical-use-of-byproduct-material-topic-1">3.1 Requirements for daily, source change QA</span>
+- <span id="medical-use-of-byproduct-material-topic-2">3.2 Requirements for written directives</span>
+- <span id="medical-use-of-byproduct-material-topic-3">3.3 Definition of medical event</span>
 
 Build the medical-event diagram by identifying the type of administration first. Check the applicable branch of §35.3045, its conditions and exceptions; permanent implants have separate criteria. Review the completed diagram against the rule with the mentor.
 
@@ -215,7 +215,7 @@ Build the medical-event diagram by identifying the type of administration first.
 
 Distinguish the dose-based release decision from the threshold for giving instructions. Record the assumptions and patient-specific precautions used in the example.
 
-<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a><figcaption><strong>Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small></figcaption></figure>
+<figure id="fig-underwood-lu177-f1" class="chapter-figure atlas-figure"><a href="/assets/brachy-study/underwood-lu177-f1.png" aria-label="Enlarge lutetium-177 retention curves"><img src="/assets/brachy-study/underwood-lu177-f1.png" loading="lazy" alt="Lutetium-177 activity retained versus time for physical decay alone and for the authors’ clearance model"></a><figcaption><strong>4.1 Lu-177 DOTATATE retention.</strong> At 24 hours the physical-decay curve retains about 90% of initial activity. The authors’ clearance model retains about 30%. Compare the areas under the curves to see how clearance changes time-integrated activity. <small><a href="https://doi.org/10.1097/HP.0000000000001425">Underwood et al., Health Physics 121 (2021), Figure 1, p. 162</a>.</small></figcaption></figure>
 
 
 <details markdown="1">
@@ -242,7 +242,7 @@ Distinguish the dose-based release decision from the threshold for giving instru
 
 ## 5. Shipping radioactive materials { #shipping-regulation-labels-etc }
 
-<span id="shipping-regulation-labels-etc-overview"></span>
+### 5.1 Package markings, labels and documentation { #shipping-regulation-labels-etc-overview }
 
 Compare package markings, labels, measured radiation levels and transport documentation against the assigned DOT provisions.
 

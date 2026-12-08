@@ -1,12 +1,42 @@
 # Cavity Theory
 
+## Content Outline
+
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#learning-goals">1 Learning Goals</a></li>
+<li><a href="#source-figure">1.1 Gas cavity and collecting electrode</a></li>
+<li><a href="#physical-meaning">2 Physical Meaning</a></li>
+<li><a href="#when-cpe-fails">3 When CPE Fails</a></li>
+<li><a href="#assumptions">3.1 Assumptions</a></li>
+<li><a href="#core-concept">4 Core Concept</a></li>
+<li><a href="#bragg-gray-relationship">5 Bragg-Gray Relationship</a></li>
+<li><a href="#clinical-meaning">6 Clinical Meaning</a></li>
+<li><a href="#why-it-was-needed">7 Why It Was Needed</a></li>
+<li><a href="#delta-cutoff">8 Delta Cutoff</a></li>
+<li><a href="#clinical-importance">9 Clinical Importance</a></li>
+<li><a href="#why-burlin-exists">10 Why Burlin Exists</a></li>
+<li><a href="#concept">11 Concept</a></li>
+<li><a href="#why-must-a-bragg-gray-cavity-be-small">11.1 Why must a Bragg-Gray cavity be small?</a></li>
+<li><a href="#why-was-spencer-attix-developed">11.2 Why was Spencer-Attix developed?</a></li>
+<li><a href="#what-theory-is-used-in-tg-51">11.3 What theory is used in TG-51?</a></li>
+<li><a href="#what-happens-if-the-cavity-becomes-too-large">11.4 What happens if the cavity becomes too large?</a></li>
+<li><a href="#why-do-we-care-about-stopping-power-ratios">11.5 Why do we care about stopping power ratios?</a></li>
+<li><a href="#bragg-gray">11.6 Bragg-Gray</a></li>
+<li><a href="#spencer-attix">11.7 Spencer-Attix</a></li>
+<li><a href="#burlin">11.8 Burlin</a></li>
+<li><a href="#large-cavity">11.9 Large Cavity</a></li>
+<li><a href="#chapter-practice">12 ABR-style practice questions</a></li>
+</ol>
+
+
+
 
 > **Big idea:** Cavity theory allows us to relate the dose measured inside a detector cavity to the dose that would have existed in the surrounding medium.
 
 ---
 
-## Learning Goals
 
+## 1 Learning Goals { #learning-goals }
 By the end of this section you should be able to:
 
 - Define a cavity detector.
@@ -85,8 +115,12 @@ Kerma ≈ Dose
 
 ---
 
-## Physical Meaning
 
+
+
+<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Gas cavity and collecting electrode"></a><figcaption><strong>1.1 Gas cavity and collecting electrode</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></figcaption></figure>
+
+## 2 Physical Meaning { #physical-meaning }
 For every electron leaving a volume:
 
 - another electron enters,
@@ -98,8 +132,8 @@ For every electron leaving a volume:
 
 ---
 
-## When CPE Fails
 
+## 3 When CPE Fails { #when-cpe-fails }
 Examples:
 
 - Surface dose
@@ -138,8 +172,8 @@ This assumption is fundamental to most cavity theories.
 
 The Bragg-Gray model is the foundation of modern cavity theory.
 
-### Assumptions
 
+### 3.1 Assumptions { #assumptions }
 The cavity must be:
 
 - Small enough to not disturb electron fluence.
@@ -151,16 +185,16 @@ The cavity itself should not create significant electrons.
 
 ---
 
-## Core Concept
 
+## 4 Core Concept { #core-concept }
 The cavity acts as a passive observer.
 
 Electrons are generated in the surrounding medium and simply pass through the cavity.
 
 ---
 
-## Bragg-Gray Relationship
 
+## 5 Bragg-Gray Relationship { #bragg-gray-relationship }
 Dose to medium is related to dose in the cavity through stopping power ratios.
 
 D_m = D_{gas}\left(\frac{S}{\rho}\right)_{m,gas}
@@ -176,8 +210,8 @@ Where:
 
 ---
 
-## Clinical Meaning
 
+## 6 Clinical Meaning { #clinical-meaning }
 Bragg-Gray forms the basis for:
 
 - Ion chamber dosimetry
@@ -216,8 +250,8 @@ Spencer-Attix improved Bragg-Gray theory.
 
 ---
 
-## Why It Was Needed
 
+## 7 Why It Was Needed { #why-it-was-needed }
 Bragg-Gray assumes:
 
 - all electrons contribute equally.
@@ -232,8 +266,8 @@ These electrons complicate dose calculations.
 
 ---
 
-## Delta Cutoff
 
+## 8 Delta Cutoff { #delta-cutoff }
 Spencer-Attix introduces:
 
 ```text
@@ -252,8 +286,8 @@ Electrons above Δ:
 
 ---
 
-## Clinical Importance
 
+## 9 Clinical Importance { #clinical-importance }
 Modern protocols including TG-51 use:
 
 - Spencer-Attix stopping power ratios
@@ -274,8 +308,8 @@ Burlin theory bridges:
 
 ---
 
-## Why Burlin Exists
 
+## 10 Why Burlin Exists { #why-burlin-exists }
 Some detectors are:
 
 - too large for Bragg-Gray,
@@ -287,8 +321,8 @@ Burlin provides an intermediate solution.
 
 ---
 
-## Concept
 
+## 11 Concept { #concept }
 Dose comes from:
 
 1. electrons crossing the cavity
@@ -388,32 +422,32 @@ TG-51 is fundamentally a dose-to-water protocol built on Spencer-Attix cavity th
 
 # Common Oral Board Questions
 
-### Why must a Bragg-Gray cavity be small?
 
+### 11.1 Why must a Bragg-Gray cavity be small? { #why-must-a-bragg-gray-cavity-be-small }
 Because it must not disturb electron fluence.
 
 ---
 
-### Why was Spencer-Attix developed?
 
+### 11.2 Why was Spencer-Attix developed? { #why-was-spencer-attix-developed }
 To account for low-energy electrons that violate Bragg-Gray assumptions.
 
 ---
 
-### What theory is used in TG-51?
 
+### 11.3 What theory is used in TG-51? { #what-theory-is-used-in-tg-51 }
 Spencer-Attix cavity theory.
 
 ---
 
-### What happens if the cavity becomes too large?
 
+### 11.4 What happens if the cavity becomes too large? { #what-happens-if-the-cavity-becomes-too-large }
 Bragg-Gray assumptions fail and photon interactions inside the cavity become important.
 
 ---
 
-### Why do we care about stopping power ratios?
 
+### 11.5 Why do we care about stopping power ratios? { #why-do-we-care-about-stopping-power-ratios }
 They relate energy deposition in the gas cavity to energy deposition in the surrounding medium.
 
 ---
@@ -452,8 +486,8 @@ Applications include:
 
 # One-Page Summary
 
-### Bragg-Gray
 
+### 11.6 Bragg-Gray { #bragg-gray }
 - Small cavity
     
 - Electron fluence unchanged
@@ -461,8 +495,8 @@ Applications include:
 - Stopping power ratio based
     
 
-### Spencer-Attix
 
+### 11.7 Spencer-Attix { #spencer-attix }
 - Extension of Bragg-Gray
     
 - Introduces Δ cutoff
@@ -470,15 +504,15 @@ Applications include:
 - Used in TG-51
     
 
-### Burlin
 
+### 11.8 Burlin { #burlin }
 - Intermediate cavity
     
 - Mix of photon and electron contributions
     
 
-### Large Cavity
 
+### 11.9 Large Cavity { #large-cavity }
 - Photon interactions inside cavity become important
     
 
@@ -510,3 +544,11 @@ Applications include:
 Cavity theory provides the mathematical bridge between ionization measured inside a detector cavity and absorbed dose in the surrounding medium. Modern clinical dosimetry, including TG-51, relies primarily on **Spencer-Attix cavity theory**, which extends the original Bragg-Gray framework to better describe real electron transport.
 
 *Further reading: [IAEA Radiation Oncology Physics handbook, Chapters 1–2](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf).*
+
+## 12 ABR-style practice questions { #chapter-practice }
+
+<details><summary>What quantity does an ion chamber measure directly?</summary><p>It collects charge from ionization in the gas. Converting that reading to dose in the surrounding medium requires a dosimetric relationship.</p></details>
+
+<details><summary>Why must a Bragg–Gray cavity be small relative to electron ranges?</summary><p>The cavity should sample the charged-particle fluence without appreciably disturbing it.</p></details>
+
+<details><summary>What relates cavity dose to medium dose in Bragg–Gray theory?</summary><p>The fluence-averaged mass collision stopping-power ratio of medium to cavity.</p></details>

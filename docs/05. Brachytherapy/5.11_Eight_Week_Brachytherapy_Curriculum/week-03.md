@@ -1,29 +1,53 @@
 # Prostate HDR and LDR and Ultrasound QA
 
+## Content Outline
+
+<ol class="chapter-outline" style="list-style:none" role="list">
+<li><a href="#topic">1 Topic</a></li>
+<li><a href="#source-figure">1.1 Permanent seed implant prescription doses</a></li>
+<li><a href="#readings">2 Essential Readings</a></li>
+<li><a href="#additional-readings">3 Additional Readings</a></li>
+<li><a href="#3-1-further-reading-from-the-study-notes">3.1 Further reading from the study notes</a></li>
+<li><a href="#practice">4 Practice</a></li>
+<li><a href="#study-summary">5 Study Summary</a></li>
+<li><a href="#5-1-hdr-and-permanent-seed-pathways">5.1 HDR and permanent seed pathways</a></li>
+<li><a href="#5-2-ultrasound-image-formation-and-qa">5.2 Ultrasound image formation and QA</a></li>
+<li><a href="#detailed-references">5.3 Detailed references and practicum</a></li>
+<li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
+<li><a href="#study-resources">7 Study Resources</a></li>
+<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
+</ol>
+
+
+
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-## 1. Topic { #topic }
 
+## 1 Topic { #topic }
 Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA affect implant accuracy.
 
-## 2. Essential Readings { #readings }
 
+
+
+<figure class="chapter-figure atlas-figure" id="source-figure"><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> Read down the isotope column, then across the monotherapy and boost columns. For combined treatment, the implant prescription is one component of the course. <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small></figcaption></figure>
+
+## 2 Essential Readings { #readings }
 - [ABS HDR prostate brachytherapy consensus](https://cancer.ucsf.edu/node/64981)
 - [ABS TRUS-guided permanent prostate brachytherapy](https://doi.org/10.1016/j.brachy.2011.07.005)
 - [AAPM TG-64 — Permanent prostate seed implant brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
 - [AAPM TG-128 — Prostate ultrasound QA](https://www.aapm.org/pubs/reports/detail.asp?docid=117)
 - [AAPM TG-137 — Permanent implant dose prescription and reporting](https://www.aapm.org/pubs/reports/detail.asp?docid=122)
 
-## 3. Additional Readings { #additional-readings }
 
+## 3 Additional Readings { #additional-readings }
 - [AAPM TG-192 — Robotic image-guided brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=139)
 - Khan, Chapter 24 — prostate brachytherapy
 - General HDR library cases and sample brachytherapy case log — local practicum files
 
-### 3.1 Further reading from the study notes
 
+### 3.1 Further reading from the study notes { #3-1-further-reading-from-the-study-notes }
 - [ABS prostate consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/)
 - [AAPM TG-128, Prostate Brachytherapy Ultrasound QA](https://aapm.org/pubs/reports/detail.asp?docid=117)
 - [AAPM TG-64, Permanent Prostate Seed Implant Brachytherapy](https://www.aapm.org/pubs/reports/default.asp?s=Prostate+Seed)
@@ -32,15 +56,15 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 - AAPM TG-128, Quality Assurance Tests for Prostate Brachytherapy Ultrasound Systems; TG-64, Permanent Prostate Seed Implant Brachytherapy; TG-137, Dose Prescription for Permanent Interstitial Prostate Brachytherapy.
 - Khan, 5th ed., Ch. 24.
 
-## 4. Practice { #practice }
 
+## 4 Practice { #practice }
 1. Observe or plan two to four supervised HDR prostate cases or use de-identified library cases.
 1. Copy one training plan, re-optimize it, and compare the original and revised target and OAR DVHs. Record what changed in the dwell weighting and why.
 
-## 5. Study Summary { #study-summary }
 
-### 5.1 HDR and permanent seed pathways
+## 5 Study Summary { #study-summary }
 
+### 5.1 HDR and permanent seed pathways { #5-1-hdr-and-permanent-seed-pathways }
 - HDR prostate brachytherapy uses temporary catheters or needles connected to a remote afterloader.
 - The patient is positioned, the prostate and nearby structures are imaged, catheters are inserted through a template or freehand approach, and the applicator geometry is reconstructed for planning.
 - The physicist checks catheter identity, tip locations, dwell positions, channel assignments, target/OAR contours, optimization, and delivery parameters.
@@ -56,8 +80,8 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 
 **Read alongside** [ABS prostate consensus statements](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/) · [AAPM TG-64, Permanent Prostate Seed Implant Brachytherapy](https://www.aapm.org/pubs/reports/default.asp?s=Prostate+Seed) · [AAPM TG-137, Dose Prescription and Reporting for Permanent Prostate Implants](https://aapm.org/pubs/reports/default.asp?s=Dose+Prescription)
 
-### 5.2 Ultrasound image formation and QA
 
+### 5.2 Ultrasound image formation and QA { #5-2-ultrasound-image-formation-and-qa }
 - Ultrasound images result from transmitted pulses and echoes at tissue boundaries.
 - Acoustic impedance is Z = density × speed of sound.
 - Reflection is stronger when adjacent tissues have different impedances.
@@ -73,23 +97,24 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 
 [← Cervical and Advanced GYN Brachytherapy](week-02.md) · [All study topics](../5.11_Eight_Week_Brachytherapy_Curriculum.md) · [Source Exchange, QA, Risk Analysis, and Shielding →](week-04.md)
 
-### Detailed references and practicum { #detailed-references }
 
+### 5.3 Detailed references and practicum { #detailed-references }
 - [5.7 Prostate Brachy](../5.7.%20Prostate%20Brachy/index.md)
 - [5.8 Ultrasound QA](../5.8.%20Ultrasound%20QA/index.md)
 
-## 6. Radiation Safety Summary { #radiation-safety-summary }
 
+## 6 Radiation Safety Summary { #radiation-safety-summary }
 - **HDR:** Match the catheter map, first dwell positions and verified transfer configuration before delivery.
 - **Permanent seeds:** Reconcile source identity, inventory, disposition and required postimplant records. Apply the applicable release criteria to exposures to other individuals.
 - **Further reading:** [§35.75](https://www.ecfr.gov/current/title-10/chapter-I/part-35/section-35.75) and [TG-137](https://www.aapm.org/pubs/reports/detail.asp?docid=122).
 
-## 7. Study Resources { #study-resources }
 
+## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="/01.%20Therapy%20Physics%20Basics/Question%20Bank/">ABR Part 2 Question Bank</a>
+- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
 
-## 8. Questions for Understanding { #concept-check }
+## 8 ABR-style practice questions { #chapter-practice }
+
 
 <details markdown="1">
 <summary>1. Why can the postimplant DVH differ from the preimplant DVH for permanent seeds?</summary>
@@ -104,3 +129,6 @@ Compare prostate HDR and permanent seeds and explain how TRUS geometry and QA af
 - **Answer** An incorrect template or electronic grid registration can shift predicted needle coordinates even when the ultrasound image and distance measurements look acceptable.
 
 </details>
+
+
+<div data-prompt><p><strong>3. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 59"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption></figure></details></div>
