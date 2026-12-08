@@ -7,6 +7,8 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 
+[Open assigned readings and files](#assigned-files)
+
 ## Chapter sequence { #discussion-topics }
 
 1. [Remote afterloaders](#remote-afterloaders)
@@ -169,6 +171,27 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 1*, class 8, slides 42鈥
 ## What to know from each report { #report-guide }
 
 <table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>Trace the clinical handoffs from applicator insertion through imaging, planning, delivery and the post-treatment survey. Identify where an independent check can catch a wrong channel.</td><td><details><summary>Practice task</summary>Follow the staffing and workflow example in Figure 2. At the plan-to-afterloader handoff, name the two records you would compare and the mismatch that would stop treatment.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>Connect applicator identification, physical channel length and the planned source positions to the same physical device.</td><td><details><summary>Practice task</summary>For a cylinder library case, annotate the chain from the plan鈥檚 applicator and channel designation to the transfer connection. Explain how a length error could shift a correctly timed dwell.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1</a></th><td>Explain why both angle and distance matter near the end of a line source.</td><td><details><summary>Practice task</summary>Use Figure 1 to mark the transverse reference point and an apical point at the same radius. Identify which terms in the two-dimensional formalism can change with angle.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.13829">MPPG 13.a A</a></th><td>Separate treatment-day checks from source-exchange tests.</td><td><details><summary>Practice task</summary>Find the row for the failed check. Read its frequency, tolerance and footnotes before interpreting the result. See Table 4.</details></td></tr></tbody></table>
+
+### Assigned readings and files { #assigned-files }
+
+**Assigned to this chapter**
+
+<ul>
+<li><a href="https://drive.google.com/file/d/1AQKOw2yOsg9SZj8xdfcrJrPoVTB9juZp/view?usp=drivesdk" title="Week 1 - ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy.pdf">ABS 路 Adjuvant vaginal cuff brachytherapy after hysterectomy</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1k0byLipIY-NUGgHduwNw6FRQ-QGJj4u4/view?usp=drivesdk" title="Week 1 - ABS compendium of fractionation choices for GYN HDR.pdf">ABS 路 GYN HDR fractionation compendium</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1VO6flTUtl-sUT-hm7361CnWgY92ioW6s/view?usp=drivesdk" title="Week 1 - MPPG13 a  HDR brachytherapy  part A.pdf">MPPG 13.a 路 HDR brachytherapy, Part A</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1gZSoxFE7M2e3z8Xlm8YqnXD3a7smhbzv/view?usp=drivesdk" title="Week 1 - MPPG13 a  HDR brachytherapy  part B.pdf">MPPG 13.a 路 HDR brachytherapy, Part B</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1q2ifqbDcR30RVkX3lh-F2_D9_-6zV536/view?usp=drivesdk" title="Week 1 - PORTEC2 Nout et al_Lancet_2010.pdf">Nout et al. 路 PORTEC-2 trial</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1DlbzLzBVq2wJBIFyck-NuM1ez8vKjQHO/view?usp=drivesdk" title="Week 1 - TG 59_HDR brachytherapy treatment delivery.pdf">TG-59 路 HDR treatment delivery</a> <small>(PDF)</small></li>
+</ul>
+
+**Supporting files**
+
+<ul>
+<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
+<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan 路 Treatment planning</a> <small>(PDF)</small></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+</ul>
 
 ### Essential readings
 

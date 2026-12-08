@@ -7,6 +7,8 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 
+[Open assigned readings and files](#assigned-files)
+
 ## Chapter sequence { #discussion-topics }
 
 1. [Interstitial implant dosimetry systems](#systems-of-interstitial-implant-dosimetry)
@@ -116,6 +118,27 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 42�
 ## What to know from each report { #report-guide }
 
 <table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1118/1.598496">TG-60</a></th><td>Distinguish longitudinal coverage of a vessel segment from radial dose falloff around an intravascular source.</td><td><details><summary>Practice task</summary>On a sketch of an eccentric source catheter, mark the near and far vessel walls. At the same axial position, predict which receives more dose and explain why longitudinal coverage alone cannot identify that difference.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=118">TG-129</a></th><td>Explain how the gold-alloy backing, seed carrier and seed model affect dose from an iodine-125 or palladium-103 COMS plaque.</td><td><details><summary>Practice task</summary>Compare calculations for the same plaque loading in water and with plaque components modeled. Identify what changed in the calculation and name the dose convention before comparing an apex or organ dose.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=196">TG-221</a></th><td>Trace the clinical physics checks that connect plaque commissioning, source calibration, loading verification and implant documentation.</td><td><details><summary>Practice task</summary>For an asymmetric plaque loading, show how the source inventory and loading diagram are reconciled with the physical plaque and its orientation before handoff.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=205">TG-253</a></th><td>Relate skin lesion extent, target depth, source-to-skin spacing and surface conformity to the commissioning and use of a surface applicator.</td><td><details><summary>Practice task</summary>A custom mold fits on its model but lifts off one edge on the patient. Identify which geometric assumption failed and how to verify the gap and reassess the planned distribution.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=158">TG-167</a></th><td>Describe the evidence needed to introduce a new brachytherapy device, including source calibration traceability, dose verification and the clinical team’s readiness.</td><td><details><summary>Practice task</summary>A vendor proposes a new shielded applicator. Outline an independent comparison of dose in its open and shielded directions and identify the commissioning evidence to document before clinical use.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Identify the applicator geometry and prescription depth in a skin treatment.</td><td><details><summary>Practice task</summary>Compare positioning and imaging for two listed techniques. See Table 4.</details></td></tr></tbody></table>
+
+### Assigned readings and files { #assigned-files }
+
+**Assigned to this chapter**
+
+<ul>
+<li><a href="https://drive.google.com/file/d/1MxtV6Ly5y54YQtMj9dEd8of7SbZ4rC-m/view?usp=drivesdk" title="Week 6 - ABS consensus on plaques brachyhterapy.pdf">ABS · Ophthalmic plaque brachytherapy consensus</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1Afh59qwhgpINqFw-Y4gFMHg1TB67lCcq/view?usp=drivesdk" title="Week 6 - ICRU 58_Interstitial_Reporting.pdf">ICRU Report 58 · Interstitial reporting</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1o_7vmZI8hZoH1q0lofCwARRn1kKsFK_f/view?usp=drivesdk" title="Week 6 - TG 129 (2012) - Dosimetry of 125I and 103Pd COMS eye plaques for intraocular tumors.pdf">TG-129 · I-125 and Pd-103 COMS eye plaque dosimetry</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1Bt8Ywl6ZoW2SnZTp1frA1uYTe0W07G9W/view?usp=drivesdk" title="Week 6 - TG 167 (2016) - Guidelines by the AAPM and GEC‐ESTRO on the use of innovative brachytherapy devices and.pdf">TG-167 · Innovative brachytherapy devices</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1CLOiZvhzMgKMFkYBZXPCKPny33P3Wth8/view?usp=drivesdk" title="Week 6 - TG 221 (2020) - AAPM recommendations on medical physics practices for ocular plaque brachytherapy .pdf">TG-221 · Medical physics practice for ocular plaque brachytherapy</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1-ga732m1GDOWrRK6lVHYObVaMs2R0q-9/view?usp=drivesdk" title="Week 6 - TG 253 (2020) - Surface brachy, Joint report of the AAPM and the GEC‐ESTRO.pdf">TG-253 · Surface brachytherapy</a> <small>(PDF)</small></li>
+</ul>
+
+**Supporting files**
+
+<ul>
+<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
+<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan · Treatment planning</a> <small>(PDF)</small></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+</ul>
 
 ### Essential readings
 

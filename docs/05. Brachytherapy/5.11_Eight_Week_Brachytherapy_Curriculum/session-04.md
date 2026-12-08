@@ -7,6 +7,8 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 
+[Open assigned readings and files](#assigned-files)
+
 ## Chapter sequence { #discussion-topics }
 
 1. [LDR and HDR prostate implants](#prostate-brachytherapy-ldr-and-hdr)
@@ -130,6 +132,26 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 33鈥
 ## What to know from each report { #report-guide }
 
 <table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=67">TG-64</a></th><td>Follow the permanent seed implant from image-based planning and seed inventory to postimplant localization and dose evaluation.</td><td><details><summary>Practice task</summary>Use one teaching case to reconcile the source count, locate seeds on postimplant images, and identify a region where actual placement differs from the planned implant geometry.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">TG-128</a></th><td>Separate ultrasound image scale, spatial resolution and physical-template to electronic-grid alignment.</td><td><details><summary>Practice task</summary>Use Figure 3 to identify the phantom targets for geometric testing. For a selected test, find its frequency and action level in Table II. Explain how a shifted grid could pass a distance measurement.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=122">TG-137</a></th><td>Interpret D90 and V100 together and account for postimplant scan timing when comparing permanent prostate implants.</td><td><details><summary>Practice task</summary>Read both metrics from a cumulative prostate DVH and state their units. Compare two cases only after recording the isotope, imaging interval and target-contouring method.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Trace the imaging workflow for an HDR prostate implant.</td><td><details><summary>Practice task</summary>Identify the images used for needle placement, reconstruction and verification in one workflow. See Table 6.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=85">TG-43U1</a></th><td>Relate source strength, geometry and dwell duration to dose in water.</td><td><details><summary>Practice task</summary>Compare two points at the same radius from one seed. Identify the source orientation and anisotropy information needed before comparing dose rates.</details></td></tr></tbody></table>
+
+### Assigned readings and files { #assigned-files }
+
+**Assigned to this chapter**
+
+<ul>
+<li><a href="https://drive.google.com/file/d/1N-nt3400FQVB1TObaNneHRlKwfqvLwvX/view?usp=drivesdk" title="Week 4 - ABS guidelines on HDR prostate brachy.pdf">ABS 路 HDR prostate brachytherapy</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1JNWJZD9nS8eJBEpthLOLHzkbX2cItEFs/view?usp=drivesdk" title="Week 4 - ABS guidelines on TRUS guided Permanent Prostate Seed implants.pdf">ABS 路 Ultrasound-guided permanent prostate seed implants</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1oNkIdufLMVYCJa2vGFm7hX8j4pEQELhf/view?usp=drivesdk" title="Week 4 - TG 128_QA for prostate brachytherapy ultrasound.pdf">TG-128 路 Prostate brachytherapy ultrasound QA</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1p8XrdD0PFfv7lM7x_I0O1fXgW7xsMCbc/view?usp=drivesdk" title="Week 4 - TG 137_dose prescriptions for PSI.pdf">TG-137 路 Prostate seed implant dose prescription and reporting</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1b1EQy4HPql-U1l7_uai_IOlpHLNCcdHr/view?usp=drivesdk" title="Week 4 - TG 64_permanent prostate seed implant brachytherapy.pdf">TG-64 路 Permanent prostate seed implants</a> <small>(PDF)</small></li>
+</ul>
+
+**Supporting files**
+
+<ul>
+<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
+<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan 路 Treatment planning</a> <small>(PDF)</small></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+</ul>
 
 ### Essential readings
 

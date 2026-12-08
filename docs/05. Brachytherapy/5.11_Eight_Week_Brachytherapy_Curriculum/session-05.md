@@ -7,6 +7,8 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 
+[Open assigned readings and files](#assigned-files)
+
 ## Chapter sequence { #discussion-topics }
 
 1. [Accelerated partial breast irradiation](#apbi)
@@ -101,6 +103,27 @@ Emily Hubley, MPHY 606, *Brachytherapy Dose Calculation 2*, class 9, slides 49鈥
 ## What to know from each report { #report-guide }
 
 <table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1016/0360-3016(95)00280-C">TG-48</a></th><td>Relate the energy, applicator diameter, bevel and prescription depth of an intraoperative electron field to its measured depth-dose and off-axis profiles.</td><td><details><summary>Practice task</summary>Given two commissioned cones at the same nominal energy, select the measured distribution matching the proposed diameter and bevel. Mark the prescription isodose and explain whether it covers the distal and lateral target boundaries.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">TG-72</a></th><td>Explain how moving an electron accelerator into an operating room changes docking checks, output verification and radiation protection.</td><td><details><summary>Practice task</summary>Using the soft-docking illustration, identify what is fixed to the patient and what is aligned to it. Describe one check of alignment and one room-survey measurement relevant to this setup.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Distinguish multicatheter placement from cavity-based applicator placement.</td><td><details><summary>Practice task</summary>Use the technique table to identify the image that defines the cavity and channels. See Table 3.</details></td></tr></tbody></table>
+
+### Assigned readings and files { #assigned-files }
+
+**Assigned to this chapter**
+
+<ul>
+<li><a href="https://drive.google.com/file/d/1xCUVfBhxjOkCWQnqygu30z7U06ZI__fH/view?usp=drivesdk" title="Week 5 - ABS consessus statement on IORT.pdf">ABS 路 Intraoperative radiotherapy consensus</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1d0TRXSaqsifA1PUPfYRfDOZu9YMa25j-/view?usp=drivesdk" title="Week 5 - ABS Guidelines for accelerated partial breast.pdf">ABS 路 Partial breast irradiation guidelines</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1eLpVgnDG6FPzpfCop9ZcCEvGAvk0JOiB/view?usp=drivesdk" title="Week 5 - Present state and issues in IORT physics (Hensley).pdf">Hensley 路 IORT physics</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1kO5ucCTqkcNl-Qk9eer5h-YAHBfoXR_7/view?usp=drivesdk" title="Week 5 - APBI_A review (Njeh et al).pdf">Njeh et al. 路 APBI review</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/1I-vbwv3vbQeJks-TqJZ0GP40dxNhmusR/view?usp=drivesdk" title="Week 5 - RTOG 0413:NSAB39_Protocol.pdf">RTOG 0413 / NSABP B-39 protocol</a> <small>(PDF)</small></li>
+<li><a href="https://drive.google.com/file/d/14V2VuWl36KZJLTpq__PbQJfmuLgvXfah/view?usp=drivesdk" title="Week 5 - TG 72 IORT.pdf">TG-72 路 Electron intraoperative radiotherapy</a> <small>(PDF)</small></li>
+</ul>
+
+**Supporting files**
+
+<ul>
+<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
+<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan 路 Treatment planning</a> <small>(PDF)</small></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+</ul>
 
 ### Essential readings
 
