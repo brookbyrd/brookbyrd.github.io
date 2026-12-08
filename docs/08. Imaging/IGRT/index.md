@@ -29,7 +29,7 @@ Scatter, metal, and truncation can change contrast and CT numbers. Review whethe
 
 Separate image quality, registration performance, and imaging-to-treatment coordinate coincidence. Each can fail independently.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-201.webp"><img src="/assets/chapter-figures/figure-201.webp" loading="lazy" alt="Onboard X-ray imaging for image guidance"></a><figcaption><strong>1.4 Onboard X-ray imaging for image guidance</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=578">IAEA, Radiation Oncology Physics, FIG. 15.10, PDF p. 578</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Onboard X-ray imaging for image guidance</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=578">IAEA, Radiation Oncology Physics, FIG. 15.10, PDF p. 578</a></figcaption><a href="/assets/chapter-figures/figure-201.webp"><img src="/assets/chapter-figures/figure-201.webp" loading="lazy" alt="Onboard X-ray imaging for image guidance"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

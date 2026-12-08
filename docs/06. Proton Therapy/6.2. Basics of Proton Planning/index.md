@@ -29,7 +29,7 @@ Review water-equivalent beam paths, anatomical variability, and sensitive struct
 
 Breathing can change both geometry and beam path. Scanned delivery timing can interact with moving anatomy across spots and layers.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Nominal proton range and energy-layer placement"></a><figcaption><strong>1.4 Nominal proton range and energy-layer placement</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Nominal proton range and energy-layer placement</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Nominal proton range and energy-layer placement"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

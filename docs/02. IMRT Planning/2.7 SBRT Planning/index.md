@@ -29,7 +29,7 @@ Review coverage, conformity, dose falloff, and nearby organ metrics with the app
 
 Check geometry, small-aperture modeling, and plan transfer. Verify that immobilization and guidance are consistent with the planned coordinate system.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-123.webp"><img src="/assets/chapter-figures/figure-123.webp" loading="lazy" alt="Prescription isodose and target geometry"></a><figcaption><strong>1.4 Prescription isodose and target geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=296">IAEA, Radiation Oncology Physics, FIG. 7.25, PDF p. 296</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Prescription isodose and target geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=296">IAEA, Radiation Oncology Physics, FIG. 7.25, PDF p. 296</a></figcaption><a href="/assets/chapter-figures/figure-123.webp"><img src="/assets/chapter-figures/figure-123.webp" loading="lazy" alt="Prescription isodose and target geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

@@ -25,7 +25,7 @@
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-479.webp"><img src="/assets/chapter-figures/figure-479.webp" loading="lazy" alt="FDG uptake in lung cancer"></a><figcaption><strong>1.1 FDG uptake in lung cancer</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=295">Basic Clinical Radiobiology, Figure 20.5, PDF p. 295</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 FDG uptake in lung cancer</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=295">Basic Clinical Radiobiology, Figure 20.5, PDF p. 295</a></figcaption><a href="/assets/chapter-figures/figure-479.webp"><img src="/assets/chapter-figures/figure-479.webp" loading="lazy" alt="FDG uptake in lung cancer"></a></figure>
 
 ## 2 Respiratory { #respiratory }
 ![Physiology — supplied notes](/assets/chapter-figures/Pasted%20image%2020260617154239.png)

@@ -21,7 +21,7 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><a aria-label="Enlarge Imaging at each stage of HDR treatment" href="/assets/brachy-study/mppg13b-t1.png"><img alt="Imaging at each stage of HDR treatment" loading="lazy" src="/assets/brachy-study/mppg13b-t1.png"/></a><figcaption><strong>1.1 Imaging at each stage of HDR treatment</strong> Trace a treatment site across the table from placement to verification. Decide which transition could introduce a displacement that earlier images would miss. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Imaging at each stage of HDR treatment</strong> Trace a treatment site across the table from placement to verification. Decide which transition could introduce a displacement that earlier images would miss. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 1, p. 3</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge Imaging at each stage of HDR treatment" href="/assets/brachy-study/mppg13b-t1.png"><img alt="Imaging at each stage of HDR treatment" loading="lazy" src="/assets/brachy-study/mppg13b-t1.png"/></a></figure>
 
 ## 2 Practicum { #2-practicum }
 1. Compare a de-identified HDR plan with its simulation record and mock written directive.

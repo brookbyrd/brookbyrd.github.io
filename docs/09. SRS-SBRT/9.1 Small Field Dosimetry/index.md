@@ -29,7 +29,7 @@ Use measured profile widths under the protocol conditions. Very small fields can
 
 Use the applicable detector-specific correction for the clinical and reference field pair. Compare measurements from detectors with complementary response characteristics.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-84.webp"><img src="/assets/chapter-figures/figure-84.webp" loading="lazy" alt="Field width and penumbra on a beam profile"></a><figcaption><strong>1.4 Field width and penumbra on a beam profile</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=233">IAEA, Radiation Oncology Physics, FIG. 6.17, PDF p. 233</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Field width and penumbra on a beam profile</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=233">IAEA, Radiation Oncology Physics, FIG. 6.17, PDF p. 233</a></figcaption><a href="/assets/chapter-figures/figure-84.webp"><img src="/assets/chapter-figures/figure-84.webp" loading="lazy" alt="Field width and penumbra on a beam profile"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

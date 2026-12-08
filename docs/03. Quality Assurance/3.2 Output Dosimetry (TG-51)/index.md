@@ -29,7 +29,7 @@ Temperature–pressure accounts for air density in a vented chamber. Polarity an
 
 Distinguish calibration traceability from routine output constancy. A same-day constancy reading cannot establish the absolute absorbed dose to water by itself.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-154.webp"><img src="/assets/chapter-figures/figure-154.webp" loading="lazy" alt="Reference dosimetry measurement chain"></a><figcaption><strong>1.4 Reference dosimetry measurement chain</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=363">IAEA, Radiation Oncology Physics, FIG. 9.4, PDF p. 363</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Reference dosimetry measurement chain</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=363">IAEA, Radiation Oncology Physics, FIG. 9.4, PDF p. 363</a></figcaption><a href="/assets/chapter-figures/figure-154.webp"><img src="/assets/chapter-figures/figure-154.webp" loading="lazy" alt="Reference dosimetry measurement chain"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

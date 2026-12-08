@@ -29,7 +29,7 @@ Plot results over time. A repeated directional shift can justify investigating s
 
 Document the observed discrepancy, investigation, service or recalibration, and the tests that justify returning the affected function to use.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-84.webp"><img src="/assets/chapter-figures/figure-84.webp" loading="lazy" alt="Beam profiles used to evaluate constancy"></a><figcaption><strong>1.4 Beam profiles used to evaluate constancy</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=233">IAEA, Radiation Oncology Physics, FIG. 6.17, PDF p. 233</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Beam profiles used to evaluate constancy</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=233">IAEA, Radiation Oncology Physics, FIG. 6.17, PDF p. 233</a></figcaption><a href="/assets/chapter-figures/figure-84.webp"><img src="/assets/chapter-figures/figure-84.webp" loading="lazy" alt="Beam profiles used to evaluate constancy"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

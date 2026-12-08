@@ -29,7 +29,7 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>Brook Byrd, R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Readings { #readings }
 1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
@@ -84,4 +84,4 @@
 
 <details><summary>Which entry can produce an incorrect calculated treatment time even if the source model and calibration strength are correct?</summary><p>An incorrect reference date or time changes the strength calculated by decay correction.</p></details>
 
-<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption></figure></details></div>
+<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">Brook Byrd, R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from Brook Byrd, R5 Reading Notes, slide 68"></a></figure></details></div>

@@ -29,7 +29,7 @@ Relate the stereotactic coordinate system, imaging, immobilization, and patient 
 
 Distinguish reference dose-rate calibration, focal accuracy, positioning, and an end-to-end check of the clinical workflow.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-192.webp"><img src="/assets/chapter-figures/figure-192.webp" loading="lazy" alt="Gamma Knife source and patient positioning geometry"></a><figcaption><strong>1.4 Gamma Knife source and patient positioning geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=548">IAEA, Radiation Oncology Physics, FIG. 15.1, PDF p. 548</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Gamma Knife source and patient positioning geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=548">IAEA, Radiation Oncology Physics, FIG. 15.1, PDF p. 548</a></figcaption><a href="/assets/chapter-figures/figure-192.webp"><img src="/assets/chapter-figures/figure-192.webp" loading="lazy" alt="Gamma Knife source and patient positioning geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

@@ -29,7 +29,7 @@ Review image geometry, cine tracking where used, adaptive plan transfer, and dos
 
 Validate detector response and orientation in the magnetic field. Include MR screening and checks for all equipment entering the controlled environment.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="MR image geometry in treatment planning"></a><figcaption><strong>1.4 MR image geometry in treatment planning</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 MR image geometry in treatment planning</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="MR image geometry in treatment planning"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

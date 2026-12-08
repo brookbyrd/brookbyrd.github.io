@@ -29,7 +29,7 @@ The beam is steered toward the treatment head. Photon mode uses a target to prod
 
 Distinguish the mechanical, radiation, and imaging definitions of isocenter. Jaws and the MLC shape the field, while onboard imaging tests track the relationship between imaging and treatment coordinates.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-55.webp"><img src="/assets/chapter-figures/figure-55.webp" loading="lazy" alt="Accelerating waveguide"></a><figcaption><strong>1.4 Accelerating waveguide</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=183">IAEA, Radiation Oncology Physics, FIG. 5.7, PDF p. 183</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Accelerating waveguide</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=183">IAEA, Radiation Oncology Physics, FIG. 5.7, PDF p. 183</a></figcaption><a href="/assets/chapter-figures/figure-55.webp"><img src="/assets/chapter-figures/figure-55.webp" loading="lazy" alt="Accelerating waveguide"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

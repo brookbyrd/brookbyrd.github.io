@@ -29,7 +29,7 @@ Evaluate camera visibility and occlusion, region selection, baseline drift, and 
 
 Verify localization against independent imaging and treatment coordinates. Test tracking and gating behavior under representative motion.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-99.webp"><img src="/assets/chapter-figures/figure-99.webp" loading="lazy" alt="Planning CT as a source of external contour data"></a><figcaption><strong>1.4 Planning CT as a source of external contour data</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=270">IAEA, Radiation Oncology Physics, FIG. 7.7, PDF p. 270</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Planning CT as a source of external contour data</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=270">IAEA, Radiation Oncology Physics, FIG. 7.7, PDF p. 270</a></figcaption><a href="/assets/chapter-figures/figure-99.webp"><img src="/assets/chapter-figures/figure-99.webp" loading="lazy" alt="Planning CT as a source of external contour data"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

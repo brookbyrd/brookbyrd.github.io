@@ -29,7 +29,7 @@ Multiple Coulomb scattering broadens spots in tissue. Distinguish the in-air spo
 
 Compare water-equivalent thickness with geometric thickness. Two paths of equal length can produce different ranges when the intervening materials differ.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Depth–dose curves for photons and charged particles"></a><figcaption><strong>1.4 Depth–dose curves for photons and charged particles</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Depth–dose curves for photons and charged particles</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Depth–dose curves for photons and charged particles"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

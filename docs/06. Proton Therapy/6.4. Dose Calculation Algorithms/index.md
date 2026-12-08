@@ -29,7 +29,7 @@ Sample proton transport and interactions in the assigned materials. Assess stati
 
 Compare measured range, spot profiles, and output across energies. Include range shifters and heterogeneous geometries in model validation.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Depth-dose behavior to test in a proton beam model"></a><figcaption><strong>1.4 Depth-dose behavior to test in a proton beam model</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Depth-dose behavior to test in a proton beam model</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Depth-dose behavior to test in a proton beam model"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

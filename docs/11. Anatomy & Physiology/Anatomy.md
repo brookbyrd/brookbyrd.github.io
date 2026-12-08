@@ -41,7 +41,7 @@
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="Brain target on MR imaging"></a><figcaption><strong>1.1 Brain target on MR imaging</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Brain target on MR imaging</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="Brain target on MR imaging"></a></figure>
 
 ## 2 Brain { #brain }
 ![Anatomy — supplied notes](/assets/chapter-figures/Pasted%20image%2020260617162426.png)

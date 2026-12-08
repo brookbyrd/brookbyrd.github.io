@@ -33,7 +33,7 @@
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-24.webp"><img src="/assets/chapter-figures/figure-24.webp" loading="lazy" alt="Collision kerma and absorbed dose with depth"></a><figcaption><strong>1.1 Collision kerma and absorbed dose with depth</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=97">IAEA, Radiation Oncology Physics, FIG. 2.3, PDF p. 97</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Collision kerma and absorbed dose with depth</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=97">IAEA, Radiation Oncology Physics, FIG. 2.3, PDF p. 97</a></figcaption><a href="/assets/chapter-figures/figure-24.webp"><img src="/assets/chapter-figures/figure-24.webp" loading="lazy" alt="Collision kerma and absorbed dose with depth"></a></figure>
 
 ## 2 KERMA (Kinetic Energy Released per Unit MAss) { #kerma-kinetic-energy-released-per-unit-mass }
 <p><strong>Definition:</strong> KERMA is the kinetic energy transferred from indirectly ionizing radiation to charged particles per unit mass.</p>

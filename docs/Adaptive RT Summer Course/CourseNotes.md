@@ -99,7 +99,7 @@ Challenges:
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Online adaptive radiotherapy workflow"></a><figcaption><strong>1.4 Online adaptive radiotherapy workflow</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Online adaptive radiotherapy workflow</strong><br><a href="/Adaptive%20RT%20Summer%20Course/LectureSlides/14_ImageQualityConsiderations_JScholey.pdf#page=10">J. Scholey, Image Quality Considerations, Figure 2, PDF p. 10</a></figcaption><a href="/assets/chapter-figures/figure-511.webp"><img src="/assets/chapter-figures/figure-511.webp" loading="lazy" alt="Online adaptive radiotherapy workflow"></a></figure>
 
 ## 2 CBCT-based Workflow (Ethos) { #cbct-based-workflow-ethos }
 

@@ -29,7 +29,7 @@ Gradient nonlinearity and field inhomogeneity can distort anatomy. Review the sc
 
 Validate coils and immobilization in treatment position. Include device screening, geometry checks, and registration to planning CT when used.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="MR contrast and target delineation"></a><figcaption><strong>1.4 MR contrast and target delineation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 MR contrast and target delineation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=277">IAEA, Radiation Oncology Physics, FIG. 7.13, PDF p. 277</a></figcaption><a href="/assets/chapter-figures/figure-106.webp"><img src="/assets/chapter-figures/figure-106.webp" loading="lazy" alt="MR contrast and target delineation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

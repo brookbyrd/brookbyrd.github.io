@@ -29,7 +29,7 @@ Dose-difference and distance criteria, normalization, and low-dose exclusion aff
 
 Check setup, calibration, detector sampling, delivery records, and model limitations. Record the likely cause and supporting evidence.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-34.webp"><img src="/assets/chapter-figures/figure-34.webp" loading="lazy" alt="Film response and planar dose measurements"></a><figcaption><strong>1.4 Film response and planar dose measurements</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=121">IAEA, Radiation Oncology Physics, FIG. 3.7, PDF p. 121</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Film response and planar dose measurements</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=121">IAEA, Radiation Oncology Physics, FIG. 3.7, PDF p. 121</a></figcaption><a href="/assets/chapter-figures/figure-34.webp"><img src="/assets/chapter-figures/figure-34.webp" loading="lazy" alt="Film response and planar dose measurements"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

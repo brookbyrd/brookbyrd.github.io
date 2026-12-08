@@ -118,7 +118,7 @@ Kerma ≈ Dose
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Gas cavity and collecting electrode"></a><figcaption><strong>1.1 Gas cavity and collecting electrode</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Gas cavity and collecting electrode</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></figcaption><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Gas cavity and collecting electrode"></a></figure>
 
 ## 2 Physical Meaning { #physical-meaning }
 For every electron leaving a volume:

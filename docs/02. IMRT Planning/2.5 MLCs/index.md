@@ -29,7 +29,7 @@ Separate leakage between leaves from transmission through leaves. Tongue-and-gro
 
 Include abutting edges, dynamic gaps, and small apertures in beam-model validation. A static open field can agree even when a modulated plan exposes modeling errors.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-200.webp"><img src="/assets/chapter-figures/figure-200.webp" loading="lazy" alt="Leaf bank and projected field geometry"></a><figcaption><strong>1.4 Leaf bank and projected field geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=571">IAEA, Radiation Oncology Physics, FIG. 15.9, PDF p. 571</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Leaf bank and projected field geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=571">IAEA, Radiation Oncology Physics, FIG. 15.9, PDF p. 571</a></figcaption><a href="/assets/chapter-figures/figure-200.webp"><img src="/assets/chapter-figures/figure-200.webp" loading="lazy" alt="Leaf bank and projected field geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

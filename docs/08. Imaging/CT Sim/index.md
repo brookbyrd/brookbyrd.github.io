@@ -29,7 +29,7 @@ Evaluate geometric accuracy, lasers and couch, CT-number accuracy, uniformity, n
 
 Use tissue-equivalent inserts to support density calibration and a moving phantom to test 4D sorting and motion characterization. Review individual phases for duplication or gaps before relying on a projection image.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-102.webp"><img src="/assets/chapter-figures/figure-102.webp" loading="lazy" alt="CT simulator geometry"></a><figcaption><strong>1.4 CT simulator geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=272">IAEA, Radiation Oncology Physics, FIG. 7.9, PDF p. 272</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 CT simulator geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=272">IAEA, Radiation Oncology Physics, FIG. 7.9, PDF p. 272</a></figcaption><a href="/assets/chapter-figures/figure-102.webp"><img src="/assets/chapter-figures/figure-102.webp" loading="lazy" alt="CT simulator geometry"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

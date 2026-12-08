@@ -84,7 +84,7 @@ ____
 
 - Wedge or beam attenuators
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-74.webp"><img src="/assets/chapter-figures/figure-74.webp" loading="lazy" alt="Photon depth–dose curves"></a><figcaption><strong>1.3 Photon depth–dose curves</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Photon depth–dose curves</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a></figcaption><a href="/assets/chapter-figures/figure-74.webp"><img src="/assets/chapter-figures/figure-74.webp" loading="lazy" alt="Photon depth–dose curves"></a></figure>
 
 ## 2 ABR-style practice questions { #chapter-practice }
 

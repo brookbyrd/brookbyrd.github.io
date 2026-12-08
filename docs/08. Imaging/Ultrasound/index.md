@@ -29,7 +29,7 @@ Probe angle and pressure can change the apparent or actual anatomy. Reproducible
 
 Check distance accuracy, resolution, uniformity, and probe integrity using a suitable phantom. Include fusion or tracking checks when those functions inform positioning.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a><figcaption><strong>1.4 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small></figcaption><a href="/assets/brachy-study/tg128-fig3.png" aria-label="Enlarge Ultrasound QA phantom"><img loading="lazy" src="/assets/brachy-study/tg128-fig3.png" alt="Ultrasound QA phantom"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

@@ -29,7 +29,7 @@ Coordinate applicator selection, setup verification, dosimetry, and documentatio
 
 Measure output and depth-dose behavior for applicable configurations. Verify transfer of the planned setup and the conditions used for dose calculation.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/brachy-study/tg72-fig1.png" aria-label="Enlarge Soft docking for electron IORT"><img loading="lazy" src="/assets/brachy-study/tg72-fig1.png" alt="Soft docking for electron IORT"></a><figcaption><strong>1.4 Electron IORT applicator docking</strong> The applicator stays in contact with the surgical bed while the accelerator is aligned above it. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">AAPM TG-72, Figure 1, PDF p. 6</a>.</small></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Electron IORT applicator docking</strong> The applicator stays in contact with the surgical bed while the accelerator is aligned above it. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">AAPM TG-72, Figure 1, PDF p. 6</a>.</small></figcaption><a href="/assets/brachy-study/tg72-fig1.png" aria-label="Enlarge Soft docking for electron IORT"><img loading="lazy" src="/assets/brachy-study/tg72-fig1.png" alt="Soft docking for electron IORT"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

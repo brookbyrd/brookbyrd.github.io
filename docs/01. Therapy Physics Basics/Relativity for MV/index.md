@@ -75,7 +75,7 @@ of its elapsed time relative with the stationary clock.
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-50.webp"><img src="/assets/chapter-figures/figure-50.webp" loading="lazy" alt="Electron acceleration in a betatron"></a><figcaption><strong>1.1 Electron acceleration in a betatron</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=173">IAEA, Radiation Oncology Physics, FIG. 5.3, PDF p. 173</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.1 Electron acceleration in a betatron</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=173">IAEA, Radiation Oncology Physics, FIG. 5.3, PDF p. 173</a></figcaption><a href="/assets/chapter-figures/figure-50.webp"><img src="/assets/chapter-figures/figure-50.webp" loading="lazy" alt="Electron acceleration in a betatron"></a></figure>
 
 ## 2 ABR-style practice questions { #chapter-practice }
 

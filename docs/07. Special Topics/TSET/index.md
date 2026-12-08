@@ -29,7 +29,7 @@ Select a technique that meets superficial dose objectives and characterize the d
 
 Measure composite output and uniformity with the commissioned geometry. Use surface measurements to investigate regions that tend to receive less dose.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-199.webp"><img src="/assets/chapter-figures/figure-199.webp" loading="lazy" alt="Rotational total-skin electron irradiation"></a><figcaption><strong>1.4 Rotational total-skin electron irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=562">IAEA, Radiation Oncology Physics, FIG. 15.8, PDF p. 562</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Rotational total-skin electron irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=562">IAEA, Radiation Oncology Physics, FIG. 15.8, PDF p. 562</a></figcaption><a href="/assets/chapter-figures/figure-199.webp"><img src="/assets/chapter-figures/figure-199.webp" loading="lazy" alt="Rotational total-skin electron irradiation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

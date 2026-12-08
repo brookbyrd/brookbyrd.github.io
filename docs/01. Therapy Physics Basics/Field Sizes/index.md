@@ -65,7 +65,7 @@ where:
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-70.webp"><img src="/assets/chapter-figures/figure-70.webp" loading="lazy" alt="Field size and scatter factors"></a><figcaption><strong>1.3 Field size and scatter factors</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=217">IAEA, Radiation Oncology Physics, FIG. 6.8, PDF p. 217</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Field size and scatter factors</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=217">IAEA, Radiation Oncology Physics, FIG. 6.8, PDF p. 217</a></figcaption><a href="/assets/chapter-figures/figure-70.webp"><img src="/assets/chapter-figures/figure-70.webp" loading="lazy" alt="Field size and scatter factors"></a></figure>
 
 ## 2 Field Matching Equations { #field-matching-equations }
 

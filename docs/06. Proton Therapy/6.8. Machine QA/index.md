@@ -29,7 +29,7 @@ Evaluate spot position and size, imaging-to-treatment alignment, and the accurac
 
 An ion chamber supports absolute dose checks, a multilayer ion chamber measures depth-related behavior, and suitable planar detectors support spot or field comparisons.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Depth–dose measurements for range constancy"></a><figcaption><strong>1.4 Depth–dose measurements for range constancy</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Depth–dose measurements for range constancy</strong><br><a href="/Textbooks/Basic%20Clinical%20Radiobiology.pdf#page=83">Basic Clinical Radiobiology, Figure 6.8, PDF p. 83</a></figcaption><a href="/assets/chapter-figures/figure-274.webp"><img src="/assets/chapter-figures/figure-274.webp" loading="lazy" alt="Depth–dose measurements for range constancy"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

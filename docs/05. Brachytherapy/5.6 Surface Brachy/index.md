@@ -34,7 +34,7 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a><figcaption><strong>1.1 Skin brachytherapy techniques</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
 
 ## 2 Readings { #readings }
 1. [AAPM and GEC-ESTRO TG-253 Surface Brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)

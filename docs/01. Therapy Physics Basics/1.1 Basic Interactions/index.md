@@ -103,7 +103,7 @@ where:
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-14.webp"><img src="/assets/chapter-figures/figure-14.webp" loading="lazy" alt="Photon interaction regions"></a><figcaption><strong>1.3 Photon interaction regions</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Photon interaction regions</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a></figcaption><a href="/assets/chapter-figures/figure-14.webp"><img src="/assets/chapter-figures/figure-14.webp" loading="lazy" alt="Photon interaction regions"></a></figure>
 
 ## 2 Fundamental Particle Types { #fundamental-particle-types }
 | Particle       | Symbol   | Charge | Rest Mass       |     |

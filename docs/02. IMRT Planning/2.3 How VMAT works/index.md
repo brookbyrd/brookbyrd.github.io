@@ -29,7 +29,7 @@ Leaf motion, dose rate, and gantry speed constrain how quickly fluence can chang
 
 Compare final dose, aperture size, modulation, and delivery QA results. Extra modulation can improve a calculated objective while increasing sensitivity to modeling or delivery errors.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-121.webp"><img src="/assets/chapter-figures/figure-121.webp" loading="lazy" alt="Arc geometry and isodose distribution"></a><figcaption><strong>1.4 Arc geometry and isodose distribution</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=292">IAEA, Radiation Oncology Physics, FIG. 7.23, PDF p. 292</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Arc geometry and isodose distribution</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=292">IAEA, Radiation Oncology Physics, FIG. 7.23, PDF p. 292</a></figcaption><a href="/assets/chapter-figures/figure-121.webp"><img src="/assets/chapter-figures/figure-121.webp" loading="lazy" alt="Arc geometry and isodose distribution"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

@@ -85,7 +85,7 @@ ____
 
 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-82.webp"><img src="/assets/chapter-figures/figure-82.webp" loading="lazy" alt="Tissue–phantom ratio measurement geometry"></a><figcaption><strong>1.2 Tissue–phantom ratio measurement geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.2 Tissue–phantom ratio measurement geometry</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=229">IAEA, Radiation Oncology Physics, FIG. 6.15, PDF p. 229</a></figcaption><a href="/assets/chapter-figures/figure-82.webp"><img src="/assets/chapter-figures/figure-82.webp" loading="lazy" alt="Tissue–phantom ratio measurement geometry"></a></figure>
 
 ## 2 ABR-style practice questions { #chapter-practice }
 

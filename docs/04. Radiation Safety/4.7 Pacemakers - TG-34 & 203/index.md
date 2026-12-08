@@ -29,7 +29,7 @@ Plan how to estimate or measure dose to the device. Out-of-field calculation acc
 
 Document the risk assessment, monitoring and interrogation arrangements, and escalation contacts with the clinical team.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-40.webp"><img src="/assets/chapter-figures/figure-40.webp" loading="lazy" alt="Survey instrumentation for peripheral radiation"></a><figcaption><strong>1.4 Survey instrumentation for peripheral radiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=142">IAEA, Radiation Oncology Physics, FIG. 4.2, PDF p. 142</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Survey instrumentation for peripheral radiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=142">IAEA, Radiation Oncology Physics, FIG. 4.2, PDF p. 142</a></figcaption><a href="/assets/chapter-figures/figure-40.webp"><img src="/assets/chapter-figures/figure-40.webp" loading="lazy" alt="Survey instrumentation for peripheral radiation"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

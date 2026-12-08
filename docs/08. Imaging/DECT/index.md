@@ -29,7 +29,7 @@ Relative stopping power depends on material properties. Validate the conversion 
 
 Spectra, scanner reconstruction, artifacts, and patient or phantom size can affect the result. Check which image series is exported for calculation.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-14.webp"><img src="/assets/chapter-figures/figure-14.webp" loading="lazy" alt="Energy-dependent photon interactions"></a><figcaption><strong>1.4 Energy-dependent photon interactions</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Energy-dependent photon interactions</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=75">IAEA, Radiation Oncology Physics, FIG. 1.8, PDF p. 75</a></figcaption><a href="/assets/chapter-figures/figure-14.webp"><img src="/assets/chapter-figures/figure-14.webp" loading="lazy" alt="Energy-dependent photon interactions"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

@@ -29,7 +29,7 @@ Spatial resolution can be advantageous in small fields. Material response, orien
 
 A planar measurement reveals spatial disagreement. Calibration, scanner position and orientation, and consistent handling govern the result.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Collecting volume of a cylindrical ion chamber"></a><figcaption><strong>1.4 Collecting volume of a cylindrical ion chamber</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Collecting volume of a cylindrical ion chamber</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=115">IAEA, Radiation Oncology Physics, FIG. 3.2, PDF p. 115</a></figcaption><a href="/assets/chapter-figures/figure-29.webp"><img src="/assets/chapter-figures/figure-29.webp" loading="lazy" alt="Collecting volume of a cylindrical ion chamber"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

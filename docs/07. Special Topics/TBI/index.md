@@ -29,7 +29,7 @@ Varying body thickness affects dose. Evaluate compensators and any organ shieldi
 
 Use an end-to-end rehearsal to confirm positioning, field coverage, shielding alignment, and the interpretation of in-vivo measurements.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-195.webp"><img src="/assets/chapter-figures/figure-195.webp" loading="lazy" alt="Stationary total-body irradiation geometries"></a><figcaption><strong>1.4 Stationary total-body irradiation geometries</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=556">IAEA, Radiation Oncology Physics, FIG. 15.4, PDF p. 556</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Stationary total-body irradiation geometries</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=556">IAEA, Radiation Oncology Physics, FIG. 15.4, PDF p. 556</a></figcaption><a href="/assets/chapter-figures/figure-195.webp"><img src="/assets/chapter-figures/figure-195.webp" loading="lazy" alt="Stationary total-body irradiation geometries"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

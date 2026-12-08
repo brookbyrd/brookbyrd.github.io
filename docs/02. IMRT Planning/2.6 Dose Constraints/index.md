@@ -29,7 +29,7 @@ Check fractionation, structure definition, and protocol version before applying 
 
 Inspect where target and organ overlap. Report trade-offs and use the applicable plan-review process for exceptions.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-125.webp"><img src="/assets/chapter-figures/figure-125.webp" loading="lazy" alt="Reading dose and volume on a cumulative DVH"></a><figcaption><strong>1.4 Reading dose and volume on a cumulative DVH</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=298">IAEA, Radiation Oncology Physics, FIG. 7.27, PDF p. 298</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Reading dose and volume on a cumulative DVH</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=298">IAEA, Radiation Oncology Physics, FIG. 7.27, PDF p. 298</a></figcaption><a href="/assets/chapter-figures/figure-125.webp"><img src="/assets/chapter-figures/figure-125.webp" loading="lazy" alt="Reading dose and volume on a cumulative DVH"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

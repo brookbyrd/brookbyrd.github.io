@@ -29,7 +29,7 @@ Monte Carlo samples particle histories. Deterministic transport solves a discret
 
 Record calculation grid, statistical uncertainty where applicable, and dose reporting medium. Dose-to-water and dose-to-medium conventions affect comparisons.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-118.webp"><img src="/assets/chapter-figures/figure-118.webp" loading="lazy" alt="Dose calculation in heterogeneous media"></a><figcaption><strong>1.4 Dose calculation in heterogeneous media</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=287">IAEA, Radiation Oncology Physics, FIG. 7.20, PDF p. 287</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Dose calculation in heterogeneous media</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=287">IAEA, Radiation Oncology Physics, FIG. 7.20, PDF p. 287</a></figcaption><a href="/assets/chapter-figures/figure-118.webp"><img src="/assets/chapter-figures/figure-118.webp" loading="lazy" alt="Dose calculation in heterogeneous media"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 

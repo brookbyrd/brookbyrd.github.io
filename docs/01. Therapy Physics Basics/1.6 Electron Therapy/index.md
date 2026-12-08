@@ -28,7 +28,7 @@
 - Bolus
 - 
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-135.webp"><img src="/assets/chapter-figures/figure-135.webp" loading="lazy" alt="Electron depth–dose landmarks"></a><figcaption><strong>1.2 Electron depth–dose landmarks</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=316">IAEA, Radiation Oncology Physics, FIG. 8.2, PDF p. 316</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.2 Electron depth–dose landmarks</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=316">IAEA, Radiation Oncology Physics, FIG. 8.2, PDF p. 316</a></figcaption><a href="/assets/chapter-figures/figure-135.webp"><img src="/assets/chapter-figures/figure-135.webp" loading="lazy" alt="Electron depth–dose landmarks"></a></figure>
 
 ## 2 ABR-style practice questions { #chapter-practice }
 

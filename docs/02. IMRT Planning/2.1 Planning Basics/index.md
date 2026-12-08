@@ -29,7 +29,7 @@ Evaluate beam paths through sensitive organs, immobilization devices, and variab
 
 Compare DVHs with the spatial dose distribution in three planes. Check conformity, target coverage, hotspots, and whether the plan remains deliverable.
 
-<figure id="source-figure" class="chapter-figure"><a href="/assets/chapter-figures/figure-120.webp"><img src="/assets/chapter-figures/figure-120.webp" loading="lazy" alt="Beam arrangement and isodose distribution"></a><figcaption><strong>1.4 Beam arrangement and isodose distribution</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=291">IAEA, Radiation Oncology Physics, FIG. 7.22, PDF p. 291</a></figcaption></figure>
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.4 Beam arrangement and isodose distribution</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=291">IAEA, Radiation Oncology Physics, FIG. 7.22, PDF p. 291</a></figcaption><a href="/assets/chapter-figures/figure-120.webp"><img src="/assets/chapter-figures/figure-120.webp" loading="lazy" alt="Beam arrangement and isodose distribution"></a></figure>
 
 ## 2. Required Readings { #2-essential-readings }
 
