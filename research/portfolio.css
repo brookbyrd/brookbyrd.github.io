@@ -67,3 +67,10 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 
 .timeline-marks{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.55rem 0}
 .timeline-marks img{display:block;width:auto;max-width:min(100%,9.5rem);height:2.1rem;box-sizing:border-box;object-fit:contain;padding:.32rem .5rem;border-radius:.3rem;background:#fff;box-shadow:inset 0 0 0 1px #152e341a}
+
+.publication-years .publication-list{list-style:none;margin:0;padding:0}
+.publication-list li+li{margin-top:.55rem}
+.publication-list small{display:block;color:var(--muted)}
+.publication-years details{margin-top:.65rem}
+.publication-years summary,.project-history>summary{color:var(--accent);cursor:pointer}
+.publication-years details[open]>summary{margin-bottom:.6rem}
