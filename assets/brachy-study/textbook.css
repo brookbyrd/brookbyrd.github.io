@@ -22,7 +22,7 @@
 .brachy-topics small {font-size:.72rem;margin-top:.2rem}
 
 /* Compact study sheets on the eight rotation pages. */
-.md-typeset:has(.rotation-notes) {font-family:var(--md-text-font-family,sans-serif);line-height:1.5}
+.md-typeset:has(.rotation-notes) {line-height:1.6}
 .md-typeset:has(.rotation-notes) :is(h1,h2,h3) {font-family:inherit}
 .md-typeset:has(.rotation-notes) h1 {font-size:1.65rem;line-height:1.16;max-width:32em}
 .md-typeset:has(.rotation-notes) h2 {font-size:1.14rem;margin-top:1.35rem}
@@ -70,7 +70,6 @@
   .md-typeset .report-mastery :is(tbody,tr,td,th) {display:block}
   .md-typeset .report-mastery tbody tr {padding:.45rem 0;border-bottom:1px solid var(--md-default-fg-color--lightest)}
   .md-typeset .report-mastery tbody :is(td,th) {border:none;padding:.14rem 0}
-  .md-typeset .report-mastery td:last-child::before {content:"Practice · ";font-weight:600}
 }
 
 .brachy-practice .study-flip { display:block; width:100%; padding:0; border:0; background:transparent; perspective:60rem; text-align:center; }
