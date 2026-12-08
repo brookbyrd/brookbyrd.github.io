@@ -45,3 +45,16 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 .milestones{list-style:none;margin:1.25rem 0 2rem;padding:0;max-width:74ch}
 .milestones li{display:grid;grid-template-columns:6.5rem 1fr;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
 .milestones strong{color:var(--accent)}
+
+.career-figure {margin:1.5rem 0 2.5rem;padding:clamp(1rem,3vw,2rem);background:var(--panel);border:1px solid var(--line);border-radius:.5rem}
+#research-background .career-figure figcaption {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem;margin:0 0 1.2rem;color:var(--ink)}
+.career-figure figcaption strong {font:600 1.35rem Georgia,serif}
+.career-figure figcaption a {font-size:.8rem}
+.career-figure>ol {list-style:none;padding:0;margin:0}
+.career-figure>ol>li {display:grid;grid-template-columns:6rem minmax(0,1fr);gap:1.3rem}
+.career-figure .period {color:var(--accent);font-variant-numeric:tabular-nums;font-weight:650}
+.career-figure li>div {padding:0 0 1.25rem 1.15rem;border-inline-start:2px solid var(--accent);position:relative}
+.career-figure li>div::before {content:"";position:absolute;inset-inline-start:-.33rem;top:.48em;width:.55rem;height:.55rem;background:var(--accent);border-radius:50%}
+.career-figure>ol>li:last-child>div {padding-bottom:0}
+.career-figure ul {margin:.25rem 0 0;padding-inline-start:1.05rem;color:var(--muted)}
+@media(max-width:540px){.career-figure>ol>li {grid-template-columns:4.8rem minmax(0,1fr);gap:.35rem}.career-figure .period {font-size:.88rem}.career-figure li>div {padding-inline-start:.8rem}}
