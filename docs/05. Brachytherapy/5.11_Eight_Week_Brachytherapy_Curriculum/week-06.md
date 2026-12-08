@@ -105,7 +105,6 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">Source questions and exercises</a>
 
 ## References { #chapter-citations }
 
