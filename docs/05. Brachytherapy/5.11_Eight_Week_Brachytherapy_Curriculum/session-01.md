@@ -54,35 +54,12 @@ The afterloader stores the source behind shielding between treatments. During de
 
 | Component | What to identify |
 | --- | --- |
-| Shielded safe | The source’s storage position before and after irradiation. |
-| Drive assembly and source cable | The mechanism that advances and retracts the source. |
-| Afterloader channel and transfer tube | The physical connection between the selected afterloader channel and the applicator. |
-| Applicator channel | The path that defines where the source can dwell. The plan specifies the dwell positions and the time at each position. |
+| Shielded safe | The source’s storage position before and after irradiation. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup> |
+| Drive assembly and source cable | The mechanism that advances and retracts the source. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup> |
+| Afterloader channel and transfer tube | The physical connection between the selected afterloader channel and the applicator. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup> |
+| Applicator channel | The path that defines where the source can dwell. The plan specifies the dwell positions and the time at each position. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup> |
 
-**Technical guides.** Use [MPPG 13.a Part A](https://doi.org/10.1002/acm2.13829) for equipment and commissioning guidance. Follow [TG-59 Figure 2](#fig-tg59-fig2) to trace the handoff from planning to delivery and identify where the team checks the channel assignment.
-
-<details markdown="1">
-<summary>Detailed study notes</summary>
-
-- HDR brachytherapy places a high-activity sealed source near or within the target for a controlled dwell time.
-
-- In a remote afterloader, the source remains shielded in the unit until a treatment command sends it through a transfer tube into a planned channel.
-
-- The source advances through programmed dwell positions; dose at each position is proportional to source strength and dwell time, modified by source geometry and attenuation/scatter in the patient and applicator.
-
-- After the final dwell, the source retracts into the shielded safe.
-
-- A useful mental model is a chain of linked records and physical components: patient identity and written directive → applicator and channel map → image set and contours → plan and dwell positions → transfer tubes and afterloader channels → delivery record → post-treatment survey and documentation.
-
-- A mismatch anywhere in that chain can cause a wrong-site, wrong-channel, or wrong-dose event.
-
-- For Ir-192, the half-life is about 73.8 days, so source strength decreases continuously.
-
-- The source date and expected activity must agree across the certificate, treatment-planning system, console, and treatment record.
-
-- Clinical source exchange schedules and strength entries are unit-specific.
-
-</details>
+TG-59 Figure 2 places the independent check between treatment planning and delivery. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup>
 
 <figure id="fig-tg59-fig2" class="chapter-figure"><figcaption><strong>HDR procedure flow.</strong> TG-59 shows how imaging, planning and independent checks fit into one staffing model. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a>.</small> <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></figcaption><a href="/assets/brachy-study/tg59-fig2.png" aria-label="Enlarge HDR procedure flow"><img loading="lazy" src="/assets/brachy-study/tg59-fig2.png" alt="HDR procedure flow"></a></figure>
 
@@ -100,30 +77,16 @@ The afterloader stores the source behind shielding between treatments. During de
 <figure id="fig-mppg13a-t4" class="source-table"><figcaption><strong>Afterloader QA</strong> <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></figcaption><a href="/assets/brachy-study/mppg13a-t4.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4"><img loading="lazy" src="/assets/brachy-study/mppg13a-t4.png" alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 
-MPPG 13.a lists the frequency, tolerance and test method for afterloader checks. Its frequency column distinguishes treatment-day checks from checks after a source exchange or service. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
+MPPG 13.a lists the frequency and tolerance for afterloader checks. Its frequency column distinguishes treatment-day checks from checks after a source exchange or service. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup>
 
-<details markdown="1">
-<summary>Detailed study notes</summary>
-
-- Daily QA is a risk-control layer before the first treatment.
-
-- The local checklist should verify the correct source and source date, displayed activity or decay information, timer performance, source-position accuracy, channel identification, transfer-tube integrity, applicator compatibility, door and console interlocks, emergency stop/retract functions, audiovisual communication, and radiation monitor operation.
-
-- Each test has a defined method, frequency, acceptance criterion, and record in the local procedure.
-
-- Do not substitute a remembered tolerance for the current procedure or the current AAPM practice guideline.
-
-- A failed check is a stop condition.
-
-- Secure the room and notify the supervising physicist or RSO according to procedure.
-
-- For a suspected failure to retract, use the facility’s written emergency procedure: protect staff and patient, call for assistance, use a survey meter from the prescribed location, and follow the approved recovery steps.
-
-- Never improvise source handling.
-
-- A source should be handled only by trained authorized personnel using the specified emergency tools and method.
-
-</details>
+| Afterloader check | Frequency in Table 4 | Acceptance criterion |
+| --- | --- | --- |
+| Source positioning accuracy | Treatment days and source exchange | 1 mm recommended, 2 mm required. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup> |
+| Timer accuracy | Treatment days and source exchange | Within 1 second or 1%, whichever is greater. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup> |
+| Console source strength compared with the decay chart | Treatment days and source exchange | Within 1%. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup> |
+| Independent room radiation monitor and remote display | Treatment days | Functional. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup> |
+| Measured source strength | Source exchange | Agreement within 3% recommended, 5% required. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup> |
+| Timer linearity | After service | 1% recommended, 3% required. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup> |
 
 <details class="chapter-references" markdown="1"><summary>Topic references</summary>
 
@@ -170,7 +133,7 @@ The course notes give 7 Gy in each of three fractions at 5 mm depth as an exampl
 
 ### Radiation safety summary
 
-- Check applicator identity, channel connection, source retraction and the required post-treatment survey.
+TG-59 describes a post-treatment radiation survey to verify that the source has returned to its shielded storage position. <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup>
 
 ## What to know from each report { #report-guide }
 
@@ -223,7 +186,7 @@ The course notes give 7 Gy in each of three fractions at 5 mm depth as an exampl
 <li id="source-3">R5 Reading Notes, slide 16</li>
 <li id="source-4"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">AAPM TG-59, Figure 2, PDF p. 8</a></li>
 <li id="source-5"><a href="https://doi.org/10.1002/acm2.13829">Richardson et al. AAPM MPPG 13.a, HDR brachytherapy, Part A (2023) , Table 4, p. 10.</a></li>
-<li id="source-6"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=10">MPPG 13.a Part A, Table 4, p. 10</a></li>
+<li id="source-6"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">MPPG 13.a Part A, Table 4, printed p. 10 (PDF p. 11)</a></li>
 <li id="source-7"><a href="/assets/brachy-readings/week-1-abs-guidelines-for-adjuvant-vaginal-cuff-brachytherapy-after-hysterectomy.pdf">ABS guidelines for adjuvant vaginal cuff brachytherapy after hysterectomy</a></li>
 <li id="source-8">R5 Reading Notes, slide 23</li>
 <li id="source-9">R5 Reading Notes, slide 24</li>
