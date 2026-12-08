@@ -3130,7 +3130,6 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 <h2 id="topic">1 Topic</h2>
-<p>Explain how source-strength measurement, workflow failure analysis, and shielding address different safety questions.</p>
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> <small>R5 Reading Notes, slide 70.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 <h2 id="readings">2 Essential Readings</h2>
@@ -3186,40 +3185,16 @@
 </ul>
 <h2 id="study-summary">5 Study Summary</h2>
 <h3 id="5-1-source-exchange-and-independent-verification">5.1 Source exchange and independent verification</h3>
-<ul>
-<li>A source exchange changes the physical source and the source data used by the planning and delivery systems.</li>
-<li>The source certificate, radionuclide, source model, serial or lot identifier, calibration date, reference date/time, and stated strength must be reconciled with the unit configuration and written records.</li>
-<li>Decay correction should be independently checked using the correct half-life and reference time.</li>
-<li>The exchange procedure also tests source-position accuracy, timer behavior, transfer path, applicator/connector fit, safety interlocks, and radiation survey response according to the current manufacturer and institutional procedures.</li>
-<li>Well-chamber measurements depend on the chamber, insert, electrometer, setup geometry, calibration coefficient, environmental corrections when applicable, and correct reference position.</li>
-<li>A well chamber used for brachytherapy source measurements should not be conflated with a radionuclide dose calibrator used to assay nuclear-medicine doses.</li>
-<li>Independent measurements and review help identify transcription, timing, geometry, and equipment errors.</li>
-<li>The applicable acceptance limits are the current guideline and local procedure, not a generic value from an old checklist.</li>
-</ul>
+<p>A new HDR source has a manufacturer’s air-kerma strength and a calibration reference time. The physicist independently measures the source strength. Values measured at different times must refer to the same time for comparison. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></p>
+<p>Table 4 distinguishes treatment-day tests from tests at source exchange and after service. Source positioning and timer accuracy are checked on treatment days and at source exchange. Timer linearity is listed after service. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></p>
 <p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=45">AAPM TG-40, Comprehensive QA for Radiation Oncology</a> · <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">AAPM TG-56, Code of Practice for Brachytherapy Physics</a></p>
 <h3 id="5-2-fmea-and-event-learning">5.2 FMEA and event learning</h3>
-<ul>
-<li>AAPM <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156" title="Risk analysis and failure modes in radiation therapy">TG-100</a> frames quality management around the actual clinical process.</li>
-<li>Start with a process map; list failure modes at each step; identify causes and effects; review existing controls; and prioritize additional actions by risk.</li>
-<li>A traditional risk priority number combines occurrence, severity, and detectability, but the number is a discussion aid rather than a substitute for clinical judgment.</li>
-<li>A low-frequency catastrophic failure can still deserve strong controls.</li>
-<li>Useful HDR failure-mode examples include wrong patient or treatment site, incorrect applicator or source channel, stale source strength, inaccurate reconstruction, mismatched plan-to-console transfer, incomplete source retraction, and failure to recognize a radiation monitor alarm.</li>
-<li>For each, ask: where could the failure begin, which independent check can detect it, and what system change would prevent recurrence?</li>
-<li>Near misses and good catches should be reviewed for process learning, not simply assigned blame.</li>
-<li>Regulatory reporting is separate from internal quality improvement and must be evaluated under current requirements.</li>
-</ul>
+<p>The risk priority number is the product of occurrence, severity and detectability scores. <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156" title="Risk analysis and failure modes in radiation therapy">TG-100</a> describes it as a relative ranking of the risk associated with an undetected failure mode. <sup><a href="#source-4" aria-label="Reference 4">[4]</a></sup></p>
+<p>The supplied regulation sets separate medical-event criteria for permanent implant brachytherapy. For other administrations, the applicable dose and deviation criteria must be read together with the type of event. <sup><a href="#source-5" aria-label="Reference 5">[5]</a></sup></p>
 <p><strong>Read alongside</strong> <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156">AAPM TG-100, Risk Analysis Methods for Radiation Therapy Quality Management</a></p>
 <h3 id="5-3-hdr-shielding-principles">5.3 HDR shielding principles</h3>
-<ul>
-<li>Shielding design starts with the room layout, source travel range, workload, treatment time, occupancy, distance to occupied locations, neighboring area classification, and the applicable dose-design goals.</li>
-<li>Unlike a fixed radiotherapy beam, an HDR source may travel through a variety of dwell positions, so the design must evaluate the credible positions and directions that could send radiation toward each barrier.</li>
-<li>Include primary radiation, leakage, scatter, penetrations, and the source’s decay over the workload period.</li>
-<li>Barrier transmission and material data should follow the selected shielding methodology and current report.</li>
-<li>A simplified inverse-square relationship helps explain why distance matters: unshielded dose rate falls approximately as 1/r² for a point source in free space.</li>
-<li>Barrier attenuation then reduces transmission according to the material and beam quality.</li>
-<li>This relation is not a room-design calculation by itself.</li>
-<li>Use NCRP shielding methodology and a qualified shielding designer; verify the completed installation with a radiation survey and document assumptions and occupancy.</li>
-</ul>
+<p>In the supplied HDR example, required barrier transmission is proportional to the design goal and the square of the source-to-point distance, and inversely proportional to weekly workload and occupancy. The workload depends on source activity and treatment time. <sup><a href="#source-6" aria-label="Reference 6">[6]</a></sup></p>
+<p>The lecture example uses a 10 Ci iridium-192 source and 250 minutes of treatment per week. With a weekly workload of 19.2 cGy at 1 m, a point 2 m away, full occupancy and a design goal of 0.04 cGy per week, the required transmission is approximately 0.008. <sup><a href="#source-7" aria-label="Reference 7">[7]</a></sup></p>
 <p><strong>Read alongside</strong> <a href="https://ncrponline.org/wp-content/themes/ncrp/PDFs/Rept_151_Press_Release.pdf">NCRP Report 151</a> · <a href="https://www.ecfr.gov/current/title-10/chapter-I/part-20">10 CFR Part 20</a></p>
 <p><a href="../week-03/">← Prostate HDR and LDR and Ultrasound QA</a> · <a href="../">All study topics</a> · <a href="../week-05/">Interstitial GYN, MRI, and EQD2 →</a></p>
 <h3 id="detailed-references">5.4 Detailed references and practicum</h3>
@@ -3229,11 +3204,7 @@
 <li><a href="../../5.10.%20Radiation%20Safety/#hdr-shielding">5.10 HDR Shielding</a></li>
 </ul>
 <h2 id="radiation-safety-summary">6 Radiation Safety Summary</h2>
-<ul>
-<li><strong>Exchange:</strong> Compare source strength at a common reference time and reconcile independent measurements with machine and planning records.</li>
-<li><strong>Shielding:</strong> Specify the source positions, workload, distance, occupancy, dose design goal and material before interpreting transmission.</li>
-<li><strong>Study example:</strong> <a href="../../5.10.%20Radiation%20Safety/#hdr-shielding">HDR shielding and worked example</a>.</li>
-</ul>
+<p>A new HDR source has a manufacturer’s air-kerma strength and a calibration reference time. The physicist independently measures the source strength. Values measured at different times must refer to the same time for comparison. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></p>
 <h2 id="study-resources">7 Study Resources</h2>
 <ul>
 <li><a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a></li>
@@ -3241,6 +3212,12 @@
 <h2 id="chapter-citations">References</h2>
 <ol class="chapter-references-list">
 <li id="source-1">R5 Reading Notes, slide 70</li>
+<li id="source-2"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">AAPM MPPG 13.a Part A, §7.2, PDF pp. 11–12</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-1-mppg13-a-hdr-brachytherapy-part-a.pdf#page=11">AAPM MPPG 13.a Part A, Table 4, PDF p. 11</a></li>
+<li id="source-4"><a href="/assets/brachy-readings/week-8-tg-100-risk-analysis-methods.pdf#page=13">AAPM TG-100, risk priority number, PDF p. 13</a></li>
+<li id="source-5"><a href="https://www.ecfr.gov/current/title-10/section-35.3045">10 CFR § 35.3045</a> · 10 CFR Part 35 (up to date as of 6-14-2024).pdf · PDF page 72</li>
+<li id="source-6"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=59">McGill, Radiation Oncology Shielding, HDR brachytherapy, PDF pp. 59–60</a></li>
+<li id="source-7"><a href="/assets/brachy-readings/mcgill-radonc-shielding-shielding-2-final.pdf#page=62">McGill, Radiation Oncology Shielding, HDR worked example, PDF pp. 62–64</a></li>
 </ol>
 
 

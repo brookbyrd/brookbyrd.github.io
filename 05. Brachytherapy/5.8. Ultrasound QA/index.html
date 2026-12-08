@@ -3070,9 +3070,6 @@
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
 <h2 id="topic">1 Topic</h2>
-<ul>
-<li>Explain how TRUS image geometry, volume accuracy, and needle-grid alignment affect prostate planning.</li>
-</ul>
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a aria-label="Enlarge Ultrasound QA phantom" href="/assets/brachy-study/tg128-fig3.png"><img alt="Ultrasound QA phantom" loading="lazy" src="/assets/brachy-study/tg128-fig3.png"/></a></figure>
 
 <h2 id="readings">2 Readings</h2>
@@ -3087,56 +3084,10 @@
 <li><strong>Related references</strong> Compare the published <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">TG-128 phantom and setup Figures 2–3, measurement Figures 8–12, and Table II</a>.</li>
 </ul>
 <h3 id="ultrasound-image-formation-and-qa">4.1 Ultrasound image formation and QA</h3>
-<ul>
-<li>Ultrasound images result from transmitted pulses and echoes at tissue boundaries.</li>
-<li>Acoustic impedance is Z = density × speed of sound.</li>
-<li>Reflection is stronger when adjacent tissues have different impedances.</li>
-<li>In soft tissue, systems commonly assume a sound speed near 1540 m/s; the assumption can produce range error when actual tissue properties differ.</li>
-<li>Higher frequency generally improves spatial resolution but reduces penetration.</li>
-<li><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117" title="QA of prostate brachytherapy ultrasound systems">TG-128</a> describes QA for prostate brachytherapy ultrasound systems.</li>
-<li>Tests should be performed in the clinical configuration and include image uniformity/grayscale, penetration depth, axial and lateral resolution, distance and area/volume accuracy, probe characterization, grid alignment, and needle visibility.</li>
-<li>A physical needle or a suitable phantom test can reveal misregistration between the electronic grid and the actual needle path.</li>
-<li>Artifacts such as reverberation or ringdown around needles can obscure the needle tip or distort apparent anatomy.</li>
-<li>
-<p>The imaging QA program is useful only if its results are tied to an action: identify the affected probe or system, determine whether data transfer or planning is affected, document the deviation, and obtain physicist approval before clinical use.</p>
-</li>
-<li>
-<p><strong>Read alongside</strong> <a href="https://aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Prostate Brachytherapy Ultrasound QA</a></p>
-</li>
-</ul>
+<p><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117" title="QA of prostate brachytherapy ultrasound systems">TG-128</a> separates image quality from geometric accuracy. Its test set includes depth of penetration, resolution, distance, area and volume measurements, template-to-grid alignment, and consistency with the treatment planning system. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></p>
+<p>Higher-frequency ultrasound is attenuated more strongly in tissue, limiting visibility at depth. Depth of penetration and spatial resolution therefore test different properties of the imaging system. <sup><a href="#source-3" aria-label="Reference 3">[3]</a></sup></p>
 <h3 id="tg-128-test-groups">4.2 <a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117" title="QA of prostate brachytherapy ultrasound systems">TG-128</a> test groups</h3>
-<table>
-<thead>
-<tr>
-<th>Test group</th>
-<th>What to compare</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Image quality</td>
-<td>Grayscale visibility, penetration depth and axial/lateral resolution</td>
-</tr>
-<tr>
-<td>Measurement accuracy</td>
-<td>Known phantom distances, areas and volumes versus displayed measurements</td>
-</tr>
-<tr>
-<td>Template alignment</td>
-<td>Physical needle trajectories versus the electronic grid</td>
-</tr>
-<tr>
-<td>Planning-system transfer</td>
-<td>Geometry and volume consistency after transfer</td>
-</tr>
-</tbody>
-</table>
-<ul>
-<li><strong><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117" title="QA of prostate brachytherapy ultrasound systems">TG-128</a> Table II:</strong> Distinguish periodic probe and grid tests from acceptance checks of the treatment-planning system. Read the test-specific action levels and setup in the original table.</li>
-<li><strong>Teaching sequence:</strong> Confirm the probe and phantom configuration, record the baseline and compare measurements, then repeat the test after a suspected setup error.</li>
-<li><strong>Failure mode:</strong> A shifted grid can lead to correct-looking contour measurements with incorrect predicted needle coordinates.</li>
-</ul>
-<hr />
+<p><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117" title="QA of prostate brachytherapy ultrasound systems">TG-128</a> separates image quality from geometric accuracy. Its test set includes depth of penetration, resolution, distance, area and volume measurements, template-to-grid alignment, and consistency with the treatment planning system. <sup><a href="#source-2" aria-label="Reference 2">[2]</a></sup></p>
 <h2 id="study-resources">5 Study Resources</h2>
 <ul>
 <li><a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a></li>
@@ -3144,6 +3095,8 @@
 <h2 id="chapter-citations">References</h2>
 <ol class="chapter-references-list">
 <li id="source-1"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a></li>
+<li id="source-2"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=1">AAPM TG-128, ultrasound QA for prostate brachytherapy, PDF p. 1</a></li>
+<li id="source-3"><a href="/assets/brachy-readings/week-4-tg-128-qa-for-prostate-brachytherapy-ultrasound.pdf#page=3">AAPM TG-128, ultrasound imaging physics, PDF p. 3</a></li>
 </ol>
 
 
