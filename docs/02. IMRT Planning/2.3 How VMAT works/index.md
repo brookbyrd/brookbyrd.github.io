@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Arc geometry and isodose distribution</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. How VMAT Works { #1-topic }
@@ -33,28 +32,21 @@ Compare final dose, aperture size, modulation, and delivery QA results. Extra mo
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/2-3-how-vmat-works-dd61eb.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-50 — Multileaf collimation](https://www.aapm.org/pubs/reports/detail.asp?docid=71)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-119 — IMRT commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=112)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Trace two adjacent control points on a teaching plan. Explain how recorded aperture and monitor-unit differences affect delivery.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why does a sharp fluence change over a small angular interval pose a problem?</summary>
-<p>Limited leaf travel and the time between control points restrict how much the aperture can change.</p>
-</details>
-
-<details><summary>Which parameters describe two successive VMAT control points?</summary><p>An arc is represented by a sequence of gantry angles with planned apertures and cumulative monitor units.</p></details>
-
-<details><summary>Why can increasing gantry speed constrain the aperture change between control points?</summary><p>Leaf motion, dose rate, and gantry speed constrain how quickly fluence can change. The system coordinates the variables within its available delivery range.</p></details>
+[VMAT Quiz](/02.%20IMRT%20Planning/QUIZZES/VMAT%20Quiz.pptx)

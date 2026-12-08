@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Prescription isodose and target geometry</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. SBRT Planning { #1-topic }
@@ -33,28 +31,17 @@ Check geometry, small-aperture modeling, and plan transfer. Verify that immobili
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/2-7-sbrt-planning-e7358f.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-101 — Stereotactic body radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=102)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-155 — Small-field dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=217)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Compare two teaching plans with similar target coverage and different dose falloff. Identify which dose displays and protocol metrics distinguish them.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why can a plan with good conformity still have poor intermediate dose falloff?</summary>
-<p>Conformity describes agreement near a selected dose level. It does not characterize the full distribution at lower dose levels.</p>
-</details>
-
-<details><summary>What must be established before an external surrogate is used to monitor an SBRT target?</summary><p>Establish how motion was assessed, what the imaging surrogate represents, and what verification is needed before and during treatment.</p></details>
-
-<details><summary>Coverage meets the protocol objective. Which spatial features still need evaluation?</summary><p>Review coverage, conformity, dose falloff, and nearby organ metrics with the applicable protocol. Inspect hotspot location in the spatial distribution.</p></details>

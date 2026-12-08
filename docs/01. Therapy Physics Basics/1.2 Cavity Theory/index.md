@@ -1,5 +1,7 @@
 # Cavity Theory
 
+<a download href="/assets/chapter-references/cavity-theory-b18092.ris">Download reference library (.ris)</a>
+
 ## Content Outline
 
 <ol class="chapter-outline" style="list-style:none" role="list">
@@ -25,7 +27,6 @@
 <li><a href="#spencer-attix">11.7 Spencer-Attix</a></li>
 <li><a href="#burlin">11.8 Burlin</a></li>
 <li><a href="#large-cavity">11.9 Large Cavity</a></li>
-<li><a href="#chapter-practice">12 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -544,11 +545,3 @@ Applications include:
 Cavity theory provides the mathematical bridge between ionization measured inside a detector cavity and absorbed dose in the surrounding medium. Modern clinical dosimetry, including TG-51, relies primarily on **Spencer-Attix cavity theory**, which extends the original Bragg-Gray framework to better describe real electron transport.
 
 *Further reading: [IAEA Radiation Oncology Physics handbook, Chapters 1–2](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf).*
-
-## 12 ABR-style practice questions { #chapter-practice }
-
-<details><summary>What quantity does an ion chamber measure directly?</summary><p>It collects charge from ionization in the gas. Converting that reading to dose in the surrounding medium requires a dosimetric relationship.</p></details>
-
-<details><summary>Why must a Bragg–Gray cavity be small relative to electron ranges?</summary><p>The cavity should sample the charged-particle fluence without appreciably disturbing it.</p></details>
-
-<details><summary>What relates cavity dose to medium dose in Bragg–Gray theory?</summary><p>The fluence-averaged mass collision stopping-power ratio of medium to cavity.</p></details>

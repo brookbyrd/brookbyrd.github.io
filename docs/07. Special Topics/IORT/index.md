@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Electron IORT applicator docking</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Intraoperative Radiation Therapy { #1-topic }
@@ -33,28 +31,17 @@ Measure output and depth-dose behavior for applicable configurations. Verify tra
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/7-3-intraoperative-radiation-therapy-c87a23.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-72 — Intraoperative radiation therapy using mobile electron accelerators](https://www.aapm.org/pubs/reports/detail.asp?docid=93)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [Breast APBI, IORT, and surface brachytherapy](/05.%20Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/week-06/)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Sketch a teaching applicator and identify the geometry and dosimetry inputs that require verification in the operating room.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why does an applicator air gap matter?</summary>
-<p>It changes the relationship between the source or beam exit and the tissue surface, potentially changing both dose level and coverage.</p>
-</details>
-
-<details><summary>Which physical characteristics should be recorded when comparing electron and low-energy X-ray IORT?</summary><p>Compare electron IORT and low-energy X-ray approaches. Applicator geometry, beam energy, and the presence of air gaps affect the dose distribution.</p></details>
-
-<details><summary>Which team checks connect applicator selection to delivery in the operating room?</summary><p>Coordinate applicator selection, setup verification, dosimetry, and documentation with the operating-room team.</p></details>

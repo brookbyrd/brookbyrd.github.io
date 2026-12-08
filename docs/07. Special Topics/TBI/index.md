@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Stationary total-body irradiation geometries</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Total Body Irradiation { #1-topic }
@@ -33,28 +32,21 @@ Use an end-to-end rehearsal to confirm positioning, field coverage, shielding al
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/7-1-total-body-irradiation-d2ef15.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-29 — Total and half-body photon irradiation](https://www.aapm.org/pubs/reports/detail.asp?docid=16)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-106 — Accelerator beam data commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=106)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Sketch a teaching setup and label the relevant measurement distances, body-thickness stations, and points for in-vivo verification.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why can a reference-geometry beam profile be insufficient for an extended-distance treatment?</summary>
-<p>The treatment geometry changes projected field size and the contribution of scatter. An extended-distance technique needs its own validation.</p>
-</details>
-
-<details><summary>Why verify output and uniformity at the extended treatment distance?</summary><p>Typical arrangements use a large field and extended distance. Output, field uniformity, and patient positioning require validation in the intended geometry.</p></details>
-
-<details><summary>How can variation in patient thickness affect compensation during TBI?</summary><p>Varying body thickness affects dose. Evaluate compensators and any organ shielding with the measurement or calculation method commissioned for the setup.</p></details>
+[QUIZ 9-TG-29 (TBI) and TG-30 (TSET) quiz](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%209-TG-29%20%28TBI%29%20and%20TG-30%20%28TSET%29%20quiz.pptx)

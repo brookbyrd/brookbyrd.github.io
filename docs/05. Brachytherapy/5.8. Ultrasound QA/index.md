@@ -11,7 +11,6 @@
 <li><a href="#ultrasound-image-formation-and-qa">4.1 Ultrasound image formation and QA</a></li>
 <li><a href="#tg-128-test-groups">4.2 TG-128 test groups</a></li>
 <li><a href="#study-resources">5 Study Resources</a></li>
-<li><a href="#chapter-practice">6 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -32,6 +31,8 @@
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Ultrasound QA phantom</strong> The schematic identifies the test objects used to measure image geometry and resolution. <small><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=117">AAPM TG-128, Figure 3, PDF p. 4</a>.</small></figcaption><a aria-label="Enlarge Ultrasound QA phantom" href="/assets/brachy-study/tg128-fig3.png"><img alt="Ultrasound QA phantom" loading="lazy" src="/assets/brachy-study/tg128-fig3.png"/></a></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-8-ultrasound-qa-91ecba.ris">Download reference library (.ris)</a>
 1. [AAPM TG-128 prostate ultrasound QA](https://aapm.org/pubs/reports/detail.asp?docid=117)
 1. [ABS TRUS-guided permanent prostate implants](https://doi.org/10.1016/j.brachy.2011.07.005)
 1. [AAPM TG-64 — Permanent prostate seed implant physics](https://www.aapm.org/pubs/reports/detail.asp?docid=67)
@@ -40,9 +41,11 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. For the prostate practicum, review TRUS acquisition and template registration in a supervised or training case.
-1. Use a QA phantom or sample QA record to compare axial and lateral distances, volume, and grid alignment. Include the transfer to the planning system.
 
+- US Lab
+- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare the published [TG-128 phantom and setup Figures 2–3, measurement Figures 8–12, and Table II](https://www.aapm.org/pubs/reports/detail.asp?docid=117).
@@ -80,12 +83,3 @@
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 6 ABR-style practice questions { #chapter-practice }
-
-<details><summary>How does increasing ultrasound frequency change the resolution–penetration trade-off?</summary><p>Higher frequency generally improves spatial resolution and reduces penetration.</p></details>
-
-<details><summary>How could the electronic grid be shifted while a phantom distance measurement still passes?</summary><p>A distance check measures image scale. A template test compares the physical needle path with its displayed location.</p></details>
-
-<div data-prompt><p><strong>3. If ultrasound distance measurements pass, which separate TG-128 test checks whether the needle template corresponds to the displayed grid?</strong></p><details><summary>Show answer and source</summary><p>Needle-template/electronic-grid alignment. Correct image scale alone does not establish registration of the physical template to the displayed grid.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-4-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-3.png" alt="Source excerpt from AAPM TG-128 · Prostate ultrasound QA, PDF p. 1"></a></figure></details></div>

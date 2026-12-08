@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Robotic linac beam delivery</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. CyberKnife { #1-topic }
@@ -33,28 +31,17 @@ Evaluate imaging, robot positioning, collimation, and tracking with end-to-end m
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/9-5-cyberknife-42edc8.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-135 — Robotic radiosurgery QA](https://www.aapm.org/pubs/reports/detail.asp?docid=120)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-155 — Small-field dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=217)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Compare static and moving phantom tests. List what each isolates and which error sources require the moving test.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>What can a static test miss in a tracked treatment?</summary>
-<p>It cannot characterize errors from surrogate correlation, timing, or changes in motion.</p>
-</details>
-
-<details><summary>Why does a change from cone to MLC collimation require new validation?</summary><p>A robot positions a compact linac for noncoplanar beam delivery. Cone, variable-aperture, and MLC configurations require their own commissioning data.</p></details>
-
-<details><summary>Under what condition can accurate surrogate tracking still mislocalize the target?</summary><p>Choose a tracking method with a validated anatomical or surrogate target. Consider conditions in which the surrogate can decouple from the target.</p></details>

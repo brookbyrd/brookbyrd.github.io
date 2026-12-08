@@ -16,7 +16,7 @@
 <li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
+<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -35,6 +35,8 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/source-exchange-qa-risk-analysis-and-shielding-9835ce.ris">Download reference library (.ris)</a>
 - [AAPM MPPG 13.a Part A — Current HDR afterloader QA, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 - [AAPM TG-56 — Brachytherapy physics code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=58)
 - [AAPM TG-59 — HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
@@ -87,11 +89,11 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Work through one source exchange with a qualified supervisor or use a complete simulation.
-1. Reconcile the certificate and independent well-chamber result at the same time point. Record the insert, source position, calibration coefficient, corrections, and result.
-1. Review the planning and console records plus the post-exchange QA checks before the simulated release to clinical use.
-1. Analyze two HDR failure modes and propose controls, then work through the illustrative HDR shielding example.
 
+- Complete TG-43 1D and 2D calculation exercises
+- Perform one source exchange (this will happen at some point during the rotation, not necessarily this week)
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -150,24 +152,13 @@ Explain how source-strength measurement, workflow failure analysis, and shieldin
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
+- <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 ABR-style practice questions { #chapter-practice }
+## 8 Source questions and exercises { #chapter-practice }
 
+<div data-prompt><p class="card-context">From exposure to TG-43</p><h3>What was wrong with the old way?</h3><details><summary>Show answer</summary><p>The old way is based on exposure (measured in air) What we care about is dose (in tissue)</p></details><p class="card-source"><small>R5 Reading Notes, slide 85</small></p></div>
+<div data-prompt><p class="card-context">TG 43 – Geometry Function, G</p><h3>Why is this separate from g or F?</h3><details><summary>Show answer</summary><p>So we can interpolate more accurately</p></details><p class="card-source"><small>R5 Reading Notes, slide 96</small></p></div>
+<div data-prompt><p class="card-context">TG 43</p><h3>When do you use 1D vs 2D?</h3><details><summary>Show answer</summary><p>2D when you know the source orientation during the delivery of the dose (in HDR, the source has a fixed orientation during the entire dose delivery) 1D when you don’t know the source orientation. (In prostate seed implants, the seed orientation at time of placement is known, but the seeds move around over the delivery time (months))</p></details><p class="card-source"><small>R5 Reading Notes, slide 101</small></p></div>
+<div data-prompt><p class="card-context">TG 43: Consensus data</p><h3>What is consensus data?</h3><details><summary>Show answer</summary><p>Averages of measurement and Monte Carlo data published in the literature</p></details><p class="card-source"><small>R5 Reading Notes, slide 102</small></p></div>
 
-<details markdown="1">
-<summary>1. Why compare the certificate and the well-chamber measurement at the same reference time?</summary>
-
-- **Answer** The source strength changes with decay. If two accurate values refer to different times, their difference can be mistaken for an assay or equipment error.
-
-</details>
-
-<details markdown="1">
-<summary>2. If occupancy doubles with everything else fixed, what happens to allowable barrier transmission in the illustrative model?</summary>
-
-- **Answer** It halves because the projected dose to an occupant is proportional to occupancy and transmission. This result concerns the simple training model, before choosing material thickness.
-
-</details>
-
-
-<div data-prompt><p><strong>3. Which effects belong to the TG-43 radial dose function, and which geometric effect is accounted for separately?</strong></p><details><summary>Show answer and source</summary><p>The radial dose function accounts for attenuation and scatter. Geometric falloff is handled by the geometry function.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 93</a> · <a href="/assets/brachy-study/review/5-2-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-1.png" alt="Source excerpt from R5 Reading Notes, slide 93"></a></figure></details></div>
+[QUIZ 8- TG43_TG186_Dose_Algorithms](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%208-%20TG43_TG186_Dose_Algorithms.pdf)

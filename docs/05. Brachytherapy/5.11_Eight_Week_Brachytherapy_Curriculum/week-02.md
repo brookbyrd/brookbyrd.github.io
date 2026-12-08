@@ -17,7 +17,6 @@
 <li><a href="#detailed-references">5.5 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -33,9 +32,11 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35, “Point A and Point B”</a></small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small>R5 Reading Notes, slide 35, “Point A and Point B”</small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/cervical-and-advanced-gyn-brachytherapy-5f5c97.ris">Download reference library (.ris)</a>
 - [ABS cervical brachytherapy Part I — General principles](https://pubmed.ncbi.nlm.nih.gov/22265436/)
 - [ABS cervical brachytherapy Part II — HDR](https://pubmed.ncbi.nlm.nih.gov/22265437/)
 - Varian Ring & Tandem planning technical bulletin CTB-BV-345A — supplied equipment-specific reading
@@ -60,9 +61,10 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Plan one tandem-and-ring, one tandem-and-ovoid, and one Vienna-style hybrid intracavitary/interstitial training case.
-1. Compare target and OAR DVHs and verify the channel map.
 
+- Plan 2 Syed or Kelowna library cases
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -122,24 +124,3 @@ Connect cervical applicator geometry to target coverage, organ-at-risk sparing, 
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 8 ABR-style practice questions { #chapter-practice }
-
-
-<details markdown="1">
-<summary>1. What geometric limitation can a hybrid applicator address?</summary>
-
-- **Answer** An intracavitary source arrangement has limited lateral reach. Added interstitial channels change the positions from which dose is delivered, making it possible to shape coverage around an asymmetric target.
-
-</details>
-
-<details markdown="1">
-<summary>2. Can two plans with the same Point A dose have different HR-CTV D90 values? Why?</summary>
-
-- **Answer** Yes. Point A reports dose at a geometric reference point. D90 depends on a contoured volume and its spatial relationship to the dose distribution.
-
-</details>
-
-
-<div data-prompt><p><strong>3. How do the geometric references for Manchester points A and B differ in the supplied diagram?</strong></p><details><summary>Show answer and source</summary><p>Point A is defined relative to the applicator, 2 cm lateral at the indicated level. Point B is 5 cm lateral to the patient midline at that level.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35</a> · <a href="/assets/brachy-study/review/5-3-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-1.png" alt="Source excerpt from R5 Reading Notes, slide 35"></a></figure></details></div>

@@ -15,7 +15,6 @@
 <li><a href="#cfr-source-excerpts">6 10 CFR source excerpts</a></li>
 <li><a href="#cfr-35-643">6.1 §35.643 Remote afterloader periodic spot checks</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -36,6 +35,8 @@
 <figure class="source-table" id="source-figure"><figcaption><strong>1.1 Afterloader QA</strong><br/>Use the frequency column to distinguish daily tests from source-exchange and after-service checks.</figcaption><a aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 4" href="/assets/brachy-study/mppg13a-t4.png"><img alt="Afterloader QA, Table 4 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)" loading="lazy" src="/assets/brachy-study/mppg13a-t4.png"/></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 4, p. 10. <a href="/assets/brachy-study/mppg13a-t4.png">View full size</a></p></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-2-brachy-qa-078706.ris">Download reference library (.ris)</a>
 1. [AAPM MPPG 13.a Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 1. [AAPM TG-59](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
@@ -47,10 +48,11 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. Observe one supervised daily HDR QA session or use an equivalent afterloader simulation.
-1. Repeat the daily QA checklist independently in a supervised or simulated setting. Record what each check measures, the result, and the expected follow-up for a failed check.
-1. Propose two HDR workflow failures. Assign severity, occurrence, and detectability scores in a training FMEA and identify a control for each.
 
+- Plan 1-2 library vaginal cylinder cases.
+- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [MPPG 13.a Part A, Table 4 and §7.1](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and the workflow in [Part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/).
@@ -115,12 +117,3 @@
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 8 ABR-style practice questions { #chapter-practice }
-
-<div data-prompt><p><strong>1. In the source-exchange workflow shown in the notes, what measurement uses film?</strong></p><details><summary>Show answer and source</summary><p>The positional accuracy check. The workflow uses film to record the source position.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-1-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-1.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. What recommended and required tolerances does MPPG 13.a Table 4 give for source positioning accuracy?</strong></p><details><summary>Show answer and source</summary><p>The recommended tolerance is 1 mm and the required tolerance is 2 mm. The table lists testing on treatment days and at source exchange.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A, PDF p. 11</a> · <a href="/assets/brachy-study/review/5-1-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-2.png" alt="Source excerpt from AAPM MPPG 13.a · HDR brachytherapy, Part A, PDF p. 11"></a></figure></details></div>
-
-<details><summary>How do timer accuracy and timer linearity test different properties?</summary><p>Accuracy compares delivered and programmed time. Linearity checks proportionality across a range of programmed times.</p></details>

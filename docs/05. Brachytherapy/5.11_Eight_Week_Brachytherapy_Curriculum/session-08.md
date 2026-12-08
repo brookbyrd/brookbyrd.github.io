@@ -32,23 +32,27 @@
 
 ## Required Readings { #essential-readings }
 
-- [Powerpoint: McGill HDR Shielding_2_final](https://drive.google.com/file/d/1P5lrPjApBlL_Yq_UenPgipW1SvJWL7GB/view?usp=drivesdk)
-- [TG 100](https://drive.google.com/file/d/1pU35T10LerPNkHXt8HScvgkcNN-3saZJ/view?usp=drivesdk)
-- [Brachytherapy events powerpoint](https://docs.google.com/presentation/d/1aekhlBR4kOpRuFN-3dgY4d4MYxxPvKAL/edit?usp=drivesdk&ouid=100627622470360684241&rtpof=true&sd=true)
-- [Brachy events – Fact sheet from US NRC](https://drive.google.com/file/d/11IjraGT8FPtdJMEkQURh2mGuiW7eeqsl/view?usp=drivesdk)
+<a download href="/assets/chapter-references/5-8-hdr-shielding-program-safeguards-fmea-and-brachytherapy-plan-checks-749470.ris">Download reference library (.ris)</a>
+
+- Powerpoint: McGill HDR Shielding_2_final
+- TG 100
+- Brachytherapy events powerpoint
+- Brachy events – Fact sheet from US NRC
 
 ## Recommended Readings { #additional-readings }
 
-- [McGinley Shielding Techniques for Rad Onc Facilities (Ch8)](https://drive.google.com/file/d/1FWay9Eb1NVLdwzE-Bi8em_PSYfUg7oVp/view?usp=drivesdk)
-- [NCRP 151](https://drive.google.com/file/d/1RK7t2yvkHC7KwajCMSi-qKEnW8quLcWO/view?usp=drivesdk)
+- McGinley Shielding Techniques for Rad Onc Facilities (Ch8)
+- NCRP 151
 - NCRP 49
-- [AAPM TG-275 — physics plan and chart review, brachytherapy section](https://drive.google.com/file/d/1RnUuLWjaq7cRK1k1DZ488SUoV90wRAsr/view?usp=drivesdk)
+- AAPM TG-275 — physics plan and chart review, brachytherapy section
 
 ## Suggested Practicum: { #practicum }
 
 - Complete the problems listed in “Brachy Shielding Problems” powerpoint.
-
 - Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
+
 
 <span id="study-notes"></span>
 
@@ -56,7 +60,7 @@
 
 State workload, source position, distance, occupancy, barrier material and design goal for each occupied location in the assigned problems.
 
-<figure class="chapter-figure" id="figure-r5-128"><figcaption><strong>1.1 Primary and secondary barrier terminology.</strong> Read the classification of primary radiation, leakage and scatter before working through the shielding exercise. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 128</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-128.png" aria-label="Enlarge Primary and secondary barrier terminology"><img src="/assets/brachy-study/slide-figures/r5-128.png" loading="lazy" alt="Primary and secondary barrier terminology"></a></figure>
+<figure class="chapter-figure" id="figure-r5-128"><figcaption><strong>1.1 Primary and secondary barrier terminology.</strong> Read the classification of primary radiation, leakage and scatter before working through the shielding exercise. <small>R5 Reading Notes, slide 128. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-128.png" aria-label="Enlarge Primary and secondary barrier terminology"><img src="/assets/brachy-study/slide-figures/r5-128.png" loading="lazy" alt="Primary and secondary barrier terminology"></a></figure>
 
 
 <details markdown="1">
@@ -144,36 +148,36 @@ For each failure mode, specify an independent input, a check, the point in the w
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>Organize brachytherapy QA around source strength, applicator geometry, treatment planning and the transfer of information into delivery.</td><td><details><summary>Practice task</summary>Trace one mock implant from source assay to plan and treatment record. Identify the independent evidence that verifies the source strength and the evidence that verifies the correct physical applicator.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>Connect the written prescription, reconstruction, source-path connections, treatment delivery and post-treatment checks in an HDR workflow.</td><td><details><summary>Practice task</summary>For a mock plan with two channels transposed, show where a comparison of the physical connections to an independent channel map would reveal the problem, even with a correct total treatment time.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156">TG-100</a></th><td>Use a process map to identify failure modes, then distinguish their causes, effects, likelihood and ability to escape detection.</td><td><details><summary>Practice task</summary>Map a catheter-labeling error from simulation to connection. Propose one preventive control and one independent detection step, then explain which risk factor each changes.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=198">TG-275</a></th><td>Use the report’s gynecologic HDR review to prioritize checks that can detect high-risk errors before treatment.</td><td><details><summary>Practice task</summary>Given a mock GYN plan, its written directive and an independent insertion diagram, demonstrate checks of prescription and channel correspondence. Explain which mismatch would escape a review confined to the dose distribution.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Describe the radiation safety officer’s authority and responsibilities in a medical program’s incident response.</td><td><details><summary>Practice task</summary>For a simulated source incident, distinguish immediate protective actions under the facility procedure from the RSO’s subsequent investigation and review of applicable reporting requirements.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Identify when imaging verifies an implant during an HDR course.</td><td><details><summary>Practice task</summary>Find one treatment site and name the failure that a verification image could detect. See Table 1.</details></td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=58">TG-56</a></th><td>Organize brachytherapy QA around source strength, applicator geometry, treatment planning and the transfer of information into delivery.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=60">TG-59</a></th><td>Connect the written prescription, reconstruction, source-path connections, treatment delivery and post-treatment checks in an HDR workflow.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=156">TG-100</a></th><td>Use a process map to identify failure modes, then distinguish their causes, effects, likelihood and ability to escape detection.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=198">TG-275</a></th><td>Use the report’s gynecologic HDR review to prioritize checks that can detect high-risk errors before treatment.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=133">TG-160</a></th><td>Describe the radiation safety officer’s authority and responsibilities in a medical program’s incident response.</td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Identify when imaging verifies an implant during an HDR course.</td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
 **Assigned to this chapter**
 
 <ul>
-<li><a href="https://drive.google.com/file/d/19fTavyzf7ZILn9av5magDlL4vJ7GpTSO/view?usp=drivesdk" title="Week 8 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf">49 CFR Part 173, Subpart I · Class 7 radioactive materials (2023 copy)</a> <small>(PDF)</small></li>
-<li><a href="https://docs.google.com/presentation/d/1aekhlBR4kOpRuFN-3dgY4d4MYxxPvKAL/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="Week 8 - Brachytherapy Events.pptx">Brachytherapy events</a> <small>(PPTX)</small></li>
-<li><a href="https://docs.google.com/presentation/d/1W_GT40q0_ZE05y3VAeTL1SuVtOk1AN3g/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="Week 8 - Brachy shielding problems.pptx">Brachytherapy shielding problems</a> <small>(PPTX)</small></li>
-<li><a href="https://drive.google.com/file/d/1FWay9Eb1NVLdwzE-Bi8em_PSYfUg7oVp/view?usp=drivesdk" title="Week 8 - McGinley - Shielding Techniques for Radiation Oncology Facilitites.pdf">McGinley · Shielding Techniques for Radiation Oncology Facilities</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1RK7t2yvkHC7KwajCMSi-qKEnW8quLcWO/view?usp=drivesdk" title="Week 8 - NCRP Report No. 151.pdf">NCRP Report 151 · Structural shielding design</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1UHNFIoA_q5uKnwCkYm7dlD6xPaX347YH/view?usp=drivesdk" title="Week 8 - TG100 - 2-FMEA_Guide.pdf">TG-100 · FMEA guide</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1pU35T10LerPNkHXt8HScvgkcNN-3saZJ/view?usp=drivesdk" title="Week 8 - TG-100 Risk Analysis Methods.pdf">TG-100 · Risk analysis methods</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1RnUuLWjaq7cRK1k1DZ488SUoV90wRAsr/view?usp=drivesdk" title="Week 8 - TG-275 chart checks.pdf">TG-275 · Physics plan and chart review</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/11IjraGT8FPtdJMEkQURh2mGuiW7eeqsl/view?usp=drivesdk" title="Week 8 - Brachy Events - Fact Sheet from US NRC.pdf">U.S. NRC · Brachytherapy events fact sheet</a> <small>(PDF)</small></li>
+<li><a href="https://www.ecfr.gov/current/title-49/part-173" title="Week 8 - 49 CFR Part 173 Subpart I (up to date as of 12-07-2023).pdf">49 CFR Part 173, Subpart I · Class 7 radioactive materials (2023 copy)</a> <small>(PDF)</small></li>
+<li>Brachytherapy events <small>(PPTX)</small></li>
+<li>Brachytherapy shielding problems <small>(PPTX)</small></li>
+<li>McGinley · Shielding Techniques for Radiation Oncology Facilities <small>(PDF)</small></li>
+<li>NCRP Report 151 · Structural shielding design <small>(PDF)</small></li>
+<li>TG-100 · FMEA guide <small>(PDF)</small></li>
+<li>TG-100 · Risk analysis methods <small>(PDF)</small></li>
+<li>TG-275 · Physics plan and chart review <small>(PDF)</small></li>
+<li>U.S. NRC · Brachytherapy events fact sheet <small>(PDF)</small></li>
 </ul>
 
 **Supporting files**
 
 <ul>
-<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
-<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan · Treatment planning</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1P5lrPjApBlL_Yq_UenPgipW1SvJWL7GB/view?usp=drivesdk" title="McGill RadOnc Shielding - shielding_2_final.pdf">McGill · Radiation oncology shielding</a> <small>(PDF)</small></li>
-<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+<li>HDR library cases <small>(XLSX)</small></li>
+<li>Khan · Treatment planning <small>(PDF)</small></li>
+<li>McGill · Radiation oncology shielding <small>(PDF)</small></li>
+<li>Sample brachytherapy case log <small>(XLSX)</small></li>
 </ul>
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (9)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy</a><small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li><a href="https://drive.google.com/file/d/11C8mBTrIsUF0Ez5M4liIWeZ3dlz69CtC/view?usp=drivesdk">AAPM MPPG 13.a · HDR brachytherapy, Part A</a><small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li><a href="https://drive.google.com/file/d/17KaQBG9Mcpk7hP-aYO2JC-DT004tW3Vs/view?usp=drivesdk">AAPM TG-59 · HDR treatment delivery</a><small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li><a href="https://drive.google.com/file/d/1jSeGDnhFQYGz6894ysRQpqdW8bfFIxFB/view?usp=drivesdk">AAPM TG-56 · Brachytherapy physics practice</a><small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li><a href="https://drive.google.com/file/d/1TpYWB6yFX9PTY1RsyWXgZjaSkwkPQPFx/view?usp=drivesdk">AAPM TG-160 · Radiation safety officer qualifications</a><small>TG 160 - RSO qualifications.pdf</small></li><li><a href="https://drive.google.com/file/d/1Bl73hLpzIhuQ3LrGe1BzpiYnmObPklak/view?usp=drivesdk">Megan’s notes · NRC Regulations</a><small>NRC Regulations.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li><li><a href="https://docs.google.com/presentation/d/1tzAWaP-2uxy3fVay5mdbwjPPUp6gEX5p/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">Mentor presentation · Brachytherapy events</a><small>Brachytherapy Events.pptx</small></li><li><a href="https://docs.google.com/presentation/d/1ralteFeluwYzGHCzKSBeWmv9-o6iFNs7/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true">Mentor presentation · Brachytherapy shielding problems</a><small>Brachy shielding problems.pptx</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (9)</summary><p></p><ul><li>10 CFR Part 35 · 2024 course copy<small>10 CFR Part 35 (up to date as of 6-14-2024).pdf</small></li><li>AAPM MPPG 13.a · HDR brachytherapy, Part A<small>MPPG13 a  HDR brachytherapy  part A.pdf</small></li><li>AAPM TG-59 · HDR treatment delivery<small>TG 59_HDR brachytherapy treatment delivery.pdf</small></li><li>AAPM TG-56 · Brachytherapy physics practice<small>TG 56_code of practice for brachytherapy physics.pdf</small></li><li>AAPM TG-160 · Radiation safety officer qualifications<small>TG 160 - RSO qualifications.pdf</small></li><li>Megan’s notes · NRC Regulations<small>NRC Regulations.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li><li>Mentor presentation · Brachytherapy events<small>Brachytherapy Events.pptx</small></li><li>Mentor presentation · Brachytherapy shielding problems<small>Brachy shielding problems.pptx</small></li></ul></details>
 
 
 
@@ -188,10 +192,6 @@ For each failure mode, specify an independent input, a check, the point in the w
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.8-cards)
 - [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.8-questions)
 
-## ABR-style practice questions { #questions-for-understanding }
+## Source questions and exercises { #questions-for-understanding }
 
-<div data-prompt><p><strong>1. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from R5 Reading Notes, slide 124"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. After remote afterloading, what must the portable-instrument survey confirm under §35.604(a)?</strong></p><details><summary>Show answer and source</summary><p>Survey both the patient and the remote afterloader to confirm removal of the source from the patient and its return to the shielded position.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 51</a> · <a href="/assets/brachy-study/review/5-8-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-2.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 51"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. Under §35.41(b)(4), what transfer must the written procedures verify for computer-generated dose calculations?</strong></p><details><summary>Show answer and source</summary><p>They must verify correct transfer of the calculations into the consoles of the applicable therapeutic medical units.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 19</a> · <a href="/assets/brachy-study/review/5-8-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-3.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 19"></a></figure></details></div>
+Brachytherapy shielding problems — original exercises

@@ -16,7 +16,6 @@
 <li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -32,9 +31,11 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35, “Point A and Point B”</a></small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small>R5 Reading Notes, slide 35, “Point A and Point B”</small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/interstitial-gyn-mri-and-eqd2-86aac5.ris">Download reference library (.ris)</a>
 - [AAPM TG-303 — MRI implementation in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 - [ABS interstitial brachytherapy for vaginal cancer](https://pubmed.ncbi.nlm.nih.gov/22265440/)
 - [GEC-ESTRO considerations and pitfalls in applicator commissioning and reconstruction](https://doi.org/10.1016/j.radonc.2010.06.004)
@@ -60,9 +61,10 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Plan two Syed or Kelowna interstitial training cases, or analogous template cases available to you.
-1. For each, record image modality, reconstruction and channel map. Compare target and OAR DVH values and complete an EQD2 worksheet using stated assumptions.
 
+- Plan 2 Syed or Kelowna library cases
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -119,24 +121,3 @@ Connect interstitial geometry and MRI reconstruction to dose reporting, then use
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 8 ABR-style practice questions { #chapter-practice }
-
-
-<details markdown="1">
-<summary>1. Why does changing α/β change EQD2 without changing the treatment delivery?</summary>
-
-- **Answer** α/β is a model input for sensitivity to fraction size. It changes the biological comparison while the delivered physical dose remains the same.
-
-</details>
-
-<details markdown="1">
-<summary>2. How does an MRI distortion near an applicator affect a treatment plan?</summary>
-
-- **Answer** Distortion can shift the reconstructed source path relative to anatomy. The calculation then evaluates dwell contributions at the wrong geometric relationship to the target or organs at risk.
-
-</details>
-
-
-<div data-prompt><p><strong>3. How do the geometric references for Manchester points A and B differ in the supplied diagram?</strong></p><details><summary>Show answer and source</summary><p>Point A is defined relative to the applicator, 2 cm lateral at the indicated level. Point B is 5 cm lateral to the patient midline at that level.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35</a> · <a href="/assets/brachy-study/review/5-3-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-1.png" alt="Source excerpt from R5 Reading Notes, slide 35"></a></figure></details></div>

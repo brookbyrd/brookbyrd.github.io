@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Film response and planar dose measurements</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Patient-Specific QA { #1-topic }
@@ -33,28 +32,21 @@ Check setup, calibration, detector sampling, delivery records, and model limitat
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/3-5-patient-specific-qa-c70b26.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-218 — Patient-specific IMRT QA](https://www.aapm.org/pubs/reports/detail.asp?docid=173)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-119 — IMRT commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=112)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Compare two teaching QA maps with the same pass rate and identify which spatial pattern warrants more investigation.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why is a passing gamma rate insufficient by itself?</summary>
-<p>An aggregate statistic can conceal a localized discrepancy near a target edge or sensitive structure.</p>
-</details>
-
-<details><summary>What property of a detector array can obscure a narrow delivery error?</summary><p>Choose a device and geometry with adequate sampling for the plan. Review the planned and measured distributions and document the comparison settings.</p></details>
-
-<details><summary>Which gamma settings must match before two passing rates can be compared?</summary><p>Dose-difference and distance criteria, normalization, and low-dose exclusion affect the result. Inspect the location and pattern of disagreement as well as the aggregate pass rate.</p></details>
+[QUIZ 6-TG218_Low_PSQA](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%206-TG218_Low_PSQA.pptx)

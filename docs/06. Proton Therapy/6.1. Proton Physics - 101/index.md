@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Depth–dose curves for photons and charged particles</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Proton Physics { #1-topic }
@@ -33,6 +31,8 @@ Compare water-equivalent thickness with geometric thickness. Two paths of equal 
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/6-1-proton-physics-d3a596.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-224 — Proton machine QA](https://www.aapm.org/pubs/reports/detail.asp?docid=187)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -41,22 +41,9 @@ Compare water-equivalent thickness with geometric thickness. Two paths of equal 
 
 - **Interactions.** Electronic Coulomb interactions account for most energy loss. Elastic Coulomb scattering by nuclei changes beam direction. Nonelastic nuclear reactions remove primary protons and produce secondary particles.
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Sketch three energy layers and show how the locations of their distal falloffs change with energy and intervening material.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why can a range shifter broaden the beam at the patient?</summary>
-<p>The shifter adds scattering, and the air gap allows that angular spread to grow into a wider spatial profile.</p>
-</details>
-
-<details><summary>How can a series of proton energy layers cover a target thicker than one pristine peak?</summary><p>A proton beam deposits an entrance dose and more energy near the end of its range. A scanned plan combines spots across energy layers to cover a volume.</p></details>
-
-<details><summary>Why does a spot measured at depth differ from its in-air size?</summary><p>Multiple Coulomb scattering broadens spots in tissue. Distinguish the in-air spot size at a stated measurement plane from the spot width at depth.</p></details>

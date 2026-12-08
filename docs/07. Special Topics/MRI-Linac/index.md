@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 MR image geometry in treatment planning</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. MRI-Linac Imaging and Dosimetry { #1-topic }
@@ -33,28 +31,17 @@ Validate detector response and orientation in the magnetic field. Include MR scr
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/7-5-mri-linac-imaging-and-dosimetry-1321e9.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-351 — MR-guided reference dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=297)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-284 — MRI simulation for radiotherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=211)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Sketch electron trajectories at a tissue–air interface with and without a magnetic field. Explain how you would test the effect in a phantom.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why does chamber orientation matter for measurements in an MR-linac?</summary>
-<p>The magnetic field changes electron transport around the chamber, so response can depend on chamber geometry and alignment with the field.</p>
-</details>
-
-<details><summary>Why can an air interface perturb dose in a magnetic field?</summary><p>The Lorentz force changes secondary-electron trajectories. At tissue–air interfaces, electrons can curve back into tissue and change local dose.</p></details>
-
-<details><summary>Which parts of the MR-guided imaging-to-delivery chain require joint validation?</summary><p>Review image geometry, cine tracking where used, adaptive plan transfer, and dose calculation in the magnetic field as a connected workflow.</p></details>

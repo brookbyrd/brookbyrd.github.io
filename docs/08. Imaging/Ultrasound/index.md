@@ -10,9 +10,6 @@
 <li><a href="#source-figure">1.4 Ultrasound QA phantom</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
-<li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Ultrasound { #1-topic }
@@ -33,6 +30,8 @@ Check distance accuracy, resolution, uniformity, and probe integrity using a sui
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/8-5-ultrasound-aff9ad.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-128 — Ultrasound QA for prostate brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=117)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -42,46 +41,5 @@ Check distance accuracy, resolution, uniformity, and probe integrity using a sui
 - [AAPM TG-154 — Ultrasound-guided prostate localization QA](https://www.aapm.org/pubs/reports/detail.asp?docid=131)
 - [AAPM TG-132 — Registration and fusion](https://www.aapm.org/pubs/reports/detail.asp?docid=164)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Inspect a teaching phantom scan for distance accuracy and repeat it at a different probe pressure. Record which landmarks moved.
 
-## 5. Study Resources { #5-study-resources }
-
-### 🧠 Flashcards { #flashcards }
-
-<details>
-<summary>How does a pulse–echo system estimate distance?</summary>
-<p>It converts round-trip echo time to depth using an assumed sound speed.</p>
-</details>
-
-<details>
-<summary>What is the trade-off with increasing transducer frequency?</summary>
-<p>Shorter wavelengths can improve resolution, but greater attenuation limits penetration.</p>
-</details>
-
-<details>
-<summary>What produces an acoustic shadow?</summary>
-<p>A strongly attenuating or reflecting structure reduces the signal returning from deeper tissue.</p>
-</details>
-
-<details>
-<summary>How can probe pressure change localization?</summary>
-<p>It can deform or displace the structure being used for the match.</p>
-</details>
-
-<details>
-<summary>What can an ultrasound QA phantom test?</summary>
-<p>Distance accuracy, depth of penetration, uniformity, resolution, and other system-specific properties.</p>
-</details>
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why might greater probe pressure bias localization even when scanner calibration passes?</summary>
-<p>The pressure can deform or displace the anatomy being localized.</p>
-</details>
-
-<details><summary>Which properties of an ultrasound echo determine its displayed depth and brightness?</summary><p>Echo timing informs depth and echo strength reflects acoustic interactions. Frequency trades penetration against spatial resolution.</p></details>
-
-<details><summary>Why can two probe placements produce different localization results?</summary><p>Probe angle and pressure can change the apparent or actual anatomy. Reproducible coupling, positioning, and acquisition matter for longitudinal comparisons.</p></details>

@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Leaf bank and projected field geometry</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Multileaf Collimators { #1-topic }
@@ -33,6 +32,8 @@ Include abutting edges, dynamic gaps, and small apertures in beam-model validati
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/2-5-multileaf-collimators-f322bb.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-50 — Multileaf collimation](https://www.aapm.org/pubs/reports/detail.asp?docid=71)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -44,22 +45,13 @@ Include abutting edges, dynamic gaps, and small apertures in beam-model validati
 - Dosimetric leaf gap
 - Tongue-and-groove effect
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Compare an open-field profile with a sweeping-gap measurement. Explain which model parameters each test probes.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why might a small systematic leaf-position error have a larger effect on narrow apertures?</summary>
-<p>The same absolute error is a larger fraction of the opening, so its relative effect on fluence increases.</p>
-</details>
-
-<details><summary>Why can the radiological field edge differ from the projected leaf tip?</summary><p>Leaf width and projected position affect field shaping. Rounded leaf tips complicate the relationship between the geometric opening and the measured dose edge.</p></details>
-
-<details><summary>How would you distinguish interleaf leakage from transmission through a leaf?</summary><p>Separate leakage between leaves from transmission through leaves. Tongue-and-groove geometry reduces some interleaf leakage and can change dose where neighboring leaves move differently.</p></details>
+[Xia and Galvin Quiz](/02.%20IMRT%20Planning/QUIZZES/Xia%20and%20Galvin%20Quiz.pptx)

@@ -1,5 +1,7 @@
 # Anatomy
 
+<a download href="/assets/chapter-references/anatomy-f37171.ris">Download reference library (.ris)</a>
+
 ## Content Outline
 
 <ol class="chapter-outline" style="list-style:none" role="list">
@@ -16,7 +18,6 @@
 <li><a href="#lymphatic-system">10 Lymphatic System</a></li>
 <li><a href="#kidneys">11 Kidneys</a></li>
 <li><a href="#extremeties">12 Extremeties</a></li>
-<li><a href="#chapter-practice">13 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -116,11 +117,3 @@
 
 ## 12 Extremeties { #extremeties }
 ![Anatomy — supplied notes](/assets/chapter-figures/Pasted%20image%2020260617223730.png)![Anatomy — supplied notes](/assets/chapter-figures/Pasted%20image%2020260617224704.png)
-
-## 13 ABR-style practice questions { #chapter-practice }
-
-<details><summary>Which lung has the middle lobe?</summary><p>The right lung has upper, middle, and lower lobes.</p></details>
-
-<details><summary>Which end of the prostate is adjacent to the bladder?</summary><p>The base is toward the bladder. The apex is inferior.</p></details>
-
-<details><summary>How can the cardiac notch help identify the side of a lung?</summary><p>The cardiac notch is in the left lung, which has two lobes.</p></details>

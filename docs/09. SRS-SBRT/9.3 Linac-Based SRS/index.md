@@ -42,7 +42,6 @@ tags:
 <li><a href="#resident-checklist">13 Resident Checklist</a></li>
 <li><a href="#references">14 References</a></li>
 <li><a href="#last-updated">15 Last Updated</a></li>
-<li><a href="#chapter-practice">16 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -206,6 +205,8 @@ SRS and SBRT are highly conformal treatment techniques that deliver large doses 
 
 
 ## 11 Helpful External References { #helpful-external-references }
+
+<a download href="/assets/chapter-references/srs-sbrt-guidance-512bbc.ris">Download reference library (.ris)</a>
 - [AAPM Website](https://www.aapm.org)
 - [ASTRO Clinical Guidance](https://www.astro.org)
 - [Medical Physics Journal](https://aapm.onlinelibrary.wiley.com)
@@ -252,11 +253,3 @@ AAPM TG-101.
 
 ## 15 Last Updated { #last-updated }
 June 2026
-
-## 16 ABR-style practice questions { #chapter-practice }
-
-<details><summary>Which test measures the spatial relationship between a small radiation field and a target as the gantry rotates?</summary><p>A Winston–Lutz test uses images of a radiopaque target and the radiation field at multiple angles.</p></details>
-
-<details><summary>Why can a large chamber underestimate the peak of a narrow beam profile?</summary><p>It averages dose over the detector’s sensitive volume.</p></details>
-
-<details><summary>Why add an end-to-end phantom test after individual components pass?</summary><p>It tests the combined imaging, localization, planning, and delivery coordinate chain.</p></details>

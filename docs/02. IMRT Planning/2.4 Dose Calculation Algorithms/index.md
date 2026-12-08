@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Dose calculation in heterogeneous media</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Dose Calculation Algorithms { #1-topic }
@@ -33,28 +32,21 @@ Record calculation grid, statistical uncertainty where applicable, and dose repo
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/2-4-dose-calculation-algorithms-888367.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-65 — Tissue inhomogeneity corrections](https://www.aapm.org/pubs/reports/detail.asp?docid=86)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-119 — IMRT commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=112)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Recalculate the same phantom plan in homogeneous and lung-equivalent media. Compare profiles near the interface and explain the model assumptions.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why might dose differ at a lung–tissue boundary even with the same beam fluence?</summary>
-<p>Secondary-electron transport and lateral equilibrium change at the interface. Algorithms differ in how they model that transport.</p>
-</details>
-
-<details><summary>Why is a lung–tissue interface a useful test of a convolution algorithm?</summary><p>Estimate energy released by photon interactions and distribute the deposited energy using kernels. Lung and interfaces challenge models that simplify transport.</p></details>
-
-<details><summary>Which feature distinguishes Monte Carlo transport from a deterministic transport solver?</summary><p>Monte Carlo samples particle histories. Deterministic transport solves a discretized transport equation. Both depend on the beam model and material assignment.</p></details>
+[QUIZ 4- Hip Prostethesis (TG-63) and Inhomogeneity Dose Algorithms (TG-65)](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%204-%20Hip%20Prostethesis%20%28TG-63%29%20and%20Inhomogeneity%20Dose%20Algorithms%20%28TG-65%29.pptx)

@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Reading dose and volume on a cumulative DVH</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Dose Constraints { #1-topic }
@@ -33,6 +32,8 @@ Inspect where target and organ overlap. Report trade-offs and use the applicable
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/2-6-dose-constraints-0f997d.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-166 — Biologically related treatment-planning models](https://www.aapm.org/pubs/reports/detail.asp?docid=134)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -40,22 +41,13 @@ Inspect where target and organ overlap. Report trade-offs and use the applicable
 - [AAPM TG-263 — Standardized radiation oncology nomenclature](https://www.aapm.org/pubs/reports/detail.asp?docid=171)
 - [AAPM TG-101 — Stereotactic body radiation therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=102)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Translate a teaching protocol table into a plan-evaluation checklist with each structure, metric, unit, and priority spelled out.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why can two reports give different maximum-dose values for the same plan?</summary>
-<p>They may use different volume definitions, calculation grids, or structure contours.</p>
-</details>
-
-<details><summary>How does the volume receiving a specified dose differ from the dose received by a specified volume?</summary><p>Distinguish a near-maximum dose, mean dose, volume receiving a specified dose, and dose received by a specified volume. Read metric units before comparing plans.</p></details>
-
-<details><summary>Two published constraints use the same organ name. What must match before comparing values?</summary><p>Check fractionation, structure definition, and protocol version before applying a constraint. Record whether a metric is a hard limit, an ideal goal, or a reporting requirement.</p></details>
+[QUIZ 7- TG71_MU_Calcs_and_QUANTEC](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%207-%20TG71_MU_Calcs_and_QUANTEC.pptx)

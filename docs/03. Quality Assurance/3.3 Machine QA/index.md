@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Beam profiles used to evaluate constancy</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Machine QA { #1-topic }
@@ -33,6 +32,8 @@ Document the observed discrepancy, investigation, service or recalibration, and 
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/3-3-machine-qa-134bc6.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-142 — Medical accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=125)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -42,22 +43,13 @@ Document the observed discrepancy, investigation, service or recalibration, and 
 - TG-40, TG-142, TG-198, and the AAPM Medical Physics Practice Guidelines for linac QA.
 - TG-179 for CT-based image guidance QA.
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Review a synthetic output trend and identify evidence that distinguishes chamber drift from a machine-wide output change.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why use an independent measurement before modifying a baseline?</summary>
-<p>A change in the test setup can mimic a machine change. Independent evidence helps identify the cause.</p>
-</details>
-
-<details><summary>What makes a follow-up output measurement comparable with its baseline?</summary><p>Review output, beam quality indicators, geometry, positioning, and safety functions against established baselines using validated measurement methods.</p></details>
-
-<details><summary>Several measurements drift in one direction but remain within tolerance. What should the physicist investigate?</summary><p>Plot results over time. A repeated directional shift can justify investigating setup, instrument drift, or machine change before a result exceeds an action criterion.</p></details>
+[QUIZ 2-TG40 TG142 TG198 MPPG8a Linac Machine QA](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%202-TG40%20TG142%20TG198%20MPPG8a%20Linac%20Machine%20QA.pptx)

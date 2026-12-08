@@ -1,4 +1,6 @@
 
+
+<a download href="/assets/chapter-references/art-aapm-summer-course-024e9f.ris">Download reference library (.ris)</a>
 # ART AAPM Summer Course 
 
 ## Content Outline
@@ -56,7 +58,6 @@
 <li><a href="#mri-imaging">12.1.1 MRI Imaging</a></li>
 <li><a href="#interactive-debates">13 Interactive Debates</a></li>
 <li><a href="#jeopardy">14 Jeopardy</a></li>
-<li><a href="#chapter-practice">15 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -649,11 +650,3 @@ Local anatomical deformation.
 
 Target that needs to be anatomically boosted. 
 - Biological target volume (BTV)
-
-## 15 ABR-style practice questions { #chapter-practice }
-
-<details><summary>Why review propagated contours before optimizing an adaptive plan?</summary><p>Registration and contour propagation can misrepresent the anatomy of the day. The optimizer uses those contours to evaluate targets and organs.</p></details>
-
-<details><summary>Which workflow changes a plan while the patient remains in the treatment position?</summary><p>Online adaptation.</p></details>
-
-<details><summary>What risk arises when anatomy changes between adaptive imaging and delivery?</summary><p>The geometry used to optimize and approve the plan may no longer represent the anatomy at delivery.</p></details>

@@ -1,5 +1,7 @@
 # Effective Field Sizes & Field Matching
 
+<a download href="/assets/chapter-references/effective-field-sizes-field-matching-4ea4e0.ris">Download reference library (.ris)</a>
+
 ## Content Outline
 
 <ol class="chapter-outline" style="list-style:none" role="list">
@@ -17,7 +19,6 @@
 <li><a href="#brain-field-couch-rotation">3.4 Brain Field Couch Rotation</a></li>
 <li><a href="#clinical-meaning_2">3.5 Clinical Meaning</a></li>
 <li><a href="#board-pearls">4 Board Pearls</a></li>
-<li><a href="#chapter-practice">5 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -211,11 +212,3 @@ $$
 Craniospinal Junction Matching:
 
 - Use half-beam blocking to eliminate divergence.
-
-## 5 ABR-style practice questions { #chapter-practice }
-
-<details><summary>What equivalent square does the area-to-perimeter method assign to a 5 by 20 cm rectangle?</summary><p>The area is 100 square centimeters and the perimeter is 50 cm. Four times area divided by perimeter gives 8 cm.</p></details>
-
-<details><summary>If a rectangle is rotated by 90 degrees, what happens to its area-to-perimeter equivalent square?</summary><p>It stays the same because both area and perimeter are unchanged.</p></details>
-
-<details><summary>Why can two adjacent fields that meet at the surface overlap at depth?</summary><p>The beam edges diverge. Matching at a chosen depth requires accounting for both fields’ divergence.</p></details>

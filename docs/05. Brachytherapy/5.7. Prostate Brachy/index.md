@@ -11,7 +11,6 @@
 <li><a href="#hdr-and-permanent-seed-pathways">4.1 HDR and permanent seed pathways</a></li>
 <li><a href="#postimplant-evaluation-and-reporting">4.2 Postimplant evaluation and reporting</a></li>
 <li><a href="#study-resources">5 Study Resources</a></li>
-<li><a href="#chapter-practice">6 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -32,6 +31,8 @@
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Permanent seed implant prescription doses</strong> Read down the isotope column, then across the monotherapy and boost columns. For combined treatment, the implant prescription is one component of the course. <small><a href="https://doi.org/10.1016/j.brachy.2011.07.005">Davis et al., ABS permanent prostate brachytherapy guidelines (2012), Table 5, p. 11</a></small></figcaption><a aria-label="Enlarge Permanent seed implant prescription doses" href="/assets/brachy-study/abs-ldr-prostate-t5.png"><img alt="Permanent seed implant prescription doses" loading="lazy" src="/assets/brachy-study/abs-ldr-prostate-t5.png"/></a></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-7-prostate-brachy-ea2282.ris">Download reference library (.ris)</a>
 1. [ABS prostate brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/prostate/)
 1. [ABS HDR prostate consensus](https://cancer.ucsf.edu/node/64981)
 1. [ABS TRUS-guided permanent prostate implants](https://doi.org/10.1016/j.brachy.2011.07.005)
@@ -42,9 +43,11 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. Observe or plan two to four supervised HDR prostate cases or use de-identified library cases.
-1. Copy one training plan, re-optimize it, and compare the original and revised target and OAR DVHs. Record what changed in the dwell weighting and why.
 
+- US Lab
+- Meet with UFHPTI physicists who have done prostate LDR (Prostate HDR should be covered at Gainesville)
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [TG-128, Figures 1–3 for probe and test setup](https://www.aapm.org/pubs/reports/detail.asp?docid=117) and [TG-137 for permanent implant reporting](https://www.aapm.org/pubs/reports/detail.asp?docid=122).
@@ -83,12 +86,3 @@
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 6 ABR-style practice questions { #chapter-practice }
-
-<div data-prompt><p><strong>1. How does modified peripheral prostate loading distribute the implant needles?</strong></p><details><summary>Show answer and source</summary><p>Most needles lie along the periphery. Selected interior needles can supplement coverage depending on anatomy.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 59</a> · <a href="/assets/brachy-study/review/5-4-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-1.png" alt="Source excerpt from R5 Reading Notes, slide 59"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. Why does the timing of a postimplant prostate CT matter for dosimetry?</strong></p><details><summary>Show answer and source</summary><p>Needle-related edema changes prostate geometry and resolves over time. The timing of CT determines which anatomy is used to evaluate the implant.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 61</a> · <a href="/assets/brachy-study/review/5-4-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-2.png" alt="Source excerpt from R5 Reading Notes, slide 61"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. If ultrasound distance measurements pass, which separate TG-128 test checks whether the needle template corresponds to the displayed grid?</strong></p><details><summary>Show answer and source</summary><p>Needle-template/electronic-grid alignment. Correct image scale alone does not establish registration of the physical template to the displayed grid.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1CePZ8RwhafmEyVWT7AoPP_u792aC1ay1/view?usp=drivesdk">AAPM TG-128 · Prostate ultrasound QA, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-4-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-4-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-4-3.png" alt="Source excerpt from AAPM TG-128 · Prostate ultrasound QA, PDF p. 1"></a></figure></details></div>

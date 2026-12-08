@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Survey instrumentation for peripheral radiation</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Cardiac Implantable Electronic Devices { #1-topic }
@@ -33,28 +31,17 @@ Document the risk assessment, monitoring and interrogation arrangements, and esc
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/4-7-cardiac-implantable-electronic-devices-c21b96.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-203 — Radiotherapy for patients with implanted cardiac devices](https://www.aapm.org/pubs/reports/detail.asp?docid=191)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-34 — Historical guidance on pacemakers](https://www.aapm.org/pubs/reports/detail.asp?docid=44)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Use a synthetic case to prepare a device-dose verification plan and identify what information must come from cardiology.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why can two plans with similar estimated device doses have different risk profiles?</summary>
-<p>Neutron production and pacing dependence can change risk beyond the estimated absorbed dose alone.</p>
-</details>
-
-<details><summary>Which patient and beam characteristics inform the assessment of a cardiac device?</summary><p>Identify device type and location, pacing dependence, estimated dose to the device, and whether the beam produces neutrons.</p></details>
-
-<details><summary>Why might an independent measurement be needed for a device outside the field?</summary><p>Plan how to estimate or measure dose to the device. Out-of-field calculation accuracy and detector energy response affect the interpretation.</p></details>

@@ -26,20 +26,25 @@
 
 ## Required Readings { #essential-readings }
 
-- [ABS guidelines for accelerated partial breast (B. Anderson et al., 2022)](https://drive.google.com/file/d/1d0TRXSaqsifA1PUPfYRfDOZu9YMa25j-/view?usp=drivesdk)
-- [RTOG 0413/NSABP B39 protocol (sections 11-14)](https://drive.google.com/file/d/1I-vbwv3vbQeJks-TqJZ0GP40dxNhmusR/view?usp=drivesdk)
-- [APBI: A review of available techniques (Njeh et al)](https://drive.google.com/file/d/1kO5ucCTqkcNl-Qk9eer5h-YAHBfoXR_7/view?usp=drivesdk)
+<a download href="/assets/chapter-references/5-5-apbi-and-iort-9a4bf4.ris">Download reference library (.ris)</a>
+
+- [ABS guidelines for accelerated partial breast (B. Anderson et al., 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
+- RTOG 0413/NSABP B39 protocol (sections 11-14)
+- [APBI: A review of available techniques (Njeh et al)](https://doi.org/10.1186/1748-717X-5-90)
 
 ## Recommended Readings { #additional-readings }
 
 - [TG 48 – electron IORT](https://doi.org/10.1016/0360-3016(95)00280-C)
-- [TG 72 – electron IORT](https://drive.google.com/file/d/14V2VuWl36KZJLTpq__PbQJfmuLgvXfah/view?usp=drivesdk)
-- [ABS consensus statement on IORT (MC Tom et al)](https://drive.google.com/file/d/1xCUVfBhxjOkCWQnqygu30z7U06ZI__fH/view?usp=drivesdk)
-- [Present state and issues in IORT physics (Hensley)](https://drive.google.com/file/d/1eLpVgnDG6FPzpfCop9ZcCEvGAvk0JOiB/view?usp=drivesdk)
+- [TG 72 – electron IORT](https://doi.org/10.1118/1.2194447)
+- [ABS consensus statement on IORT (MC Tom et al)](https://doi.org/10.1016/j.brachy.2019.01.015)
+- [Present state and issues in IORT physics (Hensley)](https://doi.org/10.1186/s13014-016-0754-z)
 
 ## Suggested Practicum: { #practicum }
 
-- Plan one intracavitary breast library case (including contours) if available.
+- Plan 1 intracavitary breast library cases (including contours) if available.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
+
 
 <span id="study-notes"></span>
 
@@ -53,7 +58,7 @@ For the library case, identify the cavity, skin and chest wall, then review targ
 
 <section class="rotation-notes"><h3>Partial-breast irradiation</h3><div class="notes-spread"><table><thead><tr><th scope="col">Technique</th><th scope="col">Source and geometry</th></tr></thead><tbody><tr><th scope="row">Balloon-based APBI</th><td>An intracavitary device places one or more source channels inside the surgical cavity.</td></tr><tr><th scope="row">Interstitial APBI</th><td>Multiple catheters surround the tumor bed. Their spacing shapes target coverage.</td></tr><tr><th scope="row">IORT</th><td>An applicator directs electrons or low-energy x-rays at the exposed surgical bed.</td></tr></tbody></table><figure id="fig-r5-slide-77" class="chapter-figure"><figcaption><strong>1.1 Breast applicator designs.</strong> Compare the channel layouts in these partial-breast irradiation applicators. <small>R5 Reading Notes, slide 77.</small></figcaption><a href="/assets/brachy-study/r5-slide-77.png" aria-label="Enlarge Breast applicator designs"><img loading="lazy" src="/assets/brachy-study/r5-slide-77.png" alt="Breast applicator designs"></a></figure></div></section>
 
-<figure class="chapter-figure" id="figure-r5-76"><figcaption><strong>1.2 Balloon applicator and source channel.</strong> Trace the multilumen catheter to the balloon and identify the source port and obturator. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 76</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-076.png" aria-label="Enlarge Balloon applicator and source channel"><img src="/assets/brachy-study/slide-figures/r5-076.png" loading="lazy" alt="Balloon applicator and source channel"></a></figure>
+<figure class="chapter-figure" id="figure-r5-76"><figcaption><strong>1.2 Balloon applicator and source channel.</strong> Trace the multilumen catheter to the balloon and identify the source port and obturator. <small>R5 Reading Notes, slide 76. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-076.png" aria-label="Enlarge Balloon applicator and source channel"><img src="/assets/brachy-study/slide-figures/r5-076.png" loading="lazy" alt="Balloon applicator and source channel"></a></figure>
 
 <figure id="fig-mppg13b-t3" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Breast applicator techniques.</strong> Compare the geometry of a cavity applicator with a multicatheter implant. Identify the structures that constrain loading near skin and chest wall. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 3, p. 10</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a href="/assets/brachy-study/mppg13b-t3.png" aria-label="Enlarge Breast applicator techniques"><img loading="lazy" src="/assets/brachy-study/mppg13b-t3.png" alt="Breast applicator techniques"></a></figure>
 
@@ -121,32 +126,32 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1016/0360-3016(95)00280-C">TG-48</a></th><td>Relate the energy, applicator diameter, bevel and prescription depth of an intraoperative electron field to its measured depth-dose and off-axis profiles.</td><td><details><summary>Practice task</summary>Given two commissioned cones at the same nominal energy, select the measured distribution matching the proposed diameter and bevel. Mark the prescription isodose and explain whether it covers the distal and lateral target boundaries.</details></td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">TG-72</a></th><td>Explain how moving an electron accelerator into an operating room changes docking checks, output verification and radiation protection.</td><td><details><summary>Practice task</summary>Using the soft-docking illustration, identify what is fixed to the patient and what is aligned to it. Describe one check of alignment and one room-survey measurement relevant to this setup.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Distinguish multicatheter placement from cavity-based applicator placement.</td><td><details><summary>Practice task</summary>Use the technique table to identify the image that defines the cavity and channels. See Table 3.</details></td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://doi.org/10.1016/0360-3016(95)00280-C">TG-48</a></th><td>Relate the energy, applicator diameter, bevel and prescription depth of an intraoperative electron field to its measured depth-dose and off-axis profiles.</td></tr><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=93">TG-72</a></th><td>Explain how moving an electron accelerator into an operating room changes docking checks, output verification and radiation protection.</td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.70118">MPPG 13.a B</a></th><td>Distinguish multicatheter placement from cavity-based applicator placement.</td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
 **Assigned to this chapter**
 
 <ul>
-<li><a href="https://drive.google.com/file/d/1xCUVfBhxjOkCWQnqygu30z7U06ZI__fH/view?usp=drivesdk" title="Week 5 - ABS consessus statement on IORT.pdf">ABS · Intraoperative radiotherapy consensus</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1d0TRXSaqsifA1PUPfYRfDOZu9YMa25j-/view?usp=drivesdk" title="Week 5 - ABS Guidelines for accelerated partial breast.pdf">ABS · Partial breast irradiation guidelines</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1eLpVgnDG6FPzpfCop9ZcCEvGAvk0JOiB/view?usp=drivesdk" title="Week 5 - Present state and issues in IORT physics (Hensley).pdf">Hensley · IORT physics</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1kO5ucCTqkcNl-Qk9eer5h-YAHBfoXR_7/view?usp=drivesdk" title="Week 5 - APBI_A review (Njeh et al).pdf">Njeh et al. · APBI review</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1I-vbwv3vbQeJks-TqJZ0GP40dxNhmusR/view?usp=drivesdk" title="Week 5 - RTOG 0413:NSAB39_Protocol.pdf">RTOG 0413 / NSABP B-39 protocol</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/14V2VuWl36KZJLTpq__PbQJfmuLgvXfah/view?usp=drivesdk" title="Week 5 - TG 72 IORT.pdf">TG-72 · Electron intraoperative radiotherapy</a> <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2019.01.015" title="Week 5 - ABS consessus statement on IORT.pdf">ABS · Intraoperative radiotherapy consensus</a> <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2022.07.004" title="Week 5 - ABS Guidelines for accelerated partial breast.pdf">ABS · Partial breast irradiation guidelines</a> <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1186/s13014-016-0754-z" title="Week 5 - Present state and issues in IORT physics (Hensley).pdf">Hensley · IORT physics</a> <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1186/1748-717X-5-90" title="Week 5 - APBI_A review (Njeh et al).pdf">Njeh et al. · APBI review</a> <small>(PDF)</small></li>
+<li>RTOG 0413 / NSABP B-39 protocol <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1118/1.2194447" title="Week 5 - TG 72 IORT.pdf">TG-72 · Electron intraoperative radiotherapy</a> <small>(PDF)</small></li>
 </ul>
 
 **Supporting files**
 
 <ul>
-<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
-<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan · Treatment planning</a> <small>(PDF)</small></li>
-<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+<li>HDR library cases <small>(XLSX)</small></li>
+<li>Khan · Treatment planning <small>(PDF)</small></li>
+<li>Sample brachytherapy case log <small>(XLSX)</small></li>
 </ul>
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (5)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1jOVTSrl2CVexoyKWcvFWB_M9zeeVrwi6/view?usp=drivesdk">ABS · Partial breast irradiation consensus</a><small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li><a href="https://drive.google.com/file/d/1jY5hOtrrVWHFlDbNL5TJTxnxj0wJVy1t/view?usp=drivesdk">ABS · Intraoperative radiation therapy consensus</a><small>ABS consessus statement on IORT.pdf</small></li><li><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT</a><small>TG 72.pdf</small></li><li><a href="https://drive.google.com/file/d/1N5wNgpSTvtZoOhAinAIb07auruzoG5rp/view?usp=drivesdk">Megan’s notes · Breast</a><small>Breast.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (5)</summary><p></p><ul><li>ABS · Partial breast irradiation consensus<small>Partial breast irradiation. An updated consensus statement from the ABS.pdf</small></li><li>ABS · Intraoperative radiation therapy consensus<small>ABS consessus statement on IORT.pdf</small></li><li>AAPM TG-72 · Electron IORT<small>TG 72.pdf</small></li><li>Megan’s notes · Breast<small>Breast.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 
 
@@ -161,10 +166,6 @@ Compare electron and low-energy x-ray IORT systems by applicator geometry, depth
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.5-cards)
 - [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.5-questions)
 
-## ABR-style practice questions { #questions-for-understanding }
+## Source questions and exercises { #questions-for-understanding }
 
-<div data-prompt><p><strong>1. How do the source paths differ between the original MammoSite and Contura balloon applicators?</strong></p><details><summary>Show answer and source</summary><p>The original MammoSite has a single central channel. Contura has five nonparallel channels.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 77</a> · <a href="/assets/brachy-study/review/5-5-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-5-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-5-1.png" alt="Source excerpt from R5 Reading Notes, slide 77"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. In the balloon APBI example, how is the evaluation target constructed?</strong></p><details><summary>Show answer and source</summary><p>Expand the balloon by 1 cm, then exclude the balloon, skin and chest wall from the evaluation volume.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 79</a> · <a href="/assets/brachy-study/review/5-5-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-5-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-5-2.png" alt="Source excerpt from R5 Reading Notes, slide 79"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. What physical distinction does TG-72 draw between soft and hard docking for electron IORT?</strong></p><details><summary>Show answer and source</summary><p>Soft docking aligns the accelerator with the applicator across an air gap. Hard docking directly and rigidly couples the applicator to the beam collimation system.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1OwgKibcFWL3-uGnewc5YzxVy37scCPIF/view?usp=drivesdk">AAPM TG-72 · Electron IORT, PDF p. 6</a> · <a href="/assets/brachy-study/review/5-5-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-5-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-5-3.png" alt="Source excerpt from AAPM TG-72 · Electron IORT, PDF p. 6"></a></figure></details></div>
+<div data-prompt><p class="card-context">Accelerated Partial Breast Irradiation</p><h3>Why?</h3><details><summary>Show answer</summary><p>Most local recurrences are in or very close to the tumor bed</p></details><p class="card-source"><small>R5 Reading Notes, slide 74</small></p></div>

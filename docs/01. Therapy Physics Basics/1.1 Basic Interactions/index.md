@@ -1,5 +1,7 @@
 # Basic Interactions of Particles (Kahn Ch. 3)
 
+<a download href="/assets/chapter-references/basic-interactions-of-particles-kahn-ch-3-384bf7.ris">Download reference library (.ris)</a>
+
 ## Content Outline
 
 <ol class="chapter-outline" style="list-style:none" role="list">
@@ -49,7 +51,6 @@
 <li><a href="#one-page-summary">14 One-Page Summary</a></li>
 <li><a href="#concept-questions">15 Concept Questions</a></li>
 <li><a href="#key-takeaway">16 Key Takeaway</a></li>
-<li><a href="#chapter-practice">17 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -498,11 +499,3 @@ Photon beams deposit dose mostly by producing secondary charged particles. In th
 ---
 
 *Further reading: [IAEA Radiation Oncology Physics handbook, Chapters 1–2](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf).*
-
-## 17 ABR-style practice questions { #chapter-practice }
-
-<details><summary>What carries most of the absorbed energy from a Compton interaction into nearby tissue?</summary><p>The recoil electron deposits energy along its track. The scattered photon may travel before interacting again.</p></details>
-
-<details><summary>Which interaction removes the incident photon and ejects a bound electron?</summary><p>Photoelectric absorption.</p></details>
-
-<details><summary>How does increasing photon energy above the pair-production threshold change the available interaction channels?</summary><p>Creation of an electron–positron pair becomes energetically possible in the nuclear field above 1.022 MeV.</p></details>

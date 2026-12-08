@@ -1,5 +1,7 @@
 # Dose Distributions (Kahn Ch. 9)
 
+<a download href="/assets/chapter-references/dose-distributions-kahn-ch-9-3b50d0.ris">Download reference library (.ris)</a>
+
 ## Content Outline
 
 <ol class="chapter-outline" style="list-style:none" role="list">
@@ -7,7 +9,7 @@
 <li><a href="#basic-concepts-for-photon-fields">1.1 Basic concepts for photon fields</a></li>
 <li><a href="#factors-affecting-dose-distribution">1.2 Factors affecting dose distribution</a></li>
 <li><a href="#source-figure">1.3 Photon depth–dose curves</a></li>
-<li><a href="#chapter-practice">2 ABR-style practice questions</a></li>
+<li><a href="#chapter-practice">2 Source questions and exercises</a></li>
 </ol>
 
 
@@ -86,10 +88,6 @@ ____
 
 <figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Photon depth–dose curves</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=220">IAEA, Radiation Oncology Physics, FIG. 6.10, PDF p. 220</a></figcaption><a href="/assets/chapter-figures/figure-74.webp"><img src="/assets/chapter-figures/figure-74.webp" loading="lazy" alt="Photon depth–dose curves"></a></figure>
 
-## 2 ABR-style practice questions { #chapter-practice }
+## 2 Source questions and exercises { #chapter-practice }
 
-<details><summary>At which depth does a central-axis PDD reach 100%?</summary><p>At the depth of maximum dose for the specified beam and geometry.</p></details>
-
-<details><summary>Why does the entrance region of a megavoltage beam show buildup?</summary><p>Secondary electrons transport energy forward and the electron fluence builds up with depth.</p></details>
-
-<details><summary>Two measured curves use different SSDs. What else must match before interpreting their difference as an energy change?</summary><p>Check field size, normalization depth, phantom medium, and measurement geometry.</p></details>
+[QUIZ 1- PDD Basics](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%201-%20PDD%20Basics.pptx)

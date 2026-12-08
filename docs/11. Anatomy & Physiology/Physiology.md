@@ -1,5 +1,7 @@
 # Physiology
 
+<a download href="/assets/chapter-references/physiology-7a1b08.ris">Download reference library (.ris)</a>
+
 ## Content Outline
 
 <ol class="chapter-outline" style="list-style:none" role="list">
@@ -10,7 +12,6 @@
 <li><a href="#digestion">4 Digestion</a></li>
 <li><a href="#hormones">5 Hormones</a></li>
 <li><a href="#kidney">6 Kidney</a></li>
-<li><a href="#chapter-practice">7 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -48,11 +49,3 @@
 
 ## 6 Kidney { #kidney }
 ![Physiology — supplied notes](/assets/chapter-figures/Pasted%20image%2020260617213211.png)
-
-## 7 ABR-style practice questions { #chapter-practice }
-
-<details><summary>What molecule transfers usable chemical energy to energy-consuming cellular processes?</summary><p>Adenosine triphosphate (ATP).</p></details>
-
-<details><summary>Which organelle is the principal site of aerobic ATP production?</summary><p>The mitochondrion.</p></details>
-
-<details><summary>On an FDG PET image, what does the uptake indicate about tissue metabolism?</summary><p>It reflects uptake and trapping of a glucose analogue. The image is a marker of glucose utilization.</p></details>

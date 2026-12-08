@@ -16,7 +16,6 @@
 <li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -35,6 +34,8 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> Find A2 halfway along the active dwell positions, 5 mm from the cylinder surface. Compare this prescription point with the apical and lateral reporting points. The red curve shows the prescription isodose. <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/hdr-foundations-and-vaginal-cylinders-ef1802.ris">Download reference library (.ris)</a>
 - [AAPM MPPG 13.a Part A — HDR program, afterloader QA and calibration](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 - [AAPM MPPG 13.a Part B — HDR clinical workflow](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 - [ABS adjuvant vaginal cuff brachytherapy guideline](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
@@ -66,9 +67,11 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Plan one or two vaginal-cylinder library cases using de-identified training data.
-1. For each, document cylinder diameter, treatment length, active length, prescription depth and channel orientation. Compare a template-based setup with a manually adjusted training plan.
 
+- Plan 1-2 library vaginal cylinder cases.
+- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -128,24 +131,3 @@ Trace the HDR source from the afterloader to the applicator and explain how the 
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 8 ABR-style practice questions { #chapter-practice }
-
-
-<details markdown="1">
-<summary>1. What can make the active dwell length differ from the intended treatment length?</summary>
-
-- **Answer** The active length describes where the source dwells. The treatment length describes the anatomical region intended for coverage. Source-path offsets, geometry, and dose falloff connect the two.
-
-</details>
-
-<details markdown="1">
-<summary>2. Why can a plan for the same nominal cylinder size still be unsafe to reuse?</summary>
-
-- **Answer** Check the actual applicator model, orientation, channel lengths, prescription depth, and tissue contact. Nominal diameter by itself does not establish that the same source path and tissue geometry apply.
-
-</details>
-
-
-<div data-prompt><p><strong>3. In the source-exchange workflow shown in the notes, what measurement uses film?</strong></p><details><summary>Show answer and source</summary><p>The positional accuracy check. The workflow uses film to record the source position.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-1-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-1-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-1-1.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>

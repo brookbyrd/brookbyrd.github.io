@@ -12,7 +12,6 @@
 <li><a href="#geometry-and-prescription-reporting">4.2 Geometry and prescription reporting</a></li>
 <li><a href="#related-study-pages">5 Related study pages</a></li>
 <li><a href="#study-resources">6 Study Resources</a></li>
-<li><a href="#chapter-practice">7 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -33,6 +32,8 @@
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 PORTEC-4a vaginal cylinder reference points</strong> Find A2 halfway along the active dwell positions, 5 mm from the cylinder surface. Compare this prescription point with the apical and lateral reporting points. The red curve shows the prescription isodose. <small><a href="https://doi.org/10.1016/j.radonc.2020.10.038">Wortman et al., Radiotherapy and Oncology 155 (2021), Figure 1, p. 162</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge PORTEC-4a vaginal cylinder reference points" href="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"><img alt="PORTEC-4a vaginal cylinder reference points" loading="lazy" src="/assets/brachy-study/portec4a-cylinder-reference-points-fig1.png"/></a></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-4-vaginal-cylinder-b62906.ris">Download reference library (.ris)</a>
 1. [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 1. [ABS vaginal cuff guideline — Applicator selection and dose reporting](https://www.sciencedirect.com/science/article/pii/S1538472111003874)
@@ -42,9 +43,11 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. Plan one or two vaginal-cylinder library cases using de-identified training data.
-1. For each, document cylinder diameter, treatment length, active length, prescription depth and channel orientation. Compare a template-based setup with a manually adjusted training plan.
 
+- Plan 1-2 library vaginal cylinder cases.
+- Compare TG-59/MPPG 13a Daily QA procedures with our daily QA.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Open the published [multichannel cylinder documentation, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0001) and [setup photograph, Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12256571/#acm270118-fig-0002).
@@ -84,12 +87,3 @@
 
 ## 6 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 7 ABR-style practice questions { #chapter-practice }
-
-<details><summary>Why does matching the template cylinder diameter alone fail to establish coverage?</summary><p>Also verify seating, source path, orientation, active length, and the prescription depth against the actual geometry.</p></details>
-
-<details><summary>Two fractionation schedules give the same nominal dose. What reference information is needed to compare them?</summary><p>Identify the prescription surface or depth, dose per fraction, number of fractions, and whether external beam treatment is part of the course.</p></details>
-
-<div data-prompt><p><strong>3. How does cylinder diameter differ from active dwell length?</strong></p><details><summary>Show answer and source</summary><p>Diameter describes the width of the applicator. Active dwell length describes the span of programmed source positions along its channel.</p><p><a href="/05.%20Brachytherapy/5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#anatomy-and-clinical-background">Review cylinder geometry and the ABS vaginal cuff recommendations</a></p></details></div>

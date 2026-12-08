@@ -10,9 +10,6 @@
 <li><a href="#source-figure">1.4 CT simulator geometry</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
-<li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. CT Sim { #1-topic }
@@ -33,6 +30,8 @@ Use tissue-equivalent inserts to support density calibration and a moving phanto
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/8-1-ct-sim-62e085.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-66 — CT simulation QA](https://www.aapm.org/pubs/reports/detail.asp?docid=83)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -46,46 +45,5 @@ Use tissue-equivalent inserts to support density calibration and a moving phanto
 - [AAPM TG-126 — PET/CT acceptance and QA](https://www.aapm.org/pubs/reports/detail.asp?docid=193)
 - [AAPM TG-198 — Implementation of accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=215)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Generate a DRR from a teaching CT and compare it with a portal image. On a phantom scan, measure uniformity and CT numbers and report the difference from baseline.
 
-## 5. Study Resources { #5-study-resources }
-
-### 🧠 Flashcards { #flashcards }
-
-<details>
-<summary>What does a CT number describe?</summary>
-<p>A voxel’s reconstructed X-ray attenuation relative to water, on the Hounsfield scale.</p>
-</details>
-
-<details>
-<summary>Why does filtered back projection use a filter?</summary>
-<p>Simple back projection blurs the image. Filtering compensates for that blur while shaping the noise–resolution trade-off.</p>
-</details>
-
-<details>
-<summary>How does a DRR differ from a portal image?</summary>
-<p>A DRR is a synthetic projection calculated from the planning CT. A portal image is acquired with the treatment imaging system.</p>
-</details>
-
-<details>
-<summary>Why check both the scan and the planning-system import?</summary>
-<p>Scanner image quality can pass while patient orientation, geometric coordinates, or transferred data are wrong.</p>
-</details>
-
-<details>
-<summary>What can irregular breathing do to a 4DCT?</summary>
-<p>It can lead to phase-sorting artifacts such as duplicated or missing anatomy. Inspect individual phases as well as derived images.</p>
-</details>
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why do you need both image-quality and geometric checks for a CT simulator?</summary>
-<p>A sharp, low-noise image can still locate anatomy incorrectly or transfer an incorrect patient origin.</p>
-</details>
-
-<details><summary>How does iterative reconstruction differ from filtered back projection?</summary><p>CT reconstructs spatial attenuation from many projections. Filtered back projection applies a frequency filter to compensate for blurring. Iterative reconstruction updates an image estimate using the measured data and a model.</p></details>
-
-<details><summary>Why test lasers, couch coordinates and image transfer as part of simulation QA?</summary><p>Evaluate geometric accuracy, lasers and couch, CT-number accuracy, uniformity, noise, and resolution. Validate the full chain through image export and the treatment planning system.</p></details>

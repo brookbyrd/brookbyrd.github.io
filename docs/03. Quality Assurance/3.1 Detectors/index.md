@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Collecting volume of a cylindrical ion chamber</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Detectors { #1-topic }
@@ -33,6 +31,8 @@ A planar measurement reveals spatial disagreement. Calibration, scanner position
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/3-1-detectors-ea2274.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-120 — IMRT dosimetry tools](https://www.aapm.org/pubs/reports/detail.asp?docid=113)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -41,22 +41,9 @@ A planar measurement reveals spatial disagreement. Calibration, scanner position
 - [AAPM TG-191 — Luminescence dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=192)
 - [AAPM TG-235 — Radiochromic film dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=206)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Choose detectors for reference dose, penumbra, and a planar gradient measurement. Justify each choice and identify its most likely bias.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why can two well-functioning detectors disagree in a small field?</summary>
-<p>They can average different volumes and perturb the field differently. A reading ratio can require a detector-specific correction.</p>
-</details>
-
-<details><summary>Why can a chamber suitable for reference dose blur the measured penumbra?</summary><p>Traceable calibration and stable response support reference work. A finite collecting volume averages steep gradients.</p></details>
-
-<details><summary>What additional response characteristics matter when selecting a solid-state detector for a small field?</summary><p>Spatial resolution can be advantageous in small fields. Material response, orientation, and field-dependent perturbation still affect the measurement.</p></details>

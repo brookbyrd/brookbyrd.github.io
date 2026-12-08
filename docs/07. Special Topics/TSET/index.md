@@ -10,9 +10,8 @@
 <li><a href="#source-figure">1.4 Rotational total-skin electron irradiation</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
+<li><a href="#6-questions-for-understanding">6. Source questions and exercises</a></li>
 </ol>
 
 ## 1. Total Skin Electron Therapy { #1-topic }
@@ -33,28 +32,21 @@ Measure composite output and uniformity with the commissioned geometry. Use surf
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/7-2-total-skin-electron-therapy-296855.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-30 — Total skin electron therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=22)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-106 — Accelerator beam data commissioning](https://www.aapm.org/pubs/reports/detail.asp?docid=106)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Mark likely underdosed regions on a teaching diagram, then explain where dosimeters would distinguish overlap from shadowing.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-## 6. ABR-style practice questions { #6-questions-for-understanding }
+## 6. Source questions and exercises { #6-questions-for-understanding }
 
-<details>
-<summary>Why do flat-phantom profiles fail to predict all surface-dose variations?</summary>
-<p>A curved body introduces changes in incidence angle and surfaces that can be blocked by other anatomy.</p>
-</details>
-
-<details><summary>Why might an anatomically shadowed area receive inadequate dose?</summary><p>Combine beam orientations and patient positions to cover the surface. Review shadowed or self-shielded regions separately.</p></details>
-
-<details><summary>Which beam characteristics distinguish superficial coverage from deeper contamination?</summary><p>Select a technique that meets superficial dose objectives and characterize the depth-dose falloff and bremsstrahlung contribution.</p></details>
+[QUIZ 9-TG-29 (TBI) and TG-30 (TSET) quiz](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%209-TG-29%20%28TBI%29%20and%20TG-30%20%28TSET%29%20quiz.pptx)

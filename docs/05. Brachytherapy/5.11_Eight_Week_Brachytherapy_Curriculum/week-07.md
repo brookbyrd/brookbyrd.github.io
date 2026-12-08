@@ -17,7 +17,7 @@
 <li><a href="#detailed-references">5.5 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
+<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -36,6 +36,8 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 HDR pretreatment safety checks</strong> Pick one failure such as a switched transfer tube. Identify the corresponding pretreatment check, then use the TG-100 fault tree to consider how the error could escape detection. TG-59 presents this table as a checklist. <small><a href="https://doi.org/10.1118/1.598232">Kubo et al., AAPM TG-59 (1998), Table XVI, p. 401</a></small></figcaption><a aria-label="Enlarge HDR pretreatment safety checks" href="/assets/brachy-study/tg59-t16.png"><img alt="HDR pretreatment safety checks" loading="lazy" src="/assets/brachy-study/tg59-t16.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/intravascular-brachytherapy-licensing-and-source-safety-b6d476.ris">Download reference library (.ris)</a>
 - [ABS plaque brachytherapy consensus for ocular tumors](https://doi.org/10.1016/j.brachy.2013.11.008)
 - [AAPM TG-129 — COMS eye plaque dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=118)
 - [AAPM TG-221 — Ocular plaque physics practice](https://www.aapm.org/pubs/reports/detail.asp?docid=196)
@@ -69,10 +71,11 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Complete the shielding problem set using a hypothetical HDR room. State workload, distance, occupancy, design goal and material assumptions before estimating transmission.
-1. Compare the shielding questions for permanent seeds, historical LDR implants, and reusing CT or PET/CT space.
-1. Classify a hypothetical written-directive or delivery discrepancy using the federal rule and identify where local or Agreement State requirements would apply.
 
+- Complete the problems listed in “Brachy Shielding Problems” powerpoint.
+- Think of 2 possible failure modes in our clinical HDR workflow. Assign each an RPN score. Are there any checks we currently have and should do to reduce the occurrence or increase the detectability of these failure modes?
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -138,24 +141,8 @@ Explain IVBT source geometry and distinguish dose calculation, source accountabi
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
+- <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 ABR-style practice questions { #chapter-practice }
+## 8 Source questions and exercises { #chapter-practice }
 
-
-<details markdown="1">
-<summary>1. What happens to the vessel-wall dose distribution if the source is off center?</summary>
-
-- **Answer** The wall is closer on one side and farther away on the other. The near-wall and far-wall doses can differ substantially because dose changes steeply with distance.
-
-</details>
-
-<details markdown="1">
-<summary>2. Why does a percentage deviation alone fail to establish whether a medical event is reportable?</summary>
-
-- **Answer** The relevant rule depends on the administration and the criteria in its subsection. Permanent implant brachytherapy uses criteria that differ from other administrations, and some conditions involve quantities beyond a percentage.
-
-</details>
-
-
-<div data-prompt><p><strong>3. Which three ratings determine the risk priority number in the supplied FMEA table?</strong></p><details><summary>Show answer and source</summary><p>Multiply occurrence, severity and detectability. A failure that is harder to detect receives a higher detectability score.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 124</a> · <a href="/assets/brachy-study/review/5-8-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-8-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-8-1.png" alt="Source excerpt from R5 Reading Notes, slide 124"></a></figure></details></div>
+Brachytherapy shielding problems — original exercises

@@ -19,7 +19,6 @@
 <li><a href="#cfr-source-excerpts">5 10 CFR source excerpts</a></li>
 <li><a href="#cfr-35-75">5.1 §35.75 Patient release and written instructions</a></li>
 <li><a href="#study-resources">6 Study Resources</a></li>
-<li><a href="#chapter-practice">7 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -37,9 +36,11 @@
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 121.</a></small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-9-radiopharmaceuticals-79d59c.ris">Download reference library (.ris)</a>
 1. [AAPM TG-126 PET/CT QA](https://www.aapm.org/pubs/reports/detail.asp?docid=193)
 1. [AAPM TG-181 radionuclide calibrator QA](https://www.aapm.org/pubs/reports/RPT_181.pdf)
 1. [AAPM MPPG 14.a Y-90 radioembolization](https://aapm.org/pubs/reports/detail.asp?docid=275)
@@ -54,10 +55,12 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. Build a four-row comparison for I-131, Ra-223, Lu-177 DOTATATE, and Y-90 microspheres.
-1. For each, record isotope and emissions, indication, workflow, dosimetry method, activity assay, and radiation safety considerations.
-1. Use an anonymized teaching example to trace a treatment from activity verification through applicable surveys and release documentation.
 
+- Observe PET or nuclear medicine workflow if available
+- Review a sample written directive, and licensee conditions.
+- Create a logic diagram for determining a medical event.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** See [TG-126 for PET/CT testing](https://www.aapm.org/pubs/reports/detail.asp?docid=193) and [TG-181 for activity assays](https://www.aapm.org/pubs/reports/detail.asp?docid=137).
@@ -167,12 +170,3 @@
 
 ## 6 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 7 ABR-style practice questions { #chapter-practice }
-
-<div data-prompt><p><strong>1. Under §35.75(a) in the supplied CFR, whose dose determines whether a treated individual may be released, and what is the criterion?</strong></p><details><summary>Show answer and source</summary><p>The total effective dose equivalent to any other individual from exposure to the released individual must be unlikely to exceed 5 mSv (0.5 rem).</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 30</a> · <a href="/assets/brachy-study/review/5-7-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-7-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-1.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 30"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. Under §35.75(b), when must the licensee give instructions, including written instructions, to keep doses to others as low as reasonably achievable?</strong></p><details><summary>Show answer and source</summary><p>When the total effective dose equivalent to any other individual is likely to exceed 1 mSv (0.1 rem).</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 30</a> · <a href="/assets/brachy-study/review/5-7-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-7-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-2.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 30"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. Why can activity in the body decline faster than the radionuclide’s physical half-life would predict?</strong></p><details><summary>Show answer and source</summary><p>Biological clearance removes activity while radioactive decay proceeds. Effective half-life reflects both processes.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1J7w2V6bIp-pIdyudkYvRT4kdSjHEemYw/view?usp=drivesdk">Megan’s Radiopharmaceuticals notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-7-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-7-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-3.png" alt="Source excerpt from Megan’s Radiopharmaceuticals notes, PDF p. 1"></a></figure></details></div>

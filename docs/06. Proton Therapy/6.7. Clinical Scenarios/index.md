@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Range changes along a proton beam path</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Clinical Scenarios { #1-topic }
@@ -33,28 +31,17 @@ Separate positioning, detector response, beam delivery, and calculation hypothes
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/6-7-clinical-scenarios-da5720.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-290 — Respiratory motion management for particle therapy](https://www.aapm.org/pubs/reports/detail.asp?docid=223)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-224 — Proton machine QA](https://www.aapm.org/pubs/reports/detail.asp?docid=187)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Pick one scenario and write a short oral-board answer with an observation, a physical explanation, and a verification step.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why can acceptable phase-specific coverage miss interplay?</summary>
-<p>Static phase calculations omit the time relationship between motion and the delivery of spots and layers.</p>
-</details>
-
-<details><summary>A new sinus air cavity appears during treatment. How would you distinguish a range change from a setup shift?</summary><p>Compare water-equivalent beam paths and dose on updated imaging. Distinguish the change from residual setup error.</p></details>
-
-<details><summary>What additional calculation can reveal interplay that a static phase dose misses?</summary><p>Compare phase-specific dose with delivery simulations that include sequencing when assessing interplay.</p></details>

@@ -11,7 +11,7 @@
 <li><a href="#source-exchange-and-independent-verification">4.1 Source exchange and independent verification</a></li>
 <li><a href="#the-independent-well-chamber-comparison">4.2 The independent well-chamber comparison</a></li>
 <li><a href="#study-resources">5 Study Resources</a></li>
-<li><a href="#chapter-practice">6 ABR-style practice questions</a></li>
+<li><a href="#chapter-practice">6 Source questions and exercises</a></li>
 </ol>
 
 
@@ -32,6 +32,8 @@
 <figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Inside a well chamber</strong> Follow the source insert into the chamber and locate the collecting electrode. <small>R5 Reading Notes, slide 70.</small></figcaption><a aria-label="Enlarge Inside a well chamber" href="/assets/brachy-study/r5-slide-70.png"><img alt="Inside a well chamber" loading="lazy" src="/assets/brachy-study/r5-slide-70.png"/></a></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-3-source-exchange-9e18f3.ris">Download reference library (.ris)</a>
 1. [AAPM MPPG 13.a Part B](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
 1. [AAPM TG-138 source strength uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
 1. [AAPM MPPG 13.a Part A — Afterloader QA, Table 4](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
@@ -42,10 +44,11 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. Work through one source exchange with a qualified supervisor or use a complete simulation.
-1. Reconcile the certificate and independent well-chamber result at the same time point. Record the insert, source position, calibration coefficient, corrections, and result.
-1. Review the planning and console records plus the post-exchange QA checks before the simulated release to clinical use.
 
+- Complete TG-43 1D and 2D calculation exercises
+- Perform one source exchange (this will happen at some point during the rotation, not necessarily this week)
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare [MPPG 13.a Part A, Table 4 and §7.1.2](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [TG-138, air-kerma-strength calibration chain](https://www.aapm.org/pubs/reports/detail.asp?docid=123).
@@ -76,12 +79,13 @@
 
 ## 5 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
+- <a href="#chapter-practice">Source questions and exercises</a>
 
-## 6 ABR-style practice questions { #chapter-practice }
+## 6 Source questions and exercises { #chapter-practice }
 
-<details><summary>A source measurement and the certificate were recorded on different dates. How should they be compared?</summary><p>Decay-correct both strengths to the same reference time and check the units.</p></details>
+<div data-prompt><p class="card-context">From exposure to TG-43</p><h3>What was wrong with the old way?</h3><details><summary>Show answer</summary><p>The old way is based on exposure (measured in air) What we care about is dose (in tissue)</p></details><p class="card-source"><small>R5 Reading Notes, slide 85</small></p></div>
+<div data-prompt><p class="card-context">TG 43 – Geometry Function, G</p><h3>Why is this separate from g or F?</h3><details><summary>Show answer</summary><p>So we can interpolate more accurately</p></details><p class="card-source"><small>R5 Reading Notes, slide 96</small></p></div>
+<div data-prompt><p class="card-context">TG 43</p><h3>When do you use 1D vs 2D?</h3><details><summary>Show answer</summary><p>2D when you know the source orientation during the delivery of the dose (in HDR, the source has a fixed orientation during the entire dose delivery) 1D when you don’t know the source orientation. (In prostate seed implants, the seed orientation at time of placement is known, but the seeds move around over the delivery time (months))</p></details><p class="card-source"><small>R5 Reading Notes, slide 101</small></p></div>
+<div data-prompt><p class="card-context">TG 43: Consensus data</p><h3>What is consensus data?</h3><details><summary>Show answer</summary><p>Averages of measurement and Monte Carlo data published in the literature</p></details><p class="card-source"><small>R5 Reading Notes, slide 102</small></p></div>
 
-<details><summary>Which entry can produce an incorrect calculated treatment time even if the source model and calibration strength are correct?</summary><p>An incorrect reference date or time changes the strength calculated by decay correction.</p></details>
-
-<div data-prompt><p><strong>3. Which position is checked in the well chamber during the source-exchange exercise?</strong></p><details><summary>Show answer and source</summary><p>The position of maximum chamber response, called the sweet spot.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 68</a> · <a href="/assets/brachy-study/review/5-2-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-2-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-2-3.png" alt="Source excerpt from R5 Reading Notes, slide 68"></a></figure></details></div>
+[QUIZ 8- TG43_TG186_Dose_Algorithms](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%208-%20TG43_TG186_Dose_Algorithms.pdf)

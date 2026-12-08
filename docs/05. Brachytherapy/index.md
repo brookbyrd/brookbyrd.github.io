@@ -10,7 +10,7 @@
 
 ## Chapters { #topics }
 
-Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Practice units](Flashcards/index.md#5.0-questions)
+Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Practice units](Flashcards/index.md#5.0-cards)
 
 <ol class="brachy-topics">
 <li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span> <span><b>Remote afterloaders, daily QA and vaginal cylinders</b><small>Tests and tolerances · Cuff anatomy · Template-based and manual planning · Fractionation and prescription points</small></span></a></li>
@@ -162,11 +162,97 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 </ul></details>
 
-## Key References: { #key-references }
+## Key References { #key-references }
 
-- [AAPM TG-43U1 — Dose calculation in brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
-- [AAPM MPPG 13.a Part A — HDR brachytherapy program design](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
-- [AAPM MPPG 13.a Part B — HDR brachytherapy practice](https://www.aapm.org/pubs/mppg/detail.asp?docid=304)
+### 5.0 Radiation Units
+
+- [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure)
+- [AAPM TG-43U1](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- [10 CFR Part 20 definitions and units](https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A)
+- [AAPM Report 229 — High-energy source dosimetry](https://www.aapm.org/pubs/reports/detail.asp?docid=148)
+- [AAPM TG-138 — Source-strength and dosimetry uncertainty](https://www.aapm.org/pubs/reports/detail.asp?docid=123)
+- [NIST XCOM — Photon cross-section data](https://www.nist.gov/pml/xcom-photon-cross-sections-database)
+- [AAPM MPPG 13.a Part A — Calibration and units](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
+
+<a download href="/assets/chapter-references/5-0-radiation-units-19d45c.ris">Download reference library (.ris)</a>
+
+### 5.1 Remote afterloaders, daily QA and vaginal cylinders
+
+- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+- MPPG 13.a, HDR brachytherapy · [Part A](https://www.aapm.org/pubs/mppg/detail.asp?docid=266) and [Part B](https://doi.org/10.1002/acm2.70118)
+- Khan 5e, Ch. 15.8; Ch. 23.1–23.2 A/B
+- ABS Guidelines Adjuvant Vaginal Cuff Brachytherapy after Hysterectomy
+
+<a download href="/assets/chapter-references/5-1-remote-afterloaders-daily-qa-and-vaginal-cylinders-1ab921.ris">Download reference library (.ris)</a>
+
+### 5.2 Source dosimetry
+
+- [TG 43 U1 (2004)](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
+- TG 43 original (1995) (section III only)
+- [TG 186 MBDCA](https://www.aapm.org/pubs/reports/detail.asp?docid=138)
+- Khan, Chapter 15.2
+- TG 40 – Comprehensive QA for Rad Onc (afterloader section only)
+- TG 56 – Brachy code of practice
+- [TG 59 – HDR treatment delivery](https://www.aapm.org/pubs/reports/detail.asp?docid=60)
+
+<a download href="/assets/chapter-references/5-2-tg-43u1-mbdca-source-exchange-qa-and-well-chambers-765e8e.ris">Download reference library (.ris)</a>
+
+### 5.3 GYN brachytherapy
+
+- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles
+- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR
+- Khan Chapter 15.6-15.7
+- [AAPM TG 303: MRI implementation in HDR brachy](https://doi.org/10.1002/mp.15713)
+- ABS Consensus guidelines for interstitial vaginal cancer
+- Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy
+
+<a download href="/assets/chapter-references/5-3-cervical-brachytherapy-mri-applicator-commissioning-endometrial-cancer-and-eqd2-47e666.ris">Download reference library (.ris)</a>
+
+### 5.4 Prostate brachytherapy
+
+- TG 64 Permanent prostate seed implants
+- [TG 128 (QA for prostate brachy ultrasound)](https://doi.org/10.1118/1.3006337)
+- ABS consensus guidelines for HDR prostate brachy
+- ABS consensus guidelines for transrectal ultrasound-guided permanent prostate brachy.
+
+<a download href="/assets/chapter-references/5-4-prostate-brachytherapy-ldr-and-hdr-and-ultrasound-qa-135213.ris">Download reference library (.ris)</a>
+
+### 5.5 Breast irradiation
+
+- [ABS guidelines for accelerated partial breast (B. Anderson et al., 2022)](https://doi.org/10.1016/j.brachy.2022.07.004)
+- RTOG 0413/NSABP B39 protocol (sections 11-14)
+- [APBI: A review of available techniques (Njeh et al)](https://doi.org/10.1186/1748-717X-5-90)
+
+<a download href="/assets/chapter-references/5-5-apbi-and-iort-9a4bf4.ris">Download reference library (.ris)</a>
+
+### 5.6 Interstitial, surface and ocular brachytherapy
+
+- Khan 15.4 Or Perez&Brady, Ch22 “Interstitial Implantation” section (starts pg441 Manchester, Quimby, Paris systems).
+- [Aspects of dosimetry and clinical practice of skin brachytherapy: The ABS working group report.](https://doi.org/10.1016/j.brachy.2015.06.005)
+- [ABS consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma.](https://doi.org/10.1016/j.brachy.2013.11.008)
+- TG 129
+- TG 221
+
+<a download href="/assets/chapter-references/5-6-interstitial-implant-dosimetry-systems-surface-brachytherapy-and-eye-plaques-bf10dc.ris">Download reference library (.ris)</a>
+
+### 5.7 Radiopharmaceutical therapy
+
+- AAPM Report 144 (Y-90) or [MPPG 14.a](https://doi.org/10.1002/acm2.14157)
+- [NRC 10 CFR 20](https://www.ecfr.gov/current/title-10/part-20)
+- [NRC 10 CFR 35](https://www.ecfr.gov/current/title-10/part-35)
+- [DOT 49 CFR 173, Subpart I](https://www.ecfr.gov/current/title-49/part-173)
+- NUREG appendix U, V9, revision 2
+
+<a download href="/assets/chapter-references/5-7-radiopharmaceutical-therapy-licensing-medical-use-patient-release-and-shipping-3a1cd1.ris">Download reference library (.ris)</a>
+
+### 5.8 HDR program safety
+
+- Powerpoint: McGill HDR Shielding_2_final
+- TG 100
+- Brachytherapy events powerpoint
+- Brachy events – Fact sheet from US NRC
+
+<a download href="/assets/chapter-references/5-8-hdr-shielding-program-safeguards-fmea-and-brachytherapy-plan-checks-749470.ris">Download reference library (.ris)</a>
 
 ---
 
@@ -183,9 +269,9 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 
 ### Supplied readings and teaching files
 
-<details class="course-sources"><summary>Supplied course files (3)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/18FoGAzoyCmUy-BUr6LqU8pJ2D9LgQr5p/view?usp=drivesdk">AAPM TG-43U1 · Revised dosimetry protocol</a><small>Week 7 - TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</small></li><li><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s notes · Brachytherapy Dosimetry</a><small>Brachytherapy Dosimetry.pdf</small></li><li><a href="https://drive.google.com/file/d/14XnM-H5-FLiKvcbDgen5sGao-Zxbgz82/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1</a><small>Week 7 - MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (3)</summary><p></p><ul><li>AAPM TG-43U1 · Revised dosimetry protocol<small>Week 7 - TG 43 (2004)_revised protocol for brachytherapy dose calculations.pdf</small></li><li>Megan’s notes · Brachytherapy Dosimetry<small>Brachytherapy Dosimetry.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 1<small>Week 7 - MPHY606_class8_2022_brachydosecalc1_Hubley.pdf</small></li></ul></details>
 
-[Brook’s R5 reading slides](https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit) · [Brook’s weekly reading notes](https://docs.google.com/document/d/16W-VbhGFG4TPUmy_wJSmjveOTUqObZQW/edit)
+Brook’s R5 reading slides · Brook’s weekly reading notes
 
 ## Helpful External Links: { #helpful-external-links }
 
@@ -207,7 +293,7 @@ Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Pract
 ## Study Resources { #study-resources }
 
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.0-cards)
-- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.0-questions)
+- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.2-questions)
 
 ### Related reading
 

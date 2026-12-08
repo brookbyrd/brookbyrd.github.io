@@ -20,7 +20,6 @@
 <li><a href="#detailed-references">5.8 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -36,9 +35,11 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 
 
-<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 121.</a></small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
+<figure class="chapter-figure" id="source-figure"><figcaption><strong>1.1 Effective half-life</strong> Physical decay and biological clearance both shorten the time that activity remains in the body. <small>R5 Reading Notes, slide 121.</small></figcaption><a aria-label="Enlarge Effective half-life" href="/assets/brachy-study/r5-slide-121.png"><img alt="Effective half-life" loading="lazy" src="/assets/brachy-study/r5-slide-121.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/radiopharmaceuticals-and-pet-6fcb53.ris">Download reference library (.ris)</a>
 - [AAPM MPPG 14.a — Y-90 microsphere radioembolization](https://www.aapm.org/pubs/reports/detail.asp?docid=275)
 - [English et al. — Physics and radiobiology of radiopharmaceutical therapies](https://doi.org/10.1016/j.prro.2022.04.004)
 - [Sisson et al. — I-131 radiation safety](https://doi.org/10.1089/thy.2010.0403)
@@ -70,10 +71,12 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Build a four-row comparison for I-131, Ra-223, Lu-177 DOTATATE, and Y-90 microspheres.
-1. For each, record isotope and emissions, indication, workflow, dosimetry method, activity assay, and radiation safety considerations.
-1. Use an anonymized teaching example to trace a treatment from activity verification through applicable surveys and release documentation.
 
+- Observe PET or nuclear medicine workflow if available
+- Review a sample written directive, and licensee conditions.
+- Create a logic diagram for determining a medical event.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -172,24 +175,3 @@ Trace PET image formation and separate imaging QA, activity assay, radiopharmace
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 8 ABR-style practice questions { #chapter-practice }
-
-
-<details markdown="1">
-<summary>1. What does PET time-of-flight information add to the line of response?</summary>
-
-- **Answer** The photon arrival-time difference narrows likely annihilation positions along the line. Reconstruction still combines many events and relevant corrections.
-
-</details>
-
-<details markdown="1">
-<summary>2. Why can equal assayed activities yield different absorbed doses in two therapy cases?</summary>
-
-- **Answer** An activity measurement quantifies transformations per second at the assay time. Absorbed dose also depends on emissions, where the activity goes, how long it stays, and the irradiated tissue.
-
-</details>
-
-
-<div data-prompt><p><strong>3. Under §35.75(a) in the supplied CFR, whose dose determines whether a treated individual may be released, and what is the criterion?</strong></p><details><summary>Show answer and source</summary><p>The total effective dose equivalent to any other individual from exposure to the released individual must be unlikely to exceed 5 mSv (0.5 rem).</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/14DmtFxnvZuP0nUmRfXJr_Fjj84dpYpSR/view?usp=drivesdk">10 CFR Part 35 · 2024 course copy, PDF p. 30</a> · <a href="/assets/brachy-study/review/5-7-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-7-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-7-1.png" alt="Source excerpt from 10 CFR Part 35 · 2024 course copy, PDF p. 30"></a></figure></details></div>

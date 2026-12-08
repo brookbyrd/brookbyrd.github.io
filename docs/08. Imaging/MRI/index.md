@@ -10,9 +10,6 @@
 <li><a href="#source-figure">1.4 MR contrast and target delineation</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
-<li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. MRI { #1-topic }
@@ -33,6 +30,8 @@ Validate coils and immobilization in treatment position. Include device screenin
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/8-4-mri-0fb59a.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-284 — MRI simulation for radiotherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=211)
 
 ## 3. Recommended Readings { #3-additional-readings }
@@ -42,46 +41,5 @@ Validate coils and immobilization in treatment position. Include device screenin
 - [AAPM Report 100 — MRI acceptance testing and QA](https://www.aapm.org/pubs/reports/rpt_100.pdf)
 - [AAPM TG-325 — Static magnetic field homogeneity](https://www.aapm.org/pubs/reports/detail.asp?docid=289)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Compare T1- and T2-weighted images on a teaching dataset, then review distortion near the edge of a phantom’s field of view.
 
-## 5. Study Resources { #5-study-resources }
-
-### 🧠 Flashcards { #flashcards }
-
-<details>
-<summary>What do T1 and T2 describe?</summary>
-<p>T1 describes longitudinal recovery. T2 describes decay of transverse coherence from spin interactions.</p>
-</details>
-
-<details>
-<summary>Why can MRI geometric distortion increase away from isocenter?</summary>
-<p>Gradient nonlinearities generally grow with distance from the scanner’s center.</p>
-</details>
-
-<details>
-<summary>How do field inhomogeneity and gradient nonlinearity differ?</summary>
-<p>Field inhomogeneity shifts local resonance frequencies. Gradient nonlinearity changes the relationship between applied gradients and spatial position.</p>
-</details>
-
-<details>
-<summary>Why use a study phantom over the full planning field of view?</summary>
-<p>Spatial accuracy near the center does not establish accuracy at peripheral anatomy or large targets.</p>
-</details>
-
-<details>
-<summary>Why evaluate MRI in treatment position?</summary>
-<p>Immobilization and coil choices affect image quality and geometry. Differences in position can also complicate CT–MR registration.</p>
-</details>
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why does a high-contrast MR image still require geometric QA for planning?</summary>
-<p>Contrast supports delineation, while geometric accuracy controls whether those contours map to the intended treatment coordinates.</p>
-</details>
-
-<details><summary>How can two sequences give different contrast in the same anatomy?</summary><p>Radiofrequency excitation tips net magnetization. Timing and sequence design determine sensitivity to relaxation and other tissue properties.</p></details>
-
-<details><summary>Which sources of distortion matter when an MR image supplies treatment coordinates?</summary><p>Gradient nonlinearity and field inhomogeneity can distort anatomy. Review the scan protocol, field of view, correction settings, and spatial accuracy across the region used for planning.</p></details>

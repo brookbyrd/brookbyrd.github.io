@@ -10,9 +10,7 @@
 <li><a href="#source-figure">1.4 Accelerating waveguide</a></li>
 <li><a href="#2-essential-readings">2. Required Readings</a></li>
 <li><a href="#3-additional-readings">3. Recommended Readings</a></li>
-<li><a href="#4-practice">4. Suggested Practicum:</a></li>
 <li><a href="#5-study-resources">5. Study Resources</a></li>
-<li><a href="#6-questions-for-understanding">6. ABR-style practice questions</a></li>
 </ol>
 
 ## 1. Linac Anatomy { #1-topic }
@@ -33,28 +31,17 @@ Distinguish the mechanical, radiation, and imaging definitions of isocenter. Jaw
 
 ## 2. Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/1-7-linac-anatomy-6b7d03.ris">Download reference library (.ris)</a>
+
 - [AAPM TG-45 — Medical accelerator code of practice](https://www.aapm.org/pubs/reports/detail.asp?docid=46)
 
 ## 3. Recommended Readings { #3-additional-readings }
 
 - [AAPM TG-142 — Medical accelerator QA](https://www.aapm.org/pubs/reports/detail.asp?docid=125)
 
-## 4. Suggested Practicum: { #4-practice }
 
-- Sketch the path from the electron gun and RF source to the patient. Mark the target, monitor chamber, jaws, MLC, and imaging components.
 
 ## 5. Study Resources { #5-study-resources }
 
 - [Flashcards](/01.%20Therapy%20Physics%20Basics/Flashcards/)
 - [ABR Part 2 Question Bank](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
-
-## 6. ABR-style practice questions { #6-questions-for-understanding }
-
-<details>
-<summary>Why does a linac use pulses?</summary>
-<p>Pulsing supports high instantaneous RF power and limits the average heat load.</p>
-</details>
-
-<details><summary>One linac uses a magnetron and another a klystron. What role does each play in acceleration?</summary><p>The electron gun injects pulses into the accelerating guide. A magnetron generates microwaves, while a klystron amplifies an RF drive signal.</p></details>
-
-<details><summary>What changes in the beam path when the linac is used to produce a photon beam?</summary><p>The beam is steered toward the treatment head. Photon mode uses a target to produce bremsstrahlung. The head components shape and monitor the selected beam.</p></details>

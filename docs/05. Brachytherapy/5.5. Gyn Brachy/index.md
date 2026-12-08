@@ -17,7 +17,6 @@
 <li><a href="#reports-and-interpretation">4.7 Reports and interpretation</a></li>
 <li><a href="#related-study-pages">5 Related study pages</a></li>
 <li><a href="#study-resources">6 Study Resources</a></li>
-<li><a href="#chapter-practice">7 ABR-style practice questions</a></li>
 </ol>
 
 
@@ -35,9 +34,11 @@
 
 
 
-<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35, “Point A and Point B”</a></small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
+<figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Manchester points A and B</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small>R5 Reading Notes, slide 35, “Point A and Point B”</small></figcaption><a aria-label="Enlarge Manchester points A and B" href="/assets/brachy-study/r5-slide35-manchester-points-ab.png"><img alt="Manchester points A and B" loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png"/></a></figure>
 
 ## 2 Readings { #readings }
+
+<a download href="/assets/chapter-references/5-5-gynecologic-brachytherapy-fca558.ris">Download reference library (.ris)</a>
 1. [ABS gynecologic brachytherapy guidance](https://www.americanbrachytherapy.org/learning-resources/consensus-statements/gyn/)
 1. [AAPM TG-303 MRI in HDR brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=226)
 1. [ICRU publications, including Report 89](https://www.icru.org/)
@@ -50,10 +51,10 @@
 
 
 ## 3 Suggested Practicum: { #practice }
-1. Plan one tandem-and-ring, one tandem-and-ovoid, and one Vienna-style hybrid intracavitary/interstitial training case.
-1. Plan two Syed or Kelowna interstitial training cases, or analogous template cases available to you.
-1. For each, record image modality, reconstruction and channel map. Compare target and OAR DVH values and complete an EQD2 worksheet using stated assumptions.
 
+- Plan 2 Syed or Kelowna library cases
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 4 Study Summary { #study-summary }
 - **Related references** Compare the published applicator examples in [ABS cervical HDR guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC3489267/) and the MRI reconstruction discussion in [TG-303](https://www.aapm.org/pubs/reports/detail.asp?docid=226).
@@ -153,12 +154,3 @@
 
 ## 6 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
-
-## 7 ABR-style practice questions { #chapter-practice }
-
-<div data-prompt><p><strong>1. How do the geometric references for Manchester points A and B differ in the supplied diagram?</strong></p><details><summary>Show answer and source</summary><p>Point A is defined relative to the applicator, 2 cm lateral at the indicated level. Point B is 5 cm lateral to the patient midline at that level.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35</a> · <a href="/assets/brachy-study/review/5-3-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-1.png" alt="Source excerpt from R5 Reading Notes, slide 35"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. What modification makes the illustrated tandem-and-ring applicator a hybrid implant?</strong></p><details><summary>Show answer and source</summary><p>A ring cap with needle channels allows interstitial needles to supplement the intracavitary applicator.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 40</a> · <a href="/assets/brachy-study/review/5-3-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-2.png" alt="Source excerpt from R5 Reading Notes, slide 40"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. Which target geometry motivates adding interstitial needles to the ring in the supplied example?</strong></p><details><summary>Show answer and source</summary><p>A wider or asymmetric target. The needles extend the available source paths while retaining the intracavitary component.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 40</a> · <a href="/assets/brachy-study/review/5-3-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-3.png" alt="Source excerpt from R5 Reading Notes, slide 40"></a></figure></details></div>

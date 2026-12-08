@@ -1,5 +1,7 @@
 
 
+<a download href="/assets/chapter-references/terma-vs-kerma-vs-dose-cfafad.ris">Download reference library (.ris)</a>
+
 # TERMA vs. KERMA vs. Dose
 
 ## Content Outline
@@ -10,7 +12,7 @@
 <li><a href="#kerma-kinetic-energy-released-per-unit-mass">2 KERMA (Kinetic Energy Released per Unit MAss)</a></li>
 <li><a href="#dose">3 Dose</a></li>
 <li><a href="#summary">4 Summary</a></li>
-<li><a href="#chapter-practice">5 ABR-style practice questions</a></li>
+<li><a href="#chapter-practice">5 Source questions and exercises</a></li>
 </ol>
 
 
@@ -140,10 +142,6 @@ K_{\mathrm{col}}
 <p>TERMA &gt; Total KERMA &gt; Collisional KERMA ≈ Dose (under CPE).---</p>
 </div>
 
-## 5 ABR-style practice questions { #chapter-practice }
+## 5 Source questions and exercises { #chapter-practice }
 
-<details><summary>Why can collision kerma exceed dose near the entrance of a megavoltage photon beam?</summary><p>Photons transfer energy to electrons locally, but some electrons carry it deeper before depositing it.</p></details>
-
-<details><summary>Which quantity describes initial kinetic energy transferred to charged particles per unit mass?</summary><p>Kerma.</p></details>
-
-<details><summary>Under charged-particle equilibrium, which component of kerma equals absorbed dose?</summary><p>Collision kerma. Energy carried into the volume by charged particles balances energy carried out.</p></details>
+[QUIZ 1- PDD Basics](/01.%20Therapy%20Physics%20Basics/QUIZZES/QUIZ%201-%20PDD%20Basics.pptx)

@@ -460,6 +460,8 @@ S_K
 
 ## 2. Readings { #readings }
 
+<a download href="/assets/chapter-references/5-0-radiation-units-19d45c.ris">Download reference library (.ris)</a>
+
 1. [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure)
 1. [AAPM TG-43U1](https://www.aapm.org/pubs/reports/detail.asp?docid=85)
 1. [10 CFR Part 20 definitions and units](https://www.ecfr.gov/current/title-10/chapter-I/part-20/subpart-A)
@@ -468,10 +470,7 @@ S_K
 1. [NIST XCOM — Photon cross-section data](https://www.nist.gov/pml/xcom-photon-cross-sections-database)
 1. [AAPM MPPG 13.a Part A — Calibration and units](https://www.aapm.org/pubs/mppg/detail.asp?docid=266)
 
-## 3. Suggested Practicum: { #practice }
 
-1. Use the schedule’s TG-43 calculation exercise to label the input and output units for a 1D and 2D calculation.
-1. Keep the activity and source-strength values separate. Convert the final dose rate and dwell time to a consistent dose unit.
 
 ## 4. Study Summary { #study-summary }
 
@@ -506,12 +505,3 @@ S_K
 ## 5. Study Resources { #study-resources }
 
 - <a href="/05.%20Brachytherapy/Flashcards/#5.0-cards">Flashcards</a>
-- <a href="/05.%20Brachytherapy/Flashcards/#5.0-questions">ABR Part 2 Question Bank</a>
-
-## ABR-style practice questions { #questions-for-understanding }
-
-<div data-prompt><p><strong>1. What does a becquerel count, and over what interval?</strong></p><details><summary>Show answer and source</summary><p>One nuclear disintegration per second. The becquerel measures source activity.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s Brachytherapy Dosimetry notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-0-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-0-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-0-1.png" alt="Source excerpt from Megan’s Brachytherapy Dosimetry notes, PDF p. 1"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. How would you express one curie in becquerels?</strong></p><details><summary>Show answer and source</summary><p>One curie equals 3.7 × 10¹⁰ Bq, or 37 GBq.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s Brachytherapy Dosimetry notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-0-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-0-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-0-2.png" alt="Source excerpt from Megan’s Brachytherapy Dosimetry notes, PDF p. 1"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. Which distance correction converts the in-vacuo air-kerma rate into air-kerma strength in the TG-43U1 definition?</strong></p><details><summary>Show answer and source</summary><p>Multiply the air-kerma rate for photons above the specified energy cutoff by the square of the source-to-measurement distance.</p><figure class="chapter-figure"><figcaption><a href="https://drive.google.com/file/d/1pAJ277RzpBZp7npF7VK5PZrxoLuG3PXb/view?usp=drivesdk">Megan’s Brachytherapy Dosimetry notes, PDF p. 1</a> · <a href="/assets/brachy-study/review/5-0-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-0-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-0-3.png" alt="Source excerpt from Megan’s Brachytherapy Dosimetry notes, PDF p. 1"></a></figure></details></div>

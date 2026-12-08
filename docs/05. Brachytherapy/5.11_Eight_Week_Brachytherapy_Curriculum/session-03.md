@@ -38,25 +38,30 @@
 
 ## Required Readings { #essential-readings }
 
-- [ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles](https://drive.google.com/file/d/1hz02eypb2pRM1T8qmIM0W-bf48n2iT55/view?usp=drivesdk)
-- [ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR](https://drive.google.com/file/d/1IRLykK1HJ2nMfWmtZdoS9q2CDtNCNbv2/view?usp=drivesdk)
+<a download href="/assets/chapter-references/5-3-cervical-brachytherapy-mri-applicator-commissioning-endometrial-cancer-and-eqd2-47e666.ris">Download reference library (.ris)</a>
+
+- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 1: General principles
+- ABS consensus guidelines for locally advanced carcinoma of the cervix. Part 2: HDR
 - Khan Chapter 15.6-15.7
-- [AAPM TG 303: MRI implementation in HDR brachy](https://drive.google.com/file/d/1NA6b9pxJJDQgUFXGAF0wJL3KTnMLOzr5/view?usp=drivesdk)
-- [ABS Consensus guidelines for interstitial vaginal cancer](https://drive.google.com/file/d/112TW8XtpKIr1bbUTqpjJBkbt5yUoei5r/view?usp=drivesdk)
-- [Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy](https://drive.google.com/file/d/14vJi3UtGT9kU5RxuXSY3k815EXd6DuwD/view?usp=drivesdk)
+- [AAPM TG 303: MRI implementation in HDR brachy](https://doi.org/10.1002/mp.15713)
+- ABS Consensus guidelines for interstitial vaginal cancer
+- Recommendations for GEC-ESTRO working group: Considerations and pitfalls in commissioning and applicator reconstruction in 3D image-based treatment planning of cervix cancer brachy
 
 ## Recommended Readings { #additional-readings }
 
-- [ICRU Report 38](https://drive.google.com/file/d/1ga6kPx8B1u-PZAKKiCn4uzWLo474Xr7G/view?usp=drivesdk) and [ICRU Report 89](https://drive.google.com/file/d/1e_smJ0OSLreSs7MkInD3j-ZDxOTnDbv4/view?usp=drivesdk)
+- ICRU Report 38 and ICRU Report 89
 - Perez&Brady, Chapter 22, “Intracavitary Brachytherapy” section (pg452-460)
 - Applicator-specific planning manuals
-- [A simple method of obtaining equivalent doses for use in HDR brachytherapy (Nag et al).](https://drive.google.com/file/d/1-sPVyCm5EaLGeHaBA3uwtVWeU3xsQcJJ/view?usp=drivesdk)
-- [ABS Consensus for medically inoperable endometrial.](https://drive.google.com/file/d/1IN2lzOU9iEVwwdajgU7fOdkCq8RFbnJm/view?usp=drivesdk)
-- [The EMBRACE II study: The outcome and prospect of two decades of evolution within the GEC-ESTRO GYN working group and the EMBRACE studies.](https://drive.google.com/file/d/1CK4jTmzs6DnVWg2Fvx6GJZpa0DuumMIj/view?usp=drivesdk)
+- A simple method of obtaining equivalent doses for use in HDR brachytherapy (Nag et al).
+- [ABS Consensus for medically inoperable endometrial.](https://doi.org/10.1016/j.brachy.2015.06.002)
+- [The EMBRACE II study: The outcome and prospect of two decades of evolution within the GEC-ESTRO GYN working group and the EMBRACE studies.](https://doi.org/10.1016/j.ctro.2018.01.001)
 
 ## Suggested Practicum: { #practicum }
 
 - Plan 2 Syed or Kelowna library cases
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
+
 
 <span id="study-notes"></span>
 
@@ -72,9 +77,9 @@ Identify Point A and B on a reconstruction, then compare what the point doses an
 
 <section class="rotation-notes"><h3>GYN applicators</h3><div class="notes-spread"><table><thead><tr><th scope="col">Geometry</th><th scope="col">Where the source can dwell</th></tr></thead><tbody><tr><th scope="row">Intracavitary</th><td>In the tandem and ring or ovoids. The applicator defines the available source paths.</td></tr><tr><th scope="row">Hybrid</th><td>In the intracavitary applicator and supplementary needles extending into tissue.</td></tr><tr><th scope="row">Interstitial</th><td>In implanted needles or catheters arranged around the target.</td></tr></tbody></table><figure id="fig-r5-slide-40" class="chapter-figure"><figcaption><strong>1.1 Hybrid ring applicator.</strong> The ring guides the intracavitary source path. Additional channels guide interstitial needles. <small>R5 Reading Notes, slide 40.</small></figcaption><a href="/assets/brachy-study/r5-slide-40.png" aria-label="Enlarge Hybrid ring applicator"><img loading="lazy" src="/assets/brachy-study/r5-slide-40.png" alt="Hybrid ring applicator"></a></figure></div></section>
 
-<figure class="chapter-figure" id="figure-r5-31"><figcaption><strong>1.2 Cervical anatomy and reference geometry.</strong> Compare the frontal and lateral views to orient the applicator relative to the cervix, bladder and rectum. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 31</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-031.png" aria-label="Enlarge Cervical anatomy and reference geometry"><img src="/assets/brachy-study/slide-figures/r5-031.png" loading="lazy" alt="Cervical anatomy and reference geometry"></a></figure>
+<figure class="chapter-figure" id="figure-r5-31"><figcaption><strong>1.2 Cervical anatomy and reference geometry.</strong> Compare the frontal and lateral views to orient the applicator relative to the cervix, bladder and rectum. <small>R5 Reading Notes, slide 31. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-031.png" aria-label="Enlarge Cervical anatomy and reference geometry"><img src="/assets/brachy-study/slide-figures/r5-031.png" loading="lazy" alt="Cervical anatomy and reference geometry"></a></figure>
 
-<figure id="fig-r5-slide35-manchester-points-ab" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Manchester points A and B.</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35, “Point A and Point B”</a></small></figcaption><a href="/assets/brachy-study/r5-slide35-manchester-points-ab.png" aria-label="Enlarge Manchester points A and B"><img loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png" alt="Manchester points A and B"></a></figure>
+<figure id="fig-r5-slide35-manchester-points-ab" class="chapter-figure atlas-figure"><figcaption><strong>1.3 Manchester points A and B.</strong> In the symmetric geometry shown, Point A lies 2 cm lateral to the tandem at the illustrated level 2 cm above the reference plane. Point B is 3 cm farther lateral, or 5 cm from midline. Relate these reporting points to the anatomy on the patient’s images. <small>R5 Reading Notes, slide 35, “Point A and Point B”</small></figcaption><a href="/assets/brachy-study/r5-slide35-manchester-points-ab.png" aria-label="Enlarge Manchester points A and B"><img loading="lazy" src="/assets/brachy-study/r5-slide35-manchester-points-ab.png" alt="Manchester points A and B"></a></figure>
 
 
 <details markdown="1">
@@ -213,7 +218,7 @@ Assess artifact and distortion near each source channel and identify how reconst
 
 Compare physical measurements, images and the planning-system library. Verify channel numbering, source-path length, offsets and usable dwell positions before accepting the model.
 
-<figure class="chapter-figure" id="figure-r5-39"><figcaption><strong>3.1 Kelowna interstitial template.</strong> Use the labeled photograph to locate the needle-locking collets and the cylinder attachment. <small><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 39</a>. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-039.png" aria-label="Enlarge Kelowna interstitial template"><img src="/assets/brachy-study/slide-figures/r5-039.png" loading="lazy" alt="Kelowna interstitial template"></a></figure>
+<figure class="chapter-figure" id="figure-r5-39"><figcaption><strong>3.1 Kelowna interstitial template.</strong> Use the labeled photograph to locate the needle-locking collets and the cylinder attachment. <small>R5 Reading Notes, slide 39. </small></figcaption><a href="/assets/brachy-study/slide-figures/r5-039.png" aria-label="Enlarge Kelowna interstitial template"><img src="/assets/brachy-study/slide-figures/r5-039.png" loading="lazy" alt="Kelowna interstitial template"></a></figure>
 
 <figure id="fig-mppg13a-t5" class="source-table"><figcaption><strong>3.2 Applicator and transfer guide tube tests</strong><br>Follow one applicator check across the test, frequency and tolerance columns.</figcaption><a href="/assets/brachy-study/mppg13a-t5.png" aria-label="Open full-size AAPM MPPG 13.a, HDR brachytherapy, Part A (2023), Table 5"><img loading="lazy" src="/assets/brachy-study/mppg13a-t5.png" alt="Applicator and transfer guide tube tests, Table 5 from AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)"></a><p>Richardson et al. <a href="https://doi.org/10.1002/acm2.13829">AAPM MPPG 13.a, HDR brachytherapy, Part A (2023)</a>, Table 5, p. 11. <a href="/assets/brachy-study/mppg13a-t5.png">View full size</a></p></figure>
 
@@ -264,38 +269,38 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 
 ## What to know from each report { #report-guide }
 
-<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th><th scope="col">Check your understanding</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=226">TG-303</a></th><td>Assess an MR-based applicator reconstruction using the commissioned sequence, applicator geometry and known source path.</td><td><details><summary>Practice task</summary>On a tandem or ring image, identify the landmarks used to establish channel direction and first dwell. Compare them with the reference reconstruction and describe how distortion or a signal void could bias a dwell position.</details></td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.13829">MPPG 13.a A</a></th><td>Relate transfer-tube length and applicator reconstruction to the physical source path.</td><td><details><summary>Practice task</summary>Identify which measurements verify the applicator and which verify imaging or registration. See Table 5–6.</details></td></tr></tbody></table>
+<table class="report-mastery"><thead><tr><th scope="col">Report</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row"><a href="https://www.aapm.org/pubs/reports/detail.asp?docid=226">TG-303</a></th><td>Assess an MR-based applicator reconstruction using the commissioned sequence, applicator geometry and known source path.</td></tr><tr><th scope="row"><a href="https://doi.org/10.1002/acm2.13829">MPPG 13.a A</a></th><td>Relate transfer-tube length and applicator reconstruction to the physical source path.</td></tr></tbody></table>
 
 ### Assigned readings and files { #assigned-files }
 
 **Assigned to this chapter**
 
 <ul>
-<li><a href="https://drive.google.com/file/d/1hz02eypb2pRM1T8qmIM0W-bf48n2iT55/view?usp=drivesdk" title="Week 3 - ABS Guidelines_Carcinoma_Cervix_Part1_GeneralPrinciples.pdf">ABS cervix guidelines, Part I · General principles</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1IRLykK1HJ2nMfWmtZdoS9q2CDtNCNbv2/view?usp=drivesdk" title="Week 3 - ABS Guidelines_Carcinoma_Cervix_PartII_HDR.pdf">ABS cervix guidelines, Part II · HDR</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1gbu_nAnzH-SwLiIwfnUZFPkudbgbj7VM/view?usp=drivesdk" title="Week 3 - ABS Guidelines_Carcinoma_Cervix_PartIII_LDR.pdf">ABS cervix guidelines, Part III · LDR</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/112TW8XtpKIr1bbUTqpjJBkbt5yUoei5r/view?usp=drivesdk" title="Week 3 - ABS Consensus guidelines for interstitial vaginal cancer.pdf">ABS · Interstitial brachytherapy for vaginal cancer</a> <small>(PDF)</small></li>
-<li><a href="https://docs.google.com/spreadsheets/d/1ilxYr7_7q8rMfN566CZuUywbFXmOBeaB/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="Week 3 -  EMBRACE-II ESTRO EQD2.xls">EMBRACE-II / ESTRO EQD2 worksheet</a> <small>(XLS)</small></li>
-<li><a href="https://drive.google.com/file/d/1CK4jTmzs6DnVWg2Fvx6GJZpa0DuumMIj/view?usp=drivesdk" title="Week 3 - The Embrace-II Study.pdf">EMBRACE-II study</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1-sPVyCm5EaLGeHaBA3uwtVWeU3xsQcJJ/view?usp=drivesdk" title="Week 3 - A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf">Equivalent doses in HDR brachytherapy</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/14vJi3UtGT9kU5RxuXSY3k815EXd6DuwD/view?usp=drivesdk" title="Week 3 - Recommendations for GEC-ESTRO working group.pdf">GEC-ESTRO working group recommendations</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1ga6kPx8B1u-PZAKKiCn4uzWLo474Xr7G/view?usp=drivesdk" title="Week 3 - ICRU_Report_38_Dose_and_Volume_Specification_for_Reportng_Intracavitary_Therapy_in_Gynecology_AAPM.pdf">ICRU Report 38 · Intracavitary therapy reporting</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1e_smJ0OSLreSs7MkInD3j-ZDxOTnDbv4/view?usp=drivesdk" title="Week 3 - ICRU_Report_89.pdf">ICRU Report 89 · Cervix brachytherapy reporting</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1NA6b9pxJJDQgUFXGAF0wJL3KTnMLOzr5/view?usp=drivesdk" title="Week 3 - TG 303_MRI implementation in HDR brachy.pdf">TG-303 · MRI implementation in HDR brachytherapy</a> <small>(PDF)</small></li>
-<li><a href="https://drive.google.com/file/d/1IN2lzOU9iEVwwdajgU7fOdkCq8RFbnJm/view?usp=drivesdk" title="Week 3 - Treatment_of_Medically_Inoperable_Endometrial_Cancer.pdf">Treatment of medically inoperable endometrial cancer</a> <small>(PDF)</small></li>
+<li>ABS cervix guidelines, Part I · General principles <small>(PDF)</small></li>
+<li>ABS cervix guidelines, Part II · HDR <small>(PDF)</small></li>
+<li>ABS cervix guidelines, Part III · LDR <small>(PDF)</small></li>
+<li>ABS · Interstitial brachytherapy for vaginal cancer <small>(PDF)</small></li>
+<li>EMBRACE-II / ESTRO EQD2 worksheet <small>(XLS)</small></li>
+<li><a href="https://doi.org/10.1016/j.ctro.2018.01.001" title="Week 3 - The Embrace-II Study.pdf">EMBRACE-II study</a> <small>(PDF)</small></li>
+<li>Equivalent doses in HDR brachytherapy <small>(PDF)</small></li>
+<li>GEC-ESTRO working group recommendations <small>(PDF)</small></li>
+<li>ICRU Report 38 · Intracavitary therapy reporting <small>(PDF)</small></li>
+<li>ICRU Report 89 · Cervix brachytherapy reporting <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1002/mp.15713" title="Week 3 - TG 303_MRI implementation in HDR brachy.pdf">TG-303 · MRI implementation in HDR brachytherapy</a> <small>(PDF)</small></li>
+<li><a href="https://doi.org/10.1016/j.brachy.2015.06.002" title="Week 3 - Treatment_of_Medically_Inoperable_Endometrial_Cancer.pdf">Treatment of medically inoperable endometrial cancer</a> <small>(PDF)</small></li>
 </ul>
 
 **Supporting files**
 
 <ul>
-<li><a href="https://docs.google.com/spreadsheets/d/1DlmcEM4RU3mKu8XE-cBXV53xXickzpFc/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - HDR Library cases.xlsx">HDR library cases</a> <small>(XLSX)</small></li>
-<li><a href="https://drive.google.com/file/d/1zyw57cSP3ftecWgt8FeE3z2ZlmFatck6/view?usp=drivesdk" title="_Khan - Tx Planning.pdf">Khan · Treatment planning</a> <small>(PDF)</small></li>
-<li><a href="https://docs.google.com/spreadsheets/d/1ZbJJvUe8jeGVYnJS2CHQJBOujWWyNaik/edit?usp=drivesdk&amp;ouid=100627622470360684241&amp;rtpof=true&amp;sd=true" title="General - Sample brachy cases log.xlsx">Sample brachytherapy case log</a> <small>(XLSX)</small></li>
+<li>HDR library cases <small>(XLSX)</small></li>
+<li>Khan · Treatment planning <small>(PDF)</small></li>
+<li>Sample brachytherapy case log <small>(XLSX)</small></li>
 </ul>
 
 ### Supplied course files
 
-<details class="course-sources"><summary>Supplied course files (9)</summary><p>These links open the supplied copies in Google Drive with their existing access settings.</p><ul><li><a href="https://drive.google.com/file/d/1h59x03zFRE6cFYYCJlaXpR10ecuKySdV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part I</a><small>ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li><a href="https://drive.google.com/file/d/1DXKtq7ymSVWhVndvPb3m6u2oF6BOmEpV/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part II</a><small>ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li><a href="https://drive.google.com/file/d/1yvOoWhopBpwq2PIFNRmVDro3Gx78NZZE/view?usp=drivesdk">ABS · Cervical cancer brachytherapy, Part III</a><small>ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li><a href="https://drive.google.com/file/d/19gAtBnoy5SmHZPzonJTPsCvmn9_6JdP_/view?usp=drivesdk">ABS · Interstitial brachytherapy for vaginal cancer</a><small>ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li><a href="https://drive.google.com/file/d/1wiYnGahYgD4oSDA_OLMUnBh1b-MGqCh1/view?usp=drivesdk">Equivalent doses in HDR brachytherapy</a><small>A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li><a href="https://drive.google.com/file/d/1IYbZaSCYfPFbQQWVb5WkM98UHJ-XU-ZU/view?usp=drivesdk">Instructions for GYN radiobiology worksheets</a><small>instructions_radiobiology_spreadsheets.pdf</small></li><li><a href="https://drive.google.com/file/d/1gtc9xOZq53grWW4cPeSknX31BfsV9gjf/view?usp=drivesdk">Varian · Ring and tandem treatment planning</a><small>Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li><a href="https://drive.google.com/file/d/1lWhtki_nvWY5N1h5QDFjcQivPhoaxxsr/view?usp=drivesdk">Megan’s notes · Guidelines</a><small>Guidelines.pdf</small></li><li><a href="https://drive.google.com/file/d/12h9ZwZJ6IFy5ru4nOb1e6xo_qGrpUufK/view?usp=drivesdk">Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2</a><small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
+<details class="course-sources"><summary>Supplied course files (9)</summary><p></p><ul><li>ABS · Cervical cancer brachytherapy, Part I<small>ABS Guidelines_Carcinoma_Cervix_Part1.pdf</small></li><li>ABS · Cervical cancer brachytherapy, Part II<small>ABS Guidelines_Carcinoma_Cervix_PartII.pdf</small></li><li>ABS · Cervical cancer brachytherapy, Part III<small>ABS Guidelines_Carcinoma_Cervix_PartIII.pdf</small></li><li>ABS · Interstitial brachytherapy for vaginal cancer<small>ABS Consensus guidelines for interstitial vaginal cancer.pdf</small></li><li>Equivalent doses in HDR brachytherapy<small>A Simple method of obtaining equivalent doses for use in HDR Brachy.pdf</small></li><li>Instructions for GYN radiobiology worksheets<small>instructions_radiobiology_spreadsheets.pdf</small></li><li>Varian · Ring and tandem treatment planning<small>Treatment Planning for the Varian Ring &amp; Tandem Applicators using a GammaMed Afterloader &amp; the BrachyVison Treatment.pdf</small></li><li>Megan’s notes · Guidelines<small>Guidelines.pdf</small></li><li>Penn MPHY606 · Hubley, Brachytherapy Dose Calculation 2<small>MPHY606_class9_2022_brachydosecalc2_Hubley.pdf</small></li></ul></details>
 
 
 
@@ -308,12 +313,3 @@ In the ABS worksheet, enter each external-beam and brachytherapy component separ
 ## Study Resources { #study-resources }
 
 - [🧠 Flashcards](/05.%20Brachytherapy/Flashcards/#5.3-cards)
-- [❓ ABR Part 2 Question Bank](/05.%20Brachytherapy/Flashcards/#5.3-questions)
-
-## ABR-style practice questions { #questions-for-understanding }
-
-<div data-prompt><p><strong>1. How do the geometric references for Manchester points A and B differ in the supplied diagram?</strong></p><details><summary>Show answer and source</summary><p>Point A is defined relative to the applicator, 2 cm lateral at the indicated level. Point B is 5 cm lateral to the patient midline at that level.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 35</a> · <a href="/assets/brachy-study/review/5-3-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-1.png" alt="Source excerpt from R5 Reading Notes, slide 35"></a></figure></details></div>
-
-<div data-prompt><p><strong>2. What modification makes the illustrated tandem-and-ring applicator a hybrid implant?</strong></p><details><summary>Show answer and source</summary><p>A ring cap with needle channels allows interstitial needles to supplement the intracavitary applicator.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 40</a> · <a href="/assets/brachy-study/review/5-3-2.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-2.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-2.png" alt="Source excerpt from R5 Reading Notes, slide 40"></a></figure></details></div>
-
-<div data-prompt><p><strong>3. Which target geometry motivates adding interstitial needles to the ring in the supplied example?</strong></p><details><summary>Show answer and source</summary><p>A wider or asymmetric target. The needles extend the available source paths while retaining the intracavitary component.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 40</a> · <a href="/assets/brachy-study/review/5-3-3.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-3-3.png"><img loading="lazy" src="/assets/brachy-study/review/5-3-3.png" alt="Source excerpt from R5 Reading Notes, slide 40"></a></figure></details></div>

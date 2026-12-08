@@ -16,7 +16,7 @@
 <li><a href="#detailed-references">5.4 Detailed references and practicum</a></li>
 <li><a href="#radiation-safety-summary">6 Radiation Safety Summary</a></li>
 <li><a href="#study-resources">7 Study Resources</a></li>
-<li><a href="#chapter-practice">8 ABR-style practice questions</a></li>
+<li><a href="#chapter-practice">8 Source questions and exercises</a></li>
 </ol>
 
 
@@ -35,6 +35,8 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 <figure class="chapter-figure atlas-figure" id="source-figure"><figcaption><strong>1.1 Skin brachytherapy techniques</strong> Compare surface applicators and interstitial approaches. Relate the chosen geometry to target depth and the reproducibility of applicator contact. <small><a href="https://doi.org/10.1002/acm2.70118">Richardson et al., AAPM MPPG 13.a, Part B (2025), Table 4, p. 11</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption><a aria-label="Enlarge Skin brachytherapy techniques" href="/assets/brachy-study/mppg13b-t4.png"><img alt="Skin brachytherapy techniques" loading="lazy" src="/assets/brachy-study/mppg13b-t4.png"/></a></figure>
 
 ## 2 Essential Readings { #readings }
+
+<a download href="/assets/chapter-references/breast-apbi-iort-and-surface-brachytherapy-b03ea0.ris">Download reference library (.ris)</a>
 - [ABS updated consensus on partial breast irradiation](https://doi.org/10.1016/j.brachy.2022.07.004)
 - [NSABP B-39/RTOG 0413 trial report — Protocol sections 11–14 in supplied training copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC7199428/)
 - [AAPM and GEC-ESTRO TG-253 — Surface brachytherapy](https://www.aapm.org/pubs/reports/detail.asp?docid=205)
@@ -57,11 +59,10 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 
 ## 4 Suggested Practicum: { #practice }
-1. Contour and plan one intracavitary breast brachytherapy training case.
-1. Plan one or two surface brachytherapy library cases using de-identified training data.
-1. Compare a cone-type applicator with a flap or custom mold. Document contact, target depth and channel geometry before reviewing the dose.
-1. For related APBI practice, contour and plan one intracavitary breast training case. The supplemental breast and IORT notes cover this exercise.
 
+- Plan 1 intracavitary breast library cases (including contours) if available.
+
+<small>Source: Brachytherapy Rotation Schedule v3, plan / assignment.</small>
 
 ## 5 Study Summary { #study-summary }
 
@@ -112,24 +113,8 @@ Compare APBI, IORT, and surface techniques by target depth, applicator contact, 
 
 ## 7 Study Resources { #study-resources }
 - <a href="/05.%20Brachytherapy/Flashcards/">🧠 Brachytherapy Flashcards</a>
-- <a href="#chapter-practice">ABR Part 2 Question Bank</a>
+- <a href="#chapter-practice">Source questions and exercises</a>
 
-## 8 ABR-style practice questions { #chapter-practice }
+## 8 Source questions and exercises { #chapter-practice }
 
-
-<details markdown="1">
-<summary>1. Why is the contact check different for a surface mold and an intracavitary breast device?</summary>
-
-- **Answer** For a mold, inspect surface conformity and air gaps over the intended area. For an intracavitary device, inspect positioning and cavity conformance in relation to target, skin, ribs and chest wall.
-
-</details>
-
-<details markdown="1">
-<summary>2. Why can equal surface doses correspond to different doses at depth in two IORT systems?</summary>
-
-- **Answer** The energy spectrum, applicator geometry and modality change attenuation and scatter. Compare the commissioned depth-dose data for the actual systems.
-
-</details>
-
-
-<div data-prompt><p><strong>3. What functions do the gold backing and Silastic insert serve in a COMS plaque?</strong></p><details><summary>Show answer and source</summary><p>The gold backing provides shielding and structural support. The insert holds the seeds and separates them from the eye.</p><figure class="chapter-figure"><figcaption><a href="https://docs.google.com/presentation/d/1yC3C27AzSEKy00m_FDJBoeA9pYCZgRzh/edit">R5 Reading Notes, slide 108</a> · <a href="/assets/brachy-study/review/5-6-1.png">Enlarge excerpt</a></figcaption><a href="/assets/brachy-study/review/5-6-1.png"><img loading="lazy" src="/assets/brachy-study/review/5-6-1.png" alt="Source excerpt from R5 Reading Notes, slide 108"></a></figure></details></div>
+<div data-prompt><p class="card-context">Accelerated Partial Breast Irradiation</p><h3>Why?</h3><details><summary>Show answer</summary><p>Most local recurrences are in or very close to the tumor bed</p></details><p class="card-source"><small>R5 Reading Notes, slide 74</small></p></div>
