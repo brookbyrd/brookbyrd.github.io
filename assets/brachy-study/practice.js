@@ -10,7 +10,7 @@ const counter = bank.querySelector("[data-counter]");
 let position = 0;
 
 function display() {
-  const deck = entries.find(entry => entry.id === location.hash.slice(1)) || entries[0];
+  const deck = entries.find(entry => entry.id === location.hash.slice(1)) || document.getElementById("5.0-cards");
   const [section, mode] = deck.id.split("-");
   chapter.value = section;
   for (const button of modes) button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
