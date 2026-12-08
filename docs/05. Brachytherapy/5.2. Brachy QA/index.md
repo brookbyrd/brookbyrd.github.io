@@ -1,6 +1,6 @@
 # 5.2 Brachy QA
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#topic">1 Topic</a></li>

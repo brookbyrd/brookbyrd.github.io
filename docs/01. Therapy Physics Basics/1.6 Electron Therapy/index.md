@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/electron-therapy-1de320.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#table-to-know">1 Table to know</a></li>

@@ -1,6 +1,6 @@
 # 3.5 Patient-Specific QA
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#1-topic">1. Patient-Specific QA</a></li>

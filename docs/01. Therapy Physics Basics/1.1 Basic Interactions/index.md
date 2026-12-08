@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/basic-interactions-of-particles-kahn-ch-3-384bf7.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#1-radiation-for-dummies">1 Radiation for Dummies</a></li>

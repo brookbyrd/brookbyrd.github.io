@@ -3,7 +3,7 @@
 <a download href="/assets/chapter-references/art-aapm-summer-course-024e9f.ris">Download reference library (.ris)</a>
 # ART AAPM Summer Course 
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#fundamentals-of-art">1 Fundamentals of ART</a></li>

@@ -1,6 +1,6 @@
 # 6.6 Site-Specific Guidance
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#1-topic">1. Site-Specific Guidance</a></li>

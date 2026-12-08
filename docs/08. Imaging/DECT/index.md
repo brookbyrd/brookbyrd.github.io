@@ -1,6 +1,6 @@
 # 8.2 DECT
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#1-topic">1. DECT</a></li>

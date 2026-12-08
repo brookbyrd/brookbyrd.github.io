@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/cavity-theory-b18092.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#learning-goals">1 Learning Goals</a></li>

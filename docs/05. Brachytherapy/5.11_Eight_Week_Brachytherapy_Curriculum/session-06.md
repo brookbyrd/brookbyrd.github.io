@@ -11,7 +11,7 @@
 
 <span id="discussion-topics"></span>
 
-## Content Outline { #content-outline }
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" role="list" style="list-style:none">
 <li><a href="#systems-of-interstitial-implant-dosimetry"><strong>1. Interstitial implant dosimetry systems</strong></a><ol role="list" style="list-style:none">

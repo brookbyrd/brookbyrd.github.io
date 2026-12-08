@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/appendix-a-relativity-for-mv-2cc7e9.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#relativity-primer">1 Relativity Primer</a></li>

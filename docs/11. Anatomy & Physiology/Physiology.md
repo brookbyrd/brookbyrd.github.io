@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/physiology-7a1b08.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#metabolism">1 Metabolism</a></li>

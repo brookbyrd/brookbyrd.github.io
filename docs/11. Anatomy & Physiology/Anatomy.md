@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/anatomy-f37171.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#prefixes">1 Prefixes</a></li>

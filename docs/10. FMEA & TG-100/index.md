@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/fmea-and-tg-100-c6fdc4.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#map-the-treatment-process">1 Map the treatment process</a></li>

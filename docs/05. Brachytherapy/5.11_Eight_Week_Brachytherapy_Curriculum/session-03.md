@@ -11,7 +11,7 @@
 
 <span id="discussion-topics"></span>
 
-## Content Outline { #content-outline }
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" role="list" style="list-style:none">
 <li><a href="#cervical-brachytherapy-tr-to-vienna-hybrid-icis"><strong>1. Cervical anatomy, applicators and dose reporting</strong></a><ol role="list" style="list-style:none">

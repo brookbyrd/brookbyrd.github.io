@@ -1,6 +1,6 @@
 # 8.7 SGRT (TG-302)
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#1-topic">1. SGRT (TG-302)</a></li>

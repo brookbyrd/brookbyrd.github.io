@@ -4,7 +4,7 @@
 
 # TERMA vs. KERMA vs. Dose
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#terma-total-energy-released-per-unit-mass">1 TERMA (Total Energy Released per Unit MAss)</a></li>

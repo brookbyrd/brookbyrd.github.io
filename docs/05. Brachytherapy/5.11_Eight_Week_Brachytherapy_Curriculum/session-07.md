@@ -11,7 +11,7 @@
 
 <span id="discussion-topics"></span>
 
-## Content Outline { #content-outline }
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" role="list" style="list-style:none">
 <li><a href="#radiopharmaceutical-therapy"><strong>1. Radiopharmaceutical therapy and localization</strong></a><ol role="list" style="list-style:none">

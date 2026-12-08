@@ -2,7 +2,7 @@
 
 <a download href="/assets/chapter-references/dose-distributions-kahn-ch-9-3b50d0.ris">Download reference library (.ris)</a>
 
-## Content Outline
+<span id="content-outline"></span>
 
 <ol class="chapter-outline" style="list-style:none" role="list">
 <li><a href="#pdd-tables-to-know">1 PDD Tables to know</a></li>
