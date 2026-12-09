@@ -93,3 +93,14 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 @media (max-width: 760px) {
   .publication-years .authorship { grid-template-columns: 1fr; gap: 1rem; }
 }
+
+.reel-heading {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.reel-heading h2 {margin:0}
+.reel-controls {white-space:nowrap}
+.reel-controls button {width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--ink);font-size:1.2rem;cursor:pointer}
+.reel-controls button:disabled {opacity:.4;cursor:default}
+#highlight-reel {display:flex;gap:1rem;align-items:stretch;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.25rem .5rem;background-color:#182125;background-image:radial-gradient(ellipse at center,#aab7b9 0 35%,transparent 40%),radial-gradient(ellipse at center,#aab7b9 0 35%,transparent 40%);background-size:1.3rem .7rem;background-position:left top,left bottom;background-repeat:repeat-x;border-radius:.5rem}
+#highlight-reel article {flex:0 0 min(82%,23rem);scroll-snap-align:start}
+#highlight-reel .instrument {padding:1rem;box-sizing:border-box}
+#highlight-reel a:focus-visible {outline-offset:-4px}
+#highlight-reel {scroll-padding-inline:.5rem}
