@@ -154,3 +154,7 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 #scholar-metrics h2 {margin-top:0}
 #scholar-metrics h4 {margin:1.2rem 0 .65rem}
 #timeline,.publication-topic+.publication-topic {border-top:1px solid var(--line);padding-top:1.5rem}
+
+#outreach .talks {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;grid-auto-rows:1fr}
+#outreach .talks:has(details[open]) {grid-auto-rows:auto;align-items:start}
+@media(max-width:600px) {#outreach .talks {grid-template-columns:1fr}}
