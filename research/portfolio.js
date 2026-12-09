@@ -33,3 +33,24 @@ for (const detail of document.querySelectorAll("details[data-player]")) {
     slot.replaceChildren(frame);
   });
 }
+
+const reel = document.getElementById("highlight-reel");
+if (reel) {
+  const controls = document.querySelector(".reel-controls");
+  const [previous, next] = controls.querySelectorAll("button");
+  const updateControls = () => {
+    previous.disabled = reel.scrollLeft <= 1;
+    next.disabled = reel.scrollLeft + reel.clientWidth >= reel.scrollWidth - 1;
+  };
+  function advance(direction) {
+    const cards = reel.children;
+    const step = cards[1].offsetLeft - cards[0].offsetLeft;
+    reel.scrollBy({left: direction * step, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+  }
+  previous.onclick = () => advance(-1);
+  next.onclick = () => advance(1);
+  reel.addEventListener("scroll", updateControls, {passive:true});
+  new ResizeObserver(updateControls).observe(reel);
+  controls.hidden = false;
+  updateControls();
+}
