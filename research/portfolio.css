@@ -130,3 +130,14 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 
 .cairn-logo-frame {display:grid;place-items:center;aspect-ratio:16/9;background:white}
 .tile-face .cairn-logo-frame img {width:min(68%,188px);height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
+
+.perspective h3 {display:flex;align-items:center;gap:.65rem}
+.talk-icon {width:2.6rem;height:2.6rem;padding:.2rem;object-fit:contain;background:white;border-radius:.35rem;flex:none}
+#scholar-metrics {margin:1.5rem 0 2rem;padding:1rem;border:1px solid var(--line);border-radius:.5rem;background:var(--panel);max-width:42rem}
+#scholar-metrics table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#scholar-metrics th,#scholar-metrics td {padding:.4em;text-align:right;border-bottom:1px solid var(--line)}
+#scholar-metrics tr :first-child {text-align:left}
+#scholar-metrics ol {display:flex;overflow-x:auto;gap:.35rem;list-style:none;padding:0}
+#scholar-metrics li {display:flex;flex:1;flex-direction:column;justify-content:flex-end;align-items:center;font-size:.75rem}
+#scholar-metrics li i {width:65%;background:var(--accent);margin:.2rem}
+#scholar-metrics small {display:block;color:var(--muted)}
