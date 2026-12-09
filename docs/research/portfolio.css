@@ -32,9 +32,25 @@ main>section+section{border-top:1px solid var(--line);padding:2.1rem 0 3.1rem}h2
 
 .affiliation{color:var(--muted)}
 .faculty-intro,#research-background>p{max-width:75ch}
-.research-themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:1.25rem 2rem;margin:1.5rem 0 2rem}
-.research-themes dt{font-weight:650;color:var(--accent)}
-.research-themes dd{margin:.25rem 0 0}
+/* Faculty research perspectives */
+.research-themes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2.5rem}
+.perspective {display:flex;flex-direction:column;padding:clamp(1rem,2.6vw,1.65rem);background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:.55rem;color:var(--ink);text-decoration:none}
+.perspective h3 {font:600 clamp(1.15rem,2.3vw,1.55rem)/1.2 Georgia,serif}
+.perspective p {margin:.6rem 0 1.15rem;color:var(--muted)}
+.perspective span {margin-top:auto;padding-top:.65rem;border-top:1px solid var(--line);color:var(--accent);font-size:.93rem;font-weight:600}
+.perspective b {float:right}
+.perspective:hover {text-decoration:none;border-color:var(--accent)}
+.perspective:hover span,.perspective:focus-visible span {text-decoration:underline}
+.portfolio-banner {display:block;width:100%;height:clamp(8rem,18vw,13rem);object-fit:cover;object-position:center 58%;border-radius:.5rem}
+.portfolio-banner+.intro {padding-block:clamp(1.5rem,4vw,3rem)}
+@media (max-width:650px) {
+  .research-themes {grid-template-columns:1fr;gap:.75rem}
+  .portfolio-banner {height:clamp(7rem,31vw,10rem)}
+  .intro .portrait {grid-row:auto;width:100%;max-width:16rem;height:auto;justify-self:center}
+  body>header nav {width:100%;flex-wrap:nowrap;overflow-x:auto;padding-block:.25rem}
+  body>header nav>* {flex:none}
+}
+
 #research-background figcaption{margin-top:.5rem;color:var(--muted)}
 .signature{font-style:normal;margin:1rem 0}
 
