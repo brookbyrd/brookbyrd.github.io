@@ -131,9 +131,9 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 .cairn-logo-frame {display:grid;place-items:center;aspect-ratio:16/9;background:white}
 .tile-face .cairn-logo-frame img {width:min(68%,188px);height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
 
-.research-themes .perspective {display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(.45rem,1vw,.9rem)}
-.perspective-copy {display:flex;flex-direction:column;border-inline-start:1px solid var(--line);padding-inline-start:clamp(.5rem,1.3vw,1rem)}
-@media(max-width:600px) {.perspective .talk-icon {width:1.8rem;height:1.8rem}.research-themes .perspective {padding:.75rem}}
+.research-layout .research-themes {display:flex;flex-direction:column;width:100%;max-width:none}
+.perspective h3 {display:flex;align-items:center;gap:.75rem}
+@media(max-width:600px) {.perspective .talk-icon {width:2rem;height:2rem}}
 .talk-icon {width:2.6rem;height:2.6rem;padding:.2rem;object-fit:contain;background:white;border-radius:.35rem;flex:none}
 #scholar-metrics {margin:1.5rem 0 2rem;padding:1rem;border:1px solid var(--line);border-radius:.5rem;background:var(--panel);max-width:42rem}
 #scholar-metrics table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
