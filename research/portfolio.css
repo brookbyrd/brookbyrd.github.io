@@ -122,16 +122,12 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 #highlight-reel a:focus-visible {outline-offset:-4px}
 #highlight-reel {scroll-padding-inline:.5rem}
 
-.research-layout {display:grid;grid-template-columns:clamp(4rem,13vw,9rem) minmax(0,1fr);gap:clamp(.55rem,2vw,1.6rem);align-items:start}
-.research-logos {display:grid;gap:.65rem}
-.research-logos img {box-sizing:border-box;width:100%;aspect-ratio:1.8;object-fit:contain;padding:8%;background:white;border:1px solid var(--line);border-radius:.4rem}
-.research-logos img:last-child {background:#011f5b}
-.research-layout .research-themes {margin-top:0}
+.research-themes {margin-top:0}
 
 .cairn-logo-frame {display:grid;place-items:center;aspect-ratio:16/9;background:white}
 .tile-face .cairn-logo-frame img {width:min(68%,188px);height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
 
-.research-layout .research-themes {display:flex;flex-direction:column;width:100%;max-width:none}
+.research-themes {display:flex;flex-direction:column;width:100%;max-width:none}
 .perspective h3 {display:flex;align-items:center;gap:.75rem}
 @media(max-width:600px) {.perspective .talk-icon {width:2rem;height:2rem}}
 .talk-icon {width:2.6rem;height:2.6rem;padding:.2rem;object-fit:contain;background:white;border-radius:.35rem;flex:none}
