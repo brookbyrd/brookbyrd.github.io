@@ -127,3 +127,6 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 .research-logos img {box-sizing:border-box;width:100%;aspect-ratio:1.8;object-fit:contain;padding:8%;background:white;border:1px solid var(--line);border-radius:.4rem}
 .research-logos img:last-child {background:#011f5b}
 .research-layout .research-themes {margin-top:0}
+
+.cairn-logo-frame {display:grid;place-items:center;aspect-ratio:16/9;background:white}
+.tile-face .cairn-logo-frame img {width:min(68%,188px);height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
