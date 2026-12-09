@@ -121,3 +121,9 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 #highlight-reel .instrument {padding:1rem;box-sizing:border-box}
 #highlight-reel a:focus-visible {outline-offset:-4px}
 #highlight-reel {scroll-padding-inline:.5rem}
+
+.research-layout {display:grid;grid-template-columns:clamp(4rem,13vw,9rem) minmax(0,1fr);gap:clamp(.55rem,2vw,1.6rem);align-items:start}
+.research-logos {display:grid;gap:.65rem}
+.research-logos img {box-sizing:border-box;width:100%;aspect-ratio:1.8;object-fit:contain;padding:8%;background:white;border:1px solid var(--line);border-radius:.4rem}
+.research-logos img:last-child {background:#011f5b}
+.research-layout .research-themes {margin-top:0}
