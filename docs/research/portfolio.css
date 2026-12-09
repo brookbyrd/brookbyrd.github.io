@@ -38,7 +38,8 @@ main>section+section{border-top:1px solid var(--line);padding:2.1rem 0 3.1rem}h2
 .perspective h3 {font:600 clamp(1.15rem,2.3vw,1.55rem)/1.2 Georgia,serif}
 .perspective p {margin:.6rem 0 1.15rem;color:var(--muted)}
 .perspective span {margin-top:auto;padding-top:.65rem;border-top:1px solid var(--line);color:var(--accent);font-size:.93rem;font-weight:600}
-.perspective b {float:right}
+.perspective span {display:flex;align-items:baseline;gap:.5em}
+.perspective b {flex:none}
 .perspective:hover {text-decoration:none;border-color:var(--accent)}
 .perspective:hover span,.perspective:focus-visible span {text-decoration:underline}
 .portfolio-banner {display:block;width:100%;height:clamp(8rem,18vw,13rem);object-fit:cover;object-position:center 58%;border-radius:.5rem}
