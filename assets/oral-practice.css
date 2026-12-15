@@ -1,0 +1,18 @@
+#master-deck iframe {width:100%;aspect-ratio:16/10;border:0;margin-top:1rem}
+#oral-controls:not([hidden]) {display:grid;grid-template-columns:1fr 1fr;gap:.65rem;padding:1rem 0}
+#oral-controls label,#oral-count,.oral-card small,.oral-card .permalink {font:500 .75rem/1.5 var(--md-text-font-family,sans-serif)}
+#oral-controls label {min-width:0}
+#oral-controls :is(select,input,button) {border:1px solid var(--md-default-fg-color--light);border-radius:.32rem;padding:.45rem .6rem;font:inherit;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+#oral-controls :is(select,input) {width:100%;display:block;margin-top:.3rem}
+#oral-controls .oral-actions {display:flex;gap:.4rem;flex-wrap:wrap;grid-column:1/-1;font:500 .76rem/1.35 var(--md-text-font-family,sans-serif)}
+#oral-controls button:not(:disabled) {cursor:pointer}
+#oral-controls button:disabled {opacity:.45}
+#oral-controls button:not(:disabled):hover,#oral-controls #mode {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
+#oral-controls :focus-visible,.oral-card :focus-visible {outline:2px solid var(--md-accent-fg-color)}
+#oral-count {grid-column:1/-1}
+.oral-card {scroll-margin:5rem;border-top:1px solid var(--md-default-fg-color--lightest);padding:1.15rem 0}
+.oral-card small,#oral-count {color:var(--md-default-fg-color--light)}
+#oral-bank h3 {margin:.45rem 0 .8rem;font-size:1.14rem;line-height:1.38}
+#oral-bank details {margin-bottom:.45rem}
+.oral-card:target {border-color:var(--md-accent-fg-color)}
+@media(max-width:600px){#oral-controls:not([hidden]){grid-template-columns:1fr}}
