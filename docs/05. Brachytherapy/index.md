@@ -8,15 +8,144 @@
 
 ## Section outline { #topics }
 
-- [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md)
-- [5.1 Remote afterloaders, daily QA and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/session-01.md)
-- [5.2 TG-43U1, MBDCA, source exchange QA and well chambers](5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md)
-- [5.3 Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md)
-- [5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/session-04.md)
-- [5.5 APBI and IORT](5.11_Eight_Week_Brachytherapy_Curriculum/session-05.md)
-- [5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques](5.11_Eight_Week_Brachytherapy_Curriculum/session-06.md)
-- [5.7 Radiopharmaceutical therapy, licensing, medical use, patient release and shipping](5.11_Eight_Week_Brachytherapy_Curriculum/session-07.md)
-- [5.8 HDR shielding, program safeguards, FMEA and brachytherapy plan checks](5.11_Eight_Week_Brachytherapy_Curriculum/session-08.md)
+<nav class="chapter-outline section-chapters" aria-labelledby="topics" id="content-outline">
+<details>
+<summary>5.0 Radiation Units</summary>
+<a href="5.0.%20Radiation%20Units/">Open chapter 5.0</a>
+<a href="5.0.%20Radiation%20Units/#readings">Required Readings</a>
+<a href="5.0.%20Radiation%20Units/#detailed-derivations">1. Original Radiation Units Notes</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#activity">Activity</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#exposure">Exposure</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#airkermastrength">Air-Kerma Strength</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#piecing-it-all-together">Piecing it all together:</a>
+<a href="5.0.%20Radiation%20Units/#topic">2. Topic</a>
+<a href="5.0.%20Radiation%20Units/#study-summary">3. Study Summary</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#quantities-and-units">4.1 Quantities and units</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#from-source-calibration-to-a-plan">4.2 From source calibration to a plan</a>
+<a class="subtopic" href="5.0.%20Radiation%20Units/#calibration-quantities-and-legacy-notation">4.3 Calibration quantities and legacy notation</a>
+<a href="5.0.%20Radiation%20Units/#study-resources">4. Study Resources</a>
+<a href="5.0.%20Radiation%20Units/#chapter-citations">5. References</a>
+</details>
+<details>
+<summary>5.1 Remote afterloaders, daily QA and vaginal cylinders</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/">Open chapter 5.1</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#remote-afterloaders">1. Remote afterloaders</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#anatomy-of-an-afterloader">1.1 Anatomy of an afterloader</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#daily-qa">2. Daily QA</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#tests-and-tolerances">2.1 Tests and tolerances</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#vaginal-cylinders">3. Vaginal cylinders</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#anatomy-and-clinical-background">3.1 Anatomy and clinical background</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#template-based-planning-and-manual-planning">3.2 Template-based planning and manual planning</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#dose-fractionations-and-prescription-points">3.3 Dose fractionations and prescription points</a>
+</details>
+<details>
+<summary>5.2 TG-43U1, MBDCA, source exchange QA and well chambers</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/">Open chapter 5.2</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#tg-43u1">1. Source dosimetry with TG-43U1</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-86">1.1 Sealed-source construction</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-93">1.2 Radial dose functions</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-tg43u1-fig1">1.3 Line-source geometry</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-tg43u1-t12">1.4 Uncertainty in experimental and calculated dosimetry</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#mbdca">2. Model-based dose calculation</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-103">2.1 Materials in a brachytherapy calculation</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13b-fig4">2.2 Checking a library applicator model</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13a-t7">2.3 TPS source validation and dose calculation</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13a-t8">2.4 Commissioning the treatment planning system</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#source-exchange-qa">3. Source exchange QA</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#source-exchange-qa-topic-1">3.1 Tests and tolerances</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#source-exchange-qa-topic-2">3.2 Air Kerma Strength measurement and calibrations for LDR and HDR sources</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#well-chambers">4. Well-chamber measurements</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-r5-slide-70">4.1 Inside a well chamber</a>
+</details>
+<details>
+<summary>5.3 Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/">Open chapter 5.3</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#cervical-brachytherapy-tr-to-vienna-hybrid-icis">1. Cervical anatomy, applicators and dose reporting</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-r5-slide-40">1.1 Hybrid ring applicator</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#figure-r5-31">1.2 Cervical anatomy and reference geometry</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-r5-slide35-manchester-points-ab">1.3 Manchester points A and B</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13b-t2">1.4 GYN implant techniques</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#mri-in-gyn-brachy">2. MRI for GYN brachytherapy</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-tg303-fig1">2.1 Tandem and ring on CT and MRI</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13a-t6">2.2 Imaging and planning tool validation</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#applicator-commissioning">3. Applicator commissioning</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#figure-r5-39">3.1 Kelowna interstitial template</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13a-t5">3.2 Applicator and transfer guide tube tests</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#medically-inoperable-endometrial-cancer">4. Medically inoperable endometrial cancer</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#medically-inoperable-endometrial-cancer-overview">4.1 Disease extent, uterine anatomy and applicator selection</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#abs-eqd2-spreadsheet-and-how-we-use-it">5. Combining doses with EQD2</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#abs-eqd2-spreadsheet-and-how-we-use-it-overview">5.1 Combining external-beam and brachytherapy doses</a>
+</details>
+<details>
+<summary>5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/">Open chapter 5.4</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#prostate-brachytherapy-ldr-and-hdr">1. LDR and HDR prostate implants</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-r5-slide-59">1.1 Peripheral seed loading</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#figure-r5-61">1.2 Loose and stranded seeds during edema</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-abs-hdr-prostate-t3">1.3 Historical HDR prostate fractionation schedules</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-abs-ldr-prostate-t5">1.4 Permanent seed implant prescription doses</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-mppg13b-t6">1.5 HDR prostate imaging workflows</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#ultrasound-qa">2. Ultrasound QA</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#figure-r5-51">2.1 Ultrasound reverberation artifacts</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-tg128-fig3">2.2 Ultrasound QA phantom</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-tg128-t2">2.3 Prostate brachytherapy ultrasound QA</a>
+</details>
+<details>
+<summary>5.5 APBI and IORT</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/">Open chapter 5.5</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#apbi">1. Accelerated partial breast irradiation</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#delivery">1.1 Rationale and methods of delivery</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#interstitial">1.2 Multicatheter interstitial HDR</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#cavity">1.3 Intracavitary applicators and source channels</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#evaluation">1.4 Target definition and implant evaluation</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#iort">2. Intraoperative radiotherapy</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#iort-systems">2.1 Electron and low-energy x-ray systems</a>
+</details>
+<details>
+<summary>5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/">Open chapter 5.6</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#systems-of-interstitial-implant-dosimetry">1. Interstitial implant dosimetry systems</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#systems-of-interstitial-implant-dosimetry-topic-1">1.1 Manchester, Quimby, Paris systems</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#surface-brachy">2. Surface brachytherapy</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-mppg13b-t4">2.1 Skin brachytherapy techniques</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#eye-plaque-brachytherapy">3. Eye plaque brachytherapy</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-r5-slide-108">3.1 COMS eye plaques</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#figure-r5-112">3.2 Fundus map and ocular geometry</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-tg129-fig2">3.3 COMS plaque in cross section</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#figure-r5-116">3.4 Plaque dose distributions in water and heterogeneous media</a>
+</details>
+<details>
+<summary>5.7 Radiopharmaceutical therapy, licensing, medical use, patient release and shipping</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/">Open chapter 5.7</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#radiopharmaceutical-therapy">1. Radiopharmaceutical therapy and localization</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#fig-r5-slide-121">1.1 Effective half-life</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#fig-tg181-fig1">1.2 Radionuclide calibrator response</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#licensing-and-radiation-safety">2. Licensing and radiation safety</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#licensing-and-radiation-safety-overview">2.1 License conditions, authorized roles and records</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#medical-use-of-byproduct-material">3. Medical use of byproduct material</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#medical-use-of-byproduct-material-topic-1">3.1 Requirements for daily, source change QA</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#medical-use-of-byproduct-material-topic-2">3.2 Requirements for written directives</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#medical-use-of-byproduct-material-topic-3">3.3 Definition of medical event</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#patient-release-and-nureg-appendix-u">4. Patient release</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#fig-underwood-lu177-f1">4.1 Lu-177 DOTATATE retention</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#shipping-regulation-labels-etc">5. Shipping radioactive materials</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#shipping-regulation-labels-etc-overview">5.1 Package markings, labels and documentation</a>
+</details>
+<details>
+<summary>5.8 HDR shielding, program safeguards, FMEA and brachytherapy plan checks</summary>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/">Open chapter 5.8</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#hdr-shielding">1. HDR shielding</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#figure-r5-128">1.1 Primary and secondary barrier terminology</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#safety-considerations-and-safeguards-for-starting-an-hdr-program">2. HDR program safeguards</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-mppg13b-t1">2.1 Imaging at each stage of HDR treatment</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fmea-brachytherapy-events-and-program-safety">3. Failure modes and brachytherapy events</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-r5-slide-124">3.1 Ranking failure modes</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-liu-jones-hdr-fmea-t4">3.2 Scored failure modes in gynecologic HDR</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg100-fig1">3.3 Reading a fault tree</a>
+<a href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#independent-plan-checks-informed-by-fmea">4. Independent plan checks</a>
+<a class="subtopic" href="5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg59-t16">4.1 HDR pretreatment safety checks</a>
+</details>
+</nav>
 
 [Practice units](Flashcards/index.md#5.0-cards) · [Supplied course files](#supplied-course-files) · [Study Resources](#study-resources)
 
