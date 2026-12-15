@@ -82,8 +82,14 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 
 .event-wordmark{display:grid;place-items:center;aspect-ratio:16/9;background:#231717;color:#ff6456;font:800 clamp(2rem,5vw,4rem)/1 system-ui,sans-serif;letter-spacing:-.06em}.event-card h3{font:600 1rem/1.35 system-ui,sans-serif;margin:.8rem 1rem .3rem}.event-card p{margin:0 1rem 1rem;color:var(--muted)}
 
-.timeline-marks{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.55rem 0}
-.timeline-marks img{display:block;width:auto;max-width:min(100%,9.5rem);height:2.1rem;box-sizing:border-box;object-fit:contain;padding:.32rem .5rem;border-radius:.3rem;background:#fff;box-shadow:inset 0 0 0 1px #152e341a}
+.career-figure:not(.publication-years)>ol>li {grid-template-columns:clamp(10rem,21vw,13rem) minmax(0,1fr)}
+.timeline-marks{display:grid;gap:.45rem;margin:.55rem 0 1.5rem}
+.timeline-marks img{display:block;width:100%;height:3.85rem;object-fit:contain;padding:.42rem .6rem;box-sizing:border-box;border-radius:.3rem;background:#fff;box-shadow:inset 0 0 0 1px #152e341a}
+@media(max-width:650px){
+ .career-figure:not(.publication-years)>ol>li {grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:.75rem}
+ .career-figure:not(.publication-years) .period {font-size:clamp(.74rem,3.4vw,.95rem)}
+ .timeline-marks img{height:clamp(2.65rem,11vw,3.85rem);padding:.2rem}
+}
 
 .publication-years .publication-list{list-style:none;margin:0;padding:0}
 .publication-list li+li{margin-top:.55rem}
