@@ -30,6 +30,8 @@
       chart.replaceChildren(...bars);
       widget.querySelector("time").textContent = new Date(data.checked).toLocaleString();
       widget.querySelector("time").dateTime = data.checked;
+      const total = document.querySelector("#citation-total");
+      if (total) total.textContent = data.metrics.Citations[0];
       widget.querySelector(".scholar-data").hidden = false;
       break;
     } catch { /* Try the snapshot bundled with this release. */ }
