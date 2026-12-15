@@ -127,7 +127,7 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 .cairn-logo-frame {display:grid;place-items:center;aspect-ratio:16/9;background:white}
 .tile-face .cairn-logo-frame img {width:min(68%,188px);height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
 
-.research-themes {display:flex;flex-direction:column;width:100%;max-width:none}
+#research-background .research-themes {width:100%;max-width:none;grid-auto-rows:1fr}
 .perspective h3 {display:flex;align-items:center;gap:.75rem}
 @media(max-width:600px) {.perspective .talk-icon {width:2rem;height:2rem}}
 .talk-icon {width:2.6rem;height:2.6rem;padding:.2rem;object-fit:contain;background:white;border-radius:.35rem;flex:none}
@@ -154,3 +154,123 @@ body>header [data-report-panel]{margin-left:auto;font-size:.9rem}
 #outreach .talks {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;grid-auto-rows:1fr}
 #outreach .talks:has(details[open]) {grid-auto-rows:auto;align-items:start}
 @media(max-width:600px) {#outreach .talks {grid-template-columns:1fr}}
+
+/* Faculty portfolio */
+:root {
+  --bg:#fdfefa;
+  --accent:#00693e;
+  --ink:#102e24;
+  --panel:#eef6ef;
+  --muted:#425c52;
+  --line:#c9dbcf;
+}
+:root[data-theme=dark] {
+  --bg:#0b211a;
+  --accent:#92e2b7;
+  --panel:#153329;
+  --ink:#f2fbf6;
+  --muted:#b9cfc4;
+  --line:#36584a;
+}
+body {border-top:5px solid #00693e}
+body>header {display:grid;grid-template-columns:1fr auto auto;gap:.8rem;padding:1rem 0}
+body>header>a {font-size:1.35rem}
+body>header nav {grid-column:1/-1;grid-row:2;display:flex;width:100%;justify-content:space-between;font-size:.94rem;font-weight:550;gap:.75rem;flex-wrap:wrap;overflow:visible}
+body>header button {font-size:.85rem;border-radius:2rem;padding:.4rem .85rem}
+body>header button:not([data-report-panel]):hover {background:var(--panel)}
+.intro {grid-template-columns:1fr 32%;gap:6%;padding:clamp(2rem,5vw,4rem) 0}
+.intro .portrait {grid-row:auto;max-height:none;max-width:100%;width:100%;height:auto;border-radius:1rem;box-shadow:10px 10px 0 var(--panel)}
+.intro .field {display:flex;align-items:center;gap:.8rem;margin:0;letter-spacing:.13em;font-size:.72rem}
+.intro .field:before {content:"";width:2rem;height:2px;background:var(--accent)}
+.intro h1 {font-size:clamp(2.6rem,6.2vw,4.8rem);margin:1rem 0}
+.affiliation {color:var(--ink);font-weight:550;font-size:clamp(.93rem,1.5vw,1.06rem)}
+.lede {font-size:1.06rem;line-height:1.65;max-width:53ch}
+.intro .actions,.profiles {display:flex;flex-wrap:wrap;gap:.7rem}
+.intro .actions a {border:1px solid var(--accent);border-radius:.45rem;text-decoration:none;padding:.65rem 1rem;font-size:.9rem}
+.intro .actions a:hover {box-shadow:0 0 0 2px var(--line)}
+.profiles {margin-top:1.25rem;gap:.6rem 1.25rem;font-size:.88rem;font-weight:550}
+.profiles a {text-decoration:none}
+.profiles a:hover {text-decoration:underline}
+#recent-news {border-top:1px solid var(--line);padding:2rem 0 2.5rem}
+#recent-news h2 {margin-bottom:1.2rem}
+.news-items {display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.news-items article {border-left:3px solid var(--accent);padding:0 1.25rem}
+.news-items h3 {font-size:1.45rem;margin:.5rem 0}
+.news-items p {margin:0;color:var(--muted)}
+.news-items .field {color:var(--accent)}
+.perspective .talk-icon {width:3.15rem;height:3.15rem;border-radius:50%;padding:.55rem;background:#d9efe1}
+@media(max-width:760px) {
+  .intro {grid-template-columns:1fr;gap:1.6rem}
+  .intro .portrait {width:min(100%,19rem);justify-self:center}
+  body>header nav {display:grid;grid-template-columns:repeat(3,1fr);font-size:.84rem;gap:.4rem;text-align:center}
+  body>header nav a {padding:.35rem 0}
+  body>header {gap:.45rem}
+  body>header>a {font-size:1.05rem}
+  body>header button,body>header [data-report-panel] {font-size:.78rem;padding:.4rem .55rem}
+  .news-items {grid-template-columns:1fr;gap:1.5rem}
+  .intro .actions a {padding:.6rem .7rem;font-size:.85rem}
+}
+@font-face {font-family:Public Sans;src:url(assets/fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face {font-family:Source Serif;src:url(assets/fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+body {font-family:Public Sans,Arial,sans-serif}
+h1,h2,h3,.perspective h3,body>header>a {font-family:Source Serif,Georgia,serif}
+body>header>a {letter-spacing:-.04em}
+.external {width:.85em;height:.85em;fill:none;stroke:currentColor;stroke-width:1.7;vertical-align:baseline}
+.intro .portrait {box-shadow:10px 10px 0 var(--panel);border-radius:45% 45% .4rem .4rem}
+.intro h1 {letter-spacing:-.055em;font-weight:520}
+#recent-news {border:0;background:var(--panel);padding:clamp(1.25rem,3vw,2.4rem);border-radius:.65rem;margin-bottom:3rem}
+#recent-news h2 {font-size:1.9rem;letter-spacing:-.035em}
+.news-items {gap:1.8rem}
+.news-items article {border:0;padding:0;display:grid;grid-template-columns:28% 1fr;gap:.4rem 1.2rem;align-content:start}
+.news-items article img {grid-row:span 2;align-self:center;width:100%;aspect-ratio:1.65;object-fit:contain;background:white;padding:.65rem;border-radius:.4rem}
+.news-items h3 {font-size:clamp(1.07rem,1.8vw,1.3rem);line-height:1.28;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+.news-items h3 a {color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.16em}
+.news-items h3 a:hover {color:var(--accent)}
+.news-items .field {font-size:.7rem}
+#scholar-metrics {max-width:none;background:transparent;border:0;padding:0}
+#scholar-metrics h2 {font-size:1.9rem}
+body button[data-report-panel] {background:var(--accent);color:var(--button)}
+@media(min-width:1040px) {
+  body>header {display:flex;flex-wrap:nowrap;gap:1.8rem;padding:1.5rem 0}
+  body>header nav {width:auto;flex:1;font-size:.85rem;gap:.85rem;justify-content:center}
+  #theme {order:3}
+}
+@media(max-width:1039px) {
+  body>header {grid-template-columns:1fr auto}
+  .news-items {grid-template-columns:1fr}
+  .news-items article {grid-template-columns:min(29%,9rem) 1fr;align-content:center}
+}
+@media(max-width:760px) {
+  body>header nav {grid-template-columns:repeat(4,1fr);font-size:.78rem;gap:.2rem}
+  body>header nav a:last-of-type {font-weight:650}
+  .intro .portrait {max-width:13rem}
+  .profiles {font-size:.83rem;gap:.9rem}
+  .news-items article {gap:.35rem .8rem}
+  .news-items article img {padding:.3rem}
+}
+
+/* Journal articles share a year marker on the central rule. */
+.publication-years>ol>li {display:block}
+.publication-years .year-heading {text-align:center}
+.publication-years .period {display:inline-block;background:var(--accent);color:var(--button);padding:.25rem .95rem;border-radius:2rem}
+.publication-years .authorship {border:0;padding:1.4rem 0 2rem;gap:3rem;background:linear-gradient(var(--line),var(--line)) center/2px 100% no-repeat}
+.publication-years .authorship::before {display:none}
+.publication-years .lead {grid-column:1}
+.publication-years .co {grid-column:2}
+.publication-years .authorship h4 {font:650 .76rem/1.4 Public Sans,sans-serif;text-transform:uppercase;letter-spacing:.075em;color:var(--muted)}
+.publication-years .authorship li {display:grid;grid-template-columns:2.8rem 1fr;gap:.85rem;align-items:start;padding:1rem 0;border-top:1px solid var(--line);line-height:1.38}
+.publication-years .publication-list li>div {border:0;padding:0}
+.publication-years .publication-list li>div::before {display:none}
+.publication-years .publication-list li+li {margin-top:0}
+.publication-list a {text-decoration:none;font-weight:550}
+.publication-list a:hover {text-decoration:underline}
+.publication-list small {margin-top:.45rem;font-size:.8rem}
+.paper-icon {width:100%;padding:.45rem;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;background:var(--bg);border-radius:.65rem}
+.publication-years .other-work {padding:1rem 0 0;border-top:1px solid var(--line)}
+.other-work li {padding:.75rem 0}
+.perspective p+p {margin-top:-.8rem}
+@media(max-width:760px) {
+  .publication-years .authorship {grid-template-columns:minmax(0,1fr);gap:1rem;background:none}
+  .publication-years .co {grid-column:1}
+  .publication-years .authorship li {grid-template-columns:2.2rem minmax(0,1fr);font-size:.92rem;overflow-wrap:anywhere}
+}

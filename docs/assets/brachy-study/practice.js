@@ -95,7 +95,7 @@ let items = [];
 function display() {
   const route = location.hash.slice(1);
   const valid = decks.some(deck => deck.id === route) || ["all-cards","all-questions"].includes(route);
-  const [section, mode] = (valid ? route : "5.0-cards").split("-");
+  const [section, mode] = (valid ? route : bank.dataset.defaultDeck || "5.0-cards").split("-");
   chapter.value = section;
   modes.forEach(control => control.setAttribute("aria-pressed", String(control.dataset.mode === mode)));
   const key = section + "-" + mode + "-" + shuffle.getAttribute("aria-pressed");
