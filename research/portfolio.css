@@ -335,7 +335,7 @@ body>header nav a:hover, .publication-list a:hover {color:var(--accent)}
 .impact strong {font-size:clamp(1.7rem,5vw,2.45rem)}
 .research-themes .perspective {
   --accent:#006443;--night:#92d9b9;
-  display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:1fr auto;
+  display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:1fr auto auto;
   gap:1.1rem;align-items:start;text-align:left;padding:clamp(1rem,2vw,1.6rem);
   background:color-mix(in srgb,var(--accent) 5%,var(--panel));
   border-top:2px solid var(--accent);
@@ -346,12 +346,18 @@ body>header nav a:hover, .publication-list a:hover {color:var(--accent)}
 [data-theme=dark] .research-themes a.perspective:nth-child(n) {--accent:var(--night)}
 .research-themes .perspective .talk-icon {width:clamp(3rem,5vw,4rem);height:auto;aspect-ratio:1;padding:.5rem;border-radius:50%;background:color-mix(in srgb,var(--accent) 20%,white)}
 .perspective h3 {font-size:clamp(1.22rem,1.8vw,1.55rem);text-wrap:balance}
-.perspective ul {margin:.8rem 0;padding-left:1.05rem;color:var(--muted);line-height:1.5}
+.perspective ul {margin:.8rem 0 0;padding-left:1.05rem;color:var(--muted);line-height:1.5}
 .perspective li+li {margin-top:.35rem}
 .perspective li::marker {color:var(--accent)}
-.perspective blockquote {margin:1.1rem 0 0;padding-left:.85rem;border-left:2px solid var(--accent);font:italic 1rem/1.45 "Source Serif",Georgia,serif}
+.perspective blockquote {margin:0;padding-left:.85rem;border-left:2px solid var(--accent);font:italic 1rem/1.45 "Source Serif",Georgia,serif}
 .perspective cite {display:block;margin-top:.3rem;color:var(--muted);font:500 .81rem/1.45 system-ui,sans-serif}
-.perspective span {grid-column:2}
+.perspective > :is(div,blockquote,span) {grid-column:2}
+.perspective .talk-icon {grid-column:1;grid-row:1/-1;place-self:center}
+/* Share the text, quote and link rows without fixing the height of a card. */
+@supports (grid-template-rows:subgrid) {
+ #research-background .research-themes {grid-auto-rows:1fr auto auto}
+ .research-themes .perspective {grid-row:span 3;grid-template-rows:subgrid}
+}
 #meeting-abstracts .hal-image {display:grid;grid-template-columns:64% 36%;align-items:center;aspect-ratio:16/9;background:white;padding:4%}
 #meeting-abstracts .hal-image img {background:transparent;aspect-ratio:auto;max-height:100%;min-height:0}
 .hal-image div {display:grid;gap:1.3rem;padding:8%}
@@ -360,12 +366,12 @@ body>header nav a:hover, .publication-list a:hover {color:var(--accent)}
 .connections h2 {margin-bottom:.5rem}
 .signature {overflow-wrap:anywhere}
 @media(max-width:900px){
- #research-background .research-themes {grid-template-columns:1fr;grid-auto-rows:auto}
+ #research-background .research-themes {grid-template-columns:1fr}
 }
 @media(max-width:520px){
  .research-themes .perspective {gap:.7rem;padding:.9rem}
  .research-themes .perspective .talk-icon {width:2.5rem;padding:.35rem}
- .perspective span {grid-column:1/-1}
+
  .connections img {padding:8%}
 }
 
