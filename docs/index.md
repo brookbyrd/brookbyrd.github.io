@@ -75,19 +75,19 @@ A teaching repository for medical physics notes, clinical workflows, QA resource
 
 ## 🚀 Start Here  
   
-1. 📘 [Therapy Physics Basics](01.%20Therapy%20Physics%20Basics/)  
-	- Radiation interactions, cavity theory, PDDs, electrons, and linac anatomy.  
-  
-2. 🖥️ [IMRT Planning](02.%20IMRT%20Planning/)  
-	- Optimization, VMAT, objectives, and plan evaluation.  
-  
-3. ✅ [Quality Assurance](03.%20Quality%20Assurance/)  
-	- TG-51, commissioning, machine QA, and PSQA.  
-  
-4. ☢️ [Radiation Safety](04.%20Radiation%20Safety/)  
-	- Shielding, NRC regulations, surveys, and patient release criteria.  
-  
-5. 🎯 [SRS-SBRT](09.%20SRS-SBRT/)  
+- 📘 [Therapy Physics Basics](01.%20Therapy%20Physics%20Basics/)
+	- Radiation interactions, cavity theory, PDDs, electrons, and linac anatomy.
+
+- 🖥️ [IMRT Planning](02.%20IMRT%20Planning/)
+	- Optimization, VMAT, objectives, and plan evaluation.
+
+- ✅ [Quality Assurance](03.%20Quality%20Assurance/)
+	- TG-51, commissioning, machine QA, and PSQA.
+
+- ☢️ [Radiation Safety](04.%20Radiation%20Safety/)
+	- Shielding, NRC regulations, surveys, and patient release criteria.
+
+- 🎯 [SRS-SBRT](09.%20SRS-SBRT/)
 	- Small-field dosimetry, commissioning, and stereotactic QA.
 
 ---
@@ -105,4 +105,4 @@ A teaching repository for medical physics notes, clinical workflows, QA resource
 
 ## Last Updated
 
-June 2026
+December 15, 2026

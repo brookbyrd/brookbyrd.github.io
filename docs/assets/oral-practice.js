@@ -3,11 +3,95 @@
   const cards = [...document.querySelectorAll(".oral-card")];
   const subject = $("subject"), terms = $("terms"), jump = $("jump");
   let matches = cards, current, remaining = 300000, deadline = 0, interval;
-  const deck = $("master-deck");
-  deck.addEventListener("toggle", () => {
-    const frame = deck.querySelector("iframe");
-    if (deck.open && !frame.src) frame.src = frame.dataset.src;
+  const controls = $("oral-controls");
+  const stage = document.createElement("div");
+  stage.id = "practice-stage";
+  controls.before(stage);
+  stage.append(controls, $("oral-bank"));
+  controls.insertAdjacentHTML("afterbegin", `
+    <div class="practice-tools">
+      <button id="exam">Start 5-question exam</button>
+      <button id="advance" hidden>Next question</button>
+      <button id="focus-mode" aria-pressed="false">Full screen</button>
+      <select id="progress-filter" aria-label="Filter study progress">
+        <option value="">All cards</option><option>Saved</option><option>Unfamiliar</option>
+        <option>Needs review</option><option>Mastered</option><option>Unrated</option>
+      </select>
+    </div>
+    <div id="practice-note" role="status"></div>`);
+  $("oral-count").insertAdjacentHTML("afterend", `<div class="practice-tools" id="rating">
+    <button id="save-card">Save card</button>
+    <select id="level" aria-label="Rate this question"><option value="">Rate this card</option>
+    <option>Unfamiliar</option><option>Needs review</option><option>Mastered</option></select>
+    <span id="mastered"></span></div>`);
+  const key = "byrd-study-v1";
+  let progress = {}, mode = "study", stored = true;
+  try { progress = JSON.parse(localStorage.getItem(key)) || {}; } catch { stored=false; }
+  const note = $("practice-note");
+  function refreshProgress() {
+    $("rating").hidden = !current || mode==="exam";
+    const entry = progress[current?.id] || {};
+    $("save-card").textContent = entry.saved ? "Unsave card" : "Save card";
+    $("level").value = entry.level || "";
+    $("mastered").textContent = cards.filter(c=>progress[c.id]?.level==="Mastered").length+" / "+cards.length+" mastered";
+    note.textContent = mode==="exam" ? "Oral exam · 5 minutes per question. Answers unlock after question 5." :
+      mode==="review" ? "Exam review · Open each answer and rate your recall." :
+      stored ? "Exam draws five random cards from the full bank. Progress stays in this browser." : "Storage unavailable. Progress lasts for this tab only.";
+  }
+  function updateProgress(change) {
+    progress[current.id] = {...progress[current.id], ...change};
+    try { localStorage.setItem(key,JSON.stringify(progress)); } catch { stored=false; }
+    if (mode==="study" && $("progress-filter").value) filter(current);
+    else refreshProgress();
+  }
+  $("save-card").onclick = () => updateProgress({saved:!progress[current.id]?.saved});
+  $("level").onchange = () => updateProgress({level:$("level").value});
+  $("progress-filter").onchange = () => filter();
+  function focusMode(on) {
+    document.body.classList.toggle("study-focus",on);
+    $("focus-mode").textContent = on ? "Exit full screen" : "Full screen";
+    $("focus-mode").setAttribute("aria-pressed",on);
+    stage.scrollTop=0;
+    if (!on) stage.scrollIntoView({block:"nearest"});
+  }
+  $("focus-mode").onclick = () => focusMode(!document.body.classList.contains("study-focus"));
+  document.addEventListener("keydown", e=> {
+    if (e.key==="Escape" && document.body.classList.contains("study-focus")) focusMode(false);
   });
+  function changeMode(value) {
+    mode=value;
+    stage.dataset.mode=value;
+    $("exam").textContent = mode==="study" ? "Start 5-question exam" : mode==="review" ? "Finish review" : "End exam";
+    $("advance").hidden = mode!=="exam";
+    $("progress-filter").hidden = mode!=="study";
+    $("progress-filter").value="";
+  }
+  function examQuestion(index) {
+    select(index);
+    $("advance").textContent=index===4 ? "Review answers" : "Next question →";
+    $("start").click();
+    stage.scrollTop=0;
+    if (!document.body.classList.contains("study-focus")) controls.scrollIntoView();
+  }
+  function advance() {
+    if (jump.selectedIndex < 4) return examQuestion(jump.selectedIndex+1);
+    changeMode("review");
+    select(0);
+    stage.scrollTop=0;
+    controls.scrollIntoView({block:"nearest"});
+  }
+  $("advance").onclick = advance;
+  $("exam").onclick = () => {
+    if (mode!=="study") {
+      changeMode("study");
+      return load(current);
+    }
+    changeMode("exam");
+    const pool = [...cards];
+    matches = Array.from({length:5},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
+    populate();
+    examQuestion(0);
+  };
 
   function paint() {
     const seconds = Math.ceil(remaining / 1000);
@@ -26,7 +110,8 @@
   function tick() {
     if (!deadline) return;
     remaining = Math.max(0,deadline-Date.now());
-    if (!remaining) pause();
+    if (!remaining && mode==="exam") advance();
+    else if (!remaining) pause();
     else paint();
   }
   function resetTimer() {
@@ -71,23 +156,30 @@
       current.hidden = false;
       for (const img of current.querySelectorAll("img")) img.loading="eager";
     }
+    refreshProgress();
     if (location.hash || current !== cards[0]) history.replaceState(null,"",location.pathname+location.search+(current ? "#"+current.id : ""));
   }
   function filter(target) {
     const query = terms.value.toLowerCase().trim();
     const number = query.match(/^(?:slide\s*)?(\d+)$/);
     matches = cards.filter(card => {
+      const rating = $("progress-filter").value;
+      const item = progress[card.id] || {};
+      if (rating && (rating==="Saved" ? !item.saved : (item.level || "Unrated")!==rating)) return false;
       if (subject.value && subject.value !== card.dataset.topic) return false;
       if (number) {
         const [a,b=a] = card.querySelector("small").textContent.match(/\d+(?:–\d+)?$/)[0].split("–").map(Number);
         return +number[1]>=a && +number[1]<=b;
       }
-      const text = ["small","h3","details p"].map(tag=>card.querySelector(tag).textContent).join(" ").toLowerCase();
+      const text = ["small","h3",".answer-points"].map(tag=>card.querySelector(tag).textContent).join(" ").toLowerCase();
       return query.split(/\s+/).every(word=>text.includes(word));
     });
+    populate();
+    select(Math.max(0,matches.indexOf(target)));
+  }
+  function populate() {
     jump.replaceChildren(...matches.map(card=>new Option(card.querySelector("small").textContent.slice(0,3)+" · "+card.querySelector("h3").textContent,card.id)));
     jump.disabled = !matches.length;
-    select(Math.max(0,matches.indexOf(target)));
   }
   terms.oninput = subject.onchange = () => filter();
   jump.onchange = () => select(jump.selectedIndex);
@@ -95,11 +187,12 @@
   $("next").onclick = () => select(jump.selectedIndex+1);
   $("random").onclick = () => select((jump.selectedIndex+1+Math.floor(Math.random()*(matches.length-1)))%matches.length);
   function load(target) {
-    terms.value=subject.value="";
+    $("progress-filter").value=terms.value=subject.value="";
     filter(target);
   }
   $("reset").onclick = () => load();
   function followLink() {
+    if (mode!=="study") return;
     const target = $(location.hash.slice(1));
     load(target);
     if (target && cards.includes(target)) requestAnimationFrame(()=>$("oral-controls").scrollIntoView());
@@ -121,7 +214,7 @@
     for (const el of document.querySelectorAll(".local-image")) el.remove();
     for (const el of document.querySelectorAll(".related,.load-local")) el.hidden=false;
     $("attach").textContent="Load private figures";
-    status.textContent="Choose MASTER_QUESTION_BANK.pptx to view the original clinical images in this tab. Your file stays on this device.";
+    status.textContent="Optional · Load MASTER_QUESTION_BANK.pptx locally for private figures.";
   }
   $("attach").onclick=()=>urls.size ? detach() : input.click();
   input.onchange=async () => {
@@ -159,7 +252,7 @@
       status.textContent="Private figures loaded for this tab only.";
     } catch (error) {
       detach();
-      status.textContent=error.message.startsWith("Select the") ? error.message : "Could not load images. Try a current browser or use the Drive preview.";
+      status.textContent=error.message.startsWith("Select the") ? error.message : "Could not load images. Try the original file in a current browser.";
       status.scrollIntoView({block:"nearest"});
     } finally {buttons.forEach(b=>b.disabled=false);}
   };

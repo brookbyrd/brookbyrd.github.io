@@ -50,3 +50,5 @@ if (!document.querySelector("[data-report-panel]")) {
     import("/assets/report-panel/report-panel.js?v=7");
   }
 }
+
+if (/^\/(?:0[1-9]|1[01])\./.test(location.pathname)) import("/javascripts/study-notes.js");
