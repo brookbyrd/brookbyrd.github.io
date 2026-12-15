@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Byrd’s Watch · Brook K. Byrd</title>
-<meta name="description" content="Videos, podcasts, opinion pieces and poetry about medical physics, cancer care and the people behind the science.">
+<meta name="description" content="Videos, podcasts, books, essays, interviews and poetry about medical physics, cancer care and the people behind the science.">
 <link rel="stylesheet" href="/research/portfolio.css?v=portfolio-neutral-2">
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <script defer src="/research/portfolio.js?v=watch"></script>
@@ -34,7 +34,8 @@
 #watch .thumbnail svg {width:3.3rem}
 #watch h3 {color:var(--accent)}
 
-@media(max-width:760px){body>header nav {grid-template-columns:repeat(4,1fr)}}
+#opinion .watch-list {grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))}
+@media(max-width:760px){body>header nav {grid-template-columns:repeat(3,1fr)}}
 </style>
 <script>
 function loadSmallerThumbnail(image) {
@@ -62,13 +63,13 @@ for (const eventName of ["error", "load"]) {
 <a href="/research/">Dr. Byrd’s Eye View</a>
 <button type="button" data-report-panel aria-controls="private-report-panel" aria-haspopup="dialog">Ask Birdie</button>
 <button type="button" id="theme">Dark mode</button>
-<nav aria-label="Byrd’s Watch"><a href="#watch">Watch</a><a href="#listen">Listen</a><a href="#read">Read</a><a href="/research/">Portfolio</a></nav>
+<nav aria-label="Byrd’s Watch"><a href="#watch">Watch</a><a href="#listen">Listen</a><a href="#books">Books</a><a href="#read">Poetry</a><a href="#opinion">Articles</a><a href="/research/">Portfolio</a></nav>
 </header>
 <main>
 <section class="welcome">
 <p class="field">Brook K. Byrd · Personal recommendations</p>
 <h1>Byrd’s Watch</h1>
-<p>How do we turn a scan into a decision that helps someone? These talks, conversations and poems explore the human side of care and the science behind it.</p>
+<p>How do we turn a scan into a decision that helps someone? These talks, conversations, books, essays and poems explore the human side of care and the science behind it.</p>
 </section>
 <section id="watch">
 <h2>Watch on YouTube</h2>
@@ -105,6 +106,12 @@ for (const eventName of ["error", "load"]) {
 <section id="listen">
 <h2>Listen on Spotify</h2>
 <article class="pick">
+<p class="field">10% Happier with Dan Harris · September 14, 2026</p>
+<h3>What’s Worth Living For? — Atul Gawande</h3>
+<p>Gawande talks about getting older, hearing a difficult diagnosis and deciding where AI belongs in your medical care.</p>
+<div class="profiles"><a href="https://open.spotify.com/search/Atul%20Gawande%20What%E2%80%99s%20Worth%20Living%20For%3F%20Dan%20Harris/episodes">Find the episode on Spotify</a><a href="https://05620661-2103-4fe0-9ab9-92bfc4d9cf22.libsyn.com/whats-worth-living-for-dr-atul-gawande">Episode page</a></div>
+</article>
+<article class="pick">
 <p class="field">10% Happier with Dan Harris · August 10, 2026</p>
 <h3>The Neuroscience of Likability, Social Connection, and Brain Health</h3>
 <p>Neuroscientist Ben Rein explains how social isolation affects the body, why feeling lonely differs from being alone, and how small moments of connection can help.</p>
@@ -122,6 +129,33 @@ for (const eventName of ["error", "load"]) {
 <p>How to practice empathy and keep caring for others without burning out.</p>
 <div class="profiles"><a href="https://open.spotify.com/search/Jamil%20Zaki%20Dan%20Harris">Find the episode on Spotify</a><a href="https://05620661-2103-4fe0-9ab9-92bfc4d9cf22.libsyn.com/how-and-why-to-hack-your-empathy-jamil-zaki">Episode page</a></div>
 </article>
+<article class="pick">
+<p class="field">10% Happier with Dan Harris · December 6, 2024</p>
+<h3>Tricky Questions About Grief — Sloane Crosley</h3>
+<p>What do you say to a grieving friend? Crosley reflects on losing a close friend and the way everyday objects can carry memories of someone we love.</p>
+<div class="profiles"><a href="https://open.spotify.com/search/Sloane%20Crosley%20Tricky%20Questions%20About%20Grief%20Dan%20Harris/episodes">Find the episode on Spotify</a><a href="https://05620661-2103-4fe0-9ab9-92bfc4d9cf22.libsyn.com/tricky-questions-about-grief-is-there-a-right-way-to-do-it-what-to-say-to-people-in-grief-and-can-you-grieve-for-things-sloane-crosley">Episode page</a></div>
+</article>
+<article class="pick">
+<p class="field">10% Happier with Dan Harris · December 2, 2024</p>
+<h3>The Science of Grief — Cody Delistraty</h3>
+<p>After losing his mother, Delistraty went looking for a way to ease his grief. He shares what the research says about what helps and why loss can be so hard to talk about.</p>
+<div class="profiles"><a href="https://open.spotify.com/search/Cody%20Delistraty%20The%20Science%20of%20Grief%20Dan%20Harris/episodes">Find the episode on Spotify</a><a href="https://05620661-2103-4fe0-9ab9-92bfc4d9cf22.libsyn.com/the-science-of-grief-what-helps-what-doesnt-and-why-we-dont-talk-about-it-enough-cody-delistraty">Episode page</a></div>
+</article>
+</section>
+<section id="books">
+<h2>Books</h2>
+<div class="watch-list">
+<a class="pick" href="https://atulgawande.com/book/being-mortal/">
+<span class="field">Atul Gawande · Nonfiction</span>
+<h3>Being Mortal</h3>
+<p>What makes a day worth living? Through his patients’ stories and his father’s illness, Gawande shows how the answer can change a treatment decision.</p>
+</a>
+<a class="pick" href="https://www.penguinrandomhouse.com/books/580340/the-beauty-in-breaking-by-michele-harper/">
+<span class="field">Michele Harper · Memoir</span>
+<h3>The Beauty in Breaking</h3>
+<p>In the emergency department, Harper cares for people at moments of crisis. Her encounters with patients help her confront her own history of trauma and begin to heal.</p>
+</a>
+</div>
 </section>
 <section id="read">
 <h2>Poetry</h2>
@@ -131,8 +165,19 @@ for (const eventName of ["error", "load"]) {
 <p>A poem to return to when saying yes to everyone else leaves little room for what you need.</p>
 </article>
 </section>
-<section id="opinion"><h2>Opinion pieces</h2>
+<section id="opinion"><h2>Opinion pieces, essays and interviews</h2>
 <div class="watch-list">
+<a class="pick" href="https://icareifyoulisten.com/2018/08/5-questions-mia-hartley-founder-co-artistic-director-merge-art-collective/">
+<span class="field">Lana Norris · I CARE IF YOU LISTEN · 2018</span>
+<h3>5 Questions to Mia Hartley</h3>
+<p>What happens when Deaf and hearing artists create a performance together? Hartley describes how MERGE Art Collective brings visual poetry, storytelling and music to the same stage.</p>
+</a>
+<a class="pick" href="https://www.newyorker.com/magazine/2010/08/02/letting-go-2">
+<span class="field">Atul Gawande · The New Yorker · 2010</span>
+<h3>Letting Go</h3>
+<p>A young mother with advanced lung cancer faces a series of treatment decisions. Gawande asks how doctors can help patients talk about what they want from the time they have left.</p>
+<small>May require a subscription</small>
+</a>
 <a class="pick" href="https://ascopost.com/articles/2023/01-january/being-on-the-other-side-an-oncologist-s-perspective-on-grieving/">
 <span class="field">Shannon MacDonald · The ASCO Post · 10 min</span>
 <h3>Being on the Other Side: An Oncologist’s Perspective on Grieving</h3>
