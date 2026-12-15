@@ -168,7 +168,7 @@ TG-59 describes a post-treatment radiation survey to verify that the source has 
 
 ### Detailed topic resources
 
-[Compare cylinder reference points with Manchester A and B](session-03.md#fig-r5-slide35-manchester-points-ab) · [Figure and table index](../index.md#figure-index) · [5.3 Applicator geometry and Manchester points](session-03.md#study-notes)
+[Compare cylinder reference points with Manchester A and B](session-03.md#fig-r5-slide35-manchester-points-ab) · [Section outline](../index.md#topics) · [5.3 Applicator geometry and Manchester points](session-03.md#study-notes)
 
 - [Radiation Units](../5.0.%20Radiation%20Units/index.md)
 - [Brachy QA](../5.2.%20Brachy%20QA/index.md)

@@ -183,7 +183,7 @@ A new HDR source has a manufacturer’s air-kerma strength and a calibration ref
 
 ### Detailed topic resources
 
-[Check the applicator and transfer tube](session-03.md#fig-mppg13a-t5) · [Figure and table index](../index.md#figure-index) · [5.1 Afterloader QA](session-01.md#study-notes)
+[Check the applicator and transfer tube](session-03.md#fig-mppg13a-t5) · [Section outline](../index.md#topics) · [5.1 Afterloader QA](session-01.md#study-notes)
 
 - [TG-43 Dosimetry Formulism](../5.1.%20TG-43%20Dosimetry%20Formulism/index.md)
 - [Source exchange and independent verification](../5.3.%20Source%20Exchange/index.md)

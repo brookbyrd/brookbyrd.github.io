@@ -216,7 +216,7 @@ The licensee’s written procedures address two separate checks before administr
 
 ### Detailed topic resources
 
-[Compare PORTEC-4a vaginal cylinder points](session-01.md#fig-portec4a-cylinder-reference-points-fig1) · [Figure and table index](../index.md#figure-index) · [5.1 Cylinder prescription and reporting points](session-01.md#study-notes)
+[Compare PORTEC-4a vaginal cylinder points](session-01.md#fig-portec4a-cylinder-reference-points-fig1) · [Section outline](../index.md#topics) · [5.1 Cylinder prescription and reporting points](session-01.md#study-notes)
 
 - [Gyn Brachy](../5.5.%20Gyn%20Brachy/index.md)
 

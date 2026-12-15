@@ -141,7 +141,7 @@ The licensee’s written procedures address two separate checks before administr
 
 ### Detailed topic resources
 
-[Review the TG-43 source coordinates](session-02.md#fig-tg43u1-fig1) · [Figure and table index](../index.md#figure-index) · [5.2 Source strength verification](session-02.md#study-notes)
+[Review the TG-43 source coordinates](session-02.md#fig-tg43u1-fig1) · [Section outline](../index.md#topics) · [5.2 Source strength verification](session-02.md#study-notes)
 
 - [Prostate Brachy](../5.7.%20Prostate%20Brachy/index.md)
 - [Ultrasound QA](../5.8.%20Ultrasound%20QA/index.md)

@@ -207,7 +207,7 @@ Lutetium-177 DOTATATE targets somatostatin receptor–positive disease. The prac
 
 ### Detailed topic resources
 
-[Read a scored risk analysis](session-08.md#fig-liu-jones-hdr-fmea-t4) · [Figure and table index](../index.md#figure-index) · [5.8 Program safeguards and independent checks](session-08.md#study-notes)
+[Read a scored risk analysis](session-08.md#fig-liu-jones-hdr-fmea-t4) · [Section outline](../index.md#topics) · [5.8 Program safeguards and independent checks](session-08.md#study-notes)
 
 - [Radiopharmaceuticals](../5.9.%20Radiopharmaceuticals/index.md)
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)

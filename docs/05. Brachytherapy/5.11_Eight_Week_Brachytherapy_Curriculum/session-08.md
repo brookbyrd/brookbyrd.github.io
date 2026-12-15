@@ -149,7 +149,7 @@ The supplied regulation sets separate medical-event criteria for permanent impla
 
 ### Detailed topic resources
 
-[Find the treatment-day afterloader QA checks](session-01.md#fig-mppg13a-t4) · [Figure and table index](../index.md#figure-index) · [5.1 Treatment-day afterloader QA](session-01.md#study-notes)
+[Find the treatment-day afterloader QA checks](session-01.md#fig-mppg13a-t4) · [Section outline](../index.md#topics) · [5.1 Treatment-day afterloader QA](session-01.md#study-notes)
 
 - [Radiation Safety](../5.10.%20Radiation%20Safety/index.md)
 

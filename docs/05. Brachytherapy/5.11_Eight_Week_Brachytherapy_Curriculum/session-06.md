@@ -144,7 +144,7 @@ The licensee’s written procedures address two separate checks before administr
 
 ### Detailed topic resources
 
-[Review applicator model verification](session-02.md#fig-mppg13b-fig4) · [Figure and table index](../index.md#figure-index) · [5.2 Model-based dose calculation](session-02.md#study-notes)
+[Review applicator model verification](session-02.md#fig-mppg13b-fig4) · [Section outline](../index.md#topics) · [5.2 Model-based dose calculation](session-02.md#study-notes)
 
 - [Surface applicators and commissioning](../5.6%20Surface%20Brachy/index.md)
 

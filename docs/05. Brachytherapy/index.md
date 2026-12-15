@@ -6,161 +6,19 @@
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-[Supplied course files](#supplied-course-files) · [Study Resources](#study-resources) · [Figure and table index](#figure-index)
-
-## Chapters { #topics }
-
-Foundation · [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md) · [Practice units](Flashcards/index.md#5.0-cards)
-
-<ol class="brachy-topics">
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/"><span class="chapter-number">5.1</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-1-thumb.webp" width="68" height="52" alt=""> <span><b>Remote afterloaders, daily QA and vaginal cylinders</b><small>Tests and tolerances · Cuff anatomy · Template-based and manual planning · Fractionation and prescription points</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/"><span class="chapter-number">5.2</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-2-thumb.webp" width="68" height="52" alt=""> <span><b>Source dosimetry</b><small>TG-43U1, MBDCA, source exchange QA and well chambers</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/"><span class="chapter-number">5.3</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-3-thumb.webp" width="68" height="52" alt=""> <span><b>GYN brachytherapy</b><small>Cervix, MRI, applicator commissioning, endometrial cancer and EQD2</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/"><span class="chapter-number">5.4</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-4-thumb.webp" width="68" height="52" alt=""> <span><b>Prostate brachytherapy</b><small>LDR and HDR implants, ultrasound QA</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/"><span class="chapter-number">5.5</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-5-thumb.webp" width="68" height="52" alt=""> <span><b>Breast irradiation</b><small>APBI and IORT</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/"><span class="chapter-number">5.6</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-6-thumb.webp" width="68" height="52" alt=""> <span><b>Interstitial, surface and ocular brachytherapy</b><small>Implant dosimetry systems, surface applicators and eye plaques</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/"><span class="chapter-number">5.7</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-7-thumb.webp" width="68" height="52" alt=""> <span><b>Radiopharmaceutical therapy</b><small>Licensing, medical use, patient release and shipping</small></span></a></li>
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/"><span class="chapter-number">5.8</span><img class="chapter-thumb" src="/assets/brachy-study/chapter-8-thumb.webp" width="68" height="52" alt=""> <span><b>HDR program safety</b><small>Shielding, safeguards, FMEA and plan checks</small></span></a></li>
-</ol>
-
----
-
-## Figure and table index { #figure-index }
-
-<p>Each link opens the illustration in its chapter, with its original caption reference and a full-size view.</p>
-
-<details><summary>5.1 Remote afterloaders, daily QA and vaginal cylinders</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#figure-r5-16">Remote afterloader units</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-tg59-fig2">HDR procedure flow</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-mppg13a-t4">Afterloader QA</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#figure-r5-23">Vaginal recurrence estimates by risk group</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-r5-slide-24">Cylinder reference points</a></li>
-
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-mppg13b-fig1">Documenting a multichannel cylinder</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-01/#fig-portec4a-cylinder-reference-points-fig1">PORTEC-4a vaginal cylinder reference points</a></li>
-
-</ul></details>
-
-<details><summary>5.2 TG-43U1, MBDCA, source exchange QA and well chambers</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-86">Sealed-source construction</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-93">Radial dose functions</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-tg43u1-fig1">Line-source geometry</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-tg43u1-t12">Uncertainty in experimental and calculated dosimetry</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#figure-r5-103">Materials in a brachytherapy calculation</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13b-fig4">Checking a library applicator model</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13a-t7">TPS source validation and dose calculation</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-mppg13a-t8">Commissioning the treatment planning system</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-02/#fig-r5-slide-70">Inside a well chamber</a></li>
-
-</ul></details>
-
-<details><summary>5.3 Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-r5-slide-40">Hybrid ring applicator</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#figure-r5-31">Cervical anatomy and reference geometry</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-r5-slide35-manchester-points-ab">Manchester points A and B</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13b-t2">GYN implant techniques</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-tg303-fig1">Tandem and ring on CT and MRI</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13a-t6">Imaging and planning tool validation</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#figure-r5-39">Kelowna interstitial template</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-03/#fig-mppg13a-t5">Applicator and transfer guide tube tests</a></li>
-
-</ul></details>
-
-<details><summary>5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-r5-slide-59">Peripheral seed loading</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#figure-r5-61">Loose and stranded seeds during edema</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-abs-hdr-prostate-t3">Historical HDR prostate fractionation schedules</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-abs-ldr-prostate-t5">Permanent seed implant prescription doses</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-mppg13b-t6">HDR prostate imaging workflows</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#figure-r5-51">Ultrasound reverberation artifacts</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-tg128-fig3">Ultrasound QA phantom</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-04/#fig-tg128-t2">Prostate brachytherapy ultrasound QA</a></li>
-
-</ul></details>
-
-<details><summary>5.5 APBI and IORT</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#fig-r5-slide-77">Breast applicator designs</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#figure-r5-76">Balloon applicator and source channel</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#fig-mppg13b-t3">Breast applicator techniques</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-05/#fig-tg72-fig1">Soft docking for electron IORT</a></li>
-
-</ul></details>
-
-<details><summary>5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-mppg13b-t4">Skin brachytherapy techniques</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-r5-slide-108">COMS eye plaques</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#figure-r5-112">Fundus map and ocular geometry</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#fig-tg129-fig2">COMS plaque in cross section</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-06/#figure-r5-116">Plaque dose distributions in water and heterogeneous media</a></li>
-
-</ul></details>
-
-<details><summary>5.7 Radiopharmaceutical therapy, licensing, medical use, patient release and shipping</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#fig-r5-slide-121">Effective half-life</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#fig-tg181-fig1">Radionuclide calibrator response</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-07/#fig-underwood-lu177-f1">Lu-177 DOTATATE retention</a></li>
-
-</ul></details>
-
-<details><summary>5.8 HDR shielding, program safeguards, FMEA and brachytherapy plan checks</summary><ul>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#figure-r5-128">Primary and secondary barrier terminology</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-mppg13b-t1">Imaging at each stage of HDR treatment</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-r5-slide-124">Ranking failure modes</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-liu-jones-hdr-fmea-t4">Scored failure modes in gynecologic HDR</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg100-fig1">Reading a fault tree</a></li>
-
-<li><a href="./5.11_Eight_Week_Brachytherapy_Curriculum/session-08/#fig-tg59-t16">HDR pretreatment safety checks</a></li>
-
-</ul></details>
+## Section outline { #topics }
+
+- [5.0 Radiation Units](5.0.%20Radiation%20Units/index.md)
+- [5.1 Remote afterloaders, daily QA and vaginal cylinders](5.11_Eight_Week_Brachytherapy_Curriculum/session-01.md)
+- [5.2 TG-43U1, MBDCA, source exchange QA and well chambers](5.11_Eight_Week_Brachytherapy_Curriculum/session-02.md)
+- [5.3 Cervical brachytherapy, MRI, applicator commissioning, endometrial cancer and EQD2](5.11_Eight_Week_Brachytherapy_Curriculum/session-03.md)
+- [5.4 Prostate brachytherapy (LDR and HDR) and ultrasound QA](5.11_Eight_Week_Brachytherapy_Curriculum/session-04.md)
+- [5.5 APBI and IORT](5.11_Eight_Week_Brachytherapy_Curriculum/session-05.md)
+- [5.6 Interstitial implant dosimetry systems, surface brachytherapy and eye plaques](5.11_Eight_Week_Brachytherapy_Curriculum/session-06.md)
+- [5.7 Radiopharmaceutical therapy, licensing, medical use, patient release and shipping](5.11_Eight_Week_Brachytherapy_Curriculum/session-07.md)
+- [5.8 HDR shielding, program safeguards, FMEA and brachytherapy plan checks](5.11_Eight_Week_Brachytherapy_Curriculum/session-08.md)
+
+[Practice units](Flashcards/index.md#5.0-cards) · [Supplied course files](#supplied-course-files) · [Study Resources](#study-resources)
 
 ## Key References { #key-references }
 

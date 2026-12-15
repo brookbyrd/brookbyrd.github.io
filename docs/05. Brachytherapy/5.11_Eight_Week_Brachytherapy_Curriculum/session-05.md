@@ -128,7 +128,7 @@ IORT delivers radiation to the surgical bed during the operation. With **electro
 
 ### Detailed topic resources
 
-[Compare skin applicator geometry](session-06.md#fig-mppg13b-t4) · [Figure and table index](../index.md#figure-index) · [5.6 Applicator geometry and surface dose](session-06.md#study-notes)
+[Compare skin applicator geometry](session-06.md#fig-mppg13b-t4) · [Section outline](../index.md#topics) · [5.6 Applicator geometry and surface dose](session-06.md#study-notes)
 
 - [Surface Brachy](../5.6%20Surface%20Brachy/index.md)
 
