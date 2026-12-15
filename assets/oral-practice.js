@@ -14,12 +14,13 @@
       <button id="advance" hidden>Next question</button>
       <button id="focus-mode" aria-pressed="false">Full screen</button>
       <select id="progress-filter" aria-label="Filter study progress">
-        <option value="">All cards</option><option>Saved</option><option>Unfamiliar</option>
+        <option value="">All cards</option><option value="flagged">Marked for review</option><option>Saved</option><option>Unfamiliar</option>
         <option>Needs review</option><option>Mastered</option><option>Unrated</option>
       </select>
     </div>
     <div id="practice-note" role="status"></div>`);
   $("oral-count").insertAdjacentHTML("afterend", `<div class="practice-tools" id="rating">
+    <button id="flag-card" aria-pressed="false">⚐ Mark for review</button>
     <button id="save-card">Save card</button>
     <select id="level" aria-label="Rate this question"><option value="">Rate this card</option>
     <option>Unfamiliar</option><option>Needs review</option><option>Mastered</option></select>
@@ -29,8 +30,12 @@
   try { progress = JSON.parse(localStorage.getItem(key)) || {}; } catch { stored=false; }
   const note = $("practice-note");
   function refreshProgress() {
-    $("rating").hidden = !current || mode==="exam";
+    $("rating").hidden = !current;
     const entry = progress[current?.id] || {};
+    $("flag-card").setAttribute("aria-pressed",!!entry.flagged);
+    $("flag-card").textContent = entry.flagged ? "⚑ Marked for review" : "⚐ Mark for review";
+    $("progress-filter").querySelector('[value="flagged"]').textContent =
+      "Marked for review ("+cards.filter(c=>progress[c.id]?.flagged).length+")";
     $("save-card").textContent = entry.saved ? "Unsave card" : "Save card";
     $("level").value = entry.level || "";
     $("mastered").textContent = cards.filter(c=>progress[c.id]?.level==="Mastered").length+" / "+cards.length+" mastered";
@@ -41,9 +46,12 @@
   function updateProgress(change) {
     progress[current.id] = {...progress[current.id], ...change};
     try { localStorage.setItem(key,JSON.stringify(progress)); } catch { stored=false; }
-    if (mode==="study" && $("progress-filter").value) filter(current);
+    const active = $("progress-filter").value;
+    if (mode==="study" && active && (active==="flagged" ? "flagged" in change :
+        active==="Saved" ? "saved" in change : "level" in change)) filter(current);
     else refreshProgress();
   }
+  $("flag-card").onclick = () => updateProgress({flagged:!progress[current.id]?.flagged});
   $("save-card").onclick = () => updateProgress({saved:!progress[current.id]?.saved});
   $("level").onchange = () => updateProgress({level:$("level").value});
   $("progress-filter").onchange = () => filter();
@@ -165,7 +173,8 @@
     matches = cards.filter(card => {
       const rating = $("progress-filter").value;
       const item = progress[card.id] || {};
-      if (rating && (rating==="Saved" ? !item.saved : (item.level || "Unrated")!==rating)) return false;
+      if (rating==="flagged") { if (!item.flagged) return false; }
+      else if (rating && (rating==="Saved" ? !item.saved : (item.level || "Unrated")!==rating)) return false;
       if (subject.value && subject.value !== card.dataset.topic) return false;
       if (number) {
         const [a,b=a] = card.querySelector("small").textContent.match(/\d+(?:–\d+)?$/)[0].split("–").map(Number);

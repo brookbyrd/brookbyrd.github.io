@@ -100,3 +100,5 @@ body.study-focus {overflow:hidden}
 #oral-bank .answer-sources {display:flex;align-items:baseline;flex-wrap:wrap;gap:.55em 1.2em;padding:.85rem 0;border-top:1px solid #cdd9d6;font:500 .73rem/1.5 var(--ui)}
 #oral-bank .answer-sources strong {font-size:.65rem;letter-spacing:.08em;text-transform:uppercase}
 #oral-bank .answer-sources a {text-decoration-color:#679889}
+#practice-stage[data-mode=exam] #rating > :not(#flag-card) {display:none}
+#oral-controls #rating #flag-card[aria-pressed=true] {background:#fff2c8;border-color:#916600;font-weight:600}
