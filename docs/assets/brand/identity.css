@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Source Serif";
+  src: url("/research/assets/fonts/source-serif-4.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+.byrd-brand, .md-header__topic:first-child, .byrd-masthead h1 {
+  font-family: "Source Serif", Georgia, serif;
+  letter-spacing: -.04em;
+  font-weight: 620;
+}
+body>header .byrd-brand {
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+  color:var(--ink);
+  white-space:nowrap;
+}
+.byrd-brand img {width:1.95em;height:1.95em}
+.byrd-brand em, .byrd-masthead em {font-weight:450}
+.md-header, .md-nav--primary .md-nav__title[for="__drawer"] {
+  background:#1c3541;
+  color:#fcfbf7;
+}
+.md-header__topic:first-child {font-size:1.05rem}
+.md-header__inner .md-logo, .md-nav__title .md-logo {
+  background: url("/assets/brand/owl.png") center/contain no-repeat;
+  width:1.85rem;
+  height:1.85rem;
+  padding:0;
+}
+.md-logo :is(svg,img) {visibility:hidden}
+.md-header__inner .md-logo {display:block}
+.md-header__title {margin-left:.3rem}
+.byrd-masthead {display:flex;align-items:center;gap:clamp(.8rem,2vw,1.3rem);margin:1rem 0 1.5rem}
+.byrd-masthead img {width:clamp(64px,10vw,116px);height:auto}
+.md-typeset .byrd-masthead h1 {margin:0;color:var(--md-default-fg-color);font-size:clamp(1.4rem,4.6vw,2.75rem);font-weight:620;line-height:1.1}
+.byrd-masthead small {display:block;color:var(--md-default-fg-color--light);text-transform:uppercase;letter-spacing:.14em;font-size:.61rem;font-weight:650;margin-bottom:.35rem}
+.md-typeset .byrd-links {display:flex;flex-wrap:wrap;gap:.65rem 1.4rem;margin:1.25rem 0;font-weight:600}
+@media(max-width: 720px) {
+  .md-header__inner .md-logo {width:1.45rem;height:1.45rem;margin:0;order:0}
+  .md-header__inner label[for="__drawer"] {order:-1}
+  .md-header__title {margin-inline:.25rem}
+  .md-header__topic:first-child {font-size:clamp(.72rem,3.9vw,.98rem)}
+  .md-header__inner [data-theme-switch] {font-size:0!important}
+  .md-header__inner [data-theme-switch]::before {content:"☾";font-size:1rem}
+  [data-md-color-scheme=slate] .md-header__inner [data-theme-switch]::before {content:"☀"}
+  .md-header__inner .md-header__button {padding:.18rem;margin:.15rem}
+  .byrd-masthead small {font-size:.51rem;letter-spacing:.08em}
+}
+.byrd-brand img,.byrd-masthead img {border-radius:50%}
+.md-header__inner .md-logo,.md-nav__title .md-logo {border-radius:50%}
+@media(min-width:76.25em) {
+  .md-nav--primary .md-nav__title[for="__drawer"] {background:transparent;color:var(--md-default-fg-color)}
+}
+[data-md-color-scheme=default] .md-sidebar .md-nav__link {color:#374957}
+[data-md-color-scheme=default] .md-sidebar .md-nav__link:is(:hover,:focus,.md-nav__link--active) {color:#00693e}
