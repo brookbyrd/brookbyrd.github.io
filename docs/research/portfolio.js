@@ -68,9 +68,7 @@ if (papers) {
     AI: /artificial intelligence|deep learning|machine learning/i,
     "Clinical translation": /clinical|specimen|surgical|mri|planning|osteo|shape of breast|linear accelerator/i
   };
-  const counts = document.querySelectorAll(".impact strong");
-  counts[1].textContent = rows.length;
-  counts[2].textContent = papers.querySelectorAll(".lead li").length;
+  document.querySelector("#first-author-count").textContent = papers.querySelectorAll(".lead li").length;
   filters.onchange = () => {
     for (const row of rows) {
       row.hidden = (author.value && !row.closest("."+author.value)) ||
