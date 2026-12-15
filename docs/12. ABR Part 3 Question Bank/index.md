@@ -1,7 +1,7 @@
 # 12. ABR Part 3 Question Bank
 
 <link rel="stylesheet" href="/assets/brachy-study/textbook.css?v=flip2">
-<link rel="stylesheet" href="/assets/oral-practice.css?v=exam4">
+<link rel="stylesheet" href="/assets/oral-practice.css?v=review5">
 <link rel="stylesheet" href="/assets/rotation-study.css">
 
 <div id="oral-controls" hidden>
@@ -1152,4 +1152,4 @@
 
 <p id="local-tools" hidden><button id="attach" type="button">Load private figures</button> <input type="file" id="source-file" accept=".pptx" hidden><span id="load-status" role="status">Optional · Load MASTER_QUESTION_BANK.pptx locally for private figures.</span></p>
 
-<script defer src="/assets/oral-practice.js?v=exam4"></script>
+<script defer src="/assets/oral-practice.js?v=review5"></script>
