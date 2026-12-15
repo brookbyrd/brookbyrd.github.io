@@ -1,7 +1,7 @@
 # 12. ABR Part 3 Question Bank
 
 <link rel="stylesheet" href="/assets/brachy-study/textbook.css?v=flip2">
-<link rel="stylesheet" href="/assets/oral-practice.css?v=cards1">
+<link rel="stylesheet" href="/assets/oral-practice.css?v=cards2">
 <link rel="stylesheet" href="/assets/rotation-study.css">
 
 <div id="oral-controls" hidden>
