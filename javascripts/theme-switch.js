@@ -32,3 +32,21 @@ if (decodeURI(location.pathname).replace(/(?:index\.html)?\/?$/, "") === "/05. B
   if (link) link.href = "/05.%20Brachytherapy/Flashcards/#5.0-cards";
 }
 import("/javascripts/teaching-chapter.js");
+
+// Keep the same floating launcher on pages without an embedded report panel.
+if (!document.querySelector("[data-report-panel]")) {
+  const styles = document.createElement("link");
+  styles.rel = "stylesheet";
+  styles.href = "/assets/report-panel/report-panel.css?v=6";
+  document.head.append(styles);
+  const launcher = document.createElement("button");
+  launcher.type = "button";
+  launcher.dataset.reportPanel = "";
+  launcher.setAttribute("aria-haspopup", "dialog");
+  launcher.setAttribute("aria-controls", "private-report-panel");
+  launcher.textContent = "Ask Birdie";
+  document.body.append(launcher);
+  if (!document.querySelector('script[src*="/report-panel/report-panel.js"]')) {
+    import("/assets/report-panel/report-panel.js?v=7");
+  }
+}

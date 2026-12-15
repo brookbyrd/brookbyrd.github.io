@@ -18,7 +18,7 @@ for (const link of document.querySelectorAll(".enlarge")) {
     viewer.showModal();
   };
 }
-viewer.querySelector("button").onclick = () => viewer.close();
+if (viewer) viewer.querySelector("button").onclick = () => viewer.close();
 
 for (const detail of document.querySelectorAll("details[data-player]")) {
   detail.addEventListener("toggle", () => {
