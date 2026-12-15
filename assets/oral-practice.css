@@ -1,18 +1,51 @@
+#oral-controls,#oral-bank,#local-tools {--line:var(--md-default-fg-color--lightest);--accent:#38847c;--ui:var(--md-text-font-family,sans-serif)}
+#oral-controls {scroll-margin-top:4rem}
+#oral-controls [hidden],#oral-bank [hidden],#oral-controls[hidden],#local-tools[hidden] {display:none!important}
 #master-deck iframe {width:100%;aspect-ratio:16/10;border:0;margin-top:1rem}
-#oral-controls:not([hidden]) {display:grid;grid-template-columns:1fr 1fr;gap:.65rem;padding:1rem 0}
-#oral-controls label,#oral-count,.oral-card small,.oral-card .permalink {font:500 .75rem/1.5 var(--md-text-font-family,sans-serif)}
+#oral-controls,.oral-card small,.oral-card .permalink,#local-tools,.visuals {font:500 .75rem/1.45 var(--ui)}
+#oral-controls :is(.filters,.actions) {display:grid;align-items:end;gap:.5rem;margin:.65rem 0}
+#oral-controls .filters {grid-template-columns:1fr 1fr auto}
+#oral-controls .actions {grid-template-columns:auto minmax(0,1fr) auto auto}
 #oral-controls label {min-width:0}
-#oral-controls :is(select,input,button) {border:1px solid var(--md-default-fg-color--light);border-radius:.32rem;padding:.45rem .6rem;font:inherit;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
-#oral-controls :is(select,input) {width:100%;display:block;margin-top:.3rem}
-#oral-controls .oral-actions {display:flex;gap:.4rem;flex-wrap:wrap;grid-column:1/-1;font:500 .76rem/1.35 var(--md-text-font-family,sans-serif)}
-#oral-controls button:not(:disabled) {cursor:pointer}
-#oral-controls button:disabled {opacity:.45}
-#oral-controls button:not(:disabled):hover,#oral-controls #mode {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
-#oral-controls :focus-visible,.oral-card :focus-visible {outline:2px solid var(--md-accent-fg-color)}
-#oral-count {grid-column:1/-1}
-.oral-card {scroll-margin:5rem;border-top:1px solid var(--md-default-fg-color--lightest);padding:1.15rem 0}
-.oral-card small,#oral-count {color:var(--md-default-fg-color--light)}
-#oral-bank h3 {margin:.45rem 0 .8rem;font-size:1.14rem;line-height:1.38}
-#oral-bank details {margin-bottom:.45rem}
-.oral-card:target {border-color:var(--md-accent-fg-color)}
-@media(max-width:600px){#oral-controls:not([hidden]){grid-template-columns:1fr}}
+#oral-controls :is(select,input),:is(#oral-controls,#local-tools,#oral-bank) button {
+  padding:.45rem .6rem;border-radius:.4rem;min-height:2.15rem;border:1px solid var(--md-default-fg-color--lighter);font:inherit;
+  background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+#oral-controls :is(select,input) {display:block;width:100%;text-overflow:ellipsis}
+#oral-controls .filters :is(select,input) {margin-top:.22rem}
+:is(#oral-controls,#local-tools,#oral-bank) button:not(:disabled) {cursor:pointer}
+#oral-controls button:disabled {opacity:.42}
+#oral-controls #start,#oral-controls #next,:is(#oral-controls,#oral-bank,#local-tools) button:not(:disabled):hover {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
+:is(#oral-controls,#oral-bank,#local-tools) :focus-visible {outline:2px solid var(--md-accent-fg-color);outline-offset:2px}
+#clock {display:flex;align-items:center;gap:.6rem;background:var(--md-code-bg-color);position:relative;padding:.5rem .7rem .66rem;border-radius:.55rem .55rem 0 0}
+#clock time {font:600 1.45rem/1.2 var(--ui);font-variant-numeric:tabular-nums}
+#clock.low {--accent:#c76533}
+#clock.low time {color:var(--md-accent-fg-color)}
+#clock button {min-width:5rem}
+#timer-status {margin-right:auto}
+#clock progress {position:absolute;width:100%;height:4px;bottom:0;left:0;appearance:none;border:0;background:var(--line);accent-color:var(--accent)}
+#clock progress::-webkit-progress-bar {background:var(--line)}
+#clock progress::-webkit-progress-value {background:var(--accent)}
+#oral-count {display:block;padding:.5rem .8rem 0;border-inline:1px solid var(--line);color:var(--md-default-fg-color)}
+.oral-card {padding:.35rem .8rem .8rem;border:1px solid var(--line);border-top:0;border-radius:0 0 .55rem .55rem;scroll-margin-top:9rem}
+#oral-bank h3 {margin:.45rem 0 .75rem;font-size:1.17rem;line-height:1.35}
+.oral-card small {color:var(--md-default-fg-color);font-weight:500}
+#oral-bank details {margin:.75rem 0 .35rem}
+.visuals {display:flex;align-items:center;gap:.6rem;overflow-x:auto;scroll-snap-type:x proximity;padding:.1rem}
+.visuals .graphic {flex:1 0 44%;min-width:min(13rem,100%);scroll-snap-align:start;text-align:center;font-size:.68rem}
+.visuals img {display:block;width:100%;height:clamp(9rem,29vh,17rem);object-fit:contain;background:#fff;border-radius:.35rem;margin:0 auto .2rem;cursor:zoom-in}
+#local-tools button {margin-right:.4rem}
+#oral-controls+.oral-card {margin-top:0}
+@media(max-width:600px){
+ #oral-controls .filters {grid-template-columns:1fr auto}
+ #oral-controls .filters label:first-child,#oral-controls .jump {grid-column:1/-1;grid-row:1}
+ #oral-controls .actions {grid-template-columns:1fr 1fr 1fr}
+ #oral-controls :is(button,select,input) {padding:.35rem;min-width:0}
+ #clock {gap:.35rem;padding:.4rem .35rem .55rem;flex-wrap:wrap}
+ #clock time {font-size:1.2rem}
+ #clock button {min-width:0}
+ #clock #start {margin-left:auto}
+ #timer-status {font-size:.65rem}
+ #oral-bank h3 {font-size:1rem}
+ .visuals .graphic {min-width:88%}
+ .visuals .graphic:only-child {min-width:100%}
+}
