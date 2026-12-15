@@ -1,16 +1,15 @@
 
 
-<div class="byrd-masthead" id="dr-byrds-eye-view">
-<img src="/assets/brand/owl.png" alt="" width="116" height="116">
-<div><small>Medical physics · Brook K. Byrd, PhD</small>
-<h1 id="welcome">Dr. Byrd’s <em>Eye View</em></h1></div>
-</div>
+# 🎓 Welcome
 
 <link rel="stylesheet" href="/assets/report-panel/report-panel.css?v=6">
 <button type="button" data-report-panel aria-haspopup="dialog" aria-controls="private-report-panel">Ask Birdie, the AI assistant</button>
 <script type="module" src="/assets/report-panel/report-panel.js?v=7"></script>
 
-<div class="byrd-links"><a href="#browse-by-category">Study guides</a><a href="/research/">Research portfolio</a><a href="/byrds-watch/">Byrd’s Watch</a></div>
+
+## Dr. Byrd's Eye View
+
+![Medical Physics Banner](assets/banner.png)
 
 ### Medical Physics Help Center
 
@@ -95,7 +94,7 @@ A teaching repository for medical physics notes, clinical workflows, QA resource
 - 📖 [TG Reports](TG-reports/)  
 - 🎯 [ABR Exam Prep](ABR%20Part%203%20Review/)  
 - 🔬 [Research Portfolio](/research/)
-- [Byrd’s Watch](/byrds-watch/) · Recommended videos, podcasts and opinion pieces and poetry
+- [Byrd’s Watch](/byrds-watch/) · Recommended videos, podcasts and journal articles
 
 ---
 

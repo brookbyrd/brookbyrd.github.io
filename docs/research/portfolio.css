@@ -194,6 +194,7 @@ body>header button:not([data-report-panel]):hover {background:var(--panel)}
   .intro .actions a {padding:.6rem .7rem;font-size:.85rem}
 }
 @font-face {font-family:Public Sans;src:url(assets/fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face {font-family:Source Serif;src:url(assets/fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
 body {font-family:Public Sans,Arial,sans-serif}
 h1,h2,h3,.perspective h3,body>header>a {font-family:Source Serif,Georgia,serif}
 body>header>a {letter-spacing:-.04em}
@@ -262,6 +263,6 @@ body>header nav a:hover, .publication-list a:hover {color:var(--accent)}
 .intro .actions .main-action {background:var(--primary);border-color:var(--primary)}
 #recent-news {background:transparent;border-block:1px solid var(--line);border-radius:0;padding-inline:0}
 @media(max-width:380px) {
-  body>header>a.byrd-brand {font-size:.92rem;gap:.25rem}
+  body>header>a {font-size:.92rem}
   body>header nav {font-size:.72rem}
 }
