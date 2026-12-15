@@ -94,7 +94,6 @@ A teaching repository for medical physics notes, clinical workflows, QA resource
 - 📖 [TG Reports](TG-reports/)  
 - 🎯 [ABR Exam Prep](ABR%20Part%203%20Review/)  
 - 🔬 [Research Portfolio](/research/)
-- [Byrd’s Watch](/byrds-watch/) · Recommended videos, podcasts and journal articles
 
 ---
 
