@@ -16,10 +16,10 @@
 #oral-controls button:disabled {opacity:.42}
 #oral-controls #start,#oral-controls #next,:is(#oral-controls,#oral-bank,#local-tools) button:not(:disabled):hover {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
 :is(#oral-controls,#oral-bank,#local-tools) :focus-visible {outline:2px solid var(--md-accent-fg-color);outline-offset:2px}
-#clock {display:flex;align-items:center;gap:.6rem;background:var(--md-code-bg-color);position:relative;padding:.5rem .7rem .66rem;border-radius:.55rem .55rem 0 0}
+#clock {display:flex;align-items:center;gap:.6rem;border:1px solid var(--line);border-bottom:0;position:relative;padding:.5rem .7rem .66rem;border-radius:.55rem .55rem 0 0}
 #clock time {font:600 1.45rem/1.2 var(--ui);font-variant-numeric:tabular-nums}
 #clock.low {--accent:#c76533}
-#clock.low time {color:var(--md-accent-fg-color)}
+
 #clock button {min-width:5rem}
 #timer-status {margin-right:auto}
 #clock progress {position:absolute;width:100%;height:4px;bottom:0;left:0;appearance:none;border:0;background:var(--line);accent-color:var(--accent)}
@@ -35,6 +35,25 @@
 .visuals img {display:block;width:100%;height:clamp(9rem,29vh,17rem);object-fit:contain;background:#fff;border-radius:.35rem;margin:0 auto .2rem;cursor:zoom-in}
 #local-tools button {margin-right:.4rem}
 #oral-controls+.oral-card {margin-top:0}
+/* Keep the practice slide on white paper in both site themes. */
+#clock,#oral-count,#oral-bank .oral-card {
+  color-scheme:light;
+  --line:#ccd3d6;
+  --md-default-bg-color:#fff;
+  --md-code-bg-color:#fff;
+  --md-default-fg-color:#000;
+  --md-default-fg-color--light:#000;
+  --md-default-fg-color--lighter:#81898c;
+  --md-typeset-color:#000;
+  --md-typeset-a-color:#000;
+  --md-accent-fg-color:#000;
+  background:#fff;
+  color:#000;
+}
+#oral-controls #clock button,#oral-bank :is(details,summary) {background:#fff;color:#000}
+#oral-controls #clock #start {border-color:#000;font-weight:600}
+#oral-controls #clock button:hover,#oral-bank summary:hover {box-shadow:inset 0 0 0 1px #000}
+#oral-bank a {color:#000;text-decoration:underline;text-underline-offset:.16em}
 @media(max-width:600px){
  #oral-controls .filters {grid-template-columns:1fr auto}
  #oral-controls .filters label:first-child,#oral-controls .jump {grid-column:1/-1;grid-row:1}
