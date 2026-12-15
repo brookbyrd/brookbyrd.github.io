@@ -334,3 +334,14 @@ body>header nav a:hover, .publication-list a:hover {color:var(--accent)}
 [data-theme=dark] .research-themes .perspective:nth-child(4) {--accent:#d9b9f1;background:#33273f;border-color:#6b547a;border-top-color:var(--accent)}
 .research-themes .perspective .talk-icon {padding:.45rem;border-radius:.55rem}
 .research-themes .perspective:hover {outline:1px solid var(--accent)}
+
+.intro {position:relative;isolation:isolate;--wash-start:#fcfbf7fb;--wash-mid:#f2f8f2ed;--wash-end:#a4d4beb0}
+[data-theme=dark] .intro {--wash-start:#142526fa;--wash-mid:#122b29e0;--wash-end:#063b2eb8}
+.intro::before,.intro::after {content:"";position:absolute;inset:0 min(-1.1rem,-3vw);z-index:-1;border-radius:.7rem}
+.intro::before {background:url("./assets/previews/cryo-optics.webp") center 56%/cover;filter:grayscale(1)}
+.intro::after {background:linear-gradient(104deg,var(--wash-start) 3%,var(--wash-mid) 47%,var(--wash-end) 90%)}
+.intro .portrait {box-shadow:0 10px 32px #031d1b26}
+@media(max-width:740px){
+ .intro::after {background:linear-gradient(170deg,var(--wash-start),var(--wash-mid) 56%,var(--wash-end))}
+ .intro::before,.intro::after {inset:0 -4vw}
+}

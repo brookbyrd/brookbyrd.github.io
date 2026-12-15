@@ -1,7 +1,6 @@
 #oral-controls,#oral-bank,#local-tools {--line:var(--md-default-fg-color--lightest);--accent:#38847c;--ui:var(--md-text-font-family,sans-serif)}
 #oral-controls {scroll-margin-top:4rem}
 #oral-controls [hidden],#oral-bank [hidden],#oral-controls[hidden],#local-tools[hidden] {display:none!important}
-#master-deck iframe {width:100%;aspect-ratio:16/10;border:0;margin-top:1rem}
 #oral-controls,.oral-card small,.oral-card .permalink,#local-tools,.visuals {font:500 .75rem/1.45 var(--ui)}
 #oral-controls :is(.filters,.actions) {display:grid;align-items:end;gap:.5rem;margin:.65rem 0}
 #oral-controls .filters {grid-template-columns:1fr 1fr auto}
@@ -68,3 +67,36 @@
  .visuals .graphic {min-width:88%}
  .visuals .graphic:only-child {min-width:100%}
 }
+
+.practice-tools {display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+#oral-controls .practice-tools select {width:auto;max-width:100%}
+#practice-note {margin:.5rem 0;font-size:.68rem}
+#rating {background:#fff;color:#000;--md-default-fg-color:#000;--md-accent-fg-color:#000;color-scheme:light;--md-default-bg-color:#fff;--md-default-fg-color--lighter:#81898c;padding:.45rem .8rem;border-inline:1px solid #ccd3d6}
+#oral-controls #rating button:hover {background:#eee;color:black}
+#oral-controls #rating :is(button,select){font-size:.69rem;min-height:1.8rem;padding:.25rem .4rem}
+#mastered {margin-left:auto}
+#practice-stage[data-mode=exam] :is(.actions,details,.permalink,#restart,#start),
+#practice-stage:is([data-mode=exam],[data-mode=review]) :is(.filters,#random),
+#practice-stage[data-mode=review] #clock {display:none}
+#oral-controls #advance {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
+body.study-focus {overflow:hidden}
+.study-focus #practice-stage {position:fixed;inset:0;z-index:10000;overflow:auto;background:var(--md-default-bg-color);padding:1rem max(.65rem,calc((100vw - 52rem)/2)) 4rem}
+.study-focus #oral-controls {position:relative}
+.study-focus #oral-controls .filters {display:none}
+.study-focus .visuals img {height:40vh}
+#practice-stage {scroll-margin-top:4rem}
+#oral-controls #rating :is(select,button) {color:#000}
+#practice-stage[data-mode=review] .actions {grid-template-columns:auto minmax(0,1fr) auto}
+@media(max-width:600px) {
+ #practice-stage[data-mode=review] .actions {grid-template-columns:1fr 1fr}
+ #practice-note {font-size:.65rem}
+ #oral-controls .practice-tools :is(select,button) {font-size:.68rem;min-height:1.85rem}
+}
+
+#oral-bank .answer-points {margin:1em 0;padding-left:1.35em;font-size:.91rem;line-height:1.55}
+#oral-bank .answer-points li {padding-left:.24rem;margin:.7em 0}
+#oral-bank .answer-points li:first-child {font-weight:650}
+#oral-bank .answer-points li::marker {color:#176956}
+#oral-bank .answer-sources {display:flex;align-items:baseline;flex-wrap:wrap;gap:.55em 1.2em;padding:.85rem 0;border-top:1px solid #cdd9d6;font:500 .73rem/1.5 var(--ui)}
+#oral-bank .answer-sources strong {font-size:.65rem;letter-spacing:.08em;text-transform:uppercase}
+#oral-bank .answer-sources a {text-decoration-color:#679889}
