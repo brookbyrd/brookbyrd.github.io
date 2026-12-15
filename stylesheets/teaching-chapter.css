@@ -36,3 +36,30 @@ article.md-typeset.eyeview-chapter > hr:has(+ h2) {
   background-color: var(--chapter-divider);
   mask: url("book-open-outline.svg") center / contain no-repeat;
 }
+
+/* Chapter disclosures on the section landing page */
+.md-typeset .section-chapters details {
+  margin:0;
+  padding:0;
+  font:inherit;
+  border:0;
+  border-bottom:1px solid var(--md-default-fg-color--lightest);
+  border-radius:0;
+  box-shadow:none;
+}
+.md-typeset .section-chapters summary {
+  margin:0;
+  padding:.7rem 2rem .7rem .4rem;
+  font-weight:600;
+  line-height:1.45;
+  background:transparent;
+  cursor:pointer;
+}
+.md-typeset .section-chapters summary::before {display:none}
+.md-typeset .section-chapters summary::after {top:1em;right:.4rem}
+.md-typeset .section-chapters summary:is(:hover,:focus-visible),
+.md-typeset .section-chapters details[open] summary {background:var(--md-code-bg-color)}
+.md-typeset .section-chapters a {display:block;padding:.28rem .6rem .28rem 1rem}
+.md-typeset .section-chapters a:first-of-type {font-weight:600;margin-top:.25rem}
+.md-typeset .section-chapters a:last-child {margin-bottom:.6rem}
+.md-typeset .section-chapters a.subtopic {padding-left:2.1rem;font-size:.94em}
