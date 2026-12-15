@@ -1,0 +1,24 @@
+.md-typeset details.rotation-notes,.md-typeset #master-deck,.md-typeset .oral-card details {
+  font:inherit;
+  line-height:1.55;
+  color:var(--md-default-fg-color);
+  border:1px solid var(--md-default-fg-color--lightest);
+  border-left:3px solid #659b97;
+  border-radius:.3rem;
+  box-shadow:none;
+  background:var(--md-default-bg-color);
+}
+.md-typeset :is(details.rotation-notes,#master-deck,.oral-card details)>summary {
+  font:600 .83rem/1.45 Georgia,serif;
+  background:var(--md-code-bg-color);
+  padding:.62rem 2rem .62rem .75rem;
+  cursor:pointer;
+}
+.md-typeset :is(details.rotation-notes,#master-deck,.oral-card details)>summary::before {display:none}
+.md-typeset :is(details.rotation-notes,#master-deck,.oral-card details)>summary::after {top:.77rem;background:var(--md-default-fg-color)}
+.md-typeset :is(details.rotation-notes,#master-deck,.oral-card details)>summary:focus-visible {outline:2px solid var(--md-accent-fg-color)}
+.md-typeset .brachy-topics a>span:last-child{min-width:0}
+.md-typeset table.comparison:not([class*="highlight"]) {font:inherit;line-height:1.55;min-width:0;width:100%;table-layout:fixed;border-collapse:collapse}
+.md-typeset table.comparison :is(th,td) {padding:.6rem;vertical-align:top;text-align:left;overflow-wrap:anywhere;border:1px solid var(--md-default-fg-color--lightest)}
+.md-typeset table.comparison th:first-child {width:31%}
+.md-typeset table.comparison thead {background:var(--md-code-bg-color)}

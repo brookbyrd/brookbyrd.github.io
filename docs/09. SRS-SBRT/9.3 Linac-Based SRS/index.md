@@ -1,261 +1,78 @@
----
-title: SRS / SBRT Guidance
-tags:
-  - radiation-oncology
-  - medical-physics
-  - srs
-  - sbrt
----
+# 9.3 Linac-based SRS
 
-# SRS / SBRT Guidance
+<link rel="stylesheet" href="/assets/rotation-study.css">
+<link rel="stylesheet" href="/assets/brachy-study/textbook.css?v=flip2">
+
+[Study guide](../index.md) · [Clinical discussion](#practice) · [Practice questions](#practice-questions)
 
 <span id="content-outline"></span>
 
-<ol class="chapter-outline" style="list-style:none" role="list">
-<li><a href="#navigation">1 Navigation</a></li>
-<li><a href="#related-topics">1.1 Related Topics</a></li>
-<li><a href="#resident-resources">1.2 Resident Resources</a></li>
-<li><a href="#source-figure">1.3 Linac stereotactic irradiation</a></li>
-<li><a href="#overview">2 Overview</a></li>
-<li><a href="#key-characteristics">2.1 Key Characteristics</a></li>
-<li><a href="#clinical-workflow">3 Clinical Workflow</a></li>
-<li><a href="#example-images">4 Example Images</a></li>
-<li><a href="#frameless-srs-setup">4.1 Frameless SRS Setup</a></li>
-<li><a href="#vmat-dose-distribution">4.2 VMAT Dose Distribution</a></li>
-<li><a href="#winston-lutz-analysis">4.3 Winston-Lutz Analysis</a></li>
-<li><a href="#important-tolerances">5 Important Tolerances</a></li>
-<li><a href="#commissioning">6 Commissioning</a></li>
-<li><a href="#required-measurements">6.1 Required Measurements</a></li>
-<li><a href="#common-equipment">6.2 Common Equipment</a></li>
-<li><a href="#quality-assurance">7 Quality Assurance</a></li>
-<li><a href="#daily">7.1 Daily</a></li>
-<li><a href="#monthly">7.2 Monthly</a></li>
-<li><a href="#annual">7.3 Annual</a></li>
-<li><a href="#videos-lectures">8 Videos &amp; Lectures</a></li>
-<li><a href="#embedded-powerpoint">9 Embedded PowerPoint</a></li>
-<li><a href="#embedded-pdf">10 Embedded PDF</a></li>
-<li><a href="#helpful-external-references">11 Helpful External References</a></li>
-<li><a href="#frequently-asked-questions">12 Frequently Asked Questions</a></li>
-<li><a href="#what-is-the-purpose-of-a-winston-lutz-test">12.1 What is the purpose of a Winston-Lutz test?</a></li>
-<li><a href="#why-are-small-field-measurements-challenging">12.2 Why are small field measurements challenging?</a></li>
-<li><a href="#what-report-should-i-read-first">12.3 What report should I read first?</a></li>
-<li><a href="#resident-checklist">13 Resident Checklist</a></li>
-<li><a href="#references">14 References</a></li>
-<li><a href="#last-updated">15 Last Updated</a></li>
+<ol class="chapter-outline" role="list" style="list-style:none">
+<li><a href="#2-essential-readings">Required Readings</a></li>
+<li><a href="#3-additional-readings">Recommended Readings</a></li>
+<li><a href="#practicum">Suggested Practicum</a></li>
+<li><a href="#1-topic">How does rotational error translate into target displacement?</a></li>
+<li><a href="#comparison">Interpreting spatial errors</a></li>
+<li><a href="#clinical-workflow">Clinical workflow</a></li>
+<li><a href="#commissioning">Commissioning and QA</a></li>
+<li><a href="#practice">Clinical discussion</a></li>
+<li><a href="#5-study-resources">Study Resources</a></li>
+<li><a href="#chapter-citations">References</a></li>
+<li><a href="#practice-questions">Practice questions</a></li>
 </ol>
 
+## Required Readings { #2-essential-readings }
 
+<a download href="/assets/chapter-references/rotation-9-3.ris">Download reference library (.ris)</a>
 
-> [!info]
-> This page serves as a central resource for stereotactic radiosurgery (SRS) and stereotactic body radiation therapy (SBRT) commissioning, QA, treatment planning, and clinical implementation.
+- [AAPM-RSS MPPG 9.b · SRS and SBRT](https://doi.org/10.1002/acm2.14624)
 
----
+## Recommended Readings { #3-additional-readings }
 
+- [IAEA–AAPM TRS-483 · small fields](https://www-pub.iaea.org/MTCD/Publications/PDF/D483_web.pdf)
 
-## 1 Navigation { #navigation }
+## Suggested Practicum { #practicum }
 
-### 1.1 Related Topics { #related-topics }
-- [[Linac Anatomy]]
-- [[docs/03. Quality Assurance/3.3 Machine QA/index]]
-- [[Small Field Dosimetry]]
-- [[Gamma Knife]]
-- [[TG-51 Dosimetry]]
-- [[IMRT Planning]]
-- [[Proton Therapy]]
+Calculate displacement from a 0.5° residual at 2, 5 and 10 cm from the axis. Compare the values with the size of each target.
 
+## How does rotational error translate into target displacement? { #1-topic }
 
-### 1.2 Resident Resources { #resident-resources }
-- [[ABR Study Guide]]
-- [[Commissioning Reports]]
-- [[Clinical Competencies]]
+For a small rotation, displacement is approximately perpendicular distance to the rotation axis times the angle in radians. At 8 cm, a 1° residual gives about 1.40 mm. The target at isocenter can appear well aligned while peripheral targets are displaced.
 
----
+<details class="rotation-notes"><summary>Detailed study notes</summary><p>A Winston–Lutz test compares the radiation field center with the projection of a localized sphere across beam and couch angles. Separate the localization method from the field measurement. Plot signed deviations against angle to distinguish sag from a fixed offset.</p></details>
 
+<figure id="source-figure" class="chapter-figure"><figcaption><strong>Linac stereotactic irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=549">IAEA, Radiation Oncology Physics, FIG. 15.2, PDF p. 549</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-193.webp"><img src="/assets/chapter-figures/figure-193.webp" loading="lazy" alt="Linac stereotactic irradiation"></a></figure>
 
+## Interpreting spatial errors { #comparison }
 
+<table class="comparison"><thead><tr><th scope="col">Concept</th><th scope="col">What to check</th></tr></thead><tbody><tr><th scope="row">Translation</th><td>All rigidly linked targets shift by approximately the same vector. Compare signs with the couch movement.</td></tr><tr><th scope="row">Rotation</th><td>Magnitude grows with perpendicular distance from the axis. Check each off-axis target independently.</td></tr></tbody></table>
 
-<figure id="source-figure" class="chapter-figure"><figcaption><strong>1.3 Linac stereotactic irradiation</strong><br><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=549">IAEA, Radiation Oncology Physics, FIG. 15.2, PDF p. 549</a> <sup><a href="#source-1" aria-label="Reference 1">[1]</a></sup></figcaption><a href="/assets/chapter-figures/figure-193.webp"><img src="/assets/chapter-figures/figure-193.webp" loading="lazy" alt="Linac stereotactic irradiation"></a></figure>
+## Clinical workflow { #clinical-workflow }
 
-## 2 Overview { #overview }
-SRS and SBRT are highly conformal treatment techniques that deliver large doses per fraction with steep dose gradients and tight geometric tolerances.
+Simulate in reproducible immobilization. Verify local MR alignment and contours, then check every target against the prescription and the full dose distribution. Test couch and gantry clearance before delivery. Confirm imaging corrections and intrafraction monitoring against the approved protocol.
 
+## Commissioning and QA { #commissioning }
 
-### 2.1 Key Characteristics { #key-characteristics }
-| Feature | SRS | SBRT |
-|---|---|---|
-| Treatment Site | Intracranial | Extracranial |
-| Fractions | 1-5 | 1-5 |
-| Accuracy Requirement | Sub-mm | ~1 mm |
-| Motion Management | Usually None | Often Required |
+Verify small-field output and profiles, couch attenuation, imaging coincidence and the full targeting chain. Use film or a validated high-resolution detector for steep gradients. Establish baselines at clinically relevant angles. After service, repeat tests corresponding to affected functions. Review the current MPPG 9.b and local action levels for each metric.
 
----
+## Clinical discussion { #practice }
 
+<details class="rotation-notes"><summary>A multi-target plan has a small target far from isocenter. How would you review it?</summary><p>Check MRI fusion locally at that target, grid resolution, conformity, dose gradient and perturbations under realistic rotations. Verify the off-axis delivery chain with an appropriate phantom and assess intrafraction motion and clearance.</p></details>
 
-## 3 Clinical Workflow { #clinical-workflow }
-1. Patient Simulation
-2. Immobilization
-3. Image Registration
-4. Target Delineation
-5. Treatment Planning
-6. Physics QA
-7. Treatment Delivery
-8. Follow-up
+## Study Resources { #5-study-resources }
 
----
+[Question bank · slide 106](/12.%20ABR%20Part%203%20Question%20Bank/#slide-106) · [ABR Part 2 practice](/01.%20Therapy%20Physics%20Basics/Question%20Bank/)
 
-
-## 4 Example Images { #example-images }
-
-### 4.1 Frameless SRS Setup { #frameless-srs-setup }
-![[frameless_srs_setup.jpg]]
-
-*Figure 1. Example frameless SRS immobilization setup.*
-
-
-### 4.2 VMAT Dose Distribution { #vmat-dose-distribution }
-![[srs_vmat_plan.png]]
-
-*Figure 2. Example VMAT dose distribution demonstrating conformal target coverage.*
-
-
-### 4.3 Winston-Lutz Analysis { #winston-lutz-analysis }
-![[winston_lutz_example.png]]
-
-*Figure 3. Example Winston-Lutz isocenter verification.*
-
----
-
-
-## 5 Important Tolerances { #important-tolerances }
-> [!warning]
-> High-dose-per-fraction treatments require tighter tolerances than conventional radiotherapy.
-
-| Test | Typical Tolerance |
-|---|---|
-| Winston-Lutz | ≤ 1 mm |
-| CBCT Coincidence | ≤ 1 mm |
-| Couch Walkout | ≤ 1 mm |
-| End-to-End Test | ≤ 1 mm |
-
----
-
-
-## 6 Commissioning { #commissioning }
-
-### 6.1 Required Measurements { #required-measurements }
-- Small field output factors
-- Beam profile measurements
-- End-to-end testing
-- Winston-Lutz testing
-- Imaging coincidence verification
-- Couch modeling validation
-
-
-### 6.2 Common Equipment { #common-equipment }
-- SRS phantom
-- Film dosimetry
-- Small-volume ion chamber
-- Diode detector
-- EPID
-
----
-
-
-## 7 Quality Assurance { #quality-assurance }
-
-### 7.1 Daily { #daily }
-- [ ] Imaging functionality
-- [ ] Laser verification
-- [ ] Output constancy
-
-
-### 7.2 Monthly { #monthly }
-- [ ] Imaging coincidence
-- [ ] Couch accuracy
-- [ ] Winston-Lutz
-
-
-### 7.3 Annual { #annual }
-- [ ] End-to-end testing
-- [ ] Full mechanical evaluation
-- [ ] Comprehensive imaging QA
-
----
-
-
-## 8 Videos & Lectures { #videos-lectures }
-- [[SRS Commissioning Lecture]]
-- [[Winston-Lutz Tutorial]]
-- [[Gamma Knife Training]]
-- [[TG-101 Review]]
-
----
-
-
-## 9 Embedded PowerPoint { #embedded-powerpoint }
-![[SRS Commissioning Presentation.pptx]]
-
----
-
-
-## 10 Embedded PDF { #embedded-pdf }
-![[AAPM_TG101.pdf]]
-
----
-
-
-## 11 Helpful External References { #helpful-external-references }
-
-<a download href="/assets/chapter-references/srs-sbrt-guidance-512bbc.ris">Download reference library (.ris)</a>
-- [AAPM Website](https://www.aapm.org)
-- [ASTRO Clinical Guidance](https://www.astro.org)
-- [Medical Physics Journal](https://aapm.onlinelibrary.wiley.com)
-
----
-
-
-## 12 Frequently Asked Questions { #frequently-asked-questions }
-
-### 12.1 What is the purpose of a Winston-Lutz test? { #what-is-the-purpose-of-a-winston-lutz-test }
-To verify coincidence of the radiation isocenter and mechanical isocenter.
-
-
-### 12.2 Why are small field measurements challenging? { #why-are-small-field-measurements-challenging }
-Detector volume averaging and loss of charged particle equilibrium.
-
-
-### 12.3 What report should I read first? { #what-report-should-i-read-first }
-AAPM TG-101.
-
----
-
-
-## 13 Resident Checklist { #resident-checklist }
-- [ ] Read TG-101
-- [ ] Review MPPG 9.a
-- [ ] Review MPPG 9.b
-- [ ] Observe Winston-Lutz testing
-- [ ] Perform end-to-end testing
-- [ ] Review SRS treatment planning workflow
-
----
-
-
-## 14 References { #references }
-1. AAPM TG-101
-2. MPPG 9.a
-3. MPPG 9.b
-4. TG-142
-5. ASTRO SRS/SBRT Guidance
-
----
-
-
-## 15 Last Updated { #last-updated }
-June 2026
+[Compare the key concepts](#comparison) · [Return to the practicum](#practicum)
 
 ## References { #chapter-citations }
+
+R9 SRS Reading Notes and R7 CyberKnife review · small fields, localization and end-to-end tests
 
 <ol class="chapter-references-list">
 <li id="source-1"><a href="/Textbooks/IAEA%20Medical%20physics%20book.pdf#page=549">IAEA, Radiation Oncology Physics, FIG. 15.2, PDF p. 549</a></li>
 </ol>
+
+## Practice questions { #practice-questions }
+
+<details class="rotation-notes"><summary>What does a star shot measure?</summary><p>Narrow beams acquired at different angles bound the rotational locus in the measurement plane. Report the radius or diameter explicitly and distinguish the tested rotation axis.</p></details>

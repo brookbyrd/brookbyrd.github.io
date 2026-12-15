@@ -266,3 +266,9 @@ body>header nav a:hover, .publication-list a:hover {color:var(--accent)}
   body>header>a {font-size:.92rem}
   body>header nav {font-size:.72rem}
 }
+
+.publication-years .authorship li.illustrated {grid-template-columns:minmax(0,32%) minmax(0,1fr)}
+.paper-figure img {display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:.45rem;cursor:zoom-in}
+.paper-figure:is(:hover,:focus-visible) img {border-color:var(--accent)}
+.illustrated small a {text-decoration:underline;text-underline-offset:.16em}
+@media(max-width:480px){.publication-years .authorship li.illustrated {grid-template-columns:1fr}.paper-figure img {aspect-ratio:16/9}}
